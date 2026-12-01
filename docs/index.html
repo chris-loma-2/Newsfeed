@@ -13,9 +13,10 @@
 :root {
   color-scheme: light dark;
   --bg: #eef1f4; --ink: #14202b; --muted: #566674; --line: #cdd5dc; --accent: #1f5fbf;
+  --up: #17703a; --down: #b3261e;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #10161c; --ink: #e8edf1; --muted: #93a1ad; --line: #2a3640; --accent: #7fb0ff; }
+  :root { --bg: #10161c; --ink: #e8edf1; --muted: #93a1ad; --line: #2a3640; --accent: #7fb0ff; --up: #5fd08a; --down: #ff8a80; }
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; background: var(--bg); color: var(--ink); }
@@ -37,6 +38,16 @@ article:first-of-type h2 { font-size: 1.85rem; line-height: 1.15; }
 article p { margin: 0 0 8px; max-width: 60ch; }
 .src { color: var(--muted); font-size: .8125rem; margin: 0; }
 #msg { color: var(--muted); padding: 24px 0; }
+#markets { padding: 22px 0 8px; }
+#markets h3 { margin: 0 0 8px; font: 600 1.15rem/1.25 "Iowan Old Style", Charter, Georgia, serif; }
+#msum { margin: 0 0 14px; max-width: 60ch; }
+#mlist { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 20px; }
+#mlist li { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-top: 1px solid var(--line); font-size: .9375rem; }
+#mlist .val { color: var(--muted); }
+#mlist .chg { font-variant-numeric: tabular-nums; white-space: nowrap; }
+.up { color: var(--up); } .down { color: var(--down); }
+#mnote { color: var(--muted); font-size: .75rem; margin: 10px 0 0; }
+@media (max-width: 380px) { #mlist { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
@@ -45,25 +56,50 @@ article p { margin: 0 0 8px; max-width: 60ch; }
   <button id="refresh" type="button">Aktualisieren</button>
 </header>
 <main id="list" aria-live="polite"></main>
+<section id="markets" hidden>
+  <h3>Börse</h3>
+  <p id="msum"></p>
+  <ul id="mlist"></ul>
+  <p id="mnote">Kurse mit leichter Verzögerung, keine Anlageberatung.</p>
+</section>
 <script>
 const list = document.getElementById('list');
 const stamp = document.getElementById('stamp');
 const day = document.getElementById('day');
 const btn = document.getElementById('refresh');
+const mbox = document.getElementById('markets');
 let loadedAt = 0;
 
-const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num = (v, d) => v.toLocaleString('de-DE', {minimumFractionDigits: d, maximumFractionDigits: d});
+
+function renderMarkets(d) {
+  const m = d.markets || [];
+  if (!m.length && !d.markets_summary) { mbox.hidden = true; return; }
+  document.getElementById('msum').textContent = d.markets_summary || '';
+  document.getElementById('msum').hidden = !d.markets_summary;
+  document.getElementById('mlist').innerHTML = m.map(x => {
+    const p = x.change_pct;
+    const cls = p > 0 ? 'up' : p < 0 ? 'down' : '';
+    const arrow = p > 0 ? '▲ +' : p < 0 ? '▼ ' : '– ';
+    return `<li><span>${esc(x.name)} <span class="val">${num(x.value, x.value < 10 ? 4 : 2)}</span></span>` +
+           `<span class="chg ${cls}">${arrow}${num(p, 2)} %</span></li>`;
+  }).join('');
+  mbox.hidden = false;
+}
 
 function render(d) {
   const t = new Date(d.updated);
   day.textContent = t.toLocaleDateString('de-DE', {weekday: 'long', day: 'numeric', month: 'long'});
-  stamp.textContent = 'Stand ' + t.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}) + ' Uhr';
+  stamp.textContent = 'Stand ' + t.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}) + ' Uhr' +
+    (d.ai ? '' : ' · ohne KI');
   list.innerHTML = d.items.map(i => `
     <article>
       <a href="${esc(i.links[0].url)}" target="_blank" rel="noopener"><h2>${esc(i.title)}</h2></a>
       ${i.summary ? `<p>${esc(i.summary)}</p>` : ''}
       <p class="src">${esc(i.sources.join(', '))}</p>
     </article>`).join('');
+  renderMarkets(d);
 }
 
 async function load() {
