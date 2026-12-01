@@ -1,5 +1,6 @@
 {
- "updated": "2026-12-01T19:41:30+00:00",
+ "updated": "2026-12-01T20:12:12+00:00",
+ "ai": false,
  "items": [
   {
    "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
@@ -8,7 +9,6 @@
     "BBC World",
     "The Guardian",
     "NPR",
-    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -23,10 +23,6 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/un-israel-committed-war-crimes-in-lebanon?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -58,6 +54,42 @@
    ]
   },
   {
+   "title": "Experte: \"Die Zeit der Isolierung Nordkoreas ist vorbei\"",
+   "summary": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch nach China gereist. Bei ZDFheute live ordnet Korea-Experte Ballbach ein, was das für Putin, die USA und Europa bedeutet.",
+   "sources": [
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kim-besuch-china-interview-experte-ballbach-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Trump says he and Eisenkot ‘on same wavelength’ after first direct talks",
+   "summary": "US president’s comments come as Israeli opposition leader closes in on coalition deal to replace Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as…",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss"
+    }
+   ]
+  },
+  {
    "title": "Michael Caine has died at the age of 93. The British star beguiled audiences for decades",
    "summary": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
    "sources": [
@@ -74,42 +106,44 @@
      "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93"
     }
    ]
+  }
+ ],
+ "markets_summary": null,
+ "markets": [
+  {
+   "name": "DAX",
+   "value": 25558.8,
+   "change_pct": 0.73
   },
   {
-   "title": "Ermittlungen wegen des Verdachts der Androhung einer terroristischen Gewalttat nach Gefährdungslage in Trier",
-   "summary": "Ermittlungen wegen des Verdachts der Androhung einer terroristischen Gewalttat nach Gefährdungslage in Trier",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1693520.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-trier-weihnachtsmarkt-gefahr-festnahme-video-100.html"
-    }
-   ]
+   "name": "Euro Stoxx 50",
+   "value": 6137.36,
+   "change_pct": 0.74
   },
   {
-   "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
-   "summary": "The Nvidia CEO is facing questions from members of two congressional committees on Capitol Hill.",
-   "sources": [
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/jensen-huang-arrives-on-capitol-hill-for-closed-door-hearing?traffic_source=rss"
-    }
-   ]
+   "name": "S&P 500",
+   "value": 7407.33,
+   "change_pct": 0.85
+  },
+  {
+   "name": "Nasdaq",
+   "value": 24799.31,
+   "change_pct": 1.31
+  },
+  {
+   "name": "Nikkei 225",
+   "value": 60355.85,
+   "change_pct": 0.47
+  },
+  {
+   "name": "Gold (USD)",
+   "value": 3642.3,
+   "change_pct": -0.64
+  },
+  {
+   "name": "EUR/USD",
+   "value": 1.0867,
+   "change_pct": -0.61
   }
  ]
 }
