@@ -1,114 +1,124 @@
 {
- "updated": "2026-12-01T20:12:12+00:00",
- "ai": false,
+ "updated": "2026-12-01T21:12:43+00:00",
+ "ai": true,
  "items": [
   {
-   "title": "UN says Israel and Hezbollah may have committed war crimes in Lebanon conflict",
-   "summary": "Israel rejects the report as biased, saying the message from the UN human rights office is that “terrorism pays”.",
+   "title": "Ford beendet Autoproduktion in Köln bis Mitte 2028",
+   "summary": "Ford will das Kölner Werk schließen, weil es keinen profitablen Betrieb sieht; rund 2.300 Jobs sind betroffen. Die Politik reagiert bestürzt, die Autoindustrie steckt in der Krise.",
    "sources": [
-    "BBC World",
     "The Guardian",
-    "NPR",
-    "France 24"
+    "BBC World",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqj6l9z18rn5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/01/israel-crimes-against-humanity-lebanon-hezbollah-un-report-human-rights"
+     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261201-un-says-israel-likely-committed-war-crimes-in-lebanon"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html"
     }
    ]
   },
   {
-   "title": "China's Xi vows 'firm support' to Kim on first day of North Korean leader's state visit",
-   "summary": "This marks Kim's second meeting with Xi Jinping this year, after Xi's trip to Pyongyang in June.",
+   "title": "Russland greift Kiew massiv an, britische Botschafterresidenz beschädigt",
+   "summary": "Bei einem Tagesangriff mit ballistischen Raketen und Marschflugkörpern starben in Kiew fünf Menschen, über 50 wurden verletzt. Eine wichtige Brücke wurde getroffen, die Residenz des britischen Botschafters beschädigt.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "France 24"
+    "The Guardian"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "title": "Estland schließt Grenzübergänge zu Russland für mindestens sechs Monate",
+   "summary": "Estland begründet den Schritt mit nationaler Sicherheit, dem Ukraine-Krieg und mutmaßlicher Sabotage im Verteidigungssektor. In der Grenzstadt Narva befürchten Bewohner Härten.",
+   "sources": [
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/01/estonia-border-city-narva-russia-crossing-closed"
+    }
+   ]
+  },
+  {
+   "title": "Kim Jong Un zu erstem offiziellen Staatsbesuch bei Xi in China",
+   "summary": "Kim wurde in Peking mit militärischen Ehren empfangen und führte Gespräche mit Xi Jinping. Für Nordkorea gilt der Besuch als diplomatischer Erfolg.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261201-north-korea-s-kim-meets-xi-on-china-state-visit"
-    }
-   ]
-  },
-  {
-   "title": "Experte: \"Die Zeit der Isolierung Nordkoreas ist vorbei\"",
-   "summary": "Kim Jong Un ist zu seinem ersten offiziellen Staatsbesuch nach China gereist. Bei ZDFheute live ordnet Korea-Experte Ballbach ein, was das für Putin, die USA und Europa bedeutet.",
-   "sources": [
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/kim-besuch-china-interview-experte-ballbach-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Angriffe auf Kirchen im Westjordanland und UN-Bericht zu Kriegsverbrechen im Libanon",
+   "summary": "Israelische Extremisten griffen zwei Kirchen an, Netanjahu nannte die Taten beschämend. Das UN-Menschenrechtsbüro sieht Hinweise auf Kriegsverbrechen Israels und der Hisbollah im Libanon; Israel weist den Bericht zurück.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Trump says he and Eisenkot ‘on same wavelength’ after first direct talks",
-   "summary": "US president’s comments come as Israeli opposition leader closes in on coalition deal to replace Netanyahu as PM Donald Trump said he and Gadi Eisenkot were “on the same wavelength” during their first direct talks as…",
-   "sources": [
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
+     "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/01/trump-says-he-and-eisenkot-on-same-wavelength-after-first-direct-talks"
+     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
     },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/1/very-good-conversation-eisenkot-and-trump-speak-by-phone-2?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Michael Caine has died at the age of 93. The British star beguiled audiences for decades",
-   "summary": "Michael Caine has died. He sprang to fame in Alfie in 1966, and went on to star in dozens and dozens of films.",
-   "sources": [
-    "NPR",
-    "France 24"
-   ],
-   "links": [
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/01/1112030692/michael-caine-dead"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/culture/20261201-british-actor-and-oscar-winner-michael-caine-dies-at-93"
+     "url": "https://www.npr.org/2026/12/01/g-s1-156302/un-report-israel-lebanon"
     }
    ]
   }
  ],
- "markets_summary": null,
+ "markets_summary": "Die Börsen zeigten sich überwiegend fester: Der DAX legte um 0,73 Prozent auf 25.558,8 Punkte zu, der Euro Stoxx 50 um 0,74 Prozent. In den USA gewann der S&P 500 0,81 Prozent, der Nasdaq 1,31 Prozent, der Nikkei 225 stieg um 0,47 Prozent. Gold verlor 0,82 Prozent auf 3.635,7 US-Dollar, der Euro gab 0,68 Prozent auf 1,0859 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
@@ -122,12 +132,12 @@
   },
   {
    "name": "S&P 500",
-   "value": 7407.33,
-   "change_pct": 0.85
+   "value": 7404.2,
+   "change_pct": 0.81
   },
   {
    "name": "Nasdaq",
-   "value": 24799.31,
+   "value": 24800.05,
    "change_pct": 1.31
   },
   {
@@ -137,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3642.3,
-   "change_pct": -0.64
+   "value": 3635.7,
+   "change_pct": -0.82
   },
   {
    "name": "EUR/USD",
-   "value": 1.0867,
-   "change_pct": -0.61
+   "value": 1.0859,
+   "change_pct": -0.68
   }
  ]
 }
