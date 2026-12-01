@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Briefing</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Briefing">
+<meta name="theme-color" content="#14202b">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #eef1f4; --ink: #14202b; --muted: #566674; --line: #cdd5dc; --accent: #1f5fbf;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #10161c; --ink: #e8edf1; --muted: #93a1ad; --line: #2a3640; --accent: #7fb0ff; }
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--ink); }
+body {
+  font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: max(20px, env(safe-area-inset-top)) 20px max(32px, env(safe-area-inset-bottom));
+  max-width: 640px; margin: 0 auto;
+}
+header { display: flex; justify-content: space-between; align-items: flex-end; gap: 12px; padding-bottom: 14px; border-bottom: 2px solid var(--ink); }
+h1 { margin: 0; font: 600 1.05rem/1.2 system-ui, sans-serif; }
+#stamp { margin: 2px 0 0; color: var(--muted); font-size: .875rem; }
+button { font: inherit; font-size: .875rem; color: var(--accent); background: none; border: 1px solid var(--accent); border-radius: 999px; padding: 6px 14px; }
+button:disabled { opacity: .5; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+article { padding: 22px 0; border-bottom: 1px solid var(--line); }
+article a { color: inherit; text-decoration: none; }
+h2 { margin: 0 0 8px; font: 600 1.3rem/1.25 "Iowan Old Style", Charter, Georgia, serif; }
+article:first-of-type h2 { font-size: 1.85rem; line-height: 1.15; }
+article p { margin: 0 0 8px; max-width: 60ch; }
+.src { color: var(--muted); font-size: .8125rem; margin: 0; }
+#msg { color: var(--muted); padding: 24px 0; }
+</style>
+</head>
+<body>
+<header>
+  <div><h1 id="day">Briefing</h1><p id="stamp">Lädt …</p></div>
+  <button id="refresh" type="button">Aktualisieren</button>
+</header>
+<main id="list" aria-live="polite"></main>
+<script>
+const list = document.getElementById('list');
+const stamp = document.getElementById('stamp');
+const day = document.getElementById('day');
+const btn = document.getElementById('refresh');
+let loadedAt = 0;
+
+const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+
+function render(d) {
+  const t = new Date(d.updated);
+  day.textContent = t.toLocaleDateString('de-DE', {weekday: 'long', day: 'numeric', month: 'long'});
+  stamp.textContent = 'Stand ' + t.toLocaleTimeString('de-DE', {hour: '2-digit', minute: '2-digit'}) + ' Uhr';
+  list.innerHTML = d.items.map(i => `
+    <article>
+      <a href="${esc(i.links[0].url)}" target="_blank" rel="noopener"><h2>${esc(i.title)}</h2></a>
+      ${i.summary ? `<p>${esc(i.summary)}</p>` : ''}
+      <p class="src">${esc(i.sources.join(', '))}</p>
+    </article>`).join('');
+}
+
+async function load() {
+  btn.disabled = true;
+  try {
+    const r = await fetch('news.json?' + Date.now(), {cache: 'no-store'});
+    if (!r.ok) throw new Error(r.status);
+    render(await r.json());
+    loadedAt = Date.now();
+  } catch (e) {
+    if (!list.children.length) {
+      list.innerHTML = '<p id="msg">Noch keine Nachrichten geladen. Prüfe die Verbindung und tippe auf „Aktualisieren“.</p>';
+    }
+  }
+  btn.disabled = false;
+}
+
+btn.addEventListener('click', load);
+document.addEventListener('visibilitychange', () => {
+  if (!document.hidden && Date.now() - loadedAt > 10 * 60 * 1000) load();
+});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+load();
+</script>
+</body>
+</html>
