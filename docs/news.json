@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-02T18:48:00+00:00",
+ "updated": "2026-12-02T20:55:46+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffswelle auf Kiew und Charkiw, deutsche Botschaft beschädigt",
-   "summary": "Bei russischen Drohnenangriffen auf Kiew wurden mindestens acht Menschen getötet; eine Drohne schlug nahe der deutschen Botschaft ein. In Charkiw starben sechs Menschen bei einem Angriff auf den Busbahnhof.",
+   "title": "Russische Angriffswelle auf Kyjiw und Charkiw, deutsche Botschaft beschädigt",
+   "summary": "Bei russischen Drohnenangriffen wurden in Kiew mindestens acht Menschen getötet, nahe der deutschen Botschaft schlug eine Drohne ein. In Charkiw starben sechs Menschen bei einem Angriff auf den Busbahnhof.",
    "sources": [
     "Tagesschau",
     "BBC World",
     "France 24",
-    "The Guardian",
-    "ZDFheute"
+    "ZDFheute",
+    "The Guardian"
    ],
    "links": [
     {
@@ -26,25 +26,28 @@
      "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/drohnenabsturz-deutsche-botschaft-ukraine-video-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
     }
    ]
   },
   {
-   "title": "USA warnen vor Übergreifen des Ukraine-Krieges auf weitere Staaten",
-   "summary": "US-Außenminister Rubio warnte beim NATO-Treffen in Brüssel, der Krieg könne sich auf andere Länder ausweiten. Estland schloss seine Grenze zu Russland für mindestens sechs Monate.",
+   "title": "NATO-Treffen: Sorge vor Ausweitung des Ukraine-Kriegs, Streit über Raketenabschüsse",
+   "summary": "Die NATO-Außenminister in Brüssel sind sich über die Gefahr einer Ausweitung einig, nicht aber in der Frage des Abschusses russischer Raketen. US-Außenminister Rubio warnte vor einem Übergreifen auf andere Staaten.",
    "sources": [
+    "Tagesschau",
     "BBC World",
-    "Deutsche Welle",
-    "ZDFheute",
-    "The Guardian"
+    "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
@@ -52,49 +55,18 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-estland-russland-grenze-narva-schliessung-video-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/02/russia-estonia-nato-war-simulation"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang wird im US-Kongress stundenlang befragt",
-   "summary": "Jensen Huang wurde rund 12 Stunden hinter verschlossenen Türen befragt. Republikaner werfen ihm Ausweichen und \"wilful blindness\" im Zusammenhang mit einem China-Spionageskandal vor.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/huang-aussage-unter-eid-gedächtnislücken-und-ahnungslosigkeit/a-80114865?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
-    }
-   ]
-  },
-  {
-   "title": "Investorenlegende Warren Buffett im Alter von 96 Jahren gestorben",
-   "summary": "Der Chef von Berkshire Hathaway, den viele als erfolgreichsten Investor der Geschichte sehen, ist tot. Er hatte zugesagt, über 99 Prozent seines Vermögens für wohltätige Zwecke zu spenden.",
+   "title": "Warren Buffett im Alter von 96 Jahren gestorben",
+   "summary": "Der Starinvestor baute Berkshire Hathaway mit dem Ansatz des Value Investing zum Billionenkonzern aus. Er hatte angekündigt, mehr als 99 Prozent seines Vermögens zu spenden.",
    "sources": [
     "ZDFheute",
     "France 24",
     "BBC World",
-    "Deutsche Welle",
     "Tagesschau",
+    "Deutsche Welle",
     "NPR"
    ],
    "links": [
@@ -111,12 +83,12 @@
      "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-investor-warren-buffet-ist-tot-was-wir-von-ihm-über-finanzen-und-erziehung-lernen-können/a-80112999?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/wirtschaft/warren-buffet-anleger-lernen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-investor-warren-buffet-ist-tot-was-wir-von-ihm-über-finanzen-und-erziehung-lernen-können/a-80112999?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "NPR",
@@ -125,20 +97,58 @@
    ]
   },
   {
-   "title": "Bundeskabinett bringt Spritpreisdeckel auf den Weg",
-   "summary": "Die Bundesregierung hat sich auf einen Spritpreisdeckel geeinigt, das Kabinett brachte ihn auf den Weg. Ein Kommentar der Tagesschau erwartet, dass die Maßnahme Autofahrer enttäuschen wird.",
+   "title": "Nvidia-Chef Huang vor US-Abgeordneten befragt",
+   "summary": "Jensen Huang wurde im Kongress hinter verschlossenen Türen rund zwölf Stunden befragt. Republikaner werfen ihm Ausweichen und \"wilful blindness\" in der China-Spionageaffäre vor.",
    "sources": [
-    "Tagesschau"
+    "BBC World",
+    "Deutsche Welle",
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1693964.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/huang-aussage-unter-eid-gedächtnislücken-und-ahnungslosigkeit/a-80114865?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/2/nvidia-ceo-back-on-us-capitol-hill-as-companys-top-lawyer-is-questioned?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "US-Senat beschließt zweites Epstein-Transparenzgesetz einstimmig",
+   "summary": "Das Gesetz soll den Zugang zu weiteren Epstein-Akten ermöglichen und Überlebenden Klagen gegen das Justizministerium erlauben. Es liegt nun bei Präsident Trump.",
+   "sources": [
+    "NPR",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/us-senate-passes-new-epstein-transparency-bill-sending-it-to-trumps-desk?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261202-us-senate-unanimously-passes-bill-to-release-more-epstein-files-sends-to-trump"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen legten zu: Der DAX stieg um 0,95 Prozent auf 25.801 Punkte, der Euro Stoxx 50 um 1,19 Prozent auf 6.211 Punkte. In den USA gewann der S&P 500 0,1 Prozent, während der Nasdaq 0,33 Prozent verlor; der Nikkei 225 legte um 0,46 Prozent zu. Gold verteuerte sich um 1,5 Prozent auf 3.682 US-Dollar, der Euro gab gegenüber dem Dollar um 0,39 Prozent auf 1,0841 nach.",
+ "markets_summary": "Die europäischen Börsen legten zu: Der DAX stieg um 0,95 Prozent auf 25.801 Punkte, der Euro Stoxx 50 um 1,19 Prozent auf 6.211 Punkte. In den USA gab der S&P 500 minimal um 0,06 Prozent nach oben, während der Nasdaq 0,37 Prozent verlor; der Nikkei 225 gewann 0,46 Prozent. Gold verteuerte sich um 1,8 Prozent auf 3.693 US-Dollar, der Euro notierte mit 1,0841 US-Dollar 0,39 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
@@ -152,13 +162,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7411.76,
-   "change_pct": 0.1
+   "value": 7408.39,
+   "change_pct": 0.06
   },
   {
    "name": "Nasdaq",
-   "value": 24717.52,
-   "change_pct": -0.33
+   "value": 24708.38,
+   "change_pct": -0.37
   },
   {
    "name": "Nikkei 225",
@@ -167,8 +177,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3682.1,
-   "change_pct": 1.5
+   "value": 3693.0,
+   "change_pct": 1.8
   },
   {
    "name": "EUR/USD",
