@@ -1,130 +1,43 @@
 {
- "updated": "2026-12-02T11:08:55+00:00",
- "ai": true,
+ "updated": "2026-12-02T15:11:21+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "Warren Buffett im Alter von 96 Jahren gestorben",
-   "summary": "Der US-Investor starb mit 96 Jahren, wie Berkshire Hathaway mitteilte. Sein Vermögen von rund 160 Mrd. Dollar soll größtenteils gespendet und bis 2034 von seinen drei Kindern an Stiftungen verteilt werden.",
+   "title": "\"Vermögen wird größtenteils gespendet\", Antje Erhard, HR, zum Tod von US-Investor Warren Buffett",
+   "summary": "\"Vermögen wird größtenteils gespendet\", Antje Erhard, HR, zum Tod von US-Investor Warren Buffett",
    "sources": [
-    "ZDFheute",
     "Tagesschau",
-    "NPR",
     "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/buffett-nachruf-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "NATO-Außenminister beraten über Ukraine-Krieg und aggressiveres Russland",
-   "summary": "Rubio warnt vor einer Ausweitung des Krieges, Rutte mahnt zu mehr Hilfe. Berlin lehnt den polnischen Vorschlag ab, russische Raketen über der Ukraine abzuschießen. Großbritannien kündigt Sanktionen an.",
-   "sources": [
-    "The Guardian",
-    "Tagesschau",
-    "France 24",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1693754.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Luftkrieg zwischen Russland und Ukraine eskaliert",
-   "summary": "Russland griff einen Busbahnhof in Charkiw an und tötete mindestens sechs Menschen. Russland meldet über 850 abgeschossene ukrainische Drohnen, in der Region Brjansk starben mindestens drei Menschen.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-tote-busbahnhof-charkiw-100.html"
+     "url": "https://www.tagesschau.de/video/video-1693732.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say"
+     "url": "https://www.france24.com/en/video/20261202-world-remembers-legendary-investor-warren-buffett-after-his-death-at-96"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang sagt vor US-Kongress zu China-Spionageaffäre aus",
-   "summary": "Jensen Huang wurde rund zwölf Stunden hinter verschlossenen Türen befragt. Republikaner werfen ihm Ausweichen und \"wilful blindness\" vor; ein Demokrat sagt, er habe die Umleitung von Chips nach China eingeräumt.",
+   "title": "North Korea and China pledged closer ties in Kim's first state visit",
+   "summary": "Trump is known to covet a meeting with Kim Jong Un, who has so far rebuffed the US president's overtures.",
    "sources": [
     "BBC World",
-    "Al Jazeera",
-    "France 24",
-    "Deutsche Welle"
+    "NPR",
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
     },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/2/us-lawmakers-hit-out-at-jensen-huang-over-alleged-spy-links?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/huang-aussage-unter-eid-gedächtnislücken-und-ahnungslosigkeit/a-80114865?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Kim Jong Un besucht China zum ersten Mal offiziell als Staatsgast",
-   "summary": "Xi Jinping und Kim Jong Un vereinbarten eine engere Zusammenarbeit und nach Xis Angaben \"wichtige\" Abkommen. Beobachter sehen China als möglichen Vermittler für ein Treffen Kims mit US-Präsident Trump.",
-   "sources": [
-    "NPR",
-    "France 24",
-    "BBC World",
-    "Deutsche Welle",
-    "The Guardian"
-   ],
-   "links": [
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/02/nx-s1-6061713/china-north-korea"
@@ -132,43 +45,85 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
+    }
+   ]
+  },
+  {
+   "title": "Russia’s war against Ukraine could spread across the globe, US warns",
+   "summary": "US secretary of state, Marco Rubio, says there is growing risk of war ‘metastasising’, as he meets Nato foreign ministers Europe live – latest updates Russia’s war against Ukraine increasingly risks “metastasising” into…",
+   "sources": [
+    "The Guardian",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/02/russia-ukraine-war-nato-marco-rubio-europe"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261202-rubio-warns-ukraine-war-could-spread-beyond-borders-as-poland-seeks-missile-shootdowns-at-nato"
+    }
+   ]
+  },
+  {
+   "title": "Nato-Außenminister beraten über Bedrohung aus Russland",
+   "summary": "Nato-Außenminister beraten über Bedrohung aus Russland",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1693868.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Takeaways from Nvidia CEO's closed-door questioning. And, remembering Warren Buffett",
+   "summary": "Lawmakers questioning Nvidia's Jensen Huang said the testimony left them with more questions than it answered. And, Warren Buffett died at the age of 96 after decades of running Berkshire Hathaway.",
+   "sources": [
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/02/xi-has-rolled-out-the-red-carpet-for-kim-jong-un-its-a-signal-to-both-trump-and-putin"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261202-nvidia-s-jensen-huang-wraps-12-hour-congressional-hearing-leaves-lawmakers-frustrated"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 0,34 Prozent auf 25.644,83 Punkte, der Euro Stoxx 50 um 0,59 Prozent. In den USA gewannen der S&P 500 0,81 Prozent und der Nasdaq 1,31 Prozent, der Nikkei 225 legte um 0,46 Prozent zu. Gold verteuerte sich um 0,78 Prozent auf 3.656 US-Dollar, der Euro gab zum Dollar um 0,2 Prozent auf 1,0861 nach.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
-   "value": 25644.83,
-   "change_pct": 0.34
+   "value": 25822.47,
+   "change_pct": 1.03
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6173.8,
-   "change_pct": 0.59
+   "value": 6217.15,
+   "change_pct": 1.3
   },
   {
    "name": "S&P 500",
-   "value": 7404.2,
-   "change_pct": 0.81
+   "value": 7408.58,
+   "change_pct": 0.06
   },
   {
    "name": "Nasdaq",
-   "value": 24800.05,
-   "change_pct": 1.31
+   "value": 24664.19,
+   "change_pct": -0.55
   },
   {
    "name": "Nikkei 225",
@@ -177,8 +132,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3656.0,
-   "change_pct": 0.78
+   "value": 3679.4,
+   "change_pct": 1.43
   },
   {
    "name": "EUR/USD",
