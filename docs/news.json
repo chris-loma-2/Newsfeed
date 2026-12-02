@@ -1,119 +1,154 @@
 {
- "updated": "2026-12-01T22:33:28+00:00",
+ "updated": "2026-12-02T07:06:58+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ford stellt Autoproduktion in Köln bis Mitte 2028 ein",
-   "summary": "Ford will die Fahrzeugproduktion im Kölner Werk beenden, da es keinen profitablen Betrieb sieht. Rund 2.300 Jobs sind betroffen; die Politik reagiert mit Bestürzung.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/01/ford-end-german-car-production-cologne-plant-jobs"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/crly5z4ppvjko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/ford-aus-reaktionen-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Russland greift Kiew massiv an, Brücke getroffen, auch britische Botschaft beschädigt",
-   "summary": "Bei russischen Raketenangriffen wurden in Kiew fünf Menschen getötet und mehr als 50 verletzt. Eine wichtige Brücke wurde getroffen, die Residenz des britischen Botschafters beschädigt.",
-   "sources": [
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxj0514zge6yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
-    }
-   ]
-  },
-  {
-   "title": "Kim Jong Un zu erstem Staatsbesuch in China empfangen",
-   "summary": "Xi Jinping empfing Nordkoreas Machthaber in Peking mit militärischen Ehren. Beide sprachen über Fragen von gemeinsamem Interesse; ein Experte sieht die Isolierung Nordkoreas als beendet an.",
+   "title": "Investorenlegende Warren Buffett im Alter von 96 Jahren gestorben",
+   "summary": "Berkshire Hathaway teilte mit, dass Warren Buffett mit 96 Jahren gestorben ist. Er machte das Unternehmen von einem angeschlagenen Textilhersteller zu einem Konzern im Wert von rund 1,1 Billionen Dollar.",
    "sources": [
     "Tagesschau",
-    "The Guardian",
+    "France 24",
+    "ZDFheute",
+    "NPR",
     "Deutsche Welle",
-    "ZDFheute"
+    "BBC World"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/kim-jong-un-xi-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/warren-buffett-tot-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261201-warren-buffett-legendary-investor-and-former-berkshire-hathaway-ceo-dies-at-96"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/warren-buffett-gestorben-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/das-orakel-von-omaha-ist-tot/a-80112999?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cj1dvzqxqqr0o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Nvidia-Chef Huang nach rund 12-stündiger Anhörung im US-Kongress in der Kritik",
+   "summary": "Abgeordnete befragten Jensen Huang etwa zwölf Stunden zu einer Spionageaffäre um China. Republikaner werfen ihm \"willful blindness\" vor, Huang bestreitet die Weitergabe von Firmendaten nach China.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261202-nvidia-chief-accused-willful-blindness-us-national-security-risks"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1693602.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/us-lawmakers-react-to-jensen-huang-closed-door-testimony?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Kim Jong Un zu erstem Staatsbesuch in China, Xi spricht von wichtigen Vereinbarungen",
+   "summary": "Nordkoreas Machthaber Kim traf Xi Jinping in Peking. Beide Seiten bekräftigten engere Beziehungen, Xi sprach von \"wichtigen\" Vereinbarungen.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "Al Jazeera",
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261202-xi-says-china-and-north-korea-reached-important-agreements-during-kim-s-state-visit"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/01/kim-jong-un-arrives-in-beijing-on-armoured-train-for-first-state-visit-to-china"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/n-koreas-kim-pledges-most-special-ties-with-china-in-talks-with-xi?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/nordkoreas-machthaber-kim-zu-staatsbesuch-in-china/a-80107143?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kim-besuch-china-interview-experte-ballbach-100.html"
     }
    ]
   },
   {
-   "title": "Über 220 Migranten sterben bei Bootsunglück vor Mauretanien",
-   "summary": "Vor Mauretanien kenterte ein Boot auf der Route zu den spanischen Kanaren, laut Behörden starben mehr als 220 Migranten. Die Zahl der Überfahrten war zuletzt stark gestiegen.",
+   "title": "Russische Angriffe auf Kiew und andere Städte, Kushner meldet Fortschritte bei Gesprächen",
+   "summary": "Bei einem russischen Tagesangriff auf Kiew starben mindestens fünf Menschen, über 50 wurden verletzt. Die Residenz des britischen Botschafters wurde beschädigt. US-Gesandter Kushner sprach von \"sehr positiven Fortschritten\" in Friedensgesprächen.",
    "sources": [
     "BBC World",
-    "Tagesschau"
+    "The Guardian",
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/mauretanien-migranten-102.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/01/estonia-border-russia-ukraine-war-europe-latest-news-updates"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261202-us-envoy-jared-kushner-positive-progress-ukraine-peace-talks"
     }
    ]
   },
   {
-   "title": "Israelische Siedler greifen Kirchen im Westjordanland an",
-   "summary": "Extremisten beschädigten zwei Kirchen, eine davon schwer, und hinterließen Graffiti. Netanjahu sprach von beschämenden Taten, ein US-Gesandter verurteilte sie; Italien erwägt einen Boykott von Siedlerwaren.",
+   "title": "Israelische Siedler greifen Kirchen im Westjordanland an, Armee startet Einsatz",
+   "summary": "Extremistische Siedler beschädigten zwei Kirchen, Netanjahu sprach von beschämenden Taten. Israelische Kräfte gingen anschließend gegen sechs illegale Siedlungen vor.",
    "sources": [
-    "BBC World",
     "Deutsche Welle",
-    "The Guardian"
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/israelische-siedler-attackieren-kirchen-im-westjordanland/a-80104425?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/01/israeli-militants-set-fire-churches-west-bank-acts-terrorism"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/2/israeli-forces-launch-operation-targeting-six-illegal-west-bank-settlements?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 0,73 Prozent auf 25.558,8 Punkte, der Euro Stoxx 50 um 0,74 Prozent. In den USA gewannen der S&P 500 0,81 Prozent und der Nasdaq 1,31 Prozent, der Nikkei 225 stieg um 0,47 Prozent. Gold verlor 0,92 Prozent, der Euro gab gegenüber dem Dollar um 0,63 Prozent auf 1,0864 nach.",
+ "markets_summary": "Die Börsen legten am Mittwoch zu: Der DAX stieg um 0,73 Prozent auf 25.558,8 Punkte, der Euro Stoxx 50 um 0,74 Prozent. In den USA gewannen der S&P 500 0,81 Prozent und der Nasdaq 1,31 Prozent, der Nikkei 225 legte um 0,46 Prozent zu. Gold stieg um 0,2 Prozent auf 3.635,1 US-Dollar, der Euro gab zum Dollar um 0,14 Prozent auf 1,0868 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -137,18 +172,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60355.85,
-   "change_pct": 0.47
+   "value": 60632.73,
+   "change_pct": 0.46
   },
   {
    "name": "Gold (USD)",
-   "value": 3632.0,
-   "change_pct": -0.92
+   "value": 3635.1,
+   "change_pct": 0.2
   },
   {
    "name": "EUR/USD",
-   "value": 1.0864,
-   "change_pct": -0.63
+   "value": 1.0868,
+   "change_pct": -0.14
   }
  ]
 }
