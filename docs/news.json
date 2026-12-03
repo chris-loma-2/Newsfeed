@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-03T18:49:55+00:00",
+ "updated": "2026-12-03T20:57:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffe auf Kyjiw beschädigen deutsche Botschaft, Berlin protestiert",
-   "summary": "Bei russischen Drohnen- und Raketenangriffen auf Kyjiw wurden mehrere Menschen getötet und die deutsche Botschaft beschädigt. Berlin bestellte den Botschafter ein, Pistorius sprach sich erstmals auf Russisch an Putin.",
+   "title": "Russland greift Kiew mehrere Tage in Folge an, auch deutsche Botschaft beschädigt",
+   "summary": "Bei russischen Drohnen- und Raketenangriffen auf Kiew wurden mindestens zehn Menschen getötet, darunter bei einem Treffer auf ein Einkaufszentrum. Die deutsche Botschaft wurde beschädigt, Berlin bestellte den Botschafter ein.",
    "sources": [
     "Deutsche Welle",
     "The Guardian",
     "BBC World",
-    "ZDFheute",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -26,94 +27,113 @@
      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
-    },
-    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694770.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang äußert sich im US-Senat zur Spionage- und Chipschmuggel-Affäre",
-   "summary": "Jensen Huang räumte bei der Senatsanhörung ein, dass von von ihm vertriebene Chips nach China geschmuggelt worden sein dürften. Senatorin Warren warf ihm vor, die Öffentlichkeit getäuscht zu haben.",
+   "title": "Nvidia-Chef Huang räumt vor US-Senat Chip-Schmuggel nach China ein",
+   "summary": "Jensen Huang gab bei der Anhörung erstmals zu, dass KI-Chips seines Konzerns wahrscheinlich nach China geschmuggelt wurden. Thema war auch seine Beziehung zu einer mutmaßlichen chinesischen Spionin.",
    "sources": [
-    "ZDFheute",
-    "BBC World",
     "NPR",
-    "Al Jazeera"
+    "BBC World",
+    "France 24",
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues"
+    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Sachsen-Anhalt: SPD und Grüne schicken Grimm-Benne in die Ministerpräsidentenwahl",
-   "summary": "Vor der Wahl des Regierungschefs in Sachsen-Anhalt wollen SPD und Grüne Petra Grimm-Benne als weitere Kandidatin gegen Ulrich Siegmund aufstellen.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html"
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
     }
    ]
   },
   {
-   "title": "Bundesverwaltungsgericht bestätigt Nachweispflicht zur Masernimpfung bei Schulkindern",
-   "summary": "Das Bundesverwaltungsgericht hat die Masernschutzpflicht für Schulkinder für rechtens erklärt. Ein Nachweis über die Impfung ist demnach verpflichtend.",
+   "title": "Machtpoker in Sachsen-Anhalt: SPD und Grüne stellen Gegenkandidatin zu Siegmund auf",
+   "summary": "Bei der Ministerpräsidentenwahl tritt Petra Grimm-Benne gegen AfD-Kandidat Ulrich Siegmund an. Das BSW weist den Vorwurf zurück, der AfD zur Macht zu verhelfen.",
    "sources": [
+    "ZDFheute",
     "Tagesschau"
    ],
    "links": [
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694774.html"
     }
    ]
   },
   {
-   "title": "US-Supreme-Court verhandelt über Verbote von Sturmgewehren",
-   "summary": "Die Richter des Supreme Court sind bei der Verhandlung über Verbote von Waffen wie dem AR-15 gespalten. Laut NPR scheint die konservative Mehrheit Verbote durch Bundesstaaten und Kommunen eher abzulehnen.",
+   "title": "Norwegen setzt Vorsitzenden des Friedensnobelpreis-Komitees ab",
+   "summary": "Norwegens Arbeiterpartei nominierte Jørgen Watne Frydnes nicht für eine zweite Amtszeit, was einen 125 Jahre alten Brauch bricht. Kritiker sehen die Unabhängigkeit des Komitees infrage gestellt.",
    "sources": [
-    "BBC World",
-    "NPR"
+    "The Guardian",
+    "Al Jazeera",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Bundeskriminalamt warnt vor Ausbreitung türkeistämmiger Mafiabanden in Deutschland",
+   "summary": "Ein vertraulicher BKA-Bericht warnt vor Schießereien, Erpressungen und mutmaßlicher Bestechung von Ermittlern. Die Gewaltbereitschaft der Gruppen sei hoch.",
+   "sources": [
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694780.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte leicht um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 gewann 0,17 Prozent. In den USA gab der S&P 500 um 0,04 Prozent nach, während der Nasdaq 0,18 Prozent zulegte. Der Nikkei 225 stieg um 1,61 Prozent, Gold verteuerte sich um 2,7 Prozent auf 3.779 US-Dollar, und der Euro verlor 0,38 Prozent auf 1,0817 US-Dollar.",
+ "markets_summary": "Der DAX legte nur leicht um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 gewann 0,17 Prozent. In den USA stieg der S&P 500 um 0,04 Prozent, der Nasdaq um 0,33 Prozent; der Nikkei 225 gewann 1,61 Prozent. Gold verteuerte sich um 2,53 Prozent auf 3.772,70 US-Dollar, der Euro gab zum Dollar um 0,38 Prozent auf 1,0817 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -127,13 +147,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7398.62,
-   "change_pct": -0.04
+   "value": 7404.11,
+   "change_pct": 0.04
   },
   {
    "name": "Nasdaq",
-   "value": 24734.63,
-   "change_pct": 0.18
+   "value": 24769.5,
+   "change_pct": 0.33
   },
   {
    "name": "Nikkei 225",
@@ -142,8 +162,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3779.0,
-   "change_pct": 2.7
+   "value": 3772.7,
+   "change_pct": 2.53
   },
   {
    "name": "EUR/USD",
