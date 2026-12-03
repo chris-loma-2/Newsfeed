@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-03T20:57:00+00:00",
+ "updated": "2026-12-03T22:36:42+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland greift Kiew mehrere Tage in Folge an, auch deutsche Botschaft beschädigt",
-   "summary": "Bei russischen Drohnen- und Raketenangriffen auf Kiew wurden mindestens zehn Menschen getötet, darunter bei einem Treffer auf ein Einkaufszentrum. Die deutsche Botschaft wurde beschädigt, Berlin bestellte den Botschafter ein.",
+   "title": "Russische Angriffe auf Kiew: Drohne schlägt vor deutscher Botschaft ein",
+   "summary": "Russland greift Kiew den dritten Tag in Folge an, auch tagsüber; ein Einkaufszentrum wurde getroffen, fünf Menschen starben. Die deutsche Botschaft wurde beschädigt, Berlin bestellte den Botschafter ein.",
    "sources": [
     "Deutsche Welle",
     "The Guardian",
     "BBC World",
-    "Al Jazeera",
     "Tagesschau",
     "ZDFheute"
    ],
@@ -27,12 +26,8 @@
      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694770.html"
+     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
     },
     {
      "source": "ZDFheute",
@@ -42,26 +37,27 @@
   },
   {
    "title": "Nvidia-Chef Huang räumt vor US-Senat Chip-Schmuggel nach China ein",
-   "summary": "Jensen Huang gab bei der Anhörung erstmals zu, dass KI-Chips seines Konzerns wahrscheinlich nach China geschmuggelt wurden. Thema war auch seine Beziehung zu einer mutmaßlichen chinesischen Spionin.",
+   "summary": "Bei seiner ersten öffentlichen Senatsanhörung bestätigte Jensen Huang, dass KI-Chips des Konzerns nach China gelangten. Zudem ging es um seine Affäre mit einer mutmaßlichen chinesischen Spionin.",
    "sources": [
-    "NPR",
     "BBC World",
-    "France 24",
+    "NPR",
+    "Al Jazeera",
     "ZDFheute",
-    "Tagesschau"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
     },
     {
      "source": "ZDFheute",
@@ -70,53 +66,29 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues"
     }
    ]
   },
   {
-   "title": "Machtpoker in Sachsen-Anhalt: SPD und Grüne stellen Gegenkandidatin zu Siegmund auf",
-   "summary": "Bei der Ministerpräsidentenwahl tritt Petra Grimm-Benne gegen AfD-Kandidat Ulrich Siegmund an. Das BSW weist den Vorwurf zurück, der AfD zur Macht zu verhelfen.",
+   "title": "EU alarmiert über US-Druck bei Chip-Exportbeschränkungen",
+   "summary": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte beschränken.",
    "sources": [
-    "ZDFheute",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694774.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
     }
    ]
   },
   {
-   "title": "Norwegen setzt Vorsitzenden des Friedensnobelpreis-Komitees ab",
-   "summary": "Norwegens Arbeiterpartei nominierte Jørgen Watne Frydnes nicht für eine zweite Amtszeit, was einen 125 Jahre alten Brauch bricht. Kritiker sehen die Unabhängigkeit des Komitees infrage gestellt.",
-   "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/03/norway-ousts-nobel-peace-prize-head-jrgen-watne-frydnes-handing-donald-trump-politcal-bias-ammunition"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/norway-drops-nobel-peace-prize-chair-in-unprecedented-move?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw987n7qrqnyo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Bundeskriminalamt warnt vor Ausbreitung türkeistämmiger Mafiabanden in Deutschland",
-   "summary": "Ein vertraulicher BKA-Bericht warnt vor Schießereien, Erpressungen und mutmaßlicher Bestechung von Ermittlern. Die Gewaltbereitschaft der Gruppen sei hoch.",
+   "title": "BKA warnt vor Ausbreitung türkeistämmiger Mafiabanden in Deutschland",
+   "summary": "Ein vertraulicher BKA-Bericht beschreibt Schießereien, Erpressungen und mutmaßliche Bestechung von Ermittlern. Die Behörde warnt vor wachsender Gewaltbereitschaft der Gruppen.",
    "sources": [
     "Deutsche Welle",
     "Tagesschau"
@@ -128,12 +100,30 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1694780.html"
+     "url": "https://www.tagesschau.de/tagesthemen/video-1694864.html"
+    }
+   ]
+  },
+  {
+   "title": "Bitcoin bricht nach Verschlüsselungswarnung der NSA um fast 14 Prozent ein",
+   "summary": "Auslöser sind Sorgen, dass die Branche stärkere Verschlüsselungsstandards einführen muss. Große Tech-Firmen fordern nach einer NSA-Warnung dringend verbesserte Verschlüsselung.",
+   "sources": [
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte nur leicht um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 gewann 0,17 Prozent. In den USA stieg der S&P 500 um 0,04 Prozent, der Nasdaq um 0,33 Prozent; der Nikkei 225 gewann 1,61 Prozent. Gold verteuerte sich um 2,53 Prozent auf 3.772,70 US-Dollar, der Euro gab zum Dollar um 0,38 Prozent auf 1,0817 nach.",
+ "markets_summary": "Die Börsen zeigten sich überwiegend leicht im Plus: Der DAX legte um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 um 0,17 Prozent, der S&P 500 um 0,06 Prozent und der Nasdaq um 0,34 Prozent. Der Nikkei 225 stieg deutlich um 1,61 Prozent, Gold verteuerte sich um 2,16 Prozent auf 3.758,80 US-Dollar. Der Euro gab zum Dollar um 0,36 Prozent auf 1,0819 nach; Bitcoin brach laut Meldungen um fast 14 Prozent ein.",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +137,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7404.11,
-   "change_pct": 0.04
+   "value": 7405.98,
+   "change_pct": 0.06
   },
   {
    "name": "Nasdaq",
-   "value": 24769.5,
-   "change_pct": 0.33
+   "value": 24773.02,
+   "change_pct": 0.34
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3772.7,
-   "change_pct": 2.53
+   "value": 3758.8,
+   "change_pct": 2.16
   },
   {
    "name": "EUR/USD",
-   "value": 1.0817,
-   "change_pct": -0.38
+   "value": 1.0819,
+   "change_pct": -0.36
   }
  ]
 }
