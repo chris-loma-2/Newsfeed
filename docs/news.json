@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-03T15:17:06+00:00",
+ "updated": "2026-12-03T18:49:55+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffe auf Kiew beschädigen deutsche Botschaft, Berlin protestiert",
-   "summary": "Bei russischen Drohnen- und Raketenangriffen auf Kiew wurden die Botschaften Deutschlands und Großbritanniens beschädigt; ein Einkaufszentrum wurde getroffen, vier Menschen starben. Berlin bestellte den Botschafter ein.",
+   "title": "Russische Angriffe auf Kyjiw beschädigen deutsche Botschaft, Berlin protestiert",
+   "summary": "Bei russischen Drohnen- und Raketenangriffen auf Kyjiw wurden mehrere Menschen getötet und die deutsche Botschaft beschädigt. Berlin bestellte den Botschafter ein, Pistorius sprach sich erstmals auf Russisch an Putin.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera",
     "The Guardian",
-    "Tagesschau"
+    "BBC World",
+    "ZDFheute",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -18,26 +18,54 @@
      "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/03/russia-ukraine-war-germany-kyiv-europe-latest-news-updates"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1694494.html"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/aje-onl-nf_ukrainian-pianist-plays-shchedryk-in-kyiv-opera-031226?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Machtpoker um Ministerpräsidentenwahl in Sachsen-Anhalt",
-   "summary": "Für die Wahl des Ministerpräsidenten wollen nun drei Kandidaten antreten. Die Linke würde einen CDU-Kandidaten unterstützen, die AfD behauptet, ihr Kandidat Siegmund habe die Stimmen sicher.",
+   "title": "Nvidia-Chef Huang äußert sich im US-Senat zur Spionage- und Chipschmuggel-Affäre",
+   "summary": "Jensen Huang räumte bei der Senatsanhörung ein, dass von von ihm vertriebene Chips nach China geschmuggelt worden sein dürften. Senatorin Warren warf ihm vor, die Öffentlichkeit getäuscht zu haben.",
+   "sources": [
+    "ZDFheute",
+    "BBC World",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/nvidia-ceo-i-dont-believe-alice-huang-is-chinese-spy?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Sachsen-Anhalt: SPD und Grüne schicken Grimm-Benne in die Ministerpräsidentenwahl",
+   "summary": "Vor der Wahl des Regierungschefs in Sachsen-Anhalt wollen SPD und Grüne Petra Grimm-Benne als weitere Kandidatin gegen Ulrich Siegmund aufstellen.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -49,111 +77,63 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politix/wahl-sachsen-anhalt-afd-siegmund-ministerpraesident-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-siegmund-ministerpraesidenten-wahl-gegenkandidatin-grimm-benne-100.html"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang sagt vor dem US-Kongress zu China-Geschäften aus",
-   "summary": "Jensen Huang wird zu Chipexporten nach China befragt, im Senat und bei einer öffentlichen Anhörung. Nvidias Chefjurist soll Huangs früherer Aussage in einer Befragung widersprochen haben.",
+   "title": "Bundesverwaltungsgericht bestätigt Nachweispflicht zur Masernimpfung bei Schulkindern",
+   "summary": "Das Bundesverwaltungsgericht hat die Masernschutzpflicht für Schulkinder für rechtens erklärt. Ein Nachweis über die Impfung ist demnach verpflichtend.",
    "sources": [
-    "BBC World",
-    "Al Jazeera",
-    "NPR",
-    "France 24",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/3/live-nvidia-ceo-jensen-huang-faces-us-senate-hearing-over-china-ties?traffic_source=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-nvidia-s-top-lawyer-contradicts-huang-testimony-in-widening-inquiry"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html"
-    }
-   ]
-  },
-  {
-   "title": "EU wirft Meta unzureichenden Schutz vor Betrugsanzeigen vor",
-   "summary": "Die EU-Kommission wirft Meta vor, Nutzer von Facebook und Instagram nicht ausreichend vor betrügerischen Werbeanzeigen zu schützen. Dem Konzern droht eine Milliardenstrafe.",
-   "sources": [
-    "Tagesschau",
-    "The Guardian"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/digitales/eu-strafandrohung-meta-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/03/eu-accuses-meta-failing-to-protect-facebook-instagram-users-scam-ads"
+     "url": "https://www.tagesschau.de/wissen/gesundheit/masern-impfnachweis-pflicht-100.html"
     }
    ]
   },
   {
-   "title": "Stärkster El Niño seit Beginn der Aufzeichnungen",
-   "summary": "Laut Weltwetterorganisation ist der aktuelle El Niño der stärkste seit 1950 und wohl auch der längste. Er soll im Dezember und Januar seinen Höhepunkt erreichen und bis weit ins nächste Jahr anhalten.",
+   "title": "US-Supreme-Court verhandelt über Verbote von Sturmgewehren",
+   "summary": "Die Richter des Supreme Court sind bei der Verhandlung über Verbote von Waffen wie dem AR-15 gespalten. Laut NPR scheint die konservative Mehrheit Verbote durch Bundesstaaten und Kommunen eher abzulehnen.",
    "sources": [
-    "ZDFheute",
     "BBC World",
-    "Al Jazeera",
     "NPR"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wissen/el-nino-wmo-wetterextreme-klimawandel-100.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3174x15x75wo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+     "url": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab leicht um 0,13 Prozent auf 25.766,95 Punkte nach, der Euro Stoxx 50 verlor 0,06 Prozent. In den USA schlossen der S&P 500 mit minus 0,45 Prozent und der Nasdaq mit minus 0,22 Prozent im Minus, während der Nikkei 225 um 1,61 Prozent zulegte. Gold stieg um 2,96 Prozent auf 3.788,50 US-Dollar, der Euro fiel gegenüber dem Dollar um 0,42 Prozent auf 1,0813.",
+ "markets_summary": "Der DAX legte leicht um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 gewann 0,17 Prozent. In den USA gab der S&P 500 um 0,04 Prozent nach, während der Nasdaq 0,18 Prozent zulegte. Der Nikkei 225 stieg um 1,61 Prozent, Gold verteuerte sich um 2,7 Prozent auf 3.779 US-Dollar, und der Euro verlor 0,38 Prozent auf 1,0817 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25766.95,
-   "change_pct": -0.13
+   "value": 25812.68,
+   "change_pct": 0.04
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6206.56,
-   "change_pct": -0.06
+   "value": 6221.01,
+   "change_pct": 0.17
   },
   {
    "name": "S&P 500",
-   "value": 7367.85,
-   "change_pct": -0.45
+   "value": 7398.62,
+   "change_pct": -0.04
   },
   {
    "name": "Nasdaq",
-   "value": 24635.45,
-   "change_pct": -0.22
+   "value": 24734.63,
+   "change_pct": 0.18
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3788.5,
-   "change_pct": 2.96
+   "value": 3779.0,
+   "change_pct": 2.7
   },
   {
    "name": "EUR/USD",
-   "value": 1.0813,
-   "change_pct": -0.42
+   "value": 1.0817,
+   "change_pct": -0.38
   }
  ]
 }
