@@ -1,48 +1,41 @@
 {
- "updated": "2026-12-02T22:41:29+00:00",
+ "updated": "2026-12-03T07:18:24+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffswelle auf die Ukraine, deutsche Botschaft in Kiew beschädigt",
-   "summary": "Bei russischen Drohnen- und Raketenangriffen wurden in der Ukraine mindestens 24 bis 25 Menschen getötet. In Kiew stürzte eine Drohne nahe der deutschen Botschaft ab, in Charkiw starben sechs Menschen an einem Busbahnhof.",
+   "title": "Russische Angriffe auf die Ukraine: 25 Tote, deutsche Botschaft in Kiew beschädigt",
+   "summary": "Bei russischen Drohnenangriffen in der Ukraine starben laut Behörden 25 Menschen. In Kiew stürzte eine Drohne nahe der deutschen Botschaft ab, Feuer brach aus. Die Ukraine griff Russland mit Hunderten Drohnen an.",
    "sources": [
-    "France 24",
     "BBC World",
-    "The Guardian",
-    "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261202-russia-unleashes-deadly-drone-attack-on-central-kyiv"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/02/germany-rejects-call-nato-shoot-down-russian-missiles-over-ukraine"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-114.html"
-    },
-    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kiew-deutsche-botschaft-drohne-ukraine-krieg-russland-100.html"
+     "url": "https://www.zdfheute.de/video/drohnenabsturz-deutsche-botschaft-ukraine-video-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/moment-missile-hits-central-kyiv?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261203-ukraine-launches-hundreds-of-drones-at-russia-as-moscow-hits-black-sea-ships"
     }
    ]
   },
   {
-   "title": "Rubio und NATO-Außenminister warnen vor Ausweitung des Ukraine-Kriegs",
-   "summary": "US-Außenminister Rubio warnt in Brüssel, der Krieg könne sich auf NATO-Gebiet ausweiten. Die Sorge teilen die Außenminister, uneinig sind sie beim Umgang mit dem Abschuss russischer Raketen.",
+   "title": "Rubio und USA warnen vor Übergreifen des Ukraine-Kriegs auf andere Staaten",
+   "summary": "US-Außenminister Rubio warnte beim NATO-Treffen in Brüssel, der Krieg könne sich auf weitere Länder ausweiten. Bündnispartner sorgen sich wegen feindlicher Zwischenfälle auch außerhalb der Ukraine.",
    "sources": [
     "BBC World",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -50,58 +43,19 @@
      "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/rubio-russia-ukraine-war-could-spread-across-the-globe?traffic_source=rss"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/usa-warnen-vor-übergreifen-des-ukraine-krieges-auf-nato-staaten/a-80116888?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/nato-aussenministertreffen-106.html"
     }
    ]
   },
   {
-   "title": "Warren Buffett im Alter von 96 Jahren gestorben",
-   "summary": "Der Starinvestor starb mit 96 Jahren. Er baute Berkshire Hathaway zum Billionenkonzern aus und wollte über 99 Prozent seines Vermögens spenden.",
+   "title": "Nvidia-Chef Huang muss im US-Kongress zu China-Spionageaffäre aussagen",
+   "summary": "Jensen Huang wurde rund zwölf Stunden hinter verschlossenen Türen befragt. Republikaner werfen ihm Ausweichen vor, der Chefjurist widersprach ihm laut Abgeordneten. Es geht um US-Chipexporte nach China.",
    "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "Al Jazeera",
     "France 24",
-    "ZDFheute",
-    "BBC World",
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261202-warren-buffet-the-billionaire-investor-has-died-at-the-age-of-96"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/warren-buffett-hochkant-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-investor-warren-buffet-ist-tot-was-wir-von-ihm-über-finanzen-und-erziehung-lernen-können/a-80112999?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia-Chef Huang stundenlang vom US-Kongress befragt",
-   "summary": "Jensen Huang wurde rund 12 Stunden hinter verschlossenen Türen befragt. Republikaner werfen ihm Ausweichen und \"wilful blindness\" in einer Spionageaffäre um China vor.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
     "NPR"
    ],
    "links": [
@@ -114,26 +68,67 @@
      "url": "https://www.dw.com/de/huang-aussage-unter-eid-gedächtnislücken-und-ahnungslosigkeit/a-80114865?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/3/nvidias-top-lawyer-contradicted-ceo-huang-in-testimony-us-lawmakers-say?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
     }
    ]
   },
   {
-   "title": "Kabinett beschließt Spritpreisdeckel an Tankstellen",
-   "summary": "Das Bundeskabinett hat sich auf einen Spritpreisdeckel geeinigt. Zudem beschloss die Bundesregierung weniger Bürokratie bei Bauvorhaben.",
+   "title": "US-Kongress bringt weitere Epstein-Transparenzgesetze voran, Vergleich genehmigt",
+   "summary": "Der Kongress billigte die Freigabe weiterer Epstein-Akten; ein zweites Gesetz erlaubt Opfern, das Justizministerium zu verklagen. Zudem genehmigte ein Richter einen 35-Millionen-Dollar-Vergleich mit Opfern.",
    "sources": [
+    "NPR",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/02/nx-s1-6061936/jeffrey-epstein-transparency-house-congress"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/3/congress-votes-to-release-more-epstein-files?traffic_source=rss"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1694182.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-akten-gesetz-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Warren Buffett im Alter von 96 Jahren gestorben",
+   "summary": "Der Investor starb mit 96 Jahren. Er baute Berkshire Hathaway zu einem Billionenkonzern aus und galt als einer der erfolgreichsten Anleger der Geschichte.",
+   "sources": [
+    "ZDFheute",
+    "Deutsche Welle",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/warren-buffett-hochkant-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-investor-warren-buffet-ist-tot-was-wir-von-ihm-über-finanzen-und-erziehung-lernen-können/a-80112999?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/02/g-s1-156566/up-first-newsletter-jensen-huang-california-storms-warren-buffett-senate-majority-leader"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen legten zu: Der DAX gewann 0,95 Prozent auf 25.801 Punkte, der Euro Stoxx 50 stieg um 1,19 Prozent. In den USA gaben der S&P 500 (minus 0,04 Prozent) und der Nasdaq (minus 0,45 Prozent) leicht nach, der Nikkei 225 legte um 0,46 Prozent zu. Gold verteuerte sich um 1,61 Prozent, der Euro fiel gegenüber dem Dollar um 0,36 Prozent auf 1,0844.",
+ "markets_summary": "Die europäischen Börsen legten zu: Der DAX stieg um 0,95 Prozent auf 25.801 Punkte, der Euro Stoxx 50 um 1,19 Prozent auf 6.211 Punkte. In Asien gewann der Nikkei 225 1,61 Prozent auf 61.610 Punkte, während die US-Indizes leicht nachgaben (S&P 500 minus 0,04 Prozent, Nasdaq minus 0,45 Prozent). Gold legte um 0,56 Prozent auf 3.700 US-Dollar zu, der Euro verlor 0,3 Prozent auf 1,0826 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -157,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60632.73,
-   "change_pct": 0.46
-  },
-  {
-   "name": "Gold (USD)",
-   "value": 3686.1,
+   "value": 61609.9,
    "change_pct": 1.61
   },
   {
+   "name": "Gold (USD)",
+   "value": 3700.0,
+   "change_pct": 0.56
+  },
+  {
    "name": "EUR/USD",
-   "value": 1.0844,
-   "change_pct": -0.36
+   "value": 1.0826,
+   "change_pct": -0.3
   }
  ]
 }
