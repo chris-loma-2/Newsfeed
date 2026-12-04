@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-04T11:55:37+00:00",
- "ai": false,
+ "updated": "2026-12-04T14:08:20+00:00",
+ "ai": true,
  "items": [
   {
-   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
-   "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+   "title": "Tote bei Unfall und Brand im russischen Atomforschungszentrum Sarow",
+   "summary": "Bei einem Unfall mit anschließendem Feuer in Sarow sind fünf Menschen gestorben. Behörden sprechen von keiner Gefahr für Menschen und Umwelt; die Strahlenwerte seien im Normalbereich.",
    "sources": [
     "BBC World",
+    "Tagesschau",
     "The Guardian",
-    "Al Jazeera",
-    "France 24"
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -17,49 +18,31 @@
      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
-   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
+   "title": "Nvidia-Chef Huang in turbulenter US-Senatsanhörung, Senatoren fordern Unterlagen",
+   "summary": "Jensen Huang musste sich Fragen zu geschmuggelten KI-Chips in China und einer Beziehung zu einer mutmaßlichen Spionin stellen. Trump rückt ab, Senatoren laden den Nvidia-Verwaltungsrat vor.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
-   "sources": [
-    "BBC World",
+    "Deutsche Welle",
     "NPR",
-    "France 24"
+    "ZDFheute"
    ],
    "links": [
     {
@@ -67,21 +50,49 @@
      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
     }
    ]
   },
   {
-   "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
-   "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re…",
+   "title": "Sachsen-Anhalt: SPD und Grüne nominieren Grimm-Benne gegen AfD-Kandidat Siegmund",
+   "summary": "Vor der Ministerpräsidentenwahl wollen SPD und Grüne Petra Grimm-Benne ins Rennen schicken. Mehrere CDU-Abgeordnete lehnen sie ab und halten sie für nicht wählbar.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/zdfheute-live/sachsen-anhalt-gegenkandidatin-ministerpraesidentenwahl-video-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Russland bestellt Botschafter Großbritanniens und Frankreichs wegen angeblichem Telefonat ein",
+   "summary": "Moskau wirft London und Paris einen Plan gegen Russland vor, gestützt auf ein angebliches Transkript eines Gesprächs von Macron und Burnham. Beide Länder nennen es gefälscht.",
    "sources": [
     "The Guardian",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
@@ -90,13 +101,17 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript"
     }
    ]
   },
   {
-   "title": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
-   "summary": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
+   "title": "Koalition entschärft Pflegereform nach Protesten",
+   "summary": "Die Koalitionsfraktionen wollen Teile der geplanten Pflegereform zurücknehmen, darunter Änderungen bei Pflegegrad 1 und Verhinderungspflege. Zuvor hatte es Proteste gegen die Sparpläne gegeben.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -104,26 +119,26 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1695014.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
     }
    ]
   }
  ],
- "markets_summary": null,
+ "markets_summary": "Der DAX legte um 0,61 Prozent auf 25.969 Punkte zu, der Euro Stoxx 50 gewann 0,26 Prozent. In den USA stieg der Nasdaq um 0,34 Prozent, der S&P 500 um 0,06 Prozent. Der Nikkei 225 fiel um 2,7 Prozent, Gold verlor 1,0 Prozent auf 3.733 US-Dollar; der Euro lag mit 1,0838 US-Dollar leicht im Minus (-0,06 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25933.56,
-   "change_pct": 0.47
+   "value": 25969.29,
+   "change_pct": 0.61
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6227.31,
-   "change_pct": 0.1
+   "value": 6237.22,
+   "change_pct": 0.26
   },
   {
    "name": "S&P 500",
@@ -142,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3679.4,
-   "change_pct": -2.43
+   "value": 3733.2,
+   "change_pct": -1.0
   },
   {
    "name": "EUR/USD",
-   "value": 1.0811,
-   "change_pct": -0.31
+   "value": 1.0838,
+   "change_pct": -0.06
   }
  ]
 }
