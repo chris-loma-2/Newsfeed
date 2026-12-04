@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-04T17:53:19+00:00",
+ "updated": "2026-12-04T20:02:18+00:00",
  "ai": true,
  "items": [
   {
    "title": "Tote bei Unfall im russischen Atomforschungszentrum Sarow",
-   "summary": "Bei einem Unfall bzw. Brand im Atomforschungszentrum Sarow sind laut Behörden fünf Menschen ums Leben gekommen. Es bestehe keine Gefahr für Umwelt und Bevölkerung, die Lage sei unter Kontrolle.",
+   "summary": "Bei einem Brand bzw. einer Explosion im Atomwaffenforschungszentrum Sarow sind laut Behörden fünf Menschen gestorben. Die Behörden erklären, es sei keine Strahlung ausgetreten und es bestehe keine Gefahr.",
    "sources": [
     "ZDFheute",
     "BBC World",
-    "Deutsche Welle",
     "The Guardian",
-    "Tagesschau"
+    "Deutsche Welle",
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -22,26 +23,30 @@
      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1695246.html"
+     "url": "https://www.tagesschau.de/vorfall-in-russischem-atomforschungszentrum-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Russland droht Paris und London wegen gefälschtem Macron-Burnham-Protokoll",
-   "summary": "Moskau bestellte die Botschafter Frankreichs und Großbritanniens ein, wegen eines angeblichen Gesprächsprotokolls von Macron und Burnham. Beide Länder weisen es als Fälschung zurück; Russland sieht Verhandlungen mit Europa erschwert.",
+   "title": "Gefälschtes Macron-Burnham-Protokoll: Moskau bestellt Botschafter ein",
+   "summary": "Russland verbreitet ein angebliches Gesprächsprotokoll von Macron und Burnham, das als Fälschung gilt. Moskau bestellte die Botschafter Frankreichs und Großbritanniens ein; London und Paris sprechen von Desinformation.",
    "sources": [
     "BBC World",
-    "France 24",
     "The Guardian",
+    "France 24",
     "Deutsche Welle",
     "ZDFheute"
    ],
@@ -51,12 +56,12 @@
      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
     },
     {
      "source": "Deutsche Welle",
@@ -69,14 +74,13 @@
    ]
   },
   {
-   "title": "Nvidia-Chef Huang nach Senatsanhörung in Spionage- und Schmuggelaffäre unter Druck",
-   "summary": "Nach seiner Aussage im US-Senat zweifeln Republikaner und Demokraten an Huangs Darstellung; Senatoren fordern Vorladungen für den Nvidia-Vorstand. Präsident Trump verteidigte Huang öffentlich.",
+   "title": "Nvidia-Chef Huang in Spionage-Affäre unter Druck, Tech-Aktien fallen",
+   "summary": "Nach Huangs Anhörung im US-Senat zweifeln Republikaner wie Demokraten an seinen Aussagen, Senatoren fordern Vorladungen des Verwaltungsrats. Trump verteidigte Huang; Nvidia-Aktien und US-Märkte gaben nach.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
-    "Tagesschau",
     "NPR",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -88,57 +92,63 @@
      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1695184.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695412.html"
     }
    ]
   },
   {
-   "title": "US-Arbeitsmarkt schrumpft im November überraschend um 6.000 Stellen",
-   "summary": "Die US-Wirtschaft verlor im November 6.000 Jobs, erwartet war ein Plus von 90.000. Die Arbeitslosenquote blieb bei 4 Prozent; kurz darauf steht die Zinsentscheidung der Fed an.",
+   "title": "Ex-Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
+   "summary": "John Bolton, früherer Sicherheitsberater von Trump, wurde wegen des Umgangs mit geheimen Informationen zu sechs Monaten Haft verurteilt. Er hatte sich im Juni schuldig bekannt.",
    "sources": [
     "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Russische Angriffe auf die Ukraine: Berlin reagiert, Sanktionen gegen Schattenflotte",
-   "summary": "Nach Angriffen auf Kiew bestellte Berlin den russischen Botschafter ein und kündigte weitere Flugabwehr an. EU und Großbritannien wollen die Sanktionen gegen Russlands Schattenflotte ausweiten.",
-   "sources": [
-    "ZDFheute",
+    "NPR",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/trump-ex-national-security-adviser-bolton-sentenced-to-six-months-in-prison?traffic_source=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-sicherheitsberater-bolton-haft-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Stromtrasse Ultranet zwischen NRW und Baden-Württemberg geht in Betrieb",
+   "summary": "Die Gleichstromleitung Ultranet soll erneuerbare Energie zwischen Nord- und Süddeutschland transportieren. Sie gilt als wichtiger Schritt für die Energiewende.",
+   "sources": [
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/neue-stromtrasse-ultranet-in-deutschland-in-betrieb/a-80142046?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695406.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,31 Prozent nach. In den USA fielen der S&P 500 um 1,25 Prozent und der Nasdaq um 2,16 Prozent; der Nikkei 225 verlor 2,7 Prozent. Laut BBC belasteten KI-Sorgen und Kursverluste bei Nvidia die US-Börsen; Gold stieg um 0,47 Prozent auf 3.788,5 US-Dollar, der Euro notierte mit 1,0833 US-Dollar 0,1 Prozent schwächer.",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA fielen der S&P 500 um 1,56 Prozent und der Nasdaq um 2,55 Prozent; der Nikkei verlor 2,7 Prozent. Laut BBC belasten anhaltende KI-Sorgen die Tech-Werte, Gold stieg um 0,96 Prozent auf 3.807 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -152,13 +162,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7313.11,
-   "change_pct": -1.25
+   "value": 7290.49,
+   "change_pct": -1.56
   },
   {
    "name": "Nasdaq",
-   "value": 24237.05,
-   "change_pct": -2.16
+   "value": 24140.91,
+   "change_pct": -2.55
   },
   {
    "name": "Nikkei 225",
@@ -167,8 +177,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3788.5,
-   "change_pct": 0.47
+   "value": 3807.1,
+   "change_pct": 0.96
   },
   {
    "name": "EUR/USD",
