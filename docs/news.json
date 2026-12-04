@@ -1,100 +1,76 @@
 {
- "updated": "2026-12-04T14:08:20+00:00",
+ "updated": "2026-12-04T15:55:11+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Tote bei Unfall und Brand im russischen Atomforschungszentrum Sarow",
-   "summary": "Bei einem Unfall mit anschließendem Feuer in Sarow sind fünf Menschen gestorben. Behörden sprechen von keiner Gefahr für Menschen und Umwelt; die Strahlenwerte seien im Normalbereich.",
+   "title": "Nvidia-Chef Huang räumt im US-Senat Chip-Lieferungen nach China ein",
+   "summary": "Huang gab in einer stundenlangen Anhörung erstmals zu, dass Nvidia-Chips nach China gelangt sind. Senatoren laden den Vorstand vor; Trump rückte zunächst ab, verteidigte Huang dann.",
    "sources": [
-    "BBC World",
     "Tagesschau",
-    "The Guardian",
-    "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "BBC World",
+    "NPR"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia-Chef Huang in turbulenter US-Senatsanhörung, Senatoren fordern Unterlagen",
-   "summary": "Jensen Huang musste sich Fragen zu geschmuggelten KI-Chips in China und einer Beziehung zu einer mutmaßlichen Spionin stellen. Trump rückt ab, Senatoren laden den Nvidia-Verwaltungsrat vor.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "NPR",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: SPD und Grüne nominieren Grimm-Benne gegen AfD-Kandidat Siegmund",
-   "summary": "Vor der Ministerpräsidentenwahl wollen SPD und Grüne Petra Grimm-Benne ins Rennen schicken. Mehrere CDU-Abgeordnete lehnen sie ab und halten sie für nicht wählbar.",
+   "title": "Fünf Tote bei Unfall im russischen Atomforschungszentrum Sarow",
+   "summary": "Im Atomforschungszentrum Sarow starben laut Behörden fünf Menschen bei einem Unfall, nach Angaben der Rettungsdienste besteht keine Gefahr für Umwelt und Bevölkerung.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Gefälschtes Gesprächsprotokoll: EU und London weisen russische Propaganda zurück",
+   "summary": "Ein angebliches Protokoll soll Absprachen Londons und Paris zu Krieg bis 2029 zeigen. EU, UK und Frankreich nennen es falsch; Russland bestellte beide Botschafter ein und droht mit Vergeltung.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
+    "The Guardian",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-wahl-ministerpraesidenten-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"
     },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/zdfheute-live/sachsen-anhalt-gegenkandidatin-ministerpraesidentenwahl-video-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Russland bestellt Botschafter Großbritanniens und Frankreichs wegen angeblichem Telefonat ein",
-   "summary": "Moskau wirft London und Paris einen Plan gegen Russland vor, gestützt auf ein angebliches Transkript eines Gesprächs von Macron und Burnham. Beide Länder nennen es gefälscht.",
-   "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
@@ -102,16 +78,12 @@
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-russia-diplomatic-row-over-alleged-macron-burnham-transcript"
     }
    ]
   },
   {
-   "title": "Koalition entschärft Pflegereform nach Protesten",
-   "summary": "Die Koalitionsfraktionen wollen Teile der geplanten Pflegereform zurücknehmen, darunter Änderungen bei Pflegegrad 1 und Verhinderungspflege. Zuvor hatte es Proteste gegen die Sparpläne gegeben.",
+   "title": "Neue Sanktionen gegen Russlands Schattenflotte, weitere Hilfen für die Ukraine",
+   "summary": "EU und Großbritannien wollen die Sanktionen gegen die Schattenflotte ausweiten, mit der Russland Milliarden verdient. Die EU zahlt weitere Hilfsgelder, Deutschland kündigt Flugabwehr an.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -119,36 +91,54 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/koalition-aenderungen-pflegereform-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-aenderungen-koalition-spd-linnemann-100.html"
+     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Arbeitsmarkt schrumpft im November überraschend um 6.000 Stellen",
+   "summary": "Statt des erwarteten Zuwachses von 90.000 Stellen gingen in den USA 6.000 Jobs verloren. Die Arbeitslosenquote blieb bei 4 Prozent, kurz vor der Zinsentscheidung der Fed.",
+   "sources": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,61 Prozent auf 25.969 Punkte zu, der Euro Stoxx 50 gewann 0,26 Prozent. In den USA stieg der Nasdaq um 0,34 Prozent, der S&P 500 um 0,06 Prozent. Der Nikkei 225 fiel um 2,7 Prozent, Gold verlor 1,0 Prozent auf 3.733 US-Dollar; der Euro lag mit 1,0838 US-Dollar leicht im Minus (-0,06 Prozent).",
+ "markets_summary": "Der DAX legte um 0,57 Prozent auf 25.960 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,15 Prozent nach. In den USA fielen der S&P 500 um 1,13 Prozent und der Nasdaq um 2,2 Prozent, in Asien verlor der Nikkei 225 2,7 Prozent. Gold sank um 0,43 Prozent auf 3.754,60 US-Dollar, der Euro blieb bei 1,0841 US-Dollar nahezu unverändert (-0,03 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25969.29,
-   "change_pct": 0.61
+   "value": 25960.44,
+   "change_pct": 0.57
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6237.22,
-   "change_pct": 0.26
+   "value": 6211.92,
+   "change_pct": -0.15
   },
   {
    "name": "S&P 500",
-   "value": 7405.98,
-   "change_pct": 0.06
+   "value": 7322.61,
+   "change_pct": -1.13
   },
   {
    "name": "Nasdaq",
-   "value": 24773.02,
-   "change_pct": 0.34
+   "value": 24227.79,
+   "change_pct": -2.2
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3733.2,
-   "change_pct": -1.0
+   "value": 3754.6,
+   "change_pct": -0.43
   },
   {
    "name": "EUR/USD",
-   "value": 1.0838,
-   "change_pct": -0.06
+   "value": 1.0841,
+   "change_pct": -0.03
   }
  ]
 }
