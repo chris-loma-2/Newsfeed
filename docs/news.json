@@ -1,21 +1,84 @@
 {
- "updated": "2026-12-04T15:55:11+00:00",
+ "updated": "2026-12-04T17:53:19+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nvidia-Chef Huang räumt im US-Senat Chip-Lieferungen nach China ein",
-   "summary": "Huang gab in einer stundenlangen Anhörung erstmals zu, dass Nvidia-Chips nach China gelangt sind. Senatoren laden den Vorstand vor; Trump rückte zunächst ab, verteidigte Huang dann.",
+   "title": "Tote bei Unfall im russischen Atomforschungszentrum Sarow",
+   "summary": "Bei einem Unfall bzw. Brand im Atomforschungszentrum Sarow sind laut Behörden fünf Menschen ums Leben gekommen. Es bestehe keine Gefahr für Umwelt und Bevölkerung, die Lage sei unter Kontrolle.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
+    "ZDFheute",
     "BBC World",
-    "NPR"
+    "Deutsche Welle",
+    "The Guardian",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
     },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1695246.html"
+    }
+   ]
+  },
+  {
+   "title": "Russland droht Paris und London wegen gefälschtem Macron-Burnham-Protokoll",
+   "summary": "Moskau bestellte die Botschafter Frankreichs und Großbritanniens ein, wegen eines angeblichen Gesprächsprotokolls von Macron und Burnham. Beide Länder weisen es als Fälschung zurück; Russland sieht Verhandlungen mit Europa erschwert.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/faktencheck-macron-burnham-gespraech-transkript-ukraine-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Nvidia-Chef Huang nach Senatsanhörung in Spionage- und Schmuggelaffäre unter Druck",
+   "summary": "Nach seiner Aussage im US-Senat zweifeln Republikaner und Demokraten an Huangs Darstellung; Senatoren fordern Vorladungen für den Nvidia-Vorstand. Präsident Trump verteidigte Huang öffentlich.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "Tagesschau",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
@@ -25,83 +88,22 @@
      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1695184.html"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war"
-    }
-   ]
-  },
-  {
-   "title": "Fünf Tote bei Unfall im russischen Atomforschungszentrum Sarow",
-   "summary": "Im Atomforschungszentrum Sarow starben laut Behörden fünf Menschen bei einem Unfall, nach Angaben der Rettungsdienste besteht keine Gefahr für Umwelt und Bevölkerung.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Gefälschtes Gesprächsprotokoll: EU und London weisen russische Propaganda zurück",
-   "summary": "Ein angebliches Protokoll soll Absprachen Londons und Paris zu Krieg bis 2029 zeigen. EU, UK und Frankreich nennen es falsch; Russland bestellte beide Botschafter ein und droht mit Vergeltung.",
-   "sources": [
-    "Tagesschau",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-telefonat-propaganda-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Neue Sanktionen gegen Russlands Schattenflotte, weitere Hilfen für die Ukraine",
-   "summary": "EU und Großbritannien wollen die Sanktionen gegen die Schattenflotte ausweiten, mit der Russland Milliarden verdient. Die EU zahlt weitere Hilfsgelder, Deutschland kündigt Flugabwehr an.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/europaeische-sanktionen-gegen-russlands-schattenflotte-ausgeweitet-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/trump-defends-jensen-huang-after-senate-grilling?traffic_source=rss"
     }
    ]
   },
   {
    "title": "US-Arbeitsmarkt schrumpft im November überraschend um 6.000 Stellen",
-   "summary": "Statt des erwarteten Zuwachses von 90.000 Stellen gingen in den USA 6.000 Jobs verloren. Die Arbeitslosenquote blieb bei 4 Prozent, kurz vor der Zinsentscheidung der Fed.",
+   "summary": "Die US-Wirtschaft verlor im November 6.000 Jobs, erwartet war ein Plus von 90.000. Die Arbeitslosenquote blieb bei 4 Prozent; kurz darauf steht die Zinsentscheidung der Fed an.",
    "sources": [
     "BBC World",
     "Al Jazeera"
@@ -116,29 +118,47 @@
      "url": "https://www.aljazeera.com/economy/2026/12/4/us-job-market-shrinks-as-economy-loses-6000-jobs?traffic_source=rss"
     }
    ]
+  },
+  {
+   "title": "Russische Angriffe auf die Ukraine: Berlin reagiert, Sanktionen gegen Schattenflotte",
+   "summary": "Nach Angriffen auf Kiew bestellte Berlin den russischen Botschafter ein und kündigte weitere Flugabwehr an. EU und Großbritannien wollen die Sanktionen gegen Russlands Schattenflotte ausweiten.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-eskalation-general-breuer-100.html"
+    }
+   ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,57 Prozent auf 25.960 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,15 Prozent nach. In den USA fielen der S&P 500 um 1,13 Prozent und der Nasdaq um 2,2 Prozent, in Asien verlor der Nikkei 225 2,7 Prozent. Gold sank um 0,43 Prozent auf 3.754,60 US-Dollar, der Euro blieb bei 1,0841 US-Dollar nahezu unverändert (-0,03 Prozent).",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,31 Prozent nach. In den USA fielen der S&P 500 um 1,25 Prozent und der Nasdaq um 2,16 Prozent; der Nikkei 225 verlor 2,7 Prozent. Laut BBC belasteten KI-Sorgen und Kursverluste bei Nvidia die US-Börsen; Gold stieg um 0,47 Prozent auf 3.788,5 US-Dollar, der Euro notierte mit 1,0833 US-Dollar 0,1 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25960.44,
-   "change_pct": 0.57
+   "value": 25917.05,
+   "change_pct": 0.4
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6211.92,
-   "change_pct": -0.15
+   "value": 6201.54,
+   "change_pct": -0.31
   },
   {
    "name": "S&P 500",
-   "value": 7322.61,
-   "change_pct": -1.13
+   "value": 7313.11,
+   "change_pct": -1.25
   },
   {
    "name": "Nasdaq",
-   "value": 24227.79,
-   "change_pct": -2.2
+   "value": 24237.05,
+   "change_pct": -2.16
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +167,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3754.6,
-   "change_pct": -0.43
+   "value": 3788.5,
+   "change_pct": 0.47
   },
   {
    "name": "EUR/USD",
-   "value": 1.0841,
-   "change_pct": -0.03
+   "value": 1.0833,
+   "change_pct": -0.1
   }
  ]
 }
