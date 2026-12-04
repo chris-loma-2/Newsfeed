@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-04T08:27:32+00:00",
+ "updated": "2026-12-04T10:00:05+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nvidia-Chef Huang räumt vor US-Senat Chip-Schmuggel nach China ein",
-   "summary": "Jensen Huang hat in einer Senatsanhörung erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. US-Präsident Trump geht nach der Spionage-Affäre auf Distanz zu ihm.",
+   "title": "Nvidia-Chef Huang räumt im US-Senat Chip-Schmuggel nach China ein",
+   "summary": "Jensen Huang hat in einer Senatsanhörung erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Trump geht auf Distanz zu Huang, auch Republikaner und Demokraten äußern Zweifel.",
    "sources": [
     "Tagesschau",
     "BBC World",
     "NPR",
-    "ZDFheute",
-    "France 24"
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -26,46 +26,55 @@
      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-nvidia-chef-huang-distanz-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
     }
    ]
   },
   {
-   "title": "Schwere russische Angriffe auf Kiew, Drohne beschädigt deutsche Botschaft",
-   "summary": "Eine Woche massiver russischer Drohnen- und Raketenangriffe hat Kiews Luftabwehr überfordert; auch ein Einkaufszentrum wurde getroffen. Pistorius wandte sich nach dem Botschaftsschaden erstmals auf Russisch an Putin.",
+   "title": "Unfall im russischen Atomforschungszentrum Sarow: fünf Tote",
+   "summary": "Bei einem Unfall in der Atomanlage Sarow starben laut Behörden fünf Menschen, es soll gebrannt haben. Die Strahlenwerte liegen nach Angaben der Rettungsdienste im Normbereich.",
    "sources": [
-    "BBC World",
     "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "BBC World",
+    "The Guardian",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1694902.html"
+     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
+     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Oppositionsführer González kehrt nach zwei Jahren Exil nach Venezuela zurück",
-   "summary": "Edmundo González Urrutia, von vielen Ländern als Sieger der Wahl 2024 gesehen, wurde bei seiner Rückkehr aus Spanien begeistert empfangen. Venezuelas Rodríguez rief zur Einheit auf.",
+   "title": "Venezuela: Oppositionspolitiker González kehrt aus dem Exil zurück",
+   "summary": "Edmundo González Urrutia ist nach zwei Jahren im Exil in Spanien nach Venezuela zurückgekehrt. Viele Länder sehen ihn als Sieger der Wahl von 2024, die Nicolás Maduro für sich beanspruchte.",
    "sources": [
     "Tagesschau",
     "BBC World",
     "NPR",
-    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -82,10 +91,6 @@
      "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
     }
@@ -93,11 +98,11 @@
   },
   {
    "title": "Mindestens 62 Tote bei Unruhen in der indonesischen Provinz Papua",
-   "summary": "Nach Unabhängigkeitskundgebungen kam es in Papua zu Ausschreitungen und Gewalt; die Polizei meldet mindestens 62 Tote. Laut Guardian wurden zudem 69 Menschen verletzt.",
+   "summary": "Bei Ausschreitungen im Umfeld des Jahrestags der Unabhängigkeitserklärung Papuas sind laut Polizei mindestens 62 Menschen getötet und 69 verletzt worden.",
    "sources": [
     "Tagesschau",
-    "Al Jazeera",
-    "The Guardian"
+    "The Guardian",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -105,45 +110,55 @@
      "url": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: Entscheidung über Ministerpräsidenten-Wahl mit AfD-Kandidat Siegmund",
-   "summary": "AfD-Politiker Ulrich Siegmund fehlen laut 11KM drei Stimmen zum Ministerpräsidenten. SPD und Grüne wollen Sozialministerin Grimm-Benne als Kandidatin ins Rennen schicken.",
+   "title": "Russland und Westen: Angriffe auf Ukraine, Streit um gefälschtes Telefonat",
+   "summary": "Nach einer Woche schwerer russischer Angriffe auf die Ukraine will der Westen stärker gegen Russlands Schattenflotte vorgehen. Frankreich bestellte Russlands Geschäftsträger wegen eines als Fälschung bezeichneten Gesprächsprotokolls ein.",
    "sources": [
     "Tagesschau",
-    "Deutsche Welle"
+    "ZDFheute",
+    "France 24",
+    "The Guardian"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-sachsen-anhalt-siegmund-100.html"
+     "url": "https://www.tagesschau.de/video/video-1694902.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/sachsen-anhalt-verhelfen-bsw-und-cdu-politiker-der-afd-zur-macht/a-80072605?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/konferenz-russland-schattenflotte-ukraine-krieg-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit minus 0,32 Prozent bei 25.729,55 Punkten, der Euro Stoxx 50 verlor 0,59 Prozent. In den USA legten der S&P 500 um 0,06 Prozent und der Nasdaq um 0,34 Prozent zu. Der Nikkei 225 fiel um 2,7 Prozent, Gold gab um 2,84 Prozent nach, der Euro notierte mit minus 0,24 Prozent bei 1,0818 US-Dollar.",
+ "markets_summary": "Der DAX schloss mit 25.840 Punkten 0,11 Prozent höher, der Euro Stoxx 50 gab um 0,24 Prozent auf 6.206 Punkte nach. In den USA legten der S&P 500 um 0,06 Prozent und die Nasdaq um 0,34 Prozent zu. Der Nikkei 225 verlor 2,7 Prozent, Gold fiel um 2,84 Prozent auf 3.664 US-Dollar, und der Euro gab zum Dollar um 0,31 Prozent auf 1,081 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25729.55,
-   "change_pct": -0.32
+   "value": 25840.29,
+   "change_pct": 0.11
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6184.38,
-   "change_pct": -0.59
+   "value": 6205.93,
+   "change_pct": -0.24
   },
   {
    "name": "S&P 500",
@@ -162,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3663.8,
+   "value": 3663.9,
    "change_pct": -2.84
   },
   {
    "name": "EUR/USD",
-   "value": 1.0818,
-   "change_pct": -0.24
+   "value": 1.081,
+   "change_pct": -0.31
   }
  ]
 }
