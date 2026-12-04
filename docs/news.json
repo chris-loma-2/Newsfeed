@@ -1,59 +1,17 @@
 {
- "updated": "2026-12-04T10:00:05+00:00",
- "ai": true,
+ "updated": "2026-12-04T11:55:37+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "Nvidia-Chef Huang räumt im US-Senat Chip-Schmuggel nach China ein",
-   "summary": "Jensen Huang hat in einer Senatsanhörung erstmals eingeräumt, dass Nvidia-Chips nach China gelangt sind. Trump geht auf Distanz zu Huang, auch Republikaner und Demokraten äußern Zweifel.",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
-    "NPR",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-nvidia-huang-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Unfall im russischen Atomforschungszentrum Sarow: fünf Tote",
-   "summary": "Bei einem Unfall in der Atomanlage Sarow starben laut Behörden fünf Menschen, es soll gebrannt haben. Die Strahlenwerte liegen nach Angaben der Rettungsdienste im Normbereich.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute",
     "BBC World",
     "The Guardian",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/zwischenfall-russland-atomanlage-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
@@ -65,100 +23,107 @@
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
     }
    ]
   },
   {
-   "title": "Venezuela: Oppositionspolitiker González kehrt aus dem Exil zurück",
-   "summary": "Edmundo González Urrutia ist nach zwei Jahren im Exil in Spanien nach Venezuela zurückgekehrt. Viele Länder sehen ihn als Sieger der Wahl von 2024, die Nicolás Maduro für sich beanspruchte.",
+   "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her brutal murder",
+   "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the violent nature of her death.",
    "sources": [
-    "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/hong-kong-court-finds-ex-husband-and-in-laws-guilty-of-influencer-abby-chois"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/4/hong-kong-court-convicts-ex-husband-in-laws-of-abby-chois-gruesome-murder?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "sources": [
     "BBC World",
     "NPR",
     "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/rueckkehr-gonzales-venezuela-100.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return"
+     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+     "url": "https://www.france24.com/en/video/20261203-replay-nvidia-ceo-jensen-huang-testifies-before-us-congress"
     }
    ]
   },
   {
-   "title": "Mindestens 62 Tote bei Unruhen in der indonesischen Provinz Papua",
-   "summary": "Bei Ausschreitungen im Umfeld des Jahrestags der Unabhängigkeitserklärung Papuas sind laut Polizei mindestens 62 Menschen getötet und 69 verletzt worden.",
+   "title": "Russia’s claims over ‘fake’ Burnham-Macron call are ‘ridiculous nonsense’, says UK foreign minister – Europe live",
+   "summary": "UK and France have dismissed as fake a transcript purporting to show the country’s leaders discussing plans to aid Ukraine Back to our main story and the “fake” transcript from Macron/Burnham call, it looks like we’re…",
    "sources": [
-    "Tagesschau",
     "The Guardian",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/papua-ausschreitungen-tote-100.html"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"
+     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Russland und Westen: Angriffe auf Ukraine, Streit um gefälschtes Telefonat",
-   "summary": "Nach einer Woche schwerer russischer Angriffe auf die Ukraine will der Westen stärker gegen Russlands Schattenflotte vorgehen. Frankreich bestellte Russlands Geschäftsträger wegen eines als Fälschung bezeichneten Gesprächsprotokolls ein.",
+   "title": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
+   "summary": "Lars Frohmüller, MDR, zur Kandidatin Petra Grimm-Benne für Ministerpräsidentenwahl in Sachsen-Anhalt",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "France 24",
-    "The Guardian"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1694902.html"
+     "url": "https://www.tagesschau.de/video/video-1695014.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/konferenz-russland-schattenflotte-ukraine-krieg-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/04/moscow-russia-fake-transcript-diplomatic-row-andy-burnham-emmanuel-macron-aid-ukraine-latest-news-updates"
+     "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-grimm-benne-afd-gegenkandidatin-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit 25.840 Punkten 0,11 Prozent höher, der Euro Stoxx 50 gab um 0,24 Prozent auf 6.206 Punkte nach. In den USA legten der S&P 500 um 0,06 Prozent und die Nasdaq um 0,34 Prozent zu. Der Nikkei 225 verlor 2,7 Prozent, Gold fiel um 2,84 Prozent auf 3.664 US-Dollar, und der Euro gab zum Dollar um 0,31 Prozent auf 1,081 nach.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
-   "value": 25840.29,
-   "change_pct": 0.11
+   "value": 25933.56,
+   "change_pct": 0.47
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6205.93,
-   "change_pct": -0.24
+   "value": 6227.31,
+   "change_pct": 0.1
   },
   {
    "name": "S&P 500",
@@ -177,12 +142,12 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3663.9,
-   "change_pct": -2.84
+   "value": 3679.4,
+   "change_pct": -2.43
   },
   {
    "name": "EUR/USD",
-   "value": 1.081,
+   "value": 1.0811,
    "change_pct": -0.31
   }
  ]
