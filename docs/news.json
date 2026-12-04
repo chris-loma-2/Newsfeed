@@ -1,50 +1,16 @@
 {
- "updated": "2026-12-03T22:36:42+00:00",
+ "updated": "2026-12-04T05:53:30+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffe auf Kiew: Drohne schlägt vor deutscher Botschaft ein",
-   "summary": "Russland greift Kiew den dritten Tag in Folge an, auch tagsüber; ein Einkaufszentrum wurde getroffen, fünf Menschen starben. Die deutsche Botschaft wurde beschädigt, Berlin bestellte den Botschafter ein.",
-   "sources": [
-    "Deutsche Welle",
-    "The Guardian",
-    "BBC World",
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/03/russia-strikes-shopping-centre-attacks-kyiv-ukraine"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/angriffe-ukraine-144.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia-Chef Huang räumt vor US-Senat Chip-Schmuggel nach China ein",
-   "summary": "Bei seiner ersten öffentlichen Senatsanhörung bestätigte Jensen Huang, dass KI-Chips des Konzerns nach China gelangten. Zudem ging es um seine Affäre mit einer mutmaßlichen chinesischen Spionin.",
+   "title": "Nvidia-Chef Huang räumt bei Senatsanhörung Chip-Schmuggel nach China ein",
+   "summary": "Jensen Huang bestätigte vor einem US-Senatsausschuss erstmals, dass KI-Chips von Nvidia nach China geschmuggelt wurden. Befragt wurde er auch zu seiner Affäre mit einer mutmaßlichen chinesischen Spionin.",
    "sources": [
     "BBC World",
     "NPR",
-    "Al Jazeera",
+    "France 24",
     "ZDFheute",
-    "Tagesschau",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -56,74 +22,108 @@
      "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/3/nvidia-ceo-jensen-huang-testifies-before-us-senate-key-takeaways?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/nvidia-ceo-huang-s-public-hearing-reveals-new-details-on-timeline-discrepancies"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/huang-trump-nvidia-aussage-kongress-100.html"
+     "url": "https://www.zdfheute.de/video/wirtschaft-jensen-huang-senat-befragung-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-chef-anhoerung-us-senat-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261203-explosive-session-nvidia-ceo-jensen-huang-grilled-on-national-security-issues"
+     "url": "https://www.tagesschau.de/video/video-1694886.html"
     }
    ]
   },
   {
-   "title": "EU alarmiert über US-Druck bei Chip-Exportbeschränkungen",
-   "summary": "Ein US-Gesetz könnte Europas Rolle in der globalen Chipindustrie unter Druck setzen: Washington will Export und Wartung europäischer Produkte beschränken.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-chiphersteller-usa-100.html"
-    }
-   ]
-  },
-  {
-   "title": "BKA warnt vor Ausbreitung türkeistämmiger Mafiabanden in Deutschland",
-   "summary": "Ein vertraulicher BKA-Bericht beschreibt Schießereien, Erpressungen und mutmaßliche Bestechung von Ermittlern. Die Behörde warnt vor wachsender Gewaltbereitschaft der Gruppen.",
+   "title": "Russischer Angriff auf Kiew beschädigt deutsche Botschaft",
+   "summary": "Bei einem Drohnen- und Raketenangriff auf Kiew wurde die deutsche Botschaft beschädigt. Berlin bestellte den russischen Botschafter ein, Pistorius wandte sich erstmals auf Russisch an Putin.",
    "sources": [
     "Deutsche Welle",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bka-warnt-vor-ausbreitung-türkischer-mafia-in-deutschland/a-80129675?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1694864.html"
-    }
-   ]
-  },
-  {
-   "title": "Bitcoin bricht nach Verschlüsselungswarnung der NSA um fast 14 Prozent ein",
-   "summary": "Auslöser sind Sorgen, dass die Branche stärkere Verschlüsselungsstandards einführen muss. Große Tech-Firmen fordern nach einer NSA-Warnung dringend verbesserte Verschlüsselung.",
-   "sources": [
-    "Al Jazeera",
+    "ZDFheute",
+    "Tagesschau",
     "BBC World"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/3/bitcoin-plunges-on-encryption-warnings?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/drohnenangriff-auf-kyjiw-berlin-bestellt-botschafter-ein/a-80126535?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/pistorius-russisch-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1694860.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Internationale Stabilisierungstruppe für Gaza steht vor erstem Einsatz",
+   "summary": "Nach über einem Jahr Vorbereitung soll die internationale Truppe erstmals in den Gazastreifen einrücken. Die USA planen laut Guardian die Entsendung von 500 internationalen Soldaten.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/gaza-internationale-friedenstruppe-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/us-military-plan-international-troops-gaza-security-demilitarisation-jasper-jeffers"
+    }
+   ]
+  },
+  {
+   "title": "Edmundo González kehrt nach zwei Jahren Exil nach Venezuela zurück",
+   "summary": "Der Oppositionsführer, von vielen als Sieger der umstrittenen Wahl 2024 gesehen, wurde bei seiner Rückkehr begeistert empfangen. Venezuelas Rodríguez rief zur Einheit auf.",
+   "sources": [
+    "BBC World",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261204-venezuela-opposition-figure-gonz%C3%A1lez-returns-home-after-two-years-in-exile"
+    }
+   ]
+  },
+  {
+   "title": "Huthi-Angriffe auf Saudi-Arabien: Rakete trifft erstmals Riad",
+   "summary": "Die Huthi griffen nach eigenen Angaben zwei saudische Stützpunkte an; Saudi-Arabien meldete eine Rakete auf Riad, Trümmer trafen ein Bürogebäude. Syrien meldet einen getöteten Marinechef.",
+   "sources": [
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261203-houthi-rebels-strike-central-riyadh-for-first-time-in-years-long-war"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich überwiegend leicht im Plus: Der DAX legte um 0,04 Prozent auf 25.812,68 Punkte zu, der Euro Stoxx 50 um 0,17 Prozent, der S&P 500 um 0,06 Prozent und der Nasdaq um 0,34 Prozent. Der Nikkei 225 stieg deutlich um 1,61 Prozent, Gold verteuerte sich um 2,16 Prozent auf 3.758,80 US-Dollar. Der Euro gab zum Dollar um 0,36 Prozent auf 1,0819 nach; Bitcoin brach laut Meldungen um fast 14 Prozent ein.",
+ "markets_summary": "Die europäischen und US-Börsen zeigten sich wenig verändert: Der DAX stieg um 0,04 Prozent auf 25.812,68 Punkte, der Euro Stoxx 50 um 0,17 Prozent, der S&P 500 um 0,06 Prozent und die Nasdaq um 0,34 Prozent. Deutlich schwächer waren der Nikkei 225 mit minus 2,47 Prozent und Gold mit minus 2,63 Prozent auf 3.671,60 US-Dollar je Unze. Der Euro gab zum Dollar um 0,28 Prozent auf 1,0814 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -147,18 +147,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 61609.9,
-   "change_pct": 1.61
+   "value": 60085.39,
+   "change_pct": -2.47
   },
   {
    "name": "Gold (USD)",
-   "value": 3758.8,
-   "change_pct": 2.16
+   "value": 3671.6,
+   "change_pct": -2.63
   },
   {
    "name": "EUR/USD",
-   "value": 1.0819,
-   "change_pct": -0.36
+   "value": 1.0814,
+   "change_pct": -0.28
   }
  ]
 }
