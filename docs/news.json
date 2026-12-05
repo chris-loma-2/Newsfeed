@@ -1,44 +1,83 @@
 {
- "updated": "2026-12-05T08:14:06+00:00",
+ "updated": "2026-12-05T09:45:42+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kampfjet bei der Straße von Hormus abgestürzt, Pilot gerettet",
-   "summary": "Vor der Küste Omans ist ein US-F-16 abgestürzt, der Pilot wurde laut Trump gerettet. Die Ursache ist unklar; Irans Agentur Mehr meldet einen Abschuss durch iranische Luftabwehr.",
+   "title": "US-Kampfjet F-16 bei der Straße von Hormus abgestürzt, Pilot gerettet",
+   "summary": "Laut Trump ist vor der Küste der Straße von Hormus ein US-F-16 abgestürzt; der Pilot ist gerettet. Die Ursache ist unklar, Irans Agentur Mehr meldet einen Abschuss durch die Luftabwehr.",
    "sources": [
-    "Al Jazeera",
     "BBC World",
-    "France 24",
-    "Tagesschau"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang sagt in Anhörung 138-mal \"Ich erinnere mich nicht\"",
-   "summary": "Veröffentlichte Protokolle zeigen: Huang gab in rund 12 Stunden nichtöffentlicher Aussage 138-mal an, sich nicht zu erinnern, und 122-mal, etwas nicht zu wissen. Trump verteidigt ihn.",
+   "title": "Russland greift Kiew erneut an – Tote und Verletzte",
+   "summary": "Russland beschoss Kiew am Tag der Trauer erneut mit Raketen. Mindestens zwei Menschen wurden getötet, mindestens elf verletzt; es folgte auf Tage tödlicher Angriffe auf die Hauptstadt.",
+   "sources": [
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Geiselnahme in Mine Reko Diq in Pakistan",
+   "summary": "Militante überfielen das Kupfer-Gold-Projekt Reko Diq in Belutschistan, fünf Menschen starben. Etwa 30 Arbeiter, darunter mindestens zwei Australier, wurden als Geiseln genommen.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Nvidia-Chef Huang: 138-mal „Ich erinnere mich nicht“ vor dem US-Kongress",
+   "summary": "Veröffentlichte Protokolle zeigen: Jensen Huang antwortete in knapp zwölf Stunden nichtöffentlicher Aussage 138-mal mit „Ich erinnere mich nicht“. Trump verteidigte ihn und nannte Chips die mächtigste Waffe.",
    "sources": [
     "BBC World",
     "NPR",
-    "Al Jazeera",
-    "Tagesschau",
-    "Deutsche Welle"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -50,47 +89,20 @@
      "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Brand im russischen Atomforschungszentrum Sarow fordert fünf Tote",
-   "summary": "Bei einem Vorfall im Atom-Institut Sarow starben nach russischen Angaben fünf Menschen. Moskau spricht von keiner Gefahr, das lässt sich nicht überprüfen.",
-   "sources": [
-    "Deutsche Welle",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1695466.html"
     }
    ]
   },
   {
    "title": "Mike Waltz wird neuer Sprecher des Weißen Hauses",
-   "summary": "Trump ernennt UN-Botschafter Mike Waltz zum Pressesprecher. Er soll laut Al Jazeera am 1. Januar starten und wäre der dritte Sprecher in Trumps zweiter Amtszeit.",
+   "summary": "Trump hat UN-Botschafter Mike Waltz zum Pressesprecher ernannt. Er soll am 1. Januar beginnen und wäre der dritte Sprecher in Trumps zweiter Amtszeit.",
    "sources": [
     "BBC World",
     "Al Jazeera",
     "France 24",
     "NPR",
-    "Tagesschau",
-    "Deutsche Welle"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -112,42 +124,15 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-trump-holt-neuen-pressesprecher-an-bord/a-80147593?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Geiselnahme in Pakistan: Bewaffnete überfallen Reko-Diq-Mine",
-   "summary": "Bewaffnete griffen das Camp des Kupfer-Gold-Projekts Reko Diq an und nahmen rund 30 Arbeiter als Geiseln, darunter mindestens zwei Australier. Die Separatistengruppe BLF reklamiert den Angriff für sich.",
-   "sources": [
-    "France 24",
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab 0,31 Prozent nach. In den USA verloren der S&P 500 1,47 Prozent und der Nasdaq 2,37 Prozent, der Nikkei 225 sank um 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte 0,13 Prozent schwächer bei 1,083 US-Dollar.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich: S&P 500 minus 1,47 Prozent, Nasdaq minus 2,37 Prozent und Nikkei 225 minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro verlor 0,13 Prozent auf 1,083 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25917.1,
+   "value": 25917.05,
    "change_pct": 0.4
   },
   {
