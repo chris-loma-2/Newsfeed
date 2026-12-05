@@ -1,55 +1,90 @@
 {
- "updated": "2026-12-04T21:45:18+00:00",
+ "updated": "2026-12-05T05:53:16+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Tote bei Unfall im russischen Atomforschungszentrum Sarow",
-   "summary": "Bei einem Brand bzw. einer Explosion im russischen Atomwaffen-Forschungszentrum Sarow sind laut Behörden fünf Menschen gestorben. Es bestehe keine Gefahr für Umwelt und Bevölkerung.",
+   "title": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab, Pilot gerettet",
+   "summary": "Laut Trump ist vor der Küste Omans ein US-F-16 abgestürzt, der Pilot wurde gerettet. Ob feindlicher Beschuss oder ein technischer Defekt die Ursache war, wird untersucht.",
    "sources": [
-    "ZDFheute",
-    "BBC World",
-    "The Guardian",
+    "Tagesschau",
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Tote bei Vorfall im russischen Atomforschungszentrum Sarow",
+   "summary": "Nach russischen Angaben starben fünf Menschen bei einem Vorfall bzw. Brand im Atominstitut Sarow. Moskau spricht von einer kontrollierten Lage ohne Gefahr, überprüfbar ist das nicht.",
+   "sources": [
     "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-atomzentrum-nischni-nowgorod-zwischenfall-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/russian-nuclear-research-centre-serious-incident"
-    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/tagesthemen/video-1695466.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-bei-unfall-im-russischen-atom-institut-sarow/a-80139465?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Gefälschtes Macron-Burnham-Protokoll: Streit zwischen Russland und Westeuropa",
-   "summary": "Moskau verbreitet ein angebliches Gesprächsprotokoll von Macron und Burnham; London und Paris nennen es Desinformation. Russland bestellte beide Botschafter ein und hält Verhandlungen mit Europa für schwer vorstellbar.",
+   "title": "Nvidia-Chef Huang: Protokolle zeigen über 250 Erinnerungslücken bei Befragung",
+   "summary": "Laut veröffentlichten Protokollen sagte Huang in der geheimen Kongressbefragung 138-mal „Ich erinnere mich nicht“. Abgeordnete beider Parteien zweifeln an seinen Aussagen, Trump nimmt ihn in Schutz.",
    "sources": [
+    "NPR",
     "BBC World",
-    "The Guardian",
-    "France 24",
-    "Deutsche Welle",
-    "ZDFheute"
+    "Tagesschau",
+    "Al Jazeera",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
     },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Fälschung eines Macron-Burnham-Telefonats löst Streit zwischen Russland und Europa aus",
+   "summary": "Ein gefälschtes Gesprächsprotokoll von Macron und Burnham kursiert; beide weisen es als Desinformation zurück. Moskau bestellte die Botschafter Frankreichs und Großbritanniens ein.",
+   "sources": [
+    "The Guardian",
+    "France 24",
+    "Deutsche Welle"
+   ],
+   "links": [
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
@@ -61,94 +96,29 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Russische Angriffe auf Kiew: Berlin bestellt russischen Botschafter ein",
+   "summary": "Bei einem russischen Raketenangriff auf Kiew wurden mindestens zwei Menschen getötet und elf verletzt. Deutschland bestellte den russischen Botschafter ein und kündigte weitere Flugabwehr für die Ukraine an.",
+   "sources": [
+    "Al Jazeera",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/faktencheck-macron-burnham-gespraech-transkript-ukraine-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Ex-Sicherheitsberater Bolton zu sechs Monaten Haft verurteilt",
-   "summary": "Der frühere Trump-Berater John Bolton wurde wegen des Umgangs mit geheimen Dokumenten zu sechs Monaten Haft verurteilt. Es ging um Tagebucheinträge zu hochrangigen Besprechungen.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "France 24",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261204-ex-trump-adviser-john-bolton-sentenced-to-six-months-in-prison-over-classified-diaries"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1695472.html"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia-Spionageaffäre: Trump stellt sich hinter Konzernchef Huang",
-   "summary": "Nach einer Anhörung im US-Senat gerät Nvidia-Chef Huang unter Druck. Trump verteidigt ihn, Senator Van Hollen kritisiert Handelsminister Lutnick wegen Warnungen vor Chip-Schmuggel nach China.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-rückt-in-spionage-affäre-von-nvidia-chef-huang-ab/a-80138043?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6063602/nvidia-jensen-huang-van-hollen-trump-lutnick"
-    }
-   ]
-  },
-  {
-   "title": "US Supreme Court erlaubt Hinrichtung des Fort-Hood-Attentäters Hasan",
-   "summary": "Der Supreme Court lehnte Hasans Antrag auf Aufschub ab. Der Täter hatte 2009 in Texas 13 unbewaffnete Soldaten getötet; die Vollstreckung kann erfolgen.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-hinrichtung-fort-hood-supreme-court-100.html"
+     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Wall Street gab deutlich nach: Der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent, der Nikkei 225 sank um 2,7 Prozent. Als Belastung nennen die Meldungen anhaltende Sorgen um KI-Werte, Nvidia-Aktien fielen stark. Der DAX legte dagegen um 0,4 Prozent zu, der Euro Stoxx 50 gab 0,31 Prozent nach; Gold stieg um 1,14 Prozent auf 3.814 US-Dollar.",
+ "markets_summary": "Der DAX schloss mit +0,4 % bei 25.917 Punkten, während der Euro Stoxx 50 um 0,31 % nachgab. An der Wall Street verloren der S&P 500 1,47 % und der Nasdaq 2,37 %, der Nikkei 225 fiel um 2,7 %. Gold legte um 0,33 % auf 3.783 US-Dollar zu, der Euro gab gegenüber dem Dollar um 0,13 % auf 1,083 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -177,8 +147,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3814.0,
-   "change_pct": 1.14
+   "value": 3783.3,
+   "change_pct": 0.33
   },
   {
    "name": "EUR/USD",
