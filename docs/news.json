@@ -1,55 +1,15 @@
 {
- "updated": "2026-12-05T09:45:42+00:00",
+ "updated": "2026-12-05T11:44:27+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kampfjet F-16 bei der Straße von Hormus abgestürzt, Pilot gerettet",
-   "summary": "Laut Trump ist vor der Küste der Straße von Hormus ein US-F-16 abgestürzt; der Pilot ist gerettet. Die Ursache ist unklar, Irans Agentur Mehr meldet einen Abschuss durch die Luftabwehr.",
-   "sources": [
-    "BBC World",
-    "Tagesschau",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
-    }
-   ]
-  },
-  {
-   "title": "Russland greift Kiew erneut an – Tote und Verletzte",
-   "summary": "Russland beschoss Kiew am Tag der Trauer erneut mit Raketen. Mindestens zwei Menschen wurden getötet, mindestens elf verletzt; es folgte auf Tage tödlicher Angriffe auf die Hauptstadt.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Geiselnahme in Mine Reko Diq in Pakistan",
-   "summary": "Militante überfielen das Kupfer-Gold-Projekt Reko Diq in Belutschistan, fünf Menschen starben. Etwa 30 Arbeiter, darunter mindestens zwei Australier, wurden als Geiseln genommen.",
+   "title": "Geiselnahme im Reko-Diq-Bergwerk in Pakistan: Mindestens 30 Geiseln",
+   "summary": "Bewaffnete haben ein Minencamp in Belutschistan überfallen und fünf Menschen getötet. Rund 30 Arbeiter, darunter mindestens zwei Australier, wurden verschleppt.",
    "sources": [
     "France 24",
-    "The Guardian",
+    "NPR",
     "Al Jazeera",
+    "The Guardian",
     "BBC World"
    ],
    "links": [
@@ -58,12 +18,16 @@
      "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
     },
     {
      "source": "BBC World",
@@ -72,37 +36,81 @@
    ]
   },
   {
-   "title": "Nvidia-Chef Huang: 138-mal „Ich erinnere mich nicht“ vor dem US-Kongress",
-   "summary": "Veröffentlichte Protokolle zeigen: Jensen Huang antwortete in knapp zwölf Stunden nichtöffentlicher Aussage 138-mal mit „Ich erinnere mich nicht“. Trump verteidigte ihn und nannte Chips die mächtigste Waffe.",
+   "title": "US-Kampfjet über der Straße von Hormus abgeschossen, Pilot gerettet",
+   "summary": "Laut Trump ist der Pilot wohlauf, die Ursache sei unklar. Irans Agentur Mehr nahm ihre Darstellung zurück, man habe den Jet abgeschossen.",
    "sources": [
     "BBC World",
-    "NPR",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
     }
    ]
   },
   {
-   "title": "Mike Waltz wird neuer Sprecher des Weißen Hauses",
-   "summary": "Trump hat UN-Botschafter Mike Waltz zum Pressesprecher ernannt. Er soll am 1. Januar beginnen und wäre der dritte Sprecher in Trumps zweiter Amtszeit.",
+   "title": "Lkw-Brand in Tunnel in Südchina: 26 Tote",
+   "summary": "In der Provinz Fujian geriet ein Lastwagen in einem Autobahntunnel in Brand. Laut Staatsmedien starben 26 Menschen, Rauch erfasste auch einen Bus.",
    "sources": [
     "BBC World",
-    "Al Jazeera",
+    "The Guardian",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/china-brennender-lastwagen-in-tunnel-löst-katastrophe-aus/a-80148472?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Russland: Angriffe auf Kiew und gefälschtes Macron-Burnham-Gespräch",
+   "summary": "Russland tötete am Trauertag weitere Zivilisten in Kiew. Frankreich und Großbritannien weisen ein gefälschtes Gesprächsprotokoll als russische Desinformation zurück.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian",
     "France 24",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-116.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/uk-and-france-accuse-russia-of-stooping-to-new-low-over-fake-transcript"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Trump ernennt Mike Waltz zum Pressesprecher; Nvidia-Chef Huang im Kongress",
+   "summary": "UN-Botschafter Waltz wird Sprecher des Weißen Hauses. Zudem wurden Protokolle von Jensen Huangs Aussage veröffentlicht: Er sagte rund 260-mal, er wisse es nicht oder erinnere sich nicht.",
+   "sources": [
+    "BBC World",
     "NPR",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
     {
@@ -110,25 +118,17 @@
      "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich: S&P 500 minus 1,47 Prozent, Nasdaq minus 2,37 Prozent und Nikkei 225 minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro verlor 0,13 Prozent auf 1,083 US-Dollar.",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich: S&P 500 minus 1,47 Prozent, Nasdaq minus 2,37 Prozent, Nikkei 225 minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 Dollar leicht schwächer (minus 0,13 Prozent).",
  "markets": [
   {
    "name": "DAX",
