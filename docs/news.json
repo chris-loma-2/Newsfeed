@@ -1,20 +1,17 @@
 {
- "updated": "2026-12-05T05:53:16+00:00",
+ "updated": "2026-12-05T08:14:06+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kampfjet F-16 stürzt nahe der Straße von Hormus ab, Pilot gerettet",
-   "summary": "Laut Trump ist vor der Küste Omans ein US-F-16 abgestürzt, der Pilot wurde gerettet. Ob feindlicher Beschuss oder ein technischer Defekt die Ursache war, wird untersucht.",
+   "title": "US-Kampfjet bei der Straße von Hormus abgestürzt, Pilot gerettet",
+   "summary": "Vor der Küste Omans ist ein US-F-16 abgestürzt, der Pilot wurde laut Trump gerettet. Die Ursache ist unklar; Irans Agentur Mehr meldet einen Abschuss durch iranische Luftabwehr.",
    "sources": [
-    "Tagesschau",
     "Al Jazeera",
-    "BBC World"
+    "BBC World",
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
-    },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/5/trump-says-us-f-16-pilot-rescued-after-crash-near-strait-of-hormuz?traffic_source=rss"
@@ -22,53 +19,43 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Tote bei Vorfall im russischen Atomforschungszentrum Sarow",
-   "summary": "Nach russischen Angaben starben fünf Menschen bei einem Vorfall bzw. Brand im Atominstitut Sarow. Moskau spricht von einer kontrollierten Lage ohne Gefahr, überprüfbar ist das nicht.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live/20261205-live-us-fighter-jet-downed-over-the-strait-of-hormuz"
+    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1695466.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.tagesschau.de/ausland/asien/us-kampfflugzeug-hormus-100.html"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang: Protokolle zeigen über 250 Erinnerungslücken bei Befragung",
-   "summary": "Laut veröffentlichten Protokollen sagte Huang in der geheimen Kongressbefragung 138-mal „Ich erinnere mich nicht“. Abgeordnete beider Parteien zweifeln an seinen Aussagen, Trump nimmt ihn in Schutz.",
+   "title": "Nvidia-Chef Huang sagt in Anhörung 138-mal \"Ich erinnere mich nicht\"",
+   "summary": "Veröffentlichte Protokolle zeigen: Huang gab in rund 12 Stunden nichtöffentlicher Aussage 138-mal an, sich nicht zu erinnern, und 122-mal, etwas nicht zu wissen. Trump verteidigt ihn.",
    "sources": [
-    "NPR",
     "BBC World",
-    "Tagesschau",
+    "NPR",
     "Al Jazeera",
+    "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/5/nvidia-ceo-accused-of-willful-blindness-after-transcript-released?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/huang-protokoll-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -77,52 +64,90 @@
    ]
   },
   {
-   "title": "Fälschung eines Macron-Burnham-Telefonats löst Streit zwischen Russland und Europa aus",
-   "summary": "Ein gefälschtes Gesprächsprotokoll von Macron und Burnham kursiert; beide weisen es als Desinformation zurück. Moskau bestellte die Botschafter Frankreichs und Großbritanniens ein.",
+   "title": "Brand im russischen Atomforschungszentrum Sarow fordert fünf Tote",
+   "summary": "Bei einem Vorfall im Atom-Institut Sarow starben nach russischen Angaben fünf Menschen. Moskau spricht von keiner Gefahr, das lässt sich nicht überprüfen.",
    "sources": [
-    "The Guardian",
-    "France 24",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261204-russia-summons-uk-and-french-ambassadors-over-alleged-macron-burnham-transcript-branded-as-fake"
-    },
-    {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fake-telefonat-von-macron-und-burnham-welchen-zweck-verfolgt-moskau/a-80143879?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1695466.html"
     }
    ]
   },
   {
-   "title": "Russische Angriffe auf Kiew: Berlin bestellt russischen Botschafter ein",
-   "summary": "Bei einem russischen Raketenangriff auf Kiew wurden mindestens zwei Menschen getötet und elf verletzt. Deutschland bestellte den russischen Botschafter ein und kündigte weitere Flugabwehr für die Ukraine an.",
+   "title": "Mike Waltz wird neuer Sprecher des Weißen Hauses",
+   "summary": "Trump ernennt UN-Botschafter Mike Waltz zum Pressesprecher. Er soll laut Al Jazeera am 1. Januar starten und wäre der dritte Sprecher in Trumps zweiter Amtszeit.",
    "sources": [
+    "BBC World",
     "Al Jazeera",
-    "ZDFheute"
+    "France 24",
+    "NPR",
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv?traffic_source=rss"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-kiew-raketeneinschlaege-trauer-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261205-trump-appoints-un-ambassador-mike-waltz-as-white-house-press-secretary"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-neuer-pressesprecher-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-trump-holt-neuen-pressesprecher-an-bord/a-80147593?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Geiselnahme in Pakistan: Bewaffnete überfallen Reko-Diq-Mine",
+   "summary": "Bewaffnete griffen das Camp des Kupfer-Gold-Projekts Reko Diq an und nahmen rund 30 Arbeiter als Geiseln, darunter mindestens zwei Australier. Die Separatistengruppe BLF reklamiert den Angriff für sich.",
+   "sources": [
+    "France 24",
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261205-at-least-30-hostages-taken-at-canadian-run-reko-diq-copper-gold-mine-in-pakistan"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit +0,4 % bei 25.917 Punkten, während der Euro Stoxx 50 um 0,31 % nachgab. An der Wall Street verloren der S&P 500 1,47 % und der Nasdaq 2,37 %, der Nikkei 225 fiel um 2,7 %. Gold legte um 0,33 % auf 3.783 US-Dollar zu, der Euro gab gegenüber dem Dollar um 0,13 % auf 1,083 nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab 0,31 Prozent nach. In den USA verloren der S&P 500 1,47 Prozent und der Nasdaq 2,37 Prozent, der Nikkei 225 sank um 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte 0,13 Prozent schwächer bei 1,083 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25917.05,
+   "value": 25917.1,
    "change_pct": 0.4
   },
   {
