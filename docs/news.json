@@ -1,22 +1,18 @@
 {
- "updated": "2026-12-06T05:51:29+00:00",
+ "updated": "2026-12-06T08:12:03+00:00",
  "ai": true,
  "items": [
   {
    "title": "US-Militär richtet Fort-Hood-Attentäter Nidal Hasan per Erschießungskommando hin",
-   "summary": "In Texas wurde Nidal Hasan hingerichtet, der 2009 in Fort Hood 13 Menschen tötete. Es ist die erste Militärhinrichtung in den USA seit 1961; Verteidigungsminister Hegseth sprach von 'Gerechtigkeit'.",
+   "summary": "Nidal Hasan, der 2009 in Fort Hood 13 Menschen tötete, wurde hingerichtet – die erste Exekution durch das US-Militär seit 1961. Trump sprach von einem Akt der Gerechtigkeit, Hegseth von Gerechtigkeit.",
    "sources": [
-    "Tagesschau",
     "BBC World",
     "France 24",
-    "ZDFheute",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
@@ -26,22 +22,25 @@
      "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html"
-    },
-    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-hasan-hinrichtung-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/todesstrafe-weltweit-wo-hinrichtungen-2026-zunehmen/a-76583746?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Geiselnahme an Mine in Pakistan: Acht Arbeiter getötet",
-   "summary": "Bei einem Angriff militanter Gruppen auf das Reko-Diq-Bergbauprojekt in Belutschistan starben acht Menschen, darunter drei Ausländer. Die Armee beendete die Geiselnahme.",
+   "title": "Angriff auf Mine in Pakistan: Acht Tote, Armee beendet Geiselnahme",
+   "summary": "Bei dem Angriff auf das Bergbauprojekt Reko Diq in Belutschistan wurden acht Menschen getötet, darunter drei Ausländer. Die pakistanische Armee beendete die Geiselnahme.",
    "sources": [
     "Tagesschau",
     "BBC World",
-    "The Guardian",
     "France 24",
     "NPR"
    ],
@@ -55,10 +54,6 @@
      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
     },
@@ -69,8 +64,54 @@
    ]
   },
   {
-   "title": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie im Ukraine-Krieg",
-   "summary": "Laut CIA-Chef Ratcliffe will Putin die Ukraine über den Winter weiter bekämpfen. Frühestens danach sei er für diplomatische Lösungen offen.",
+   "title": "Israel greift Hamas-Militärchef Nafez Sabih in Gaza an",
+   "summary": "Israel erklärt, bei einem nächtlichen Angriff den Hamas-Militärchef Nafez Sabih getötet zu haben. Ein Verwandter bestätigte Al Jazeera seinen Tod.",
+   "sources": [
+    "France 24",
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Spannungen um Hormus: US-Kampfjet abgestürzt, Pilot gerettet",
+   "summary": "Ein US-Kampfjet stürzte nahe der Straße von Hormus ab, der Pilot wurde gerettet. Laut France 24 könnte eigenes Feuer die Ursache sein. UN-Generalsekretär Guterres sieht Iran bei Anerkennung seiner Atomrechte zur Öffnung der Meerenge bereit.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
+    }
+   ]
+  },
+  {
+   "title": "CIA-Chef: Putin offenbar erst im Frühjahr für Diplomatie offen",
+   "summary": "Laut CIA-Chef Ratcliffe will Putin den Winter über weiterkämpfen und die Ukraine brechen. Eine Offenheit für Verhandlungen sieht er frühestens im Frühjahr.",
    "sources": [
     "Tagesschau",
     "The Guardian"
@@ -85,55 +126,9 @@
      "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
     }
    ]
-  },
-  {
-   "title": "Konflikt um Iran und Straße von Hormus: US-Kampfjet abgeschossen, Pilot gerettet",
-   "summary": "Ein US-Kampfjet stürzte in der Straße von Hormus ab, der Pilot wurde gerettet. Sechs Staaten riefen in Doha zu Diplomatie auf; UN-Generalsekretär Guterres sieht Chancen auf eine Öffnung der Meerenge.",
-   "sources": [
-    "BBC World",
-    "France 24",
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general"
-    }
-   ]
-  },
-  {
-   "title": "Grüne bestätigen Doppelspitze Brantner und Banaszak und setzen auf Wachstum",
-   "summary": "Beim Parteitag in Berlin wurden Franziska Brantner und Felix Banaszak als Vorsitzende wiedergewählt. Die Partei sprach sich für einen Wachstumskurs aus.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich, der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent und der Nikkei 225 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro lag bei 1,083 US-Dollar (-0,13 Prozent).",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA verloren der S&P 500 1,47 Prozent und der Nasdaq 2,37 Prozent, der Nikkei 225 fiel um 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 US-Dollar 0,13 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
