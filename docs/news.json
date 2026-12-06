@@ -1,14 +1,15 @@
 {
- "updated": "2026-12-06T11:42:27+00:00",
+ "updated": "2026-12-06T13:56:35+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel meldet Tötung des Hamas-Militärchefs Nafez Sabih im Gazastreifen",
-   "summary": "Das israelische Militär hat nach Angaben von Netanjahus Büro den Chef des bewaffneten Hamas-Arms, Nafez Sabih, bei einem nächtlichen Angriff getötet. Er war der fünfte Militärchef seit dem Überfall vom Oktober 2023.",
+   "title": "Israel tötet Hamas-Militärchef Nafez Sabih im Gazastreifen",
+   "summary": "Die israelische Armee hat in der Nacht auf Sonntag den Chef des bewaffneten Hamas-Arms, Nafez Sabih, getötet. Er war der fünfte Militärchef seit dem Überfall vom 7. Oktober 2023.",
    "sources": [
     "Tagesschau",
+    "Deutsche Welle",
     "BBC World",
-    "Deutsche Welle"
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -16,34 +17,52 @@
      "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: CDU-Spitze warnt vor Stimmen für AfD-Mann Siegmund",
-   "summary": "Am Dienstag will sich AfD-Spitzenkandidat Siegmund zum Ministerpräsidenten wählen lassen; ihm fehlen nur drei Stimmen zur Mehrheit. Die CDU-Bundesspitze warnt Parteikollegen: \"Das darf nicht passieren\".",
+   "title": "Angriff auf Reko-Diq-Mine in Pakistan: Acht Geiseln getötet",
+   "summary": "Militante überfielen das Kupfer- und Goldprojekt in Belutschistan; acht Menschen starben, darunter drei Ausländer. Alle Angreifer sind tot, Barrick setzt den Betrieb aus.",
    "sources": [
-    "Tagesschau"
+    "BBC World",
+    "The Guardian",
+    "France 24",
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/cdu-sachsen-anhalt-wahl-ministerpraesident-afd-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
     }
    ]
   },
   {
-   "title": "US-Militär richtet Fort-Hood-Attentäter Nidal Hasan per Erschießungskommando hin",
-   "summary": "Hasan, der vor 17 Jahren 13 unbewaffnete Armeeangehörige tötete, wurde hingerichtet. Es ist die erste Hinrichtung durch das US-Militär seit 1961; zuvor gab es einen jahrelangen Rechtsstreit.",
+   "title": "US-Militär richtet Fort-Hood-Attentäter per Erschießungskommando hin",
+   "summary": "Nidal Hasan wurde 17 Jahre nach dem Angriff auf den Stützpunkt mit 13 Toten hingerichtet. Es ist die erste Hinrichtung durch das US-Militär seit 1961.",
    "sources": [
     "BBC World",
-    "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
@@ -52,63 +71,64 @@
      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696030.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Pakistan: Angriff auf Reko-Diq-Mine tötet acht Geiseln, Barrick setzt Betrieb aus",
-   "summary": "Bei einem Angriff von Militanten auf das Kupfer- und Goldprojekt in Belutschistan starben acht Menschen, darunter drei Ausländer. Alle Angreifer sind tot; Barrick hat den Betrieb ausgesetzt.",
+   "title": "Spannungen am Persischen Golf: US-Iran-Konflikt ohne klare Perspektive",
+   "summary": "Bei einem Treffen in Doha äußerten Teilnehmer Sorge über fehlende Exit-Strategie im Krieg zwischen den USA und dem Iran. Tausende Seeleute sitzen im Golf fest; zu einem abgestürzten US-Kampfjet ermittelt Washington.",
    "sources": [
-    "The Guardian",
-    "BBC World",
-    "NPR",
-    "France 24"
+    "France 24",
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/pakistan-says-all-attackers-are-dead-following-a-mining-camp-attack"
+     "url": "https://www.france24.com/en/iran-says-war-with-us-remains-volatile-as-leaders-attend-doha-forum"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Brand eines Lastwagens in Tunnel in Südchina fordert 26 Todesopfer",
-   "summary": "Laut chinesischen Staatsmedien geriet ein Lastwagen in einem Tunnel in Brand und blockierte weitere Fahrzeuge. Dichter Rauch erreichte die Insassen eines nachfolgenden Busses; 26 Menschen starben.",
+   "title": "Gedenken an Bondi-Anschlag in Australien ein Jahr danach",
+   "summary": "Tausende kamen am Bondi Beach zusammen, um der 15 Todesopfer des Anschlags auf das Hanukka-Fest zu gedenken. Premier Albanese sagte, die Betroffenen stünden nicht allein.",
    "sources": [
-    "NPR",
-    "Deutsche Welle"
+    "The Guardian",
+    "BBC World",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157722/fire-breaks-out-in-chinese-traffic-tunnel-killing-26"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/bondi-beach-anniversary-terror-attack-we-are-one-event-ntwnfb"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/china-brennender-lastwagen-in-tunnel-löst-katastrophe-aus/a-80148472?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261206-man-arrested-sydney-bondi-beach-crowds-gather-mark-shooting-anniversary"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. Deutlich schwächer waren die US-Indizes mit Verlusten von 1,47 Prozent beim S&P 500 und 2,37 Prozent beim Nasdaq sowie der Nikkei 225 mit minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 US-Dollar 0,13 Prozent leichter.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Japan fielen die Kurse deutlich: S&P 500 minus 1,47 Prozent, Nasdaq minus 2,37 Prozent, Nikkei 225 minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro gab leicht auf 1,083 US-Dollar nach (minus 0,13 Prozent).",
  "markets": [
   {
    "name": "DAX",
