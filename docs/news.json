@@ -1,40 +1,44 @@
 {
- "updated": "2026-12-06T17:38:47+00:00",
+ "updated": "2026-12-06T19:46:08+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt: CDU erwägt eigenen Kandidaten bei Ministerpräsidentenwahl",
-   "summary": "Vor der Wahl am Dienstag öffnet der CDU-Landesvorstand den Weg für einen eigenen Kandidaten, um einen AfD-Ministerpräsidenten zu verhindern. Der AfD fehlen nur drei Stimmen zur Mehrheit; die Grünen würden einen CDU-Kandidaten wählen.",
+   "title": "Eisenkot bildet Regierung in Israel und löst Netanjahu ab",
+   "summary": "Oppositionsführer Gadi Eisenkot gibt kurz vor Fristende die Bildung einer neuen Regierung bekannt. Er will Netanjahu nach Jahrzehnten ablösen; zuvor hatte er eine Minderheitsregierung in Aussicht gestellt.",
    "sources": [
+    "The Guardian",
     "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
+    "France 24"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/cdu-sachsen-anhalt-kandidat-wahl-ministerpraesident-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
     }
    ]
   },
   {
-   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza",
-   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Angriff auf Gaza-Stadt. Der Angriff fällt in eine Phase, in der das Board of Peace einen Entwaffnungs- und Abzugsplan voranbringen will.",
+   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Angriff in Gaza",
+   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Luftangriff auf Gaza-Stadt. Der Angriff fällt in die Bemühungen um einen Entwaffnungsplan für die Hamas.",
    "sources": [
+    "Deutsche Welle",
     "BBC World",
     "NPR",
-    "France 24",
-    "Deutsche Welle"
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
@@ -46,46 +50,22 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot soll vor Fristende Koalition gegen Netanjahu bilden",
-   "summary": "Oppositionsführer Gadi Eisenkot hat bis Mitternacht Zeit, eine Regierung zu bilden. Er verhandelt mit ultraorthodoxen Parteien und will andernfalls eine Minderheitsregierung bilden.",
+   "title": "Huthi-Miliz trifft Faisaliah-Wolkenkratzer in Riad",
+   "summary": "Ein Geschoss der Iran-nahen Huthi aus dem Jemen hat den Faisaliah-Turm in Saudi-Arabiens Hauptstadt getroffen. Es ist ein weiterer hochkarätiger Angriff der Miliz.",
    "sources": [
-    "France 24",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Huthi-Angriff auf Hochhaus in Riad, Spannungen mit dem Iran",
-   "summary": "In Saudi-Arabiens Hauptstadt wurde der Faisaliah-Turm bei einem von den Iran-nahen Huthis reklamierten Angriff getroffen. Golfvermittler warnen die US-Demokraten, Teheran nicht den Eindruck nachlassenden Drucks zu geben.",
-   "sources": [
+    "Tagesschau",
     "NPR",
-    "France 24",
-    "The Guardian",
-    "Al Jazeera"
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
@@ -93,37 +73,52 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Nigeria: Mindestens 80 Tote bei Angriffen auf Dörfer im Plateau-Staat",
-   "summary": "Bei Angriffen auf mindestens elf Dörfer in Nigerias Plateau-Region wurden laut Hilfsorganisationen mindestens 80 Menschen getötet. Häuser wurden zerstört, Bewohner flohen.",
+   "title": "Sachsen-Anhalt: Streit in der CDU vor der Ministerpräsidentenwahl",
+   "summary": "Der CDU-Landesvorstand will einen eigenen Kandidaten aufstellen. Voigt mahnt zur Gelassenheit, die Grünen würden unter Bedingungen auch einen CDU-Kandidaten wählen.",
    "sources": [
-    "France 24",
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696336.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Le Pen zu Gast bei Melonis Parteifest in Italien",
+   "summary": "Die französische Präsidentschaftskandidatin Marine Le Pen nimmt in Rom an einer Festveranstaltung von Melonis Partei teil. Beide suchen den Schulterschluss.",
+   "sources": [
+    "Tagesschau",
     "BBC World"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA verloren der S&P 500 1,47 Prozent und der Nasdaq 2,37 Prozent, der Nikkei 225 sank um 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 Dollar 0,13 Prozent schwächer.",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich: Der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent und der Nikkei 225 sogar 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro legte zum Dollar leicht um 0,1 Prozent auf 1,0824 zu.",
  "markets": [
   {
    "name": "DAX",
@@ -157,8 +152,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.083,
-   "change_pct": -0.13
+   "value": 1.0824,
+   "change_pct": 0.1
   }
  ]
 }
