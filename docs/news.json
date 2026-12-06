@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-05T21:40:04+00:00",
+ "updated": "2026-12-06T05:51:29+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Militär vollstreckt erste Hinrichtung per Erschießungskommando seit Jahrzehnten",
-   "summary": "Der Fort-Hood-Attentäter Nidal Hasan, der 2009 13 Menschen tötete, wurde in Texas erschossen. Es ist die erste Militärhinrichtung der USA seit 65 Jahren; die Todesstrafe wird neu diskutiert.",
+   "title": "US-Militär richtet Fort-Hood-Attentäter Nidal Hasan per Erschießungskommando hin",
+   "summary": "In Texas wurde Nidal Hasan hingerichtet, der 2009 in Fort Hood 13 Menschen tötete. Es ist die erste Militärhinrichtung in den USA seit 1961; Verteidigungsminister Hegseth sprach von 'Gerechtigkeit'.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
     "BBC World",
-    "Al Jazeera",
     "France 24",
-    "Deutsche Welle"
+    "ZDFheute",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -19,34 +18,81 @@
      "url": "https://www.tagesschau.de/eilmeldung/hinrichtung-militaer-usa-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/5/us-executes-fort-hood-gunman-nidal-hasan-by-firing-squad?traffic_source=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261205-us-army-firing-squad-set-to-execute-fort-hood-shooter-nidal-hasan"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/todesstrafe-weltweit-wo-hinrichtungen-2026-zunehmen/a-76583746?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/hinrichtung-militaer-usa-fort-hood-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "US-Kampfjet nahe der Straße von Hormus abgestürzt, Pilot gerettet",
-   "summary": "Eine US-F-16 stürzte nahe der Straße von Hormus ab; der Pilot wurde gerettet. Trump sagt, niemand wisse genau, was passiert sei; Berichten zufolge könnte eigenes Feuer die Ursache sein.",
+   "title": "Geiselnahme an Mine in Pakistan: Acht Arbeiter getötet",
+   "summary": "Bei einem Angriff militanter Gruppen auf das Reko-Diq-Bergbauprojekt in Belutschistan starben acht Menschen, darunter drei Ausländer. Die Armee beendete die Geiselnahme.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "France 24",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-mine-pakistan-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
+    }
+   ]
+  },
+  {
+   "title": "CIA-Chef: Putin erst im Frühjahr offen für Diplomatie im Ukraine-Krieg",
+   "summary": "Laut CIA-Chef Ratcliffe will Putin die Ukraine über den Winter weiter bekämpfen. Frühestens danach sei er für diplomatische Lösungen offen.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/russland-ukraine-cia-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"
+    }
+   ]
+  },
+  {
+   "title": "Konflikt um Iran und Straße von Hormus: US-Kampfjet abgeschossen, Pilot gerettet",
+   "summary": "Ein US-Kampfjet stürzte in der Straße von Hormus ab, der Pilot wurde gerettet. Sechs Staaten riefen in Doha zu Diplomatie auf; UN-Generalsekretär Guterres sieht Chancen auf eine Öffnung der Meerenge.",
    "sources": [
     "BBC World",
     "France 24",
-    "Tagesschau",
+    "Al Jazeera",
     "The Guardian"
    ],
    "links": [
@@ -59,8 +105,8 @@
      "url": "https://www.france24.com/en/is-friendly-fire-to-blame-for-the-us-f-16-crash-in-the-strait-of-hormuz"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1695926.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut?traffic_source=rss"
     },
     {
      "source": "The Guardian",
@@ -69,76 +115,25 @@
    ]
   },
   {
-   "title": "Angriff auf Mine in Belutschistan: Tote und zahlreiche Geiseln",
-   "summary": "Bewaffnete überfielen das Lager des Kupfer-Gold-Projekts Reko Diq in Pakistan. Mindestens fünf Menschen starben, darunter Ausländer; Dutzende werden als Geiseln gehalten.",
+   "title": "Grüne bestätigen Doppelspitze Brantner und Banaszak und setzen auf Wachstum",
+   "summary": "Beim Parteitag in Berlin wurden Franziska Brantner und Felix Banaszak als Vorsitzende wiedergewählt. Die Partei sprach sich für einen Wachstumskurs aus.",
    "sources": [
-    "France 24",
-    "NPR",
-    "BBC World",
-    "The Guardian"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/at-least-five-killed-in-pakistan-mine-attack-dozens-still-held-hostage"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/eilmeldung/gruene-vorsitzende-banaszak-brantner-100.html"
     },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb"
-    }
-   ]
-  },
-  {
-   "title": "Mindestens 26 Tote bei Lkw-Brand in Autobahntunnel in Südchina",
-   "summary": "In der Provinz Fujian geriet ein Lkw in einem Tunnel in Brand. Nach Angaben staatlicher Medien kamen 26 Menschen ums Leben, darunter Insassen eines Busses.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/china-brennender-lastwagen-in-tunnel-löst-katastrophe-aus/a-80148472?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Brand im russischen Atomforschungszentrum Sarow fordert fünf Tote",
-   "summary": "Bei einem Feuer in Sarow starben mindestens fünf Menschen. Laut Atomforschungsinstitut brach es außerhalb des nuklearen Anlagenteils aus; die Behörden sprechen von einer kontrollierten Lage.",
-   "sources": [
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/russland-atomforschungsinstitut-sarow-video-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-im-zentrum-von-russlands-atomprogramm-was-geschah-wirklich/a-80144746?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.zdfheute.de/politik/deutschland/gruene-brantner-vorsitzende-parteitag-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA fielen der S&P 500 um 1,47 Prozent und der Nasdaq um 2,37 Prozent; der Nikkei 225 verlor 2,7 Prozent. Gold gewann 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 US-Dollar 0,13 Prozent schwächer.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich, der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent und der Nikkei 225 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro lag bei 1,083 US-Dollar (-0,13 Prozent).",
  "markets": [
   {
    "name": "DAX",
