@@ -1,74 +1,10 @@
 {
- "updated": "2026-12-06T15:38:26+00:00",
+ "updated": "2026-12-06T17:38:47+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel tötet Hamas-Militärchef Nafez Sabih im Gazastreifen",
-   "summary": "Die israelische Armee hat nach Angaben von Premier Netanjahus Büro den Chef des bewaffneten Hamas-Arms, Nafez Sabih, getötet. Der Angriff erfolgt, während Pläne zur Entwaffnung der Hamas vorangetrieben werden.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "US-Militär richtet Fort-Hood-Attentäter Nidal Hasan per Erschießungskommando hin",
-   "summary": "17 Jahre nach dem Anschlag mit 13 Toten wurde Hasan hingerichtet. Es ist die erste Hinrichtung durch das US-Militär seit 1961; ein jahrelanger Rechtsstreit ging voraus.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/erschießungskommando-des-us-militärs-richtet-attentäter-hin/a-80151701?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Machtkampf im Libanon: Hisbollah protestiert gegen Regierungskurs",
-   "summary": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der Hisbollah, die zunehmend mit Gewalt auf den Straßen reagiert. Analysten sehen die Sicherheitslage dennoch nicht außer Kontrolle.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/6/existential-protests-continue-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"
-    }
-   ]
-  },
-  {
    "title": "Sachsen-Anhalt: CDU erwägt eigenen Kandidaten bei Ministerpräsidentenwahl",
-   "summary": "Kurz vor der Wahl am Dienstag behält sich die CDU vor, einen eigenen Kandidaten aufzustellen. Hintergrund ist die mögliche Wahl eines AfD-Kandidaten zum Regierungschef.",
+   "summary": "Vor der Wahl am Dienstag öffnet der CDU-Landesvorstand den Weg für einen eigenen Kandidaten, um einen AfD-Ministerpräsidenten zu verhindern. Der AfD fehlen nur drei Stimmen zur Mehrheit; die Grünen würden einen CDU-Kandidaten wählen.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -77,7 +13,7 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696164.html"
+     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-cdu-100.html"
     },
     {
      "source": "ZDFheute",
@@ -90,30 +26,104 @@
    ]
   },
   {
-   "title": "Angriff auf Reko-Diq-Mine in Pakistan: Acht Tote, Betrieb ausgesetzt",
-   "summary": "Militante töteten bei dem Überfall in Belutschistan drei Ausländer und fünf Pakistaner, weitere Personen wurden als Geiseln gehalten. Betreiber Barrick setzte den Betrieb aus.",
+   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza",
+   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Angriff auf Gaza-Stadt. Der Angriff fällt in eine Phase, in der das Board of Peace einen Entwaffnungs- und Abzugsplan voranbringen will.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "NPR"
+    "NPR",
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Eisenkot soll vor Fristende Koalition gegen Netanjahu bilden",
+   "summary": "Oppositionsführer Gadi Eisenkot hat bis Mitternacht Zeit, eine Regierung zu bilden. Er verhandelt mit ultraorthodoxen Parteien und will andernfalls eine Minderheitsregierung bilden.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/eisenkot-faces-deadline-to-form-a-new-israeli-government-and-unseat-netanyahu"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/jerusalem-daily-eisenkot-poised-to-announce-government?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Huthi-Angriff auf Hochhaus in Riad, Spannungen mit dem Iran",
+   "summary": "In Saudi-Arabiens Hauptstadt wurde der Faisaliah-Turm bei einem von den Iran-nahen Huthis reklamierten Angriff getroffen. Golfvermittler warnen die US-Demokraten, Teheran nicht den Eindruck nachlassenden Drucks zu geben.",
+   "sources": [
+    "NPR",
+    "France 24",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Nigeria: Mindestens 80 Tote bei Angriffen auf Dörfer im Plateau-Staat",
+   "summary": "Bei Angriffen auf mindestens elf Dörfer in Nigerias Plateau-Region wurden laut Hilfsorganisationen mindestens 80 Menschen getötet. Häuser wurden zerstört, Bewohner flohen.",
+   "sources": [
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261206-scores-killed-in-north-central-nigeria-during-spate-of-violent-attacks"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6ewv711r4n0o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA und Asien fielen die Kurse deutlich: S&P 500 minus 1,47 Prozent, Nasdaq minus 2,37 Prozent und Nikkei 225 minus 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro gab zum Dollar um 0,13 Prozent auf 1,083 nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA verloren der S&P 500 1,47 Prozent und der Nasdaq 2,37 Prozent, der Nikkei 225 sank um 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,083 Dollar 0,13 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
