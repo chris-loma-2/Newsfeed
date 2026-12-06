@@ -1,23 +1,38 @@
 {
- "updated": "2026-12-06T19:46:08+00:00",
+ "updated": "2026-12-06T21:39:18+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Eisenkot bildet Regierung in Israel und löst Netanjahu ab",
-   "summary": "Oppositionsführer Gadi Eisenkot gibt kurz vor Fristende die Bildung einer neuen Regierung bekannt. Er will Netanjahu nach Jahrzehnten ablösen; zuvor hatte er eine Minderheitsregierung in Aussicht gestellt.",
+   "title": "Eisenkot meldet Regierungsbildung in Israel und will Netanjahu ablösen",
+   "summary": "Oppositionsführer Gadi Eisenkot hat kurz vor Fristablauf mitgeteilt, eine Koalition bilden zu können, und will eine Minderheitsregierung führen. In den nächsten Tagen wird eine Vertrauensabstimmung in der Knesset erwartet.",
    "sources": [
-    "The Guardian",
+    "ZDFheute",
     "Tagesschau",
+    "The Guardian",
+    "NPR",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -26,8 +41,8 @@
    ]
   },
   {
-   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Angriff in Gaza",
-   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Luftangriff auf Gaza-Stadt. Der Angriff fällt in die Bemühungen um einen Entwaffnungsplan für die Hamas.",
+   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza",
+   "summary": "Die israelische Armee hat nach eigenen Angaben den Chef des bewaffneten Hamas-Arms, Nafez Sabih, bei einem nächtlichen Luftangriff auf Gaza-Stadt getötet. Der Angriff fällt in die Bemühungen um einen Entwaffnungsplan für die Hamas.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
@@ -54,21 +69,21 @@
    ]
   },
   {
-   "title": "Huthi-Miliz trifft Faisaliah-Wolkenkratzer in Riad",
-   "summary": "Ein Geschoss der Iran-nahen Huthi aus dem Jemen hat den Faisaliah-Turm in Saudi-Arabiens Hauptstadt getroffen. Es ist ein weiterer hochkarätiger Angriff der Miliz.",
+   "title": "Houthi-Drohne trifft Wahrzeichen in Riad",
+   "summary": "Die vom Iran unterstützten Houthis haben einen Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad angegriffen, den Faisaliah-Turm. Der Angriff folgt auf Luftschläge der Koalition gegen Sanaa.",
    "sources": [
-    "Tagesschau",
     "NPR",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -77,34 +92,12 @@
    ]
   },
   {
-   "title": "Sachsen-Anhalt: Streit in der CDU vor der Ministerpräsidentenwahl",
-   "summary": "Der CDU-Landesvorstand will einen eigenen Kandidaten aufstellen. Voigt mahnt zur Gelassenheit, die Grünen würden unter Bedingungen auch einen CDU-Kandidaten wählen.",
+   "title": "Le Pen zu Gast bei Melonis Festveranstaltung in Italien",
+   "summary": "Die französische Präsidentschaftskandidatin Marine Le Pen ist bei einem Fest von Giorgia Melonis Partei in Rom aufgetreten. Beide suchen nach früheren Differenzen den Schulterschluss.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696336.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/voigt-cdu-sachsen-anhalt-ministerpraesident-wahl-afd-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Le Pen zu Gast bei Melonis Parteifest in Italien",
-   "summary": "Die französische Präsidentschaftskandidatin Marine Le Pen nimmt in Rom an einer Festveranstaltung von Melonis Partei teil. Beide suchen den Schulterschluss.",
-   "sources": [
-    "Tagesschau",
-    "BBC World"
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
@@ -114,11 +107,38 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion"
+    }
+   ]
+  },
+  {
+   "title": "Angriff auf Reko-Diq-Mine in Pakistan: Acht Tote, Barrick setzt Betrieb aus",
+   "summary": "Bei einem Angriff von Militanten auf das Kupfer- und Goldprojekt Reko Diq wurden acht Menschen getötet, darunter drei Ausländer. Offiziellen Angaben zufolge wurde eine Autobombe mit mehreren Tonnen Sprengstoff eingesetzt; Barrick stoppte den Betrieb.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab dagegen um 0,31 Prozent nach. In den USA und Asien fielen die Kurse deutlich: Der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent und der Nikkei 225 sogar 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro legte zum Dollar leicht um 0,1 Prozent auf 1,0824 zu.",
+ "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA und Asien fielen die Kurse deutlich: Der S&P 500 verlor 1,47 Prozent, die Nasdaq 2,37 Prozent und der Nikkei 225 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,0824 US-Dollar 0,1 Prozent höher.",
  "markets": [
   {
    "name": "DAX",
