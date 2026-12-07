@@ -1,38 +1,33 @@
 {
- "updated": "2026-12-06T21:39:18+00:00",
+ "updated": "2026-12-07T06:02:01+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Eisenkot meldet Regierungsbildung in Israel und will Netanjahu ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot hat kurz vor Fristablauf mitgeteilt, eine Koalition bilden zu können, und will eine Minderheitsregierung führen. In den nächsten Tagen wird eine Vertrauensabstimmung in der Knesset erwartet.",
+   "title": "Eisenkot kündigt Regierungsbildung in Israel an und will Netanjahu ablösen",
+   "summary": "Oppositionsführer Gadi Eisenkot erklärt, genügend Unterstützung für eine neue Regierung zu haben, und informierte Präsident Herzog. Es wäre eine Minderheitsregierung; die Knesset muss noch abstimmen.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau",
     "The Guardian",
     "NPR",
+    "BBC World",
     "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/eisenkot-minderheitsregierung-netanjahu-israel-nahost-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-regierungsbildung-100.html"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/06/eisenkot-israel-new-pm-ousting-netanyahu-promising-change"
+     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/eisenkot-announces-new-government-in-israel?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -41,11 +36,10 @@
    ]
   },
   {
-   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff in Gaza",
-   "summary": "Die israelische Armee hat nach eigenen Angaben den Chef des bewaffneten Hamas-Arms, Nafez Sabih, bei einem nächtlichen Luftangriff auf Gaza-Stadt getötet. Der Angriff fällt in die Bemühungen um einen Entwaffnungsplan für die Hamas.",
+   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff im Gazastreifen",
+   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Angriff auf Gaza-Stadt. Zugleich bemüht sich das \"Board of Peace\" um einen Plan zu Entwaffnung und Abzug.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
     "NPR",
     "France 24"
    ],
@@ -53,10 +47,6 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
@@ -69,76 +59,76 @@
    ]
   },
   {
-   "title": "Houthi-Drohne trifft Wahrzeichen in Riad",
-   "summary": "Die vom Iran unterstützten Houthis haben einen Wolkenkratzer in Saudi-Arabiens Hauptstadt Riad angegriffen, den Faisaliah-Turm. Der Angriff folgt auf Luftschläge der Koalition gegen Sanaa.",
+   "title": "US-Militär räumt Abschuss eigenen F-16-Jets über der Straße von Hormus ein",
+   "summary": "Ein F-16 stürzte am Freitag nahe der Straße von Hormus ab, weil ein anderes US-Flugzeug ihn fälschlich beschoss. Der Pilot stieg aus und wurde von einem Drohnenboot gerettet.",
    "sources": [
-    "NPR",
+    "BBC World",
+    "The Guardian",
     "Al Jazeera",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss"
     },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/live/20261206-middle-east-live-israel-says-it-killed-hamas-military-chief-in-gaza-strike"
-    }
-   ]
-  },
-  {
-   "title": "Le Pen zu Gast bei Melonis Festveranstaltung in Italien",
-   "summary": "Die französische Präsidentschaftskandidatin Marine Le Pen ist bei einem Fest von Giorgia Melonis Partei in Rom aufgetreten. Beide suchen nach früheren Differenzen den Schulterschluss.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/treffen-rechte-italien-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261206-marine-le-pen-giorgia-meloni-who-gains-from-the-reunion"
+     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
     }
    ]
   },
   {
-   "title": "Angriff auf Reko-Diq-Mine in Pakistan: Acht Tote, Barrick setzt Betrieb aus",
-   "summary": "Bei einem Angriff von Militanten auf das Kupfer- und Goldprojekt Reko Diq wurden acht Menschen getötet, darunter drei Ausländer. Offiziellen Angaben zufolge wurde eine Autobombe mit mehreren Tonnen Sprengstoff eingesetzt; Barrick stoppte den Betrieb.",
+   "title": "Huthi greifen Hochhaus in Riad und Kraftwerk auf saudischer Ferieninsel an",
+   "summary": "Die vom Iran unterstützten Huthi trafen in Riad den Al-Faisaliah-Turm sowie ein Kraftwerk auf einer saudischen Ferieninsel. Es sind die jüngsten von wiederholten Angriffen auf das Königreich in den vergangenen Wochen.",
    "sources": [
     "The Guardian",
-    "NPR",
-    "Al Jazeera"
+    "NPR"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/06/one-australian-hostage-killed-by-militants-in-pakistan-barrick-reko-diq-mine-attack"
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/canadas-barrick-suspends-pakistan-mining-operations-after-militants-kill-8"
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    }
+   ]
+  },
+  {
+   "title": "Urteil im Hamburger \"White Tiger\"-Prozess um Online-Gewalt gegen Minderjährige erwartet",
+   "summary": "Dem 22-jährigen Angeklagten werden 204 Straftaten vorgeworfen, darunter ein Mord. Er soll Kinder und Jugendliche online zu Gewalttaten getrieben haben; im Netzwerk 764 gilt er als zentrale Figur.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/hamburg/morgen-urteil-im-white-tiger-prozess-was-dem-22-jaehrigen-droht,white-tiger-128.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-100.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, während der Euro Stoxx 50 um 0,31 Prozent nachgab. In den USA und Asien fielen die Kurse deutlich: Der S&P 500 verlor 1,47 Prozent, die Nasdaq 2,37 Prozent und der Nikkei 225 2,7 Prozent. Gold stieg um 0,33 Prozent auf 3.783 US-Dollar, der Euro notierte mit 1,0824 US-Dollar 0,1 Prozent höher.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA fielen der S&P 500 um 1,47 Prozent und der Nasdaq um 2,37 Prozent, der Nikkei verlor 0,52 Prozent. Gold blieb mit 3.784 US-Dollar nahezu unverändert (+0,01 Prozent), der Euro stieg leicht auf 1,0826 US-Dollar (+0,12 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -162,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59944.73,
-   "change_pct": -2.7
+   "value": 59632.04,
+   "change_pct": -0.52
   },
   {
    "name": "Gold (USD)",
-   "value": 3783.3,
-   "change_pct": 0.33
+   "value": 3783.7,
+   "change_pct": 0.01
   },
   {
    "name": "EUR/USD",
-   "value": 1.0824,
-   "change_pct": 0.1
+   "value": 1.0826,
+   "change_pct": 0.12
   }
  ]
 }
