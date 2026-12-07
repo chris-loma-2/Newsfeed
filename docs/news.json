@@ -1,102 +1,103 @@
 {
- "updated": "2026-12-07T10:07:25+00:00",
+ "updated": "2026-12-07T11:51:17+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Eisenkot verkündet Regierungsbildung und will Netanjahu ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot hat nach wochenlangen Verhandlungen die Bildung einer Minderheitsregierung angekündigt. Netanjahu wirft ihm Verrat vor; die Koalition soll nun verbreitert werden.",
+   "title": "Israel: Eisenkot meldet Regierungsbildung und will Netanjahu ablösen",
+   "summary": "Oppositionsführer Gadi Eisenkot hat Präsident Herzog nach wochenlangen Verhandlungen die Bildung einer Regierung angezeigt, geplant ist eine Minderheitsregierung. Eine Knesset-Abstimmung steht noch aus.",
    "sources": [
-    "BBC World",
     "The Guardian",
-    "NPR",
     "Deutsche Welle",
-    "Tagesschau",
+    "NPR",
+    "BBC World",
+    "France 24",
     "ZDFheute",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696508.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1696546.html"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund könnte Ministerpräsident werden",
-   "summary": "Erstmals könnte ein AfD-Politiker Ministerpräsident werden. Die CDU schickt Tamara Zieschang als eigene Kandidatin ins Rennen, die Grünen erzielten vor Gericht einen Teilerfolg zum dritten Wahlgang.",
+   "title": "Sachsen-Anhalt: Ministerpräsidentenwahl mit AfD-Kandidat Siegmund und CDU-Kandidatin",
+   "summary": "Erstmals könnte ein AfD-Politiker Ministerpräsident werden. Die CDU schickt Tamara Zieschang ins Rennen, die Grünen erzielten vor Gericht einen Teilerfolg zum dritten Wahlgang.",
    "sources": [
-    "ZDFheute",
     "Tagesschau",
-    "Deutsche Welle"
+    "ZDFheute"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis,liveticker-ministerpraesident-wahl-106.html"
+    },
+    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-afd-cdu-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1696406.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "US-Kampfjet bei Straße von Hormus durch eigenes Feuer abgestürzt",
-   "summary": "Eine F-16 stürzte nach fehlerhafter Zielerfassung durch ein anderes US-Flugzeug ab. Der Pilot katapultierte sich aus und wurde von einem Drohnenboot gerettet.",
+   "title": "Neue Suche nach verschollenem Flug MH370 gestartet",
+   "summary": "Malaysia hat die Suche nach der 2014 verschwundenen Maschine mit 239 Menschen an Bord wieder aufgenommen, mehr als zwölf Jahre nach dem Verschwinden.",
    "sources": [
+    "France 24",
+    "Deutsche Welle",
     "BBC World",
-    "The Guardian",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/neue-suche-nach-verschwundenem-flug-mh370-gestartet/a-80156857?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696498.html"
+     "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
     }
    ]
   },
   {
-   "title": "Huthi greifen Hochhaus in Riad und Kraftwerk in Saudi-Arabien an",
-   "summary": "Die vom Iran unterstützten Huthi trafen den Al-Faisaliah-Turm in Riad sowie ein Kraftwerk auf einer saudischen Ferieninsel. Es sind Teil wiederholter Angriffe der vergangenen Wochen.",
+   "title": "Huthi-Angriffe auf Saudi-Arabien und US-Kampfjet bei Hormus abgeschossen",
+   "summary": "Die Huthi trafen in Riad ein Hochhaus und ein Kraftwerk auf einer saudischen Ferieninsel. Ein US-F-16 nahe der Straße von Hormus wurde laut US-Militär irrtümlich von US-Flugzeug beschossen; der Pilot wurde gerettet.",
    "sources": [
     "The Guardian",
-    "NPR"
+    "NPR",
+    "BBC World"
    ],
    "links": [
     {
@@ -106,44 +107,43 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Neue Suche nach dem 2014 verschwundenen Flug MH370 gestartet",
-   "summary": "Malaysia hat die Suche nach dem Wrack der Maschine im südlichen Indischen Ozean wieder aufgenommen. Damit soll den Angehörigen Gewissheit verschafft werden.",
+   "title": "Cyberangriffe treffen Häfen und Industrie weltweit",
+   "summary": "Nach einer Cyberdrohung drohen in Südafrikas Häfen neue Störungen. In Südkorea traf es LG-Batteriewerke, in Japan wurde der größte Börsengang 2026 nach einem Datenleck verschoben.",
    "sources": [
-    "France 24",
     "BBC World",
-    "Tagesschau"
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696520.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Wall Street gab deutlich nach: Der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent. Der DAX blieb mit plus 0,02 Prozent auf 25.922 Punkten nahezu unverändert, der Euro Stoxx 50 legte 0,14 Prozent zu, der Nikkei 225 gab um 0,54 Prozent nach. Gold stieg um 0,48 Prozent auf 3.801,5 US-Dollar, der Euro gewann 0,41 Prozent auf 1,0858 US-Dollar.",
+ "markets_summary": "Die US-Börsen gaben deutlich nach: Der S&P 500 verlor 1,47 Prozent, die Nasdaq 2,37 Prozent. Der DAX blieb mit plus 0,01 Prozent nahezu unverändert, der Euro Stoxx 50 legte um 0,17 Prozent zu, der Nikkei 225 fiel um 0,54 Prozent. Gold stieg um 0,38 Prozent, der Euro gewann gegenüber dem Dollar 0,59 Prozent.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25922.2,
-   "change_pct": 0.02
+   "value": 25918.47,
+   "change_pct": 0.01
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6210.48,
-   "change_pct": 0.14
+   "value": 6212.33,
+   "change_pct": 0.17
   },
   {
    "name": "S&P 500",
@@ -162,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3801.5,
-   "change_pct": 0.48
+   "value": 3797.7,
+   "change_pct": 0.38
   },
   {
    "name": "EUR/USD",
-   "value": 1.0858,
-   "change_pct": 0.41
+   "value": 1.0877,
+   "change_pct": 0.59
   }
  ]
 }
