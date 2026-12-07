@@ -1,51 +1,61 @@
 {
- "updated": "2026-12-07T14:23:53+00:00",
+ "updated": "2026-12-07T15:56:49+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten mit AfD-Kandidat Siegmund",
-   "summary": "Dem AfD-Kandidaten Siegmund fehlen drei Stimmen zur Mehrheit. Die Wahl ist für Dienstag angesetzt, vier Kandidaturen zeichnen sich ab; die Grünen erreichten vor Gericht einen Teilerfolg.",
+   "title": "Sachsen-Anhalt: Ministerpräsidentenwahl mit AfD-Kandidat Siegmund",
+   "summary": "Dem AfD-Spitzenkandidaten Siegmund fehlen nur drei Stimmen zur Mehrheit. CDU, SPD, Grüne und Linke suchen bis morgen eine gemeinsame Gegenkandidatin; vier Kandidaturen zeichnen sich ab.",
    "sources": [
     "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "NPR"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot will Netanjahu per Koalition ablösen",
-   "summary": "Oppositionsführer Eisenkot erklärt, genug Unterstützung für eine Regierung zu haben, und strebt eine Vertrauensabstimmung an. Er hat laut Berichten weiter keine sichere Mehrheit und verhandelt über eine breitere Koalition.",
+   "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+   "summary": "Gadi Eisenkot hat nach eigenen Angaben genug Unterstützung für eine Regierung, aber keine sichere Mehrheit. Das Parlament muss binnen sieben Tagen in einer Vertrauensabstimmung entscheiden.",
    "sources": [
-    "NPR",
-    "BBC World",
     "Deutsche Welle",
+    "BBC World",
+    "The Guardian",
     "Tagesschau",
+    "NPR",
     "France 24"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+    },
+    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
     },
     {
      "source": "France 24",
@@ -54,36 +64,42 @@
    ]
   },
   {
-   "title": "Huthi-Miliz greift Riad und Kraftwerk in Saudi-Arabien an",
-   "summary": "Eine Drohne der Huthi traf den Faisalijah-Turm in Riad. Laut Guardian wurde auch ein Kraftwerk auf einer saudischen Ferieninsel getroffen; die Angriffe auf das Königreich häufen sich seit Wochen.",
+   "title": "\"White Tiger\"-Prozess: Neuneinhalb Jahre Jugendstrafe wegen Mordes",
+   "summary": "Das Landgericht Hamburg verurteilte Shahriar J. wegen Mordes an einem 13-Jährigen zu neuneinhalb Jahren Jugendstrafe; Sicherungsverwahrung bleibt vorbehalten. Er war im Netzwerk \"764\" aktiv.",
    "sources": [
-    "The Guardian",
+    "ZDFheute",
+    "Deutsche Welle",
+    "BBC World",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-paedokrimineller-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/white-tiger-prozess-online-sadist-muss-jahrelang-in-haft/a-75453926?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+     "url": "https://www.tagesschau.de/video/video-1696734.html"
     }
    ]
   },
   {
-   "title": "Tesla und SpaceX beenden Fusionsgespräche",
-   "summary": "Die geplante Mega-Fusion der beiden Musk-Unternehmen ist vorerst vom Tisch. Man konnte sich unter anderem bei der Bewertung der Konzerne nicht einigen.",
+   "title": "Tesla und SpaceX brechen Fusionsgespräche ab",
+   "summary": "Die Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Laut Meldungen gab es Streit über die Bewertung der Konzerne.",
    "sources": [
-    "Tagesschau",
     "Deutsche Welle",
-    "BBC World"
+    "BBC World",
+    "NPR"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
@@ -91,12 +107,16 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
     }
    ]
   },
   {
-   "title": "Brand in Wasserstoff-Pipeline legt Teile des Rotterdamer Hafens lahm",
-   "summary": "Wegen eines Brandes in einer Wasserstoff-Pipeline mussten große Teile des wichtigsten europäischen Hafens abgesperrt werden.",
+   "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen teilweise lahm",
+   "summary": "Wegen eines Brands in einer Wasserstoff-Pipeline mussten große Teile des wichtigsten europäischen Hafens abgesperrt werden.",
    "sources": [
     "Tagesschau"
    ],
@@ -108,27 +128,27 @@
    ]
   }
  ],
- "markets_summary": "Die Wall Street gab deutlich nach: Der Nasdaq verlor 2,37 Prozent auf 24.186,78 Punkte, der S&P 500 sank um 1,47 Prozent auf 7.297,07 Punkte. Der DAX schloss 0,35 Prozent tiefer bei 25.825,05 Punkten, der Euro Stoxx 50 gab um 0,12 Prozent nach, der Nikkei 225 um 0,54 Prozent. Der Euro legte zum Dollar um 0,5 Prozent auf 1,0867 zu, Gold notierte mit 3.778,80 US-Dollar 0,12 Prozent schwächer.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX gab 0,18 Prozent auf 25.871 Punkte nach, der Euro Stoxx 50 legte um 0,09 Prozent zu. In den USA verloren der S&P 500 0,8 Prozent und der Nasdaq 1,24 Prozent, der Nikkei 225 sank um 0,54 Prozent. Gold blieb mit plus 0,03 Prozent nahezu unverändert, der Euro stieg gegenüber dem Dollar um 0,5 Prozent auf 1,0867.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25825.05,
-   "change_pct": -0.35
+   "value": 25871.02,
+   "change_pct": -0.18
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6194.04,
-   "change_pct": -0.12
+   "value": 6207.19,
+   "change_pct": 0.09
   },
   {
    "name": "S&P 500",
-   "value": 7297.07,
-   "change_pct": -1.47
+   "value": 7238.76,
+   "change_pct": -0.8
   },
   {
    "name": "Nasdaq",
-   "value": 24186.78,
-   "change_pct": -2.37
+   "value": 23886.77,
+   "change_pct": -1.24
   },
   {
    "name": "Nikkei 225",
@@ -137,8 +157,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3778.8,
-   "change_pct": -0.12
+   "value": 3784.5,
+   "change_pct": 0.03
   },
   {
    "name": "EUR/USD",
