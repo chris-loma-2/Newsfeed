@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-07T06:02:01+00:00",
+ "updated": "2026-12-07T08:34:06+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Eisenkot kündigt Regierungsbildung in Israel an und will Netanjahu ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot erklärt, genügend Unterstützung für eine neue Regierung zu haben, und informierte Präsident Herzog. Es wäre eine Minderheitsregierung; die Knesset muss noch abstimmen.",
+   "title": "Eisenkot verkündet Bildung einer Regierung zur Ablösung Netanjahus",
+   "summary": "Der frühere Militärchef Gadi Eisenkot erklärt, genügend Unterstützung für eine Koalition zu haben, und will zunächst eine Notstandsregierung bilden. Es steht noch eine Knesset-Abstimmung aus; Ben-Gvir kritisiert das Bündnis.",
    "sources": [
     "The Guardian",
     "NPR",
     "BBC World",
-    "Al Jazeera",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -26,22 +26,44 @@
      "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Israel tötet Hamas-Militärchef Nafez Sabih bei Luftangriff im Gazastreifen",
-   "summary": "Die israelische Armee meldet die Tötung des Chefs des bewaffneten Hamas-Arms bei einem nächtlichen Angriff auf Gaza-Stadt. Zugleich bemüht sich das \"Board of Peace\" um einen Plan zu Entwaffnung und Abzug.",
+   "title": "Huthi-Miliz greift Riad und Kraftwerk in Saudi-Arabien an",
+   "summary": "Ein Geschoss der Huthi-Miliz traf den Faisalijah-Turm in Riad. Laut Guardian wurde auch ein Kraftwerk auf einer saudischen Ferieninsel angegriffen; die Angriffe auf das Königreich häufen sich seit Wochen.",
+   "sources": [
+    "Tagesschau",
+    "NPR",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+    }
+   ]
+  },
+  {
+   "title": "Israel meldet Tötung des Hamas-Militärchefs Nafez Sabih",
+   "summary": "Das Büro von Premier Netanjahu teilte mit, die Armee habe den Chef des bewaffneten Hamas-Arms im Gazastreifen ausgeschaltet. Der Angriff erfolgt, während ein Plan zur Entwaffnung der Hamas vorangetrieben wird.",
    "sources": [
     "Deutsche Welle",
-    "NPR",
-    "France 24"
+    "NPR"
    ],
    "links": [
     {
@@ -51,21 +73,39 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/israeli-military-kills-chief-of-hamas-armed-wing-in-gaza-strike"
     }
    ]
   },
   {
-   "title": "US-Militär räumt Abschuss eigenen F-16-Jets über der Straße von Hormus ein",
-   "summary": "Ein F-16 stürzte am Freitag nahe der Straße von Hormus ab, weil ein anderes US-Flugzeug ihn fälschlich beschoss. Der Pilot stieg aus und wurde von einem Drohnenboot gerettet.",
+   "title": "Sachsen-Anhalt: CDU schickt eigene Kandidatin gegen AfD-Mann Siegmund ins Rennen",
+   "summary": "Vor der Ministerpräsidentenwahl könnte erstmals ein AfD-Politiker, Ulrich Siegmund, gewählt werden. Die CDU stellt nun offenbar eine eigene Kandidatin auf; die Grünen melden einen Erfolg vor Gericht.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-afd-cdu-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis,liveticker-ministerpraesident-wahl-106.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/parteitag-der-grünen-jetzt-vor-allem-die-demokratie-verteidigen/a-80149015?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "US-Kampfjet bei Hormus durch eigenes Feuer abgeschossen",
+   "summary": "Das US-Militär bestätigt, dass eine F-16 nahe der Straße von Hormus durch fehlerhafte Zielerfassung eines anderen US-Flugzeugs abstürzte. Der Pilot wurde gerettet. Zudem griffen US-Kräfte einen Gastanker im Golf von Oman an.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Al Jazeera",
-    "Tagesschau"
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -78,67 +118,22 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-2?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/f-16-absturz-strasse-von-hormus-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Huthi greifen Hochhaus in Riad und Kraftwerk auf saudischer Ferieninsel an",
-   "summary": "Die vom Iran unterstützten Huthi trafen in Riad den Al-Faisaliah-Turm sowie ein Kraftwerk auf einer saudischen Ferieninsel. Es sind die jüngsten von wiederholten Angriffen auf das Königreich in den vergangenen Wochen.",
-   "sources": [
-    "The Guardian",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    }
-   ]
-  },
-  {
-   "title": "Urteil im Hamburger \"White Tiger\"-Prozess um Online-Gewalt gegen Minderjährige erwartet",
-   "summary": "Dem 22-jährigen Angeklagten werden 204 Straftaten vorgeworfen, darunter ein Mord. Er soll Kinder und Jugendliche online zu Gewalttaten getrieben haben; im Netzwerk 764 gilt er als zentrale Figur.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/hamburg/morgen-urteil-im-white-tiger-prozess-was-dem-22-jaehrigen-droht,white-tiger-128.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/german-court-to-deliver-verdict-in-white-tiger-online-child-abuse-case?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX legte um 0,4 Prozent auf 25.917 Punkte zu, der Euro Stoxx 50 gab um 0,31 Prozent nach. In den USA fielen der S&P 500 um 1,47 Prozent und der Nasdaq um 2,37 Prozent, der Nikkei verlor 0,52 Prozent. Gold blieb mit 3.784 US-Dollar nahezu unverändert (+0,01 Prozent), der Euro stieg leicht auf 1,0826 US-Dollar (+0,12 Prozent).",
+ "markets_summary": "Die Börsen zeigten sich schwächer: Der DAX gab 0,44 Prozent auf 25.801,82 Punkte nach, der Euro Stoxx 50 verlor 0,27 Prozent. In den USA fielen der S&P 500 um 1,47 Prozent und der Nasdaq um 2,37 Prozent, der Nikkei 225 sank um 0,54 Prozent. Gold legte um 0,9 Prozent auf 3.817,20 US-Dollar zu, der Euro stieg um 0,35 Prozent auf 1,0851 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25917.05,
-   "change_pct": 0.4
+   "value": 25801.82,
+   "change_pct": -0.44
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6201.54,
-   "change_pct": -0.31
+   "value": 6185.08,
+   "change_pct": -0.27
   },
   {
    "name": "S&P 500",
@@ -152,18 +147,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59632.04,
-   "change_pct": -0.52
+   "value": 59623.36,
+   "change_pct": -0.54
   },
   {
    "name": "Gold (USD)",
-   "value": 3783.7,
-   "change_pct": 0.01
+   "value": 3817.2,
+   "change_pct": 0.9
   },
   {
    "name": "EUR/USD",
-   "value": 1.0826,
-   "change_pct": 0.12
+   "value": 1.0851,
+   "change_pct": 0.35
   }
  ]
 }
