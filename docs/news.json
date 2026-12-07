@@ -1,18 +1,24 @@
 {
- "updated": "2026-12-07T08:34:06+00:00",
+ "updated": "2026-12-07T10:07:25+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Eisenkot verkündet Bildung einer Regierung zur Ablösung Netanjahus",
-   "summary": "Der frühere Militärchef Gadi Eisenkot erklärt, genügend Unterstützung für eine Koalition zu haben, und will zunächst eine Notstandsregierung bilden. Es steht noch eine Knesset-Abstimmung aus; Ben-Gvir kritisiert das Bündnis.",
+   "title": "Israel: Eisenkot verkündet Regierungsbildung und will Netanjahu ablösen",
+   "summary": "Oppositionsführer Gadi Eisenkot hat nach wochenlangen Verhandlungen die Bildung einer Minderheitsregierung angekündigt. Netanjahu wirft ihm Verrat vor; die Koalition soll nun verbreitert werden.",
    "sources": [
+    "BBC World",
     "The Guardian",
     "NPR",
-    "BBC World",
-    "France 24",
-    "Al Jazeera"
+    "Deutsche Welle",
+    "Tagesschau",
+    "ZDFheute",
+    "France 24"
    ],
    "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
@@ -22,63 +28,26 @@
      "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1696508.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261206-israel-eisenkot-races-to-form-government-sunday-deadline-looms-netanyahu"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/ben-gvir-accuses-eisenkot-of-joining-with-terror?traffic_source=rss"
+     "url": "https://www.france24.com/en/tv-shows/the-interview/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government"
     }
    ]
   },
   {
-   "title": "Huthi-Miliz greift Riad und Kraftwerk in Saudi-Arabien an",
-   "summary": "Ein Geschoss der Huthi-Miliz traf den Faisalijah-Turm in Riad. Laut Guardian wurde auch ein Kraftwerk auf einer saudischen Ferieninsel angegriffen; die Angriffe auf das Königreich häufen sich seit Wochen.",
-   "sources": [
-    "Tagesschau",
-    "NPR",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
-    }
-   ]
-  },
-  {
-   "title": "Israel meldet Tötung des Hamas-Militärchefs Nafez Sabih",
-   "summary": "Das Büro von Premier Netanjahu teilte mit, die Armee habe den Chef des bewaffneten Hamas-Arms im Gazastreifen ausgeschaltet. Der Angriff erfolgt, während ein Plan zur Entwaffnung der Hamas vorangetrieben wird.",
-   "sources": [
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-meldet-tötung-des-hamas-militärchefs-im-gazastreifen/a-80151962?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    }
-   ]
-  },
-  {
-   "title": "Sachsen-Anhalt: CDU schickt eigene Kandidatin gegen AfD-Mann Siegmund ins Rennen",
-   "summary": "Vor der Ministerpräsidentenwahl könnte erstmals ein AfD-Politiker, Ulrich Siegmund, gewählt werden. Die CDU stellt nun offenbar eine eigene Kandidatin auf; die Grünen melden einen Erfolg vor Gericht.",
+   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund könnte Ministerpräsident werden",
+   "summary": "Erstmals könnte ein AfD-Politiker Ministerpräsident werden. Die CDU schickt Tamara Zieschang als eigene Kandidatin ins Rennen, die Grünen erzielten vor Gericht einen Teilerfolg zum dritten Wahlgang.",
    "sources": [
     "ZDFheute",
     "Tagesschau",
@@ -91,7 +60,7 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis,liveticker-ministerpraesident-wahl-106.html"
+     "url": "https://www.tagesschau.de/tagesthemen/video-1696406.html"
     },
     {
      "source": "Deutsche Welle",
@@ -100,12 +69,12 @@
    ]
   },
   {
-   "title": "US-Kampfjet bei Hormus durch eigenes Feuer abgeschossen",
-   "summary": "Das US-Militär bestätigt, dass eine F-16 nahe der Straße von Hormus durch fehlerhafte Zielerfassung eines anderen US-Flugzeugs abstürzte. Der Pilot wurde gerettet. Zudem griffen US-Kräfte einen Gastanker im Golf von Oman an.",
+   "title": "US-Kampfjet bei Straße von Hormus durch eigenes Feuer abgestürzt",
+   "summary": "Eine F-16 stürzte nach fehlerhafter Zielerfassung durch ein anderes US-Flugzeug ab. Der Pilot katapultierte sich aus und wurde von einem Drohnenboot gerettet.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -117,23 +86,64 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/06/f-16-downing-incorrect-targeting"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/us-admits-f-16-shot-down-by-friendly-3?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1696498.html"
+    }
+   ]
+  },
+  {
+   "title": "Huthi greifen Hochhaus in Riad und Kraftwerk in Saudi-Arabien an",
+   "summary": "Die vom Iran unterstützten Huthi trafen den Al-Faisaliah-Turm in Riad sowie ein Kraftwerk auf einer saudischen Ferieninsel. Es sind Teil wiederholter Angriffe der vergangenen Wochen.",
+   "sources": [
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+    }
+   ]
+  },
+  {
+   "title": "Neue Suche nach dem 2014 verschwundenen Flug MH370 gestartet",
+   "summary": "Malaysia hat die Suche nach dem Wrack der Maschine im südlichen Indischen Ozean wieder aufgenommen. Damit soll den Angehörigen Gewissheit verschafft werden.",
+   "sources": [
+    "France 24",
+    "BBC World",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1696520.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich schwächer: Der DAX gab 0,44 Prozent auf 25.801,82 Punkte nach, der Euro Stoxx 50 verlor 0,27 Prozent. In den USA fielen der S&P 500 um 1,47 Prozent und der Nasdaq um 2,37 Prozent, der Nikkei 225 sank um 0,54 Prozent. Gold legte um 0,9 Prozent auf 3.817,20 US-Dollar zu, der Euro stieg um 0,35 Prozent auf 1,0851 US-Dollar.",
+ "markets_summary": "Die Wall Street gab deutlich nach: Der S&P 500 verlor 1,47 Prozent, der Nasdaq 2,37 Prozent. Der DAX blieb mit plus 0,02 Prozent auf 25.922 Punkten nahezu unverändert, der Euro Stoxx 50 legte 0,14 Prozent zu, der Nikkei 225 gab um 0,54 Prozent nach. Gold stieg um 0,48 Prozent auf 3.801,5 US-Dollar, der Euro gewann 0,41 Prozent auf 1,0858 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25801.82,
-   "change_pct": -0.44
+   "value": 25922.2,
+   "change_pct": 0.02
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6185.08,
-   "change_pct": -0.27
+   "value": 6210.48,
+   "change_pct": 0.14
   },
   {
    "name": "S&P 500",
@@ -152,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3817.2,
-   "change_pct": 0.9
+   "value": 3801.5,
+   "change_pct": 0.48
   },
   {
    "name": "EUR/USD",
-   "value": 1.0851,
-   "change_pct": 0.35
+   "value": 1.0858,
+   "change_pct": 0.41
   }
  ]
 }
