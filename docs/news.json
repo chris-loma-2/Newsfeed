@@ -1,46 +1,16 @@
 {
- "updated": "2026-12-07T15:56:49+00:00",
- "ai": true,
+ "updated": "2026-12-07T17:57:03+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "Sachsen-Anhalt: Ministerpräsidentenwahl mit AfD-Kandidat Siegmund",
-   "summary": "Dem AfD-Spitzenkandidaten Siegmund fehlen nur drei Stimmen zur Mehrheit. CDU, SPD, Grüne und Linke suchen bis morgen eine gemeinsame Gegenkandidatin; vier Kandidaturen zeichnen sich ab.",
+   "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+   "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-   "summary": "Gadi Eisenkot hat nach eigenen Angaben genug Unterstützung für eine Regierung, aber keine sichere Mehrheit. Das Parlament muss binnen sieben Tagen in einer Vertrauensabstimmung entscheiden.",
-   "sources": [
-    "Deutsche Welle",
     "BBC World",
     "The Guardian",
-    "Tagesschau",
-    "NPR",
-    "France 24"
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
@@ -50,105 +20,105 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
+   "summary": "Die SPD-Politikerin Grimm-Benne hat ihre Kandidatur für das Ministerpräsidentenamt in Sachsen-Anhalt zurückgezogen. Damit gibt es nur noch drei Kandidaten. Nach MDR-Informationen unterstützen SPD und Grüne nun die…",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+     "url": "https://www.tagesschau.de/eilmeldung/sachsen-anhalt-ministerpraesident-wahl-102.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Notre Dame in Paris unveils controversial new stained-glass windows",
+   "summary": "Designed by the contemporary painter Claire Tabouret, the modern windows have upset architectural heritage groups New stained-glass windows that have angered some conservatives and heritage groups were unveiled at Notre…",
+   "sources": [
+    "The Guardian",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in"
+     "url": "https://www.france24.com/en/france/20261207-how-notre-dame-s-stained-glass-windows-became-the-restoration-s-longest-feud"
     }
    ]
   },
   {
-   "title": "\"White Tiger\"-Prozess: Neuneinhalb Jahre Jugendstrafe wegen Mordes",
-   "summary": "Das Landgericht Hamburg verurteilte Shahriar J. wegen Mordes an einem 13-Jährigen zu neuneinhalb Jahren Jugendstrafe; Sicherungsverwahrung bleibt vorbehalten. Er war im Netzwerk \"764\" aktiv.",
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
    "sources": [
-    "ZDFheute",
-    "Deutsche Welle",
     "BBC World",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/kriminalitaet/white-tiger-urteil-prozess-hamburg-paedokrimineller-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/white-tiger-prozess-online-sadist-muss-jahrelang-in-haft/a-75453926?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cjx2rvdd3w3yo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696734.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-sad-and-angry-killing-of-chinese-chef-sparks-anger-in-new-york-and-beijing"
     }
    ]
   },
   {
-   "title": "Tesla und SpaceX brechen Fusionsgespräche ab",
-   "summary": "Die Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Laut Meldungen gab es Streit über die Bewertung der Konzerne.",
+   "title": "Eisenkot hopes parties will put aside grievances to oust Netanyahu. It’s a historic gamble",
+   "summary": "Israeli opposition leader’s coalition will face confidence vote in Knesset next week, and it could go down to the wire Israel coalition government – latest updates When Gadi Eisenkot announced he had formed a new…",
    "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR"
+    "The Guardian",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/07/eisenkot-bid-oust-netanyahu-historic-gamble-coalition-israel"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
-    }
-   ]
-  },
-  {
-   "title": "Brand in Wasserstoff-Pipeline legt Rotterdamer Hafen teilweise lahm",
-   "summary": "Wegen eines Brands in einer Wasserstoff-Pipeline mussten große Teile des wichtigsten europäischen Hafens abgesperrt werden.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/7/jerusalem-daily-eisenkot-forms-government-threatening-netanyahus-power?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX gab 0,18 Prozent auf 25.871 Punkte nach, der Euro Stoxx 50 legte um 0,09 Prozent zu. In den USA verloren der S&P 500 0,8 Prozent und der Nasdaq 1,24 Prozent, der Nikkei 225 sank um 0,54 Prozent. Gold blieb mit plus 0,03 Prozent nahezu unverändert, der Euro stieg gegenüber dem Dollar um 0,5 Prozent auf 1,0867.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
-   "value": 25871.02,
-   "change_pct": -0.18
+   "value": 25799.36,
+   "change_pct": -0.45
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6207.19,
-   "change_pct": 0.09
+   "value": 6188.39,
+   "change_pct": -0.21
   },
   {
    "name": "S&P 500",
-   "value": 7238.76,
-   "change_pct": -0.8
+   "value": 7201.57,
+   "change_pct": -1.31
   },
   {
    "name": "Nasdaq",
-   "value": 23886.77,
-   "change_pct": -1.24
+   "value": 23730.15,
+   "change_pct": -1.89
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +127,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3784.5,
-   "change_pct": 0.03
+   "value": 3777.6,
+   "change_pct": -0.15
   },
   {
    "name": "EUR/USD",
-   "value": 1.0867,
-   "change_pct": 0.5
+   "value": 1.0873,
+   "change_pct": 0.55
   }
  ]
 }
