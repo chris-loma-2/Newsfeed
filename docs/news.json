@@ -1,53 +1,10 @@
 {
- "updated": "2026-12-07T11:51:17+00:00",
+ "updated": "2026-12-07T14:23:53+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Eisenkot meldet Regierungsbildung und will Netanjahu ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot hat Präsident Herzog nach wochenlangen Verhandlungen die Bildung einer Regierung angezeigt, geplant ist eine Minderheitsregierung. Eine Knesset-Abstimmung steht noch aus.",
-   "sources": [
-    "The Guardian",
-    "Deutsche Welle",
-    "NPR",
-    "BBC World",
-    "France 24",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-announces-new-government-in-bid-to-unseat-netanyahu"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1696546.html"
-    }
-   ]
-  },
-  {
-   "title": "Sachsen-Anhalt: Ministerpräsidentenwahl mit AfD-Kandidat Siegmund und CDU-Kandidatin",
-   "summary": "Erstmals könnte ein AfD-Politiker Ministerpräsident werden. Die CDU schickt Tamara Zieschang ins Rennen, die Grünen erzielten vor Gericht einen Teilerfolg zum dritten Wahlgang.",
+   "title": "Sachsen-Anhalt: Wahl des Ministerpräsidenten mit AfD-Kandidat Siegmund",
+   "summary": "Dem AfD-Kandidaten Siegmund fehlen drei Stimmen zur Mehrheit. Die Wahl ist für Dienstag angesetzt, vier Kandidaturen zeichnen sich ab; die Grünen erreichten vor Gericht einen Teilerfolg.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -55,49 +12,53 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/siegmund-landtag-ergebnis,liveticker-ministerpraesident-wahl-106.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-afd-cdu-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-ministerpraesident-wahl-faq-100.html"
     }
    ]
   },
   {
-   "title": "Neue Suche nach verschollenem Flug MH370 gestartet",
-   "summary": "Malaysia hat die Suche nach der 2014 verschwundenen Maschine mit 239 Menschen an Bord wieder aufgenommen, mehr als zwölf Jahre nach dem Verschwinden.",
+   "title": "Israel: Eisenkot will Netanjahu per Koalition ablösen",
+   "summary": "Oppositionsführer Eisenkot erklärt, genug Unterstützung für eine Regierung zu haben, und strebt eine Vertrauensabstimmung an. Er hat laut Berichten weiter keine sichere Mehrheit und verhandelt über eine breitere Koalition.",
    "sources": [
-    "France 24",
-    "Deutsche Welle",
+    "NPR",
     "BBC World",
-    "Tagesschau"
+    "Deutsche Welle",
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-malaysia-resumes-search-for-mh370-airliner-missing-for-12-years"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/neue-suche-nach-verschwundenem-flug-mh370-gestartet/a-80156857?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/mh370-flugzeug-suche-100.html"
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-regierungsbildung-108.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-israel-s-eisenkot-a-beleaguered-embattled-leader-going-in"
     }
    ]
   },
   {
-   "title": "Huthi-Angriffe auf Saudi-Arabien und US-Kampfjet bei Hormus abgeschossen",
-   "summary": "Die Huthi trafen in Riad ein Hochhaus und ein Kraftwerk auf einer saudischen Ferieninsel. Ein US-F-16 nahe der Straße von Hormus wurde laut US-Militär irrtümlich von US-Flugzeug beschossen; der Pilot wurde gerettet.",
+   "title": "Huthi-Miliz greift Riad und Kraftwerk in Saudi-Arabien an",
+   "summary": "Eine Drohne der Huthi traf den Faisalijah-Turm in Riad. Laut Guardian wurde auch ein Kraftwerk auf einer saudischen Ferieninsel getroffen; die Angriffe auf das Königreich häufen sich seit Wochen.",
    "sources": [
     "The Guardian",
-    "NPR",
-    "BBC World"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -105,45 +66,59 @@
      "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-100.html"
     }
    ]
   },
   {
-   "title": "Cyberangriffe treffen Häfen und Industrie weltweit",
-   "summary": "Nach einer Cyberdrohung drohen in Südafrikas Häfen neue Störungen. In Südkorea traf es LG-Batteriewerke, in Japan wurde der größte Börsengang 2026 nach einem Datenleck verschoben.",
+   "title": "Tesla und SpaceX beenden Fusionsgespräche",
+   "summary": "Die geplante Mega-Fusion der beiden Musk-Unternehmen ist vorerst vom Tisch. Man konnte sich unter anderem bei der Bewertung der Konzerne nicht einigen.",
    "sources": [
-    "BBC World",
-    "Al Jazeera"
+    "Tagesschau",
+    "Deutsche Welle",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3y0x1q0yl8go?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/south-koreas-lg-battery-plants-hit-by-cyberattack-what-we-know?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Brand in Wasserstoff-Pipeline legt Teile des Rotterdamer Hafens lahm",
+   "summary": "Wegen eines Brandes in einer Wasserstoff-Pipeline mussten große Teile des wichtigsten europäischen Hafens abgesperrt werden.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/hafen-rotterdam-brand-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen gaben deutlich nach: Der S&P 500 verlor 1,47 Prozent, die Nasdaq 2,37 Prozent. Der DAX blieb mit plus 0,01 Prozent nahezu unverändert, der Euro Stoxx 50 legte um 0,17 Prozent zu, der Nikkei 225 fiel um 0,54 Prozent. Gold stieg um 0,38 Prozent, der Euro gewann gegenüber dem Dollar 0,59 Prozent.",
+ "markets_summary": "Die Wall Street gab deutlich nach: Der Nasdaq verlor 2,37 Prozent auf 24.186,78 Punkte, der S&P 500 sank um 1,47 Prozent auf 7.297,07 Punkte. Der DAX schloss 0,35 Prozent tiefer bei 25.825,05 Punkten, der Euro Stoxx 50 gab um 0,12 Prozent nach, der Nikkei 225 um 0,54 Prozent. Der Euro legte zum Dollar um 0,5 Prozent auf 1,0867 zu, Gold notierte mit 3.778,80 US-Dollar 0,12 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25918.47,
-   "change_pct": 0.01
+   "value": 25825.05,
+   "change_pct": -0.35
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6212.33,
-   "change_pct": 0.17
+   "value": 6194.04,
+   "change_pct": -0.12
   },
   {
    "name": "S&P 500",
@@ -162,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3797.7,
-   "change_pct": 0.38
+   "value": 3778.8,
+   "change_pct": -0.12
   },
   {
    "name": "EUR/USD",
-   "value": 1.0877,
-   "change_pct": 0.59
+   "value": 1.0867,
+   "change_pct": 0.5
   }
  ]
 }
