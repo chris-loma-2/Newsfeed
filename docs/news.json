@@ -1,89 +1,56 @@
 {
- "updated": "2026-12-07T20:27:46+00:00",
- "ai": true,
+ "updated": "2026-12-07T21:50:36+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund fehlen drei Stimmen zum Ministerpräsidenten",
-   "summary": "Vor der Ministerpräsidentenwahl fehlen AfD-Kandidat Siegmund drei Stimmen zur Mehrheit. SPD-Politikerin Grimm-Benne zog ihre Kandidatur zurück, SPD und Grüne wollen die CDU-Kandidatin Zieschang unterstützen.",
+   "title": "Belgian murderer swaps clothes with daughter to escape prison",
+   "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
+    "BBC World",
     "The Guardian",
-    "NPR"
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/wahl-ministerpraesident-sachsen-anhalt-102.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-petra-grimm-benne-ministerpraesidentin-kandidatur-rueckzug-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/far-right-afd-germany-saxony-anhalt-state-premier-vote"
+     "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot hat nach wochenlangen Verhandlungen die Regierungsbildung angezeigt. Die Knesset muss binnen sieben Tagen in einer riskanten Vertrauensabstimmung zustimmen.",
+   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
    "sources": [
-    "Deutsche Welle",
     "BBC World",
     "The Guardian",
-    "NPR"
+    "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/07/israel-government-reactions-eisenkot-netanyahu-confidence-vote-latest-news-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261207-notre-dame-s-new-stained-glass-windows-seen-as-a-legacy-of-emmanuel-macron"
     }
    ]
   },
   {
-   "title": "Tesla und SpaceX brechen Fusionsgespräche ab",
-   "summary": "Die Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Laut Bericht gab es Streit über die Bewertung der Konzerne.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
-    }
-   ]
-  },
-  {
-   "title": "Mercedes und Audi: Standorte gesichert, Audi plant Stellenabbau",
-   "summary": "Bei Mercedes gibt es eine Einigung auf den Erhalt der deutschen Standorte, der Audi-Aufsichtsrat einigte sich auf eine Perspektive für Neckarsulm. Laut ZDFheute sollen bei Audi 12.500 Stellen wegfallen.",
+   "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
+   "summary": "Die SPD-Politikerin Grimm-Benne hat ihre Kandidatur für das Ministerpräsidentenamt in Sachsen-Anhalt zurückgezogen. Damit gibt es nur noch drei Kandidaten. SPD und Grüne unterstützen die CDU-Politikerin Zieschang.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -91,29 +58,52 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1696978.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
     }
    ]
   },
   {
-   "title": "Wadephul in China: Unterstützung für Ende des Ukraine-Kriegs gesucht",
-   "summary": "Außenminister Wadephul setzt bei seinem China-Besuch auf Pekings Hilfe, den Krieg in der Ukraine rasch zu beenden. Zudem geht es um Handelsfragen.",
+   "title": "What we know about New York subway killing of chef Liang Jie Cai",
+   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
    "sources": [
-    "Deutsche Welle"
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york"
+    }
+   ]
+  },
+  {
+   "title": "White House uses $300m in settlement funds for Trump's DC projects",
+   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+   "sources": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben überwiegend nach: Der DAX schloss mit minus 0,45 Prozent bei 25.799 Punkten, der Euro Stoxx 50 verlor 0,21 Prozent. In den USA fielen der S&P 500 um 1,22 und der Nasdaq um 1,71 Prozent, der Nikkei gab 0,54 Prozent ab. Gold legte um 0,4 Prozent zu, der Euro stieg gegenüber dem Dollar um 0,59 Prozent auf 1,0877.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
@@ -127,13 +117,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7208.34,
-   "change_pct": -1.22
+   "value": 7222.54,
+   "change_pct": -1.02
   },
   {
    "name": "Nasdaq",
-   "value": 23773.19,
-   "change_pct": -1.71
+   "value": 23826.03,
+   "change_pct": -1.49
   },
   {
    "name": "Nikkei 225",
@@ -142,13 +132,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3798.3,
-   "change_pct": 0.4
+   "value": 3803.1,
+   "change_pct": 0.52
   },
   {
    "name": "EUR/USD",
-   "value": 1.0877,
-   "change_pct": 0.59
+   "value": 1.0874,
+   "change_pct": 0.56
   }
  ]
 }
