@@ -1,33 +1,38 @@
 {
- "updated": "2026-12-08T08:25:13+00:00",
+ "updated": "2026-12-08T10:00:15+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt wählt Ministerpräsidenten: AfD-Kandidat Siegmund könnte Regierungschef werden",
-   "summary": "Der Landtag wählt in geheimer Abstimmung einen neuen Ministerpräsidenten. Mit Ulrich Siegmund könnte erstmals ein AfD-Politiker ein Bundesland führen; SPD und Linke wollen das verhindern.",
+   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund verfehlt im ersten Wahlgang knapp die Mehrheit",
+   "summary": "Bei der Ministerpräsidentenwahl erhielt Ulrich Siegmund 41 Stimmen, nötig waren 42. Eine Entscheidung fiel nicht; die Sitzung wurde für 90 Minuten unterbrochen. Draußen gab es Proteste.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
+    "The Guardian",
+    "BBC World",
     "France 24",
-    "Deutsche Welle",
     "NPR"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html"
+     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-erster-wahlgang-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "NPR",
@@ -36,18 +41,13 @@
    ]
   },
   {
-   "title": "Trump droht bei Haushalts-Shutdown mit Truppenabzug aus Europa und Stopp der Ukraine-Hilfe",
-   "summary": "Sollte bis zur Frist am 11. Dezember keine Haushaltseinigung gelingen, bereitet das Pentagon laut BBC den Abzug von Truppen aus Europa vor. Selenskyj fordert von den USA Druck auf Moskau.",
+   "title": "Trump droht bei Haushaltssperre mit Truppenabzug und Stopp der Ukraine-Hilfe",
+   "summary": "Das Pentagon bereitet laut BBC den Abzug von Truppen aus Europa und einen Stopp der Ukraine-Hilfe vor, falls bis zum 11. Dezember kein Haushalt steht. Selenskyj fordert Druck der USA auf Moskau.",
    "sources": [
-    "Tagesschau",
     "BBC World",
     "France 24"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
@@ -59,8 +59,26 @@
    ]
   },
   {
-   "title": "Gadi Eisenkot will Netanjahu als Israels Regierungschef ablösen",
-   "summary": "Eisenkot sagt, er habe genug Unterstützung für eine Regierungskoalition. Forderungen der Ultraorthodoxen nach Ausnahmen vom Militärdienst bringen ihn laut France 24 in eine schwierige Lage.",
+   "title": "Wadephul in China: Einfluss auf Russland und Handel im Mittelpunkt",
+   "summary": "Bundesaußenminister Wadephul besprach bei einem Kurzbesuch in Peking Chinas Einfluss auf Russland im Ukraine-Krieg sowie Handelsfragen. Berichten zufolge bereitet der BND zudem eine stärkere Unterstützung der Ukraine vor.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Eisenkot will Koalition bilden und Netanjahu ablösen",
+   "summary": "Gadi Eisenkot erklärt, er habe genug Unterstützung für eine Regierungskoalition und könne Benjamin Netanjahu ablösen. Beobachter erwarten, dass Netanjahu den Sturz der Regierung bekämpfen wird.",
    "sources": [
     "NPR",
     "Al Jazeera",
@@ -82,31 +100,12 @@
    ]
   },
   {
-   "title": "Außenminister Wadephul in China: Einfluss auf Russland und Handel im Fokus",
-   "summary": "Bei seinem Kurzbesuch in Peking ging es um Chinas Einfluss auf Russland im Ukraine-Krieg sowie um Handelsfragen. Wadephul setzt auf Chinas Unterstützung für ein rasches Kriegsende.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "NASA veröffentlicht erste Bilder des Roman-Weltraumteleskops",
-   "summary": "Die ersten Aufnahmen zeigen unter anderem die \"kosmischen Klippen\" im Carinanebel, die Große Magellansche Wolke und das Zentrum der Milchstraße.",
+   "title": "Nasa zeigt erste Bilder des Roman-Weltraumteleskops",
+   "summary": "Die Nasa veröffentlichte die ersten Aufnahmen des Nancy Grace Roman Space Telescope, darunter den Carinanebel, die Große Magellansche Wolke und das Zentrum der Milchstraße.",
    "sources": [
     "NPR",
-    "ZDFheute",
-    "BBC World",
-    "France 24"
+    "France 24",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -114,31 +113,27 @@
      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,37 Prozent auf 25.895 Punkte zu, der Euro Stoxx 50 gewann 0,64 Prozent. In den USA gaben der S&P 500 (-1,02 Prozent) und der Nasdaq (-1,49 Prozent) nach, während der Nikkei 225 um 0,65 Prozent stieg. Gold notierte 0,55 Prozent höher, der Euro legte gegenüber dem Dollar um 0,42 Prozent auf 1,0867 zu.",
+ "markets_summary": "Der DAX legte um 0,35 Prozent auf 25.890 Punkte zu, der Euro Stoxx 50 gewann 0,68 Prozent, der Nikkei 225 stieg um 0,65 Prozent. An der Wall Street gaben der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent nach. Gold stieg um 0,54 Prozent auf 3.805 US-Dollar, der Euro legte gegenüber dem Dollar um 0,28 Prozent auf 1,0852 zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25895.46,
-   "change_pct": 0.37
+   "value": 25890.36,
+   "change_pct": 0.35
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6228.18,
-   "change_pct": 0.64
+   "value": 6230.39,
+   "change_pct": 0.68
   },
   {
    "name": "S&P 500",
@@ -157,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3805.6,
-   "change_pct": 0.55
+   "value": 3805.2,
+   "change_pct": 0.54
   },
   {
    "name": "EUR/USD",
-   "value": 1.0867,
-   "change_pct": 0.42
+   "value": 1.0852,
+   "change_pct": 0.28
   }
  ]
 }
