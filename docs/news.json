@@ -1,22 +1,23 @@
 {
- "updated": "2026-12-08T17:50:37+00:00",
+ "updated": "2026-12-08T19:58:55+00:00",
  "ai": true,
  "items": [
   {
    "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang mit 44 Stimmen gewählt; erstmals seit 1945 führt eine als rechtsextremistisch eingestufte Partei ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur. Sein achtköpfiges Kabinett wurde vereidigt.",
+   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt; erstmals seit 1945 führt eine rechtsextreme Partei eine Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur.",
    "sources": [
-    "ZDFheute",
+    "Tagesschau",
     "Deutsche Welle",
     "BBC World",
     "The Guardian",
-    "Tagesschau",
+    "NPR",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697886.html"
     },
     {
      "source": "Deutsche Welle",
@@ -28,11 +29,15 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1697694.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -41,41 +46,52 @@
    ]
   },
   {
-   "title": "CDU will Parteiausschluss von Mohring wegen AfD-Staatssekretärsposten",
-   "summary": "Thüringens Ex-CDU-Chef Mohring wird trotz CDU-Mitgliedschaft Staatssekretär in der AfD-Landesregierung. Die CDU-Bundesspitze strebt seinen Parteiausschluss an.",
+   "title": "Bundesweite Proteste und Debatte um Mohring-Ausschluss nach Siegmund-Wahl",
+   "summary": "In vielen Städten demonstrieren Menschen gegen die AfD-Landesregierung. Der Ex-Thüringer CDU-Chef Mohring wird Staatssekretär; Merz will ihn aus der CDU ausschließen.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesident-video-100.html"
     }
    ]
   },
   {
-   "title": "Pakistan fliegt Luftangriffe in Afghanistan nach tödlichem Überfall auf Mine",
-   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die pakistanische Armee Ziele in Afghanistan aus der Luft angegriffen. Beide Seiten machen sich gegenseitig Vorwürfe.",
+   "title": "US-Justiz: Manager soll Nvidia-Chips im Milliardenwert nach China umgeleitet haben",
+   "summary": "Das US-Justizministerium klagt drei Personen an, die über die Firma Megaspeed Server mit Nvidia-Technik illegal nach China geliefert haben sollen. Nvidias Chefjurist wurde im Kongress befragt.",
    "sources": [
-    "Deutsche Welle"
+    "The Guardian",
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa und Stopp der Ukraine-Hilfe vor",
-   "summary": "Bei einem US-Regierungsstillstand will das Pentagon laut BBC Truppen aus Europa abziehen und Ukraine-Hilfen aussetzen. Der Haushaltsstreit soll bis zur Frist am 11. Dezember gelöst werden; Selenskyj widersprach Trumps Drohung.",
+   "title": "Trump droht mit Kürzung der Ukraine-Hilfe und Truppenabzug aus Europa",
+   "summary": "Das Pentagon bereitet laut BBC einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfe für den Fall eines Shutdowns vor. Selenskyj mahnt, US-Truppen schreckten Russland ab.",
    "sources": [
     "BBC World",
+    "The Guardian",
     "France 24"
    ],
    "links": [
@@ -84,31 +100,40 @@
      "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
     }
    ]
   },
   {
-   "title": "Wadephul in China: Hoffnung auf Hilfe für ein Ende des Ukraine-Kriegs",
-   "summary": "Außenminister Wadephul setzt bei seiner Reise auf Chinas Unterstützung, um den Ukraine-Krieg rasch zu beenden. Zudem geht es um den Handel. China und Russland sagten in Peking engere Sicherheitskooperation zu.",
+   "title": "Israel: Eisenkot will mit ultraorthodoxer Partei Regierung bilden, Netanjahu protestiert",
+   "summary": "Oppositionsführer Gadi Eisenkot strebt nach der knappen Wahl mit Unterstützung der Partei Vereinigtes Torah-Judentum eine Mehrheit an. Netanjahu ruft zu Protesten vor der Knesset auf.",
    "sources": [
-    "Deutsche Welle",
-    "Al Jazeera"
+    "The Guardian",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben leicht nach: Der DAX verlor 0,16 % auf 25.758,99 Punkte, der Euro Stoxx 50 0,23 %. In den USA und Asien ging es aufwärts: S&P 500 +0,3 %, Nasdaq +0,79 %, Nikkei 225 +0,65 %. Gold legte um 0,41 % zu, der Euro stieg um 0,46 % auf 1,0871 US-Dollar.",
+ "markets_summary": "Die europäischen Börsen gaben leicht nach: Der DAX verlor 0,16 Prozent auf 25.758,99 Punkte, der Euro Stoxx 50 0,23 Prozent. In den USA legten der S&P 500 um 0,48 Prozent und die Nasdaq um 0,8 Prozent zu, der Nikkei 225 stieg um 0,65 Prozent. Der Euro gewann gegenüber dem Dollar 0,43 Prozent auf 1,0868, Gold stieg um 0,19 Prozent auf 3.791,90 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -122,13 +147,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7244.03,
-   "change_pct": 0.3
+   "value": 7257.29,
+   "change_pct": 0.48
   },
   {
    "name": "Nasdaq",
-   "value": 24014.04,
-   "change_pct": 0.79
+   "value": 24016.81,
+   "change_pct": 0.8
   },
   {
    "name": "Nikkei 225",
@@ -137,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3800.2,
-   "change_pct": 0.41
+   "value": 3791.9,
+   "change_pct": 0.19
   },
   {
    "name": "EUR/USD",
-   "value": 1.0871,
-   "change_pct": 0.46
+   "value": 1.0868,
+   "change_pct": 0.43
   }
  ]
 }
