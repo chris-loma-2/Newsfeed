@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08T05:54:20+00:00",
+ "updated": "2026-12-08T08:25:13+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt wählt Ministerpräsidenten: AfD-Kandidat Siegmund könnte gewinnen",
-   "summary": "Im Landtag in Magdeburg wird heute gewählt; erstmals könnte ein AfD-Politiker Ministerpräsident werden. Zwei Frauen treten als Gegenkandidatinnen an, mehrere Proteste sind angekündigt.",
+   "title": "Sachsen-Anhalt wählt Ministerpräsidenten: AfD-Kandidat Siegmund könnte Regierungschef werden",
+   "summary": "Der Landtag wählt in geheimer Abstimmung einen neuen Ministerpräsidenten. Mit Ulrich Siegmund könnte erstmals ein AfD-Politiker ein Bundesland führen; SPD und Linke wollen das verhindern.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
-    "Al Jazeera",
-    "NPR",
-    "Deutsche Welle"
+    "France 24",
+    "Deutsche Welle",
+    "NPR"
    ],
    "links": [
     {
@@ -22,26 +22,26 @@
      "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-ministerpräsidenten-wahl-in-sachsen-anhalt/a-80164024?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-land-sachsen-anhalt-ein-szenario-des-schreckens/a-80121219?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Trump droht bei Shutdown mit Truppenabzug aus Europa und Kürzung der Ukraine-Hilfe",
-   "summary": "Sollte bis Freitagnacht keine Haushaltseinigung zustande kommen, droht Trump mit dem Abzug von Truppen aus Europa und Asien und weiteren Kürzungen für die Ukraine. Selenskyj bat die USA, Druck auf Russland auszuüben.",
+   "title": "Trump droht bei Haushalts-Shutdown mit Truppenabzug aus Europa und Stopp der Ukraine-Hilfe",
+   "summary": "Sollte bis zur Frist am 11. Dezember keine Haushaltseinigung gelingen, bereitet das Pentagon laut BBC den Abzug von Truppen aus Europa vor. Selenskyj fordert von den USA Druck auf Moskau.",
    "sources": [
     "Tagesschau",
-    "France 24",
-    "The Guardian"
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
@@ -49,101 +49,96 @@
      "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
-   "summary": "Oppositionsführer Gadi Eisenkot sieht nach wochenlangen Verhandlungen genügend Unterstützung für eine Regierung. Das Parlament muss sie binnen sieben Tagen in einer knappen Vertrauensabstimmung bestätigen.",
+   "title": "Gadi Eisenkot will Netanjahu als Israels Regierungschef ablösen",
+   "summary": "Eisenkot sagt, er habe genug Unterstützung für eine Regierungskoalition. Forderungen der Ultraorthodoxen nach Ausnahmen vom Militärdienst bringen ihn laut France 24 in eine schwierige Lage.",
    "sources": [
-    "Deutsche Welle",
-    "BBC World",
     "NPR",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia unter Druck: Schwächen bei Finanzkontrollen und Zugeständnisse an China",
-   "summary": "Nvidia meldet wesentliche Schwächen in der internen Finanzberichtskontrolle, die Vorlage des Abschlusses verzögert sich. Laut Kongressunterlagen stimmte der Konzern zudem nicht offengelegten chinesischen Auflagen zu.",
-   "sources": [
-    "BBC World",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt"
     }
    ]
   },
   {
-   "title": "Fusionsgespräche zwischen Tesla und SpaceX abgebrochen",
-   "summary": "Die Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Laut Bericht gab es Streit über die Bewertung der Konzerne.",
+   "title": "Außenminister Wadephul in China: Einfluss auf Russland und Handel im Fokus",
+   "summary": "Bei seinem Kurzbesuch in Peking ging es um Chinas Einfluss auf Russland im Ukraine-Krieg sowie um Handelsfragen. Wadephul setzt auf Chinas Unterstützung für ein rasches Kriegsende.",
    "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR"
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "NASA veröffentlicht erste Bilder des Roman-Weltraumteleskops",
+   "summary": "Die ersten Aufnahmen zeigen unter anderem die \"kosmischen Klippen\" im Carinanebel, die Große Magellansche Wolke und das Zentrum der Milchstraße.",
+   "sources": [
+    "NPR",
+    "ZDFheute",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq782zn2p104o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich überwiegend schwächer: Der DAX gab 0,45 Prozent auf 25.799 Punkte nach, der Euro Stoxx 50 verlor 0,21 Prozent. In den USA fielen der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent; in den Meldungen wird Nvidia mit Kursverlusten genannt. Der Nikkei legte um 0,41 Prozent zu, Gold stieg um 0,48 Prozent auf 3.803 US-Dollar, der Euro gewann 0,46 Prozent auf 1,0871 US-Dollar.",
+ "markets_summary": "Der DAX legte um 0,37 Prozent auf 25.895 Punkte zu, der Euro Stoxx 50 gewann 0,64 Prozent. In den USA gaben der S&P 500 (-1,02 Prozent) und der Nasdaq (-1,49 Prozent) nach, während der Nikkei 225 um 0,65 Prozent stieg. Gold notierte 0,55 Prozent höher, der Euro legte gegenüber dem Dollar um 0,42 Prozent auf 1,0867 zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25799.36,
-   "change_pct": -0.45
+   "value": 25895.46,
+   "change_pct": 0.37
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6188.39,
-   "change_pct": -0.21
+   "value": 6228.18,
+   "change_pct": 0.64
   },
   {
    "name": "S&P 500",
@@ -157,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59870.44,
-   "change_pct": 0.41
+   "value": 60012.33,
+   "change_pct": 0.65
   },
   {
    "name": "Gold (USD)",
-   "value": 3803.1,
-   "change_pct": 0.48
+   "value": 3805.6,
+   "change_pct": 0.55
   },
   {
    "name": "EUR/USD",
-   "value": 1.0871,
-   "change_pct": 0.46
+   "value": 1.0867,
+   "change_pct": 0.42
   }
  ]
 }
