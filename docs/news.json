@@ -1,118 +1,98 @@
 {
- "updated": "2026-12-08T11:54:46+00:00",
+ "updated": "2026-12-08T14:10:44+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
-   "summary": "Im zweiten Wahlgang erhielt Siegmund 44 Stimmen und damit die absolute Mehrheit; im ersten Wahlgang waren es 41. Erstmals stellt die AfD einen Regierungschef. Es gab Proteste vor dem Landtag.",
+   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten gewählt und vereidigt. Merz spricht von einem Wendepunkt, Steinmeier mahnt zur Verfassungstreue, es gab Proteste.",
    "sources": [
-    "ZDFheute",
-    "Deutsche Welle",
-    "BBC World",
+    "Tagesschau",
     "The Guardian",
-    "Al Jazeera",
-    "France 24",
-    "Tagesschau"
+    "NPR",
+    "ZDFheute",
+    "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
+     "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power"
     }
    ]
   },
   {
-   "title": "Länder und Bund prüfen nach Wahl Umgang mit der AfD, auch ein Verbotsverfahren",
-   "summary": "Nach Informationen des ARD-Hauptstadtstudios wollen mehrere Bundesländer Optionen für den Umgang mit der AfD prüfen, darunter ein mögliches Verbotsverfahren.",
+   "title": "Zehn Bundesländer wollen Umgang mit AfD prüfen",
+   "summary": "Kurz nach der Vereidigung Siegmunds kündigen mehrere Bundesländer an, Optionen für den Umgang mit der AfD zu prüfen. Aus Bayern kommen weitergehende Forderungen.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/zdf-morgenmagazin/sachsen-anhalt-ministerpraesidenten-wahl-reichinnek-100.html"
     }
    ]
   },
   {
-   "title": "Rentenpaket der Bundesregierung verzögert sich",
-   "summary": "Die schwarz-rote Koalition kippt den Zeitplan: Das Rentenpaket sollte bis Weihnachten vom Kabinett auf den Weg gebracht werden, verschiebt sich nun aber.",
+   "title": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa vor",
+   "summary": "Das Pentagon bereitet laut BBC einen Abzug von Truppen aus Europa und einen Stopp der Ukraine-Hilfe vor, falls die US-Regierung stillsteht. Die Frist für eine Haushaltseinigung ist der 11. Dezember.",
+   "sources": [
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid"
+    }
+   ]
+  },
+  {
+   "title": "Bundesverfassungsgericht: Verlustverrechnung bei Aktienverkäufen verfassungswidrig",
+   "summary": "Das Gericht hält die eingeschränkte steuerliche Verrechnung von Verlusten aus Aktienverkäufen für grundgesetzwidrig.",
    "sources": [
     "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
     }
    ]
   },
   {
-   "title": "Nasa veröffentlicht erste Bilder des Roman-Weltraumteleskops",
-   "summary": "Die Nasa zeigte die ersten Aufnahmen des Nancy Grace Roman Space Telescope, darunter die \"kosmischen Klippen\" im Carinanebel und die Große Magellansche Wolke.",
+   "title": "Zwei Jahre nach Assads Sturz: Syrien zwischen Stabilisierung und Problemen",
+   "summary": "Syriens neue Führung erhält internationale Anerkennung und Aufbauhilfe. Im Inneren bleiben laut Berichten Probleme, viele Syrer empfinden das Leben als schwieriger.",
    "sources": [
-    "NPR",
-    "ZDFheute",
-    "Deutsche Welle",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/geradezu-magisch-nasa-teleskop-liefert-bilder-aus-dem-all/a-80165645?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-new-era-in-astronomy-nasa-s-new-roman-telescope-opens-its-eyes-sees-the-big-picture"
-    }
-   ]
-  },
-  {
-   "title": "Syrien zwei Jahre nach Assad: Anerkennung, aber ungelöste Probleme",
-   "summary": "Syriens neue Führung erhält internationale Anerkennung und Wiederaufbauhilfe. Im Inneren bleiben Sicherheit, Justiz und Wirtschaft Herausforderungen; viele Syrer beschreiben ihr Leben als härter.",
-   "sources": [
+    "Tagesschau",
     "Deutsche Welle",
     "BBC World",
     "France 24"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html"
+    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf"
@@ -128,17 +108,17 @@
    ]
   }
  ],
- "markets_summary": "Die US-Börsen gaben nach: Der S&P 500 verlor 1,02 Prozent, der Nasdaq 1,49 Prozent. Der DAX stand mit 0,06 Prozent kaum verändert bei 25.815 Punkten, der Euro Stoxx 50 gewann 0,52 Prozent und der Nikkei 225 0,65 Prozent. Gold legte um 0,57 Prozent zu, der Euro stieg gegenüber dem Dollar um 0,18 Prozent auf 1,0841.",
+ "markets_summary": "Der DAX gab zuletzt leicht um 0,07 Prozent auf 25.780 Punkte nach, der Euro Stoxx 50 legte um 0,26 Prozent zu. In den USA fielen der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent, während der Nikkei 225 um 0,65 Prozent stieg. Gold notierte 0,18 Prozent höher bei 3.791,80 US-Dollar, der Euro gewann 0,33 Prozent auf 1,0857 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25815.15,
-   "change_pct": 0.06
+   "value": 25780.14,
+   "change_pct": -0.07
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6220.27,
-   "change_pct": 0.52
+   "value": 6204.64,
+   "change_pct": 0.26
   },
   {
    "name": "S&P 500",
@@ -157,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3806.5,
-   "change_pct": 0.57
+   "value": 3791.8,
+   "change_pct": 0.18
   },
   {
    "name": "EUR/USD",
-   "value": 1.0841,
-   "change_pct": 0.18
+   "value": 1.0857,
+   "change_pct": 0.33
   }
  ]
 }
