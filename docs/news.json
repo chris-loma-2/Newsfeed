@@ -1,18 +1,15 @@
 {
- "updated": "2026-12-08T19:58:55+00:00",
+ "updated": "2026-12-08T21:47:27+00:00",
  "ai": true,
  "items": [
   {
    "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt; erstmals seit 1945 führt eine rechtsextreme Partei eine Landesregierung. Kanzler Merz spricht von einer tiefen Zäsur.",
+   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals führt die AfD ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur; bundesweit gab es Proteste.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle",
     "BBC World",
-    "The Guardian",
-    "NPR",
-    "Al Jazeera",
-    "France 24"
+    "ZDFheute"
    ],
    "links": [
     {
@@ -28,67 +25,32 @@
      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
     }
    ]
   },
   {
-   "title": "Bundesweite Proteste und Debatte um Mohring-Ausschluss nach Siegmund-Wahl",
-   "summary": "In vielen Städten demonstrieren Menschen gegen die AfD-Landesregierung. Der Ex-Thüringer CDU-Chef Mohring wird Staatssekretär; Merz will ihn aus der CDU ausschließen.",
+   "title": "CDU will Mohring nach Posten in AfD-Regierung ausschließen",
+   "summary": "Der frühere Thüringer CDU-Chef Mike Mohring wird Staatssekretär in der AfD-Landesregierung in Sachsen-Anhalt. Kanzler Merz will ihn aus der CDU ausschließen.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
-    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
     }
    ]
   },
   {
-   "title": "US-Justiz: Manager soll Nvidia-Chips im Milliardenwert nach China umgeleitet haben",
-   "summary": "Das US-Justizministerium klagt drei Personen an, die über die Firma Megaspeed Server mit Nvidia-Technik illegal nach China geliefert haben sollen. Nvidias Chefjurist wurde im Kongress befragt.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Trump droht mit Kürzung der Ukraine-Hilfe und Truppenabzug aus Europa",
-   "summary": "Das Pentagon bereitet laut BBC einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfe für den Fall eines Shutdowns vor. Selenskyj mahnt, US-Truppen schreckten Russland ab.",
+   "title": "Trump droht mit Truppenabzug aus Europa und Stopp der Ukraine-Hilfe",
+   "summary": "Das Pentagon bereitet laut BBC einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfe für den Fall eines Shutdowns vor. Selenskyj mahnt die USA, Truppen in Europa zu belassen.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -105,35 +67,48 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
+     "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot will mit ultraorthodoxer Partei Regierung bilden, Netanjahu protestiert",
-   "summary": "Oppositionsführer Gadi Eisenkot strebt nach der knappen Wahl mit Unterstützung der Partei Vereinigtes Torah-Judentum eine Mehrheit an. Netanjahu ruft zu Protesten vor der Knesset auf.",
+   "title": "Anklage wegen Umleitung von Nvidia-Chips im Milliardenwert nach China",
+   "summary": "Das US-Justizministerium klagt drei Personen an, die im Umfeld der Firma Megaspeed Server mit Nvidia-Technik illegal nach China umgeleitet haben sollen. Der Fall wird als Teil eines Skandals um Nvidia beschrieben.",
    "sources": [
     "The Guardian",
-    "Al Jazeera",
-    "France 24"
+    "BBC World"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/08/gadi-eisenkot-draft-deal-ultra-orthodox-party-israel"
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Hisbollah ruft zum landesweiten Streik im Libanon auf",
+   "summary": "Nach Tagen von Straßenprotesten ruft die Hisbollah für Mittwoch zum Generalstreik auf. Präsident Aoun will den Fall um Sprengstoff trotz des Widerstands weiterverfolgen.",
+   "sources": [
+    "France 24",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/netanyahu-vows-to-lead-protest-against-eisenkot-government-of-disaster?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-gaza-war-could-a-new-israeli-government-improve-palestinians-lives"
+     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben leicht nach: Der DAX verlor 0,16 Prozent auf 25.758,99 Punkte, der Euro Stoxx 50 0,23 Prozent. In den USA legten der S&P 500 um 0,48 Prozent und die Nasdaq um 0,8 Prozent zu, der Nikkei 225 stieg um 0,65 Prozent. Der Euro gewann gegenüber dem Dollar 0,43 Prozent auf 1,0868, Gold stieg um 0,19 Prozent auf 3.791,90 US-Dollar.",
+ "markets_summary": "Der DAX gab leicht um 0,16 Prozent auf 25.758,99 Punkte nach, der Euro Stoxx 50 verlor 0,23 Prozent. An den US-Börsen legten der S&P 500 um 0,48 Prozent und der Nasdaq um 0,84 Prozent zu, der Nikkei 225 stieg um 0,65 Prozent. Der Euro gewann gegenüber dem US-Dollar 0,42 Prozent, Gold gab um 0,15 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +122,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7257.29,
+   "value": 7257.08,
    "change_pct": 0.48
   },
   {
    "name": "Nasdaq",
-   "value": 24016.81,
-   "change_pct": 0.8
+   "value": 24026.1,
+   "change_pct": 0.84
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3791.9,
-   "change_pct": 0.19
+   "value": 3779.3,
+   "change_pct": -0.15
   },
   {
    "name": "EUR/USD",
-   "value": 1.0868,
-   "change_pct": 0.43
+   "value": 1.0867,
+   "change_pct": 0.42
   }
  ]
 }
