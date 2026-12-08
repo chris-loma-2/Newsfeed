@@ -1,109 +1,139 @@
 {
- "updated": "2026-12-07T21:50:36+00:00",
- "ai": false,
+ "updated": "2026-12-08T05:54:20+00:00",
+ "ai": true,
  "items": [
   {
-   "title": "Belgian murderer swaps clothes with daughter to escape prison",
-   "summary": "Jessica Lancini was serving 30 years in prison near Brussels for the murder of her ex-husband in 2019.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/belgian-woman-jessica-lancini-escapes-haren-prison-swapping-clothes-with-daughter"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/murderer-swaps-places-with-daughter-to-escape-belgian-prison?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
-   "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/07/notre-dame-in-paris-unveils-controversial-new-stained-glass-windows"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261207-notre-dame-s-new-stained-glass-windows-seen-as-a-legacy-of-emmanuel-macron"
-    }
-   ]
-  },
-  {
-   "title": "SPD und Grüne in Sachsen-Anhalt unterstützen CDU-Kandidatin Zieschang",
-   "summary": "Die SPD-Politikerin Grimm-Benne hat ihre Kandidatur für das Ministerpräsidentenamt in Sachsen-Anhalt zurückgezogen. Damit gibt es nur noch drei Kandidaten. SPD und Grüne unterstützen die CDU-Politikerin Zieschang.",
+   "title": "Sachsen-Anhalt wählt Ministerpräsidenten: AfD-Kandidat Siegmund könnte gewinnen",
+   "summary": "Im Landtag in Magdeburg wird heute gewählt; erstmals könnte ein AfD-Politiker Ministerpräsident werden. Zwei Frauen treten als Gegenkandidatinnen an, mehrere Proteste sind angekündigt.",
    "sources": [
     "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Al Jazeera",
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-ministerpraesident-wahl-102.html"
+     "url": "https://www.tagesschau.de/inland/regional/sachsen-anhalt-afd-regierung-analyse-bohmann,ministerpraesident-wahl-114.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/german-parties-back-unified-candidate-in-state-vote-to-block-far-right-afd?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-land-sachsen-anhalt-ein-szenario-des-schreckens/a-80121219?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "What we know about New York subway killing of chef Liang Jie Cai",
-   "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+   "title": "Trump droht bei Shutdown mit Truppenabzug aus Europa und Kürzung der Ukraine-Hilfe",
+   "summary": "Sollte bis Freitagnacht keine Haushaltseinigung zustande kommen, droht Trump mit dem Abzug von Truppen aus Europa und Asien und weiteren Kürzungen für die Ukraine. Selenskyj bat die USA, Druck auf Russland auszuüben.",
    "sources": [
+    "Tagesschau",
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/usa-shutdown-europa-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/07/wes-streeting-andy-burnham-g20-trump-zelenskyy"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Eisenkot will Netanjahu mit Minderheitsregierung ablösen",
+   "summary": "Oppositionsführer Gadi Eisenkot sieht nach wochenlangen Verhandlungen genügend Unterstützung für eine Regierung. Das Parlament muss sie binnen sieben Tagen in einer knappen Vertrauensabstimmung bestätigen.",
+   "sources": [
+    "Deutsche Welle",
     "BBC World",
+    "NPR",
     "France 24"
    ],
    "links": [
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eisenkot-will-netanjahu-mit-minderheitsregierung-ablösen/a-80154791?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261207-three-teens-indicted-over-killing-of-chinese-chef-in-new-york"
+     "url": "https://www.france24.com/en/tv-shows/a-propos/20261207-military-exemptions-demand-by-ultra-orthodox-places-eisenkot-in-bind"
     }
    ]
   },
   {
-   "title": "White House uses $300m in settlement funds for Trump's DC projects",
-   "summary": "Vice-President JD Vance says the money is being used to \"benefit\" the American people but some experts are questioning the move.",
+   "title": "Nvidia unter Druck: Schwächen bei Finanzkontrollen und Zugeständnisse an China",
+   "summary": "Nvidia meldet wesentliche Schwächen in der internen Finanzberichtskontrolle, die Vorlage des Abschlusses verzögert sich. Laut Kongressunterlagen stimmte der Konzern zudem nicht offengelegten chinesischen Auflagen zu.",
    "sources": [
     "BBC World",
+    "France 24",
     "Al Jazeera"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwj05vd72g18o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261208-nvidia-agreed-undisclosed-chinese-conditions-secure-key-technology"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/7/trump-administration-diverts-300m-tiktok-settlement-to-dc-projects?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/8/us-lawmakers-release-transcript-of-talk-with-nvidias-top-lawyer-tim-teter?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Fusionsgespräche zwischen Tesla und SpaceX abgebrochen",
+   "summary": "Die Unternehmen von Elon Musk werden vorerst nicht zusammengelegt. Laut Bericht gab es Streit über die Bewertung der Konzerne.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fusion-von-elon-musks-firmen-tesla-und-spacex-gescheitert/a-80159234?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067972/tesla-spacex-merger-called-off"
     }
    ]
   }
  ],
- "markets_summary": null,
+ "markets_summary": "Die Börsen zeigten sich überwiegend schwächer: Der DAX gab 0,45 Prozent auf 25.799 Punkte nach, der Euro Stoxx 50 verlor 0,21 Prozent. In den USA fielen der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent; in den Meldungen wird Nvidia mit Kursverlusten genannt. Der Nikkei legte um 0,41 Prozent zu, Gold stieg um 0,48 Prozent auf 3.803 US-Dollar, der Euro gewann 0,46 Prozent auf 1,0871 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -127,18 +157,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59623.36,
-   "change_pct": -0.54
+   "value": 59870.44,
+   "change_pct": 0.41
   },
   {
    "name": "Gold (USD)",
    "value": 3803.1,
-   "change_pct": 0.52
+   "change_pct": 0.48
   },
   {
    "name": "EUR/USD",
-   "value": 1.0874,
-   "change_pct": 0.56
+   "value": 1.0871,
+   "change_pct": 0.46
   }
  ]
 }
