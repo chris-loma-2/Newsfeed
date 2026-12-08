@@ -1,33 +1,66 @@
 {
- "updated": "2026-12-08T14:10:44+00:00",
+ "updated": "2026-12-08T15:55:23+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten gewählt und vereidigt. Merz spricht von einem Wendepunkt, Steinmeier mahnt zur Verfassungstreue, es gab Proteste.",
+   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt und vereidigt",
+   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten gewählt; sein achtköpfiges Kabinett ist vereidigt. Kanzler Merz spricht von einem tiefen Einschnitt.",
    "sources": [
+    "ZDFheute",
     "Tagesschau",
+    "BBC World",
     "The Guardian",
     "NPR",
-    "ZDFheute",
-    "France 24"
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-zweiter-wahlgang-magdeburg-video-100.html"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-siegmund-gewaehlt-100.html"
+     "url": "https://www.tagesschau.de/video/video-1697622.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt"
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
     },
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Proteste und scharfe Reaktionen nach der Wahl Siegmunds, Debatte über AfD-Prüfverfahren",
+   "summary": "Die Wahl wurde von Protesten und Störaktionen im Landtag begleitet. Mehrere Bundesländer bringen im Bundesrat ein AfD-Prüfverfahren ins Spiel, die internationale Presse spricht von einer historischen Zäsur.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau",
+    "France 24"
+   ],
+   "links": [
+    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+     "url": "https://www.zdfheute.de/video/siegmund-protestaktionen-wahl-video-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
     },
     {
      "source": "France 24",
@@ -36,63 +69,51 @@
    ]
   },
   {
-   "title": "Zehn Bundesländer wollen Umgang mit AfD prüfen",
-   "summary": "Kurz nach der Vereidigung Siegmunds kündigen mehrere Bundesländer an, Optionen für den Umgang mit der AfD zu prüfen. Aus Bayern kommen weitergehende Forderungen.",
+   "title": "Wadephul in China: Hoffnung auf Unterstützung für ein Ende des Ukraine-Kriegs",
+   "summary": "Außenminister Wadephul setzt bei seinem China-Besuch auf Pekings Einfluss für ein rasches Kriegsende in der Ukraine. Zudem geht es um den Handel; der BND soll laut Bericht eine stärkere Ukraine-Unterstützung vorbereiten.",
    "sources": [
-    "Tagesschau"
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa vor",
-   "summary": "Das Pentagon bereitet laut BBC einen Abzug von Truppen aus Europa und einen Stopp der Ukraine-Hilfe vor, falls die US-Regierung stillsteht. Die Frist für eine Haushaltseinigung ist der 11. Dezember.",
-   "sources": [
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-war-in-ukraine-zelensky-urges-us-pressure-on-russia-as-trump-threatens-to-cut-aid"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Bundesverfassungsgericht: Verlustverrechnung bei Aktienverkäufen verfassungswidrig",
-   "summary": "Das Gericht hält die eingeschränkte steuerliche Verrechnung von Verlusten aus Aktienverkäufen für grundgesetzwidrig.",
+   "title": "Pakistan fliegt Luftangriffe in Afghanistan, Dutzende Tote bei Angriffen in Nigeria",
+   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan griff die Armee Ziele in Afghanistan an. In Nigerias Bundesstaat Plateau töteten Bewaffnete mindestens 80 Menschen.",
    "sources": [
-    "Tagesschau"
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/aktiengewinne-versteuern-bundesverfassungsgericht-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Zwei Jahre nach Assads Sturz: Syrien zwischen Stabilisierung und Problemen",
-   "summary": "Syriens neue Führung erhält internationale Anerkennung und Aufbauhilfe. Im Inneren bleiben laut Berichten Probleme, viele Syrer empfinden das Leben als schwieriger.",
+   "title": "Syrien zwei Jahre nach Assads Sturz: Feiern, aber auch ungelöste Probleme",
+   "summary": "Tausende Syrer feierten den Jahrestag des Sturzes von Assad. Die neue Führung erhält internationale Anerkennung und Aufbauhilfe, doch im Inneren bleiben Probleme und Machtkonzentration.",
    "sources": [
-    "Tagesschau",
     "Deutsche Welle",
     "BBC World",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-zwei-jahre-nach-assad-100.html"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf"
@@ -103,32 +124,36 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges"
+     "url": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab zuletzt leicht um 0,07 Prozent auf 25.780 Punkte nach, der Euro Stoxx 50 legte um 0,26 Prozent zu. In den USA fielen der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent, während der Nikkei 225 um 0,65 Prozent stieg. Gold notierte 0,18 Prozent höher bei 3.791,80 US-Dollar, der Euro gewann 0,33 Prozent auf 1,0857 US-Dollar.",
+ "markets_summary": "Der DAX gab leicht um 0,11 Prozent auf 25.770 Punkte nach, der Euro Stoxx 50 legte um 0,03 Prozent zu, der S&P 500 blieb unverändert. Die Nasdaq stieg um 0,28 Prozent, der Nikkei 225 um 0,65 Prozent auf 60.012 Punkte. Gold verteuerte sich um 0,55 Prozent auf 3.805,50 US-Dollar, der Euro legte um 0,45 Prozent auf 1,087 US-Dollar zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25780.14,
-   "change_pct": -0.07
+   "value": 25770.03,
+   "change_pct": -0.11
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6204.64,
-   "change_pct": 0.26
+   "value": 6189.97,
+   "change_pct": 0.03
   },
   {
    "name": "S&P 500",
    "value": 7222.54,
-   "change_pct": -1.02
+   "change_pct": -0.0
   },
   {
    "name": "Nasdaq",
-   "value": 23826.03,
-   "change_pct": -1.49
+   "value": 23891.65,
+   "change_pct": 0.28
   },
   {
    "name": "Nikkei 225",
@@ -137,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3791.8,
-   "change_pct": 0.18
+   "value": 3805.5,
+   "change_pct": 0.55
   },
   {
    "name": "EUR/USD",
-   "value": 1.0857,
-   "change_pct": 0.33
+   "value": 1.087,
+   "change_pct": 0.45
   }
  ]
 }
