@@ -1,27 +1,26 @@
 {
- "updated": "2026-12-08T15:55:23+00:00",
+ "updated": "2026-12-08T17:50:37+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt und vereidigt",
-   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang mit 44 Stimmen zum Ministerpräsidenten gewählt; sein achtköpfiges Kabinett ist vereidigt. Kanzler Merz spricht von einem tiefen Einschnitt.",
+   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang mit 44 Stimmen gewählt; erstmals seit 1945 führt eine als rechtsextremistisch eingestufte Partei ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur. Sein achtköpfiges Kabinett wurde vereidigt.",
    "sources": [
     "ZDFheute",
-    "Tagesschau",
+    "Deutsche Welle",
     "BBC World",
     "The Guardian",
-    "NPR",
-    "France 24",
-    "Deutsche Welle"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-zweiter-wahlgang-magdeburg-video-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1697622.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
@@ -32,45 +31,67 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1697694.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261208-germany-far-right-to-lead-a-state-for-the-first-time-since-the-nazis"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.france24.com/en/video/20261208-extremist-afd-to-lead-germany-s-first-far-right-state-government-since-world-war-ii"
     }
    ]
   },
   {
-   "title": "Proteste und scharfe Reaktionen nach der Wahl Siegmunds, Debatte über AfD-Prüfverfahren",
-   "summary": "Die Wahl wurde von Protesten und Störaktionen im Landtag begleitet. Mehrere Bundesländer bringen im Bundesrat ein AfD-Prüfverfahren ins Spiel, die internationale Presse spricht von einer historischen Zäsur.",
+   "title": "CDU will Parteiausschluss von Mohring wegen AfD-Staatssekretärsposten",
+   "summary": "Thüringens Ex-CDU-Chef Mohring wird trotz CDU-Mitgliedschaft Staatssekretär in der AfD-Landesregierung. Die CDU-Bundesspitze strebt seinen Parteiausschluss an.",
    "sources": [
-    "ZDFheute",
     "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesident-video-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Pakistan fliegt Luftangriffe in Afghanistan nach tödlichem Überfall auf Mine",
+   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan hat die pakistanische Armee Ziele in Afghanistan aus der Luft angegriffen. Beide Seiten machen sich gegenseitig Vorwürfe.",
+   "sources": [
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Pentagon bereitet bei Shutdown Truppenabzug aus Europa und Stopp der Ukraine-Hilfe vor",
+   "summary": "Bei einem US-Regierungsstillstand will das Pentagon laut BBC Truppen aus Europa abziehen und Ukraine-Hilfen aussetzen. Der Haushaltsstreit soll bis zur Frist am 11. Dezember gelöst werden; Selenskyj widersprach Trumps Drohung.",
+   "sources": [
+    "BBC World",
     "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/siegmund-protestaktionen-wahl-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261208-live-thousands-protest-in-eastern-german-state-as-far-right-afd-takes-power"
+     "url": "https://www.france24.com/en/video/20261208-zelensky-urges-pressure-on-russia-after-trump-threatens-funding-cut"
     }
    ]
   },
   {
-   "title": "Wadephul in China: Hoffnung auf Unterstützung für ein Ende des Ukraine-Kriegs",
-   "summary": "Außenminister Wadephul setzt bei seinem China-Besuch auf Pekings Einfluss für ein rasches Kriegsende in der Ukraine. Zudem geht es um den Handel; der BND soll laut Bericht eine stärkere Ukraine-Unterstützung vorbereiten.",
+   "title": "Wadephul in China: Hoffnung auf Hilfe für ein Ende des Ukraine-Kriegs",
+   "summary": "Außenminister Wadephul setzt bei seiner Reise auf Chinas Unterstützung, um den Ukraine-Krieg rasch zu beenden. Zudem geht es um den Handel. China und Russland sagten in Peking engere Sicherheitskooperation zu.",
    "sources": [
     "Deutsche Welle",
     "Al Jazeera"
@@ -82,78 +103,32 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/could-china-hold-the-key-to-ending-the-russia-ukraine-war?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Pakistan fliegt Luftangriffe in Afghanistan, Dutzende Tote bei Angriffen in Nigeria",
-   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan griff die Armee Ziele in Afghanistan an. In Nigerias Bundesstaat Plateau töteten Bewaffnete mindestens 80 Menschen.",
-   "sources": [
-    "Deutsche Welle",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Syrien zwei Jahre nach Assads Sturz: Feiern, aber auch ungelöste Probleme",
-   "summary": "Tausende Syrer feierten den Jahrestag des Sturzes von Assad. Die neue Führung erhält internationale Anerkennung und Aufbauhilfe, doch im Inneren bleiben Probleme und Machtkonzentration.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/syrians-celebrate-anniversary-of-assads-toppling?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/8/china-and-russia-pledge-closer-security-ties-at-beijing-talks?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab leicht um 0,11 Prozent auf 25.770 Punkte nach, der Euro Stoxx 50 legte um 0,03 Prozent zu, der S&P 500 blieb unverändert. Die Nasdaq stieg um 0,28 Prozent, der Nikkei 225 um 0,65 Prozent auf 60.012 Punkte. Gold verteuerte sich um 0,55 Prozent auf 3.805,50 US-Dollar, der Euro legte um 0,45 Prozent auf 1,087 US-Dollar zu.",
+ "markets_summary": "Die europäischen Börsen gaben leicht nach: Der DAX verlor 0,16 % auf 25.758,99 Punkte, der Euro Stoxx 50 0,23 %. In den USA und Asien ging es aufwärts: S&P 500 +0,3 %, Nasdaq +0,79 %, Nikkei 225 +0,65 %. Gold legte um 0,41 % zu, der Euro stieg um 0,46 % auf 1,0871 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25770.03,
-   "change_pct": -0.11
+   "value": 25758.99,
+   "change_pct": -0.16
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6189.97,
-   "change_pct": 0.03
+   "value": 6173.87,
+   "change_pct": -0.23
   },
   {
    "name": "S&P 500",
-   "value": 7222.54,
-   "change_pct": -0.0
+   "value": 7244.03,
+   "change_pct": 0.3
   },
   {
    "name": "Nasdaq",
-   "value": 23891.65,
-   "change_pct": 0.28
+   "value": 24014.04,
+   "change_pct": 0.79
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3805.5,
-   "change_pct": 0.55
+   "value": 3800.2,
+   "change_pct": 0.41
   },
   {
    "name": "EUR/USD",
-   "value": 1.087,
-   "change_pct": 0.45
+   "value": 1.0871,
+   "change_pct": 0.46
   }
  ]
 }
