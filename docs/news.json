@@ -1,111 +1,89 @@
 {
- "updated": "2026-12-08T10:00:15+00:00",
+ "updated": "2026-12-08T11:54:46+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt: AfD-Kandidat Siegmund verfehlt im ersten Wahlgang knapp die Mehrheit",
-   "summary": "Bei der Ministerpräsidentenwahl erhielt Ulrich Siegmund 41 Stimmen, nötig waren 42. Eine Entscheidung fiel nicht; die Sitzung wurde für 90 Minuten unterbrochen. Draußen gab es Proteste.",
+   "title": "Ulrich Siegmund (AfD) zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+   "summary": "Im zweiten Wahlgang erhielt Siegmund 44 Stimmen und damit die absolute Mehrheit; im ersten Wahlgang waren es 41. Erstmals stellt die AfD einen Regierungschef. Es gab Proteste vor dem Landtag.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
-    "The Guardian",
+    "Deutsche Welle",
     "BBC World",
+    "The Guardian",
+    "Al Jazeera",
     "France 24",
-    "NPR"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/sachsen-anhalt-erster-wahlgang-100.html"
-    },
-    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-wahl-ministerpraesident-siegmund-afd-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/8/afd-loses-first-vote-to-put-far-right-party-in-control-of-german-state?traffic_source=rss"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261208-far-right-afd-on-brink-of-taking-power-in-east-german-state"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-156830/germany-afd-saxony-anhalt-ulrich-siegmund"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-erster-wahlgang-100.html"
     }
    ]
   },
   {
-   "title": "Trump droht bei Haushaltssperre mit Truppenabzug und Stopp der Ukraine-Hilfe",
-   "summary": "Das Pentagon bereitet laut BBC den Abzug von Truppen aus Europa und einen Stopp der Ukraine-Hilfe vor, falls bis zum 11. Dezember kein Haushalt steht. Selenskyj fordert Druck der USA auf Moskau.",
-   "sources": [
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261208-live-trump-threatens-troop-ukraine-cuts-if-us-government-shuts-down"
-    }
-   ]
-  },
-  {
-   "title": "Wadephul in China: Einfluss auf Russland und Handel im Mittelpunkt",
-   "summary": "Bundesaußenminister Wadephul besprach bei einem Kurzbesuch in Peking Chinas Einfluss auf Russland im Ukraine-Krieg sowie Handelsfragen. Berichten zufolge bereitet der BND zudem eine stärkere Unterstützung der Ukraine vor.",
+   "title": "Länder und Bund prüfen nach Wahl Umgang mit der AfD, auch ein Verbotsverfahren",
+   "summary": "Nach Informationen des ARD-Hauptstadtstudios wollen mehrere Bundesländer Optionen für den Umgang mit der AfD prüfen, darunter ein mögliches Verbotsverfahren.",
    "sources": [
     "Tagesschau",
-    "Deutsche Welle"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/china-deutschland-wadephul-100.html"
+     "url": "https://www.tagesschau.de/eilmeldung/parteien-afd-pruefverfahren-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-und-handel-wadephul-auf-diplomatischer-mission-in-china/a-80161052?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/zdf-morgenmagazin/sachsen-anhalt-ministerpraesidenten-wahl-reichinnek-100.html"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot will Koalition bilden und Netanjahu ablösen",
-   "summary": "Gadi Eisenkot erklärt, er habe genug Unterstützung für eine Regierungskoalition und könne Benjamin Netanjahu ablösen. Beobachter erwarten, dass Netanjahu den Sturz der Regierung bekämpfen wird.",
+   "title": "Rentenpaket der Bundesregierung verzögert sich",
+   "summary": "Die schwarz-rote Koalition kippt den Zeitplan: Das Rentenpaket sollte bis Weihnachten vom Kabinett auf den Weg gebracht werden, verschiebt sich nun aber.",
    "sources": [
-    "NPR",
-    "Al Jazeera",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/07/g-s1-157811/up-first-newsletter-gadi-eisenkot-israel-chuck-schumer-government-shutdown-nvidia-mike-waltz"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/palestine-weekly-eisenkot-announces-new-coalition-amid-settler-pogroms?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/spotlight/20261208-eisenkot-must-be-on-his-guard-at-all-times-master-politician-netanyahu-will-fight-to-topple-govt"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
     }
    ]
   },
   {
-   "title": "Nasa zeigt erste Bilder des Roman-Weltraumteleskops",
-   "summary": "Die Nasa veröffentlichte die ersten Aufnahmen des Nancy Grace Roman Space Telescope, darunter den Carinanebel, die Große Magellansche Wolke und das Zentrum der Milchstraße.",
+   "title": "Nasa veröffentlicht erste Bilder des Roman-Weltraumteleskops",
+   "summary": "Die Nasa zeigte die ersten Aufnahmen des Nancy Grace Roman Space Telescope, darunter die \"kosmischen Klippen\" im Carinanebel und die Große Magellansche Wolke.",
    "sources": [
     "NPR",
-    "France 24",
-    "ZDFheute"
+    "ZDFheute",
+    "Deutsche Welle",
+    "France 24"
    ],
    "links": [
     {
@@ -113,27 +91,54 @@
      "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261207-nasa-roman-space-telescope-universe-images"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/wissen/nancy-grace-roman-weltraum-teleskop-bilder-kosmische-klippen-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/geradezu-magisch-nasa-teleskop-liefert-bilder-aus-dem-all/a-80165645?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-new-era-in-astronomy-nasa-s-new-roman-telescope-opens-its-eyes-sees-the-big-picture"
+    }
+   ]
+  },
+  {
+   "title": "Syrien zwei Jahre nach Assad: Anerkennung, aber ungelöste Probleme",
+   "summary": "Syriens neue Führung erhält internationale Anerkennung und Wiederaufbauhilfe. Im Inneren bleiben Sicherheit, Justiz und Wirtschaft Herausforderungen; viele Syrer beschreiben ihr Leben als härter.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/syrien-zwei-jahre-nach-assad-zwischen-reform-und-machtkonzentration/a-80106166?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,35 Prozent auf 25.890 Punkte zu, der Euro Stoxx 50 gewann 0,68 Prozent, der Nikkei 225 stieg um 0,65 Prozent. An der Wall Street gaben der S&P 500 um 1,02 Prozent und der Nasdaq um 1,49 Prozent nach. Gold stieg um 0,54 Prozent auf 3.805 US-Dollar, der Euro legte gegenüber dem Dollar um 0,28 Prozent auf 1,0852 zu.",
+ "markets_summary": "Die US-Börsen gaben nach: Der S&P 500 verlor 1,02 Prozent, der Nasdaq 1,49 Prozent. Der DAX stand mit 0,06 Prozent kaum verändert bei 25.815 Punkten, der Euro Stoxx 50 gewann 0,52 Prozent und der Nikkei 225 0,65 Prozent. Gold legte um 0,57 Prozent zu, der Euro stieg gegenüber dem Dollar um 0,18 Prozent auf 1,0841.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25890.36,
-   "change_pct": 0.35
+   "value": 25815.15,
+   "change_pct": 0.06
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6230.39,
-   "change_pct": 0.68
+   "value": 6220.27,
+   "change_pct": 0.52
   },
   {
    "name": "S&P 500",
@@ -152,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3805.2,
-   "change_pct": 0.54
+   "value": 3806.5,
+   "change_pct": 0.57
   },
   {
    "name": "EUR/USD",
-   "value": 1.0852,
-   "change_pct": 0.28
+   "value": 1.0841,
+   "change_pct": 0.18
   }
  ]
 }
