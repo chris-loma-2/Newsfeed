@@ -1,24 +1,30 @@
 {
- "updated": "2026-12-09T16:35:06+00:00",
+ "updated": "2026-12-09T18:13:19+00:00",
  "ai": true,
  "items": [
   {
-   "title": "AfD stellt mit Siegmund erstmals Ministerpräsidenten in Sachsen-Anhalt",
-   "summary": "Der Landtag wählte AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten. Merz weist Berichte über Stimmen aus der CDU zurück, im Ausland gibt es besorgte Reaktionen, Merkel spricht von einem \"Einschnitt\".",
+   "title": "AfD stellt in Sachsen-Anhalt erstmals einen Ministerpräsidenten",
+   "summary": "Der Landtag wählte AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten. Merz weist im Bundestag zurück, dass CDU-Stimmen geholfen hätten; im In- und Ausland gibt es besorgte Reaktionen.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
+    "Deutsche Welle",
+    "Tagesschau",
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
     },
     {
      "source": "BBC World",
@@ -26,13 +32,17 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt"
     }
    ]
   },
   {
-   "title": "Kabinett Siegmund: Minister mit Neonazi-Vergangenheit, Kündigung der Staatsverträge",
-   "summary": "Siegmund berief acht Männer ins Kabinett, darunter Laurens Nothdurft als Chef der Staatskanzlei mit Neonazi-Vergangenheit. Zudem will er die medienrechtlichen Staatsverträge kündigen.",
+   "title": "Siegmunds Kabinett: Neonazi-Vergangenheit und Rundfunkvertrag in der Kritik",
+   "summary": "Die acht Minister sind allesamt Männer, mehrere haben eine Neonazi-Vergangenheit, darunter der neue Staatskanzleichef Nothdurft. Siegmund will zudem die medienrechtlichen Staatsverträge kündigen.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -54,33 +64,19 @@
    ]
   },
   {
-   "title": "Merz stellt sich im Bundestag nach Siegmund-Wahl, Linke stört mit Plakaten",
-   "summary": "In der hitzigen Regierungsbefragung musste Kanzler Merz Kritik an der Wahl in Sachsen-Anhalt abwehren. Die Linksfraktion protestierte mit Plakaten gegen den neuen AfD-Ministerpräsidenten.",
+   "title": "Israel: Eisenkot vor Ablösung Netanjahus nach Einigung mit Ultraorthodoxen",
+   "summary": "Oppositionsführer Eisenkot einigte sich mit einer ultraorthodoxen Partei auf eine Koalition. Am Donnerstag stimmt die Knesset über die neue Regierung ab; Teile der Justizreform wurden aufgehoben.",
    "sources": [
     "Tagesschau",
-    "ZDFheute"
+    "BBC World",
+    "France 24",
+    "The Guardian"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
     },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Eisenkot einigt sich mit Ultraorthodoxen, Knesset kippt Justizreform",
-   "summary": "Oppositionsführer Eisenkot schloss eine Koalitionsvereinbarung mit einer ultraorthodoxen Partei. Am Donnerstag soll die Vertrauensabstimmung zur Ablösung Netanjahus stattfinden; die Knesset hob zudem dessen Justizreform auf.",
-   "sources": [
-    "BBC World",
-    "France 24",
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
@@ -90,18 +86,14 @@
      "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
     }
    ]
   },
   {
-   "title": "Iran: Energieengpässe legen Behörden und Wirtschaft lahm",
-   "summary": "Iran ließ Behörden und Betriebe für einen Tag schließen, um Brennstoff zu sparen. Der Krieg und US-Angriffe auf die Gasinfrastruktur belasten die Versorgung, die Führung warnt vor einem schlimmeren Winter.",
+   "title": "Iran legt Behörden und Wirtschaft wegen Energiemangels lahm",
+   "summary": "Iran hat Regierungsbüros und Unternehmen für einen Tag geschlossen, um Energie zu sparen. Grund sind Gasengpässe nach US-Angriffen auf die Gasinfrastruktur sowie ein Grippeausbruch.",
    "sources": [
     "The Guardian",
     "BBC World",
@@ -121,29 +113,47 @@
      "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages"
     }
    ]
+  },
+  {
+   "title": "Bundestag entscheidet über Widerspruchsregelung bei Organspende",
+   "summary": "Der Bundestag stimmt darüber ab, ob künftig jeder als Organspender gilt, der nicht ausdrücklich widerspricht. Der Ethikrat-Chef spricht sich für die Einführung der Widerspruchslösung aus.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bundestag-stimmt-über-organspende-ab/a-80181463?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
   }
  ],
- "markets_summary": "Der DAX legte um 1,08 Prozent auf 26.037,96 Punkte zu, der Euro Stoxx 50 gewann 0,8 Prozent auf 6.223,24 Punkte. In den USA bewegten sich die Indizes kaum: Der S&P 500 gab 0,01 Prozent nach, der Nasdaq stieg um 0,15 Prozent. Der Nikkei 225 verlor 1,1 Prozent, Gold stieg um 0,33 Prozent auf 3.809,80 US-Dollar, der Euro notierte mit 1,088 Dollar 0,08 Prozent höher.",
+ "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte. In den USA gaben S&P 500 (-0,26 Prozent) und Nasdaq (-0,16 Prozent) leicht nach, der Nikkei 225 verlor 1,1 Prozent. Gold stieg um 0,24 Prozent auf 3.806 US-Dollar, der Euro notiert mit 1,0874 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26037.96,
-   "change_pct": 1.08
+   "value": 25975.26,
+   "change_pct": 0.84
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6223.24,
-   "change_pct": 0.8
+   "value": 6210.3,
+   "change_pct": 0.59
   },
   {
    "name": "S&P 500",
-   "value": 7256.71,
-   "change_pct": -0.01
+   "value": 7238.17,
+   "change_pct": -0.26
   },
   {
    "name": "Nasdaq",
-   "value": 24062.02,
-   "change_pct": 0.15
+   "value": 23987.91,
+   "change_pct": -0.16
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3809.8,
-   "change_pct": 0.33
+   "value": 3806.3,
+   "change_pct": 0.24
   },
   {
    "name": "EUR/USD",
-   "value": 1.088,
-   "change_pct": 0.08
+   "value": 1.0874,
+   "change_pct": 0.02
   }
  ]
 }
