@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09T08:59:42+00:00",
+ "updated": "2026-12-09T10:48:33+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals regiert die AfD ein Bundesland. Kanzler Merz spricht von einer \"tiefen Zäsur\"; es gab bundesweite Proteste.",
+   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt; fünf Stimmen kamen aus anderen Fraktionen. Merz spricht von einer „tiefen Zäsur“, es gab bundesweite Proteste.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
+    "ZDFheute",
     "Tagesschau"
    ],
    "links": [
@@ -16,8 +16,8 @@
      "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
      "source": "Tagesschau",
@@ -26,26 +26,21 @@
    ]
   },
   {
-   "title": "Siegmund-Kabinett und Streit in der Union über Umgang mit der AfD",
-   "summary": "Siegmund holte acht Männer ins Kabinett, darunter Politiker mit Nähe zur HDJ. Merz will Mike Mohring wegen eines Postens ausschließen; Söder schließt CDU-Stimmen für Siegmund nicht aus.",
+   "title": "Merz will Mike Mohring nach Posten in AfD-Regierung aus der CDU ausschließen",
+   "summary": "Der Kanzler will Mohring ausschließen, weil dieser einen Posten in Sachsen-Anhalts neuer AfD-Regierung übernimmt. Söder schließt CDU-Stimmen für Siegmund dagegen nicht aus.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-regierung-kabinett-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
     }
    ]
   },
   {
    "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt mindestens 13 Menschen",
-   "summary": "Die vom Iran unterstützte Huthi-Miliz traf den Wolkenkratzer Kingdom Tower in Riad. Es ist laut Guardian der dritte Angriff auf ein großes Hochhaus der Stadt innerhalb einer Woche.",
+   "summary": "Die vom Iran unterstützte Huthi-Miliz traf den Wolkenkratzer in Riad. Es ist laut Guardian der dritte Angriff auf ein großes Hochhaus der Stadt innerhalb einer Woche.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -72,53 +67,63 @@
    ]
   },
   {
-   "title": "Pakistan und Afghanistan fliegen gegenseitig Luftangriffe",
-   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan griff die pakistanische Armee Ziele in Afghanistan an. Afghanistan meldet Luftschläge auf Militär- und Geheimdienststandorte in Belutschistan.",
+   "title": "Iran-Krieg belastet Energieversorgung und Luftfahrt",
+   "summary": "Iran schließt Behörden und Betriebe wegen Gasknappheit. Airlines mussten laut einer Studie wegen des Kriegs 73 Millionen Kilometer Umweg fliegen.",
    "sources": [
-    "France 24",
+    "The Guardian",
+    "BBC World",
+    "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Nvidia-Chips im Milliardenwert nach China umgeleitet: US-Anklage im Megaspeed-Fall",
-   "summary": "Die USA haben einen mit der Singapurer Firma Megaspeed verbundenen Manager angeklagt. Er soll fortschrittliche Nvidia-KI-Chips im Wert von Milliarden illegal nach China geliefert haben.",
+   "title": "Israel: Knesset stimmt über Eisenkot-Regierung ab, Netanyahu ruft zu Protest auf",
+   "summary": "Die Vertrauensabstimmung am Donnerstag könnte an einer einzigen Stimme hängen. Eisenkots Bündnis würde Netanyahu ablösen; Eisenkot verhandelt mit einer ultraorthodoxen Partei.",
    "sources": [
     "France 24",
-    "BBC World"
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen in Europa und den USA legten zu: Der DAX stieg um 0,59 Prozent auf 25.911 Punkte, der Euro Stoxx 50 um 0,28 Prozent. In den USA gewannen der S&P 500 0,48 Prozent und der Nasdaq 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold blieb bei 3.797 US-Dollar unverändert, der Euro notierte bei 1,0868 US-Dollar (-0,03 Prozent).",
+ "markets_summary": "Der DAX legte um 0,54 Prozent auf 25.899 Punkte zu, der Euro Stoxx 50 gewann 0,19 Prozent. In den USA stieg der S&P 500 um 0,48 Prozent, der Nasdaq um 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold stieg um 0,11 Prozent auf 3.801 US-Dollar, der Euro notierte bei 1,0868 US-Dollar (-0,03 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25911.03,
-   "change_pct": 0.59
+   "value": 25899.12,
+   "change_pct": 0.54
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6191.29,
-   "change_pct": 0.28
+   "value": 6185.4,
+   "change_pct": 0.19
   },
   {
    "name": "S&P 500",
@@ -137,8 +142,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3797.2,
-   "change_pct": 0.0
+   "value": 3801.4,
+   "change_pct": 0.11
   },
   {
    "name": "EUR/USD",
