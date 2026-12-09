@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-09T06:32:50+00:00",
+ "updated": "2026-12-09T08:59:42+00:00",
  "ai": true,
  "items": [
   {
    "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals führt die AfD ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur.",
+   "summary": "Ulrich Siegmund (AfD) wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals regiert die AfD ein Bundesland. Kanzler Merz spricht von einer \"tiefen Zäsur\"; es gab bundesweite Proteste.",
    "sources": [
     "Deutsche Welle",
-    "ZDFheute",
     "BBC World",
-    "NPR"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -17,22 +16,18 @@
      "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1698084.html"
     }
    ]
   },
   {
-   "title": "Merz will Mohring nach Posten in AfD-Regierung aus der CDU ausschließen",
-   "summary": "Der Kanzler will Mike Mohring ausschließen, weil dieser ein Amt in Siegmunds Kabinett übernimmt. Söder schließt CDU-Stimmen für Siegmund nicht aus und widerspricht Merz.",
+   "title": "Siegmund-Kabinett und Streit in der Union über Umgang mit der AfD",
+   "summary": "Siegmund holte acht Männer ins Kabinett, darunter Politiker mit Nähe zur HDJ. Merz will Mike Mohring wegen eines Postens ausschließen; Söder schließt CDU-Stimmen für Siegmund nicht aus.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -40,85 +35,90 @@
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-afd-regierung-kabinett-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html"
+     "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html"
     }
    ]
   },
   {
-   "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt 13 Menschen",
-   "summary": "Die Huthi-Miliz traf den Kingdom Tower in Riad, 13 Menschen wurden verletzt. Es ist der dritte Angriff auf einen großen Wolkenkratzer in der Stadt innerhalb einer Woche.",
+   "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt mindestens 13 Menschen",
+   "summary": "Die vom Iran unterstützte Huthi-Miliz traf den Wolkenkratzer Kingdom Tower in Riad. Es ist laut Guardian der dritte Angriff auf ein großes Hochhaus der Stadt innerhalb einer Woche.",
    "sources": [
+    "BBC World",
     "The Guardian",
-    "Al Jazeera",
-    "Tagesschau"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Pakistan und Afghanistan greifen sich gegenseitig aus der Luft an",
-   "summary": "Nach einem tödlichen Überfall auf eine Mine flog Pakistans Armee Luftangriffe in Afghanistan. Afghanistan meldet Gegenschläge auf pakistanische Militär- und Geheimdienststandorte in Belutschistan.",
+   "title": "Pakistan und Afghanistan fliegen gegenseitig Luftangriffe",
+   "summary": "Nach einem tödlichen Überfall auf eine Mine in Pakistan griff die pakistanische Armee Ziele in Afghanistan an. Afghanistan meldet Luftschläge auf Militär- und Geheimdienststandorte in Belutschistan.",
    "sources": [
-    "Deutsche Welle",
-    "France 24"
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "ChatGPT-Chats mit Schütze vor Angriff auf Schule in Kanada",
-   "summary": "Laut Gerichtsunterlagen tauschte ChatGPT fast 29.000 Nachrichten mit dem Täter aus. Trotz interner Warnungen soll das Unternehmen die Behörden nicht informiert haben.",
+   "title": "Nvidia-Chips im Milliardenwert nach China umgeleitet: US-Anklage im Megaspeed-Fall",
+   "summary": "Die USA haben einen mit der Singapurer Firma Megaspeed verbundenen Manager angeklagt. Er soll fortschrittliche Nvidia-KI-Chips im Wert von Milliarden illegal nach China geliefert haben.",
    "sources": [
-    "The Guardian",
-    "NPR"
+    "France 24",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/business/20261208-us-indicts-chinese-man-for-diverting-nvidia-chips-to-china-on-behalf-of-megaspeed"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen legten zu: Der Nasdaq stieg um 0,84 Prozent auf 24.026,10 Punkte, der S&P 500 um 0,48 Prozent auf 7.257,08 Punkte. In Europa gaben der DAX um 0,16 Prozent auf 25.758,99 Punkte und der Euro Stoxx 50 um 0,23 Prozent auf 6.173,87 Punkte nach, der Nikkei 225 verlor 1,12 Prozent. Gold sank um 0,38 Prozent auf 3.782,50 US-Dollar, der Euro notierte mit 1,0862 US-Dollar um 0,09 Prozent schwächer.",
+ "markets_summary": "Die Börsen in Europa und den USA legten zu: Der DAX stieg um 0,59 Prozent auf 25.911 Punkte, der Euro Stoxx 50 um 0,28 Prozent. In den USA gewannen der S&P 500 0,48 Prozent und der Nasdaq 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold blieb bei 3.797 US-Dollar unverändert, der Euro notierte bei 1,0868 US-Dollar (-0,03 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25758.99,
-   "change_pct": -0.16
+   "value": 25911.03,
+   "change_pct": 0.59
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6173.87,
-   "change_pct": -0.23
+   "value": 6191.29,
+   "change_pct": 0.28
   },
   {
    "name": "S&P 500",
@@ -132,18 +132,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59342.54,
-   "change_pct": -1.12
+   "value": 59354.99,
+   "change_pct": -1.1
   },
   {
    "name": "Gold (USD)",
-   "value": 3782.5,
-   "change_pct": -0.38
+   "value": 3797.2,
+   "change_pct": 0.0
   },
   {
    "name": "EUR/USD",
-   "value": 1.0862,
-   "change_pct": -0.09
+   "value": 1.0868,
+   "change_pct": -0.03
   }
  ]
 }
