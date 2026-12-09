@@ -1,19 +1,23 @@
 {
- "updated": "2026-12-09T18:13:19+00:00",
+ "updated": "2026-12-09T20:07:55+00:00",
  "ai": true,
  "items": [
   {
    "title": "AfD stellt in Sachsen-Anhalt erstmals einen Ministerpräsidenten",
-   "summary": "Der Landtag wählte AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten. Merz weist im Bundestag zurück, dass CDU-Stimmen geholfen hätten; im In- und Ausland gibt es besorgte Reaktionen.",
+   "summary": "Ulrich Siegmund wurde zum ersten AfD-Ministerpräsidenten gewählt. Die Regierung will Rundfunkstaatsverträge kündigen; Kritik gibt es an Merz, der Hilfe aus der CDU zurückweist.",
    "sources": [
+    "Tagesschau",
     "ZDFheute",
     "Deutsche Welle",
-    "Tagesschau",
-    "BBC World",
     "The Guardian",
-    "France 24"
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
+    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
@@ -23,26 +27,22 @@
      "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-afd-takes-power-in-saxony-anhalt"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Siegmunds Kabinett: Neonazi-Vergangenheit und Rundfunkvertrag in der Kritik",
-   "summary": "Die acht Minister sind allesamt Männer, mehrere haben eine Neonazi-Vergangenheit, darunter der neue Staatskanzleichef Nothdurft. Siegmund will zudem die medienrechtlichen Staatsverträge kündigen.",
+   "title": "Bundestag beschließt Widerspruchslösung bei der Organspende",
+   "summary": "Der Bundestag hat die Widerspruchsregelung beschlossen. Wer nicht widerspricht, gilt künftig als Organspender, da es für Schwerkranke zu wenige Spenderorgane gibt.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -51,89 +51,74 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html"
+     "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/afd-nothdurft-leiter-staatskanzlei-sachsen-anhalt-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierung-in-sachsen-anhalt-wie-radikal-ist-sie/a-80178644?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/bundestag-jeder-wird-zum-organspender/a-80181463?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot vor Ablösung Netanjahus nach Einigung mit Ultraorthodoxen",
-   "summary": "Oppositionsführer Eisenkot einigte sich mit einer ultraorthodoxen Partei auf eine Koalition. Am Donnerstag stimmt die Knesset über die neue Regierung ab; Teile der Justizreform wurden aufgehoben.",
+   "title": "US-Notenbank hebt Leitzins trotz Drucks von Trump an",
+   "summary": "Die Federal Reserve hat den Leitzins um einen Viertelprozentpunkt erhöht, um steigende Preise zu bremsen. Das Weiße Haus hatte zuvor Zinssenkungen gefordert.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
-    "France 24",
-    "The Guardian"
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Schwesig will SPD-Vorsitzende werden",
+   "summary": "Mecklenburg-Vorpommerns Regierungschefin Manuela Schwesig kandidiert für den SPD-Parteivorsitz. Mitte Januar wird die gesamte Parteiführung neu gewählt; zuvor hatte auch Hubertus Heil seine Kandidatur erklärt.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-parteivorsitz-kandidatur-100.html"
+    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
     }
    ]
   },
   {
-   "title": "Iran legt Behörden und Wirtschaft wegen Energiemangels lahm",
-   "summary": "Iran hat Regierungsbüros und Unternehmen für einen Tag geschlossen, um Energie zu sparen. Grund sind Gasengpässe nach US-Angriffen auf die Gasinfrastruktur sowie ein Grippeausbruch.",
+   "title": "Rubio nennt Selenskyj undankbar, Streit um US-Unterstützung für Ukraine",
+   "summary": "Außenminister Rubio warf Selenskyj vor, undankbar zu sein, nachdem dieser den USA mangelnden Siegeswillen unterstellt hatte. Rubio stützt Trumps Drohungen zu Truppen und Ukraine-Hilfen.",
    "sources": [
-    "The Guardian",
     "BBC World",
-    "France 24"
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
-    },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages"
-    }
-   ]
-  },
-  {
-   "title": "Bundestag entscheidet über Widerspruchsregelung bei Organspende",
-   "summary": "Der Bundestag stimmt darüber ab, ob künftig jeder als Organspender gilt, der nicht ausdrücklich widerspricht. Der Ethikrat-Chef spricht sich für die Einführung der Widerspruchslösung aus.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/organspende-widerspruchsloesung-102.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bundestag-stimmt-über-organspende-ab/a-80181463?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte. In den USA gaben S&P 500 (-0,26 Prozent) und Nasdaq (-0,16 Prozent) leicht nach, der Nikkei 225 verlor 1,1 Prozent. Gold stieg um 0,24 Prozent auf 3.806 US-Dollar, der Euro notiert mit 1,0874 US-Dollar nahezu unverändert.",
+ "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte. In den USA gaben der S&P 500 (minus 0,34 Prozent) und der Nasdaq (minus 0,19 Prozent) nach, der Nikkei 225 verlor 1,1 Prozent. Gold stieg um 0,36 Prozent auf 3.811 US-Dollar, der Euro notierte mit 1,088 US-Dollar leicht fester (plus 0,08 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +132,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7238.17,
-   "change_pct": -0.26
+   "value": 7232.6,
+   "change_pct": -0.34
   },
   {
    "name": "Nasdaq",
-   "value": 23987.91,
-   "change_pct": -0.16
+   "value": 23980.03,
+   "change_pct": -0.19
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3806.3,
-   "change_pct": 0.24
+   "value": 3810.8,
+   "change_pct": 0.36
   },
   {
    "name": "EUR/USD",
-   "value": 1.0874,
-   "change_pct": 0.02
+   "value": 1.088,
+   "change_pct": 0.08
   }
  ]
 }
