@@ -1,34 +1,29 @@
 {
- "updated": "2026-12-09T20:07:55+00:00",
+ "updated": "2026-12-09T21:59:35+00:00",
  "ai": true,
  "items": [
   {
-   "title": "AfD stellt in Sachsen-Anhalt erstmals einen Ministerpräsidenten",
-   "summary": "Ulrich Siegmund wurde zum ersten AfD-Ministerpräsidenten gewählt. Die Regierung will Rundfunkstaatsverträge kündigen; Kritik gibt es an Merz, der Hilfe aus der CDU zurückweist.",
+   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt, Merz weist Mitschuld der CDU zurück",
+   "summary": "Der Landtag wählte Ulrich Siegmund zum Ministerpräsidenten, die AfD regiert erstmals ein Bundesland. Kanzler Merz bestreitet im Bundestag, dass CDU-Stimmen geholfen haben, und droht mit Parteiausschluss.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
-    "Deutsche Welle",
     "The Guardian",
+    "Deutsche Welle",
     "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
@@ -42,7 +37,7 @@
   },
   {
    "title": "Bundestag beschließt Widerspruchslösung bei der Organspende",
-   "summary": "Der Bundestag hat die Widerspruchsregelung beschlossen. Wer nicht widerspricht, gilt künftig als Organspender, da es für Schwerkranke zu wenige Spenderorgane gibt.",
+   "summary": "Der Bundestag hat eine Umkehr der bisherigen Regel beschlossen: Wer nicht widerspricht, gilt künftig als Organspender. Tausende Schwerkranke warten bislang oft vergeblich auf ein Spenderorgan.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -64,10 +59,12 @@
    ]
   },
   {
-   "title": "US-Notenbank hebt Leitzins trotz Drucks von Trump an",
-   "summary": "Die Federal Reserve hat den Leitzins um einen Viertelprozentpunkt erhöht, um steigende Preise zu bremsen. Das Weiße Haus hatte zuvor Zinssenkungen gefordert.",
+   "title": "US-Notenbank Fed erhöht den Leitzins trotz Druck von Trump",
+   "summary": "Die Fed hob den Leitzins um einen Viertelprozentpunkt an, um die Inflation einzudämmen. Laut BBC signalisiert sie weitere Erhöhungen für 2027; Trump hatte höhere Zinsen als „sehr unfair“ kritisiert.",
    "sources": [
     "NPR",
+    "BBC World",
+    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
@@ -76,49 +73,57 @@
      "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
+    },
+    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Schwesig will SPD-Vorsitzende werden",
-   "summary": "Mecklenburg-Vorpommerns Regierungschefin Manuela Schwesig kandidiert für den SPD-Parteivorsitz. Mitte Januar wird die gesamte Parteiführung neu gewählt; zuvor hatte auch Hubertus Heil seine Kandidatur erklärt.",
+   "title": "Schwesig kandidiert für den SPD-Parteivorsitz",
+   "summary": "Mecklenburg-Vorpommerns Regierungschefin Manuela Schwesig will SPD-Vorsitzende werden und gab dies auf Instagram bekannt. Mitte Januar wird die SPD-Spitze auf einem Bundesparteitag neu gewählt; auch Ex-Minister Heil tritt an.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-parteivorsitz-kandidatur-100.html"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-parteivorsitz-kandidatur-100.html"
     }
    ]
   },
   {
-   "title": "Rubio nennt Selenskyj undankbar, Streit um US-Unterstützung für Ukraine",
-   "summary": "Außenminister Rubio warf Selenskyj vor, undankbar zu sein, nachdem dieser den USA mangelnden Siegeswillen unterstellt hatte. Rubio stützt Trumps Drohungen zu Truppen und Ukraine-Hilfen.",
+   "title": "Israel: Knesset stimmt über neue Regierung unter Eisenkot ab",
+   "summary": "Oppositionsführer Eisenkot braucht in einem Vertrauensvotum am Donnerstag eine einfache Mehrheit, um Netanjahu abzulösen. Er erweiterte seine Koalition durch eine Einigung mit einer ultraorthodoxen Partei.",
    "sources": [
     "BBC World",
-    "Al Jazeera"
+    "The Guardian"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/rubio-urges-zelenskyy-to-show-us-gratitude-after-trump-remarks?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte. In den USA gaben der S&P 500 (minus 0,34 Prozent) und der Nasdaq (minus 0,19 Prozent) nach, der Nikkei 225 verlor 1,1 Prozent. Gold stieg um 0,36 Prozent auf 3.811 US-Dollar, der Euro notierte mit 1,088 US-Dollar leicht fester (plus 0,08 Prozent).",
+ "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent. In den USA blieben der S&P 500 (+0,01 Prozent) und der Nasdaq (+0,16 Prozent) nahezu unverändert, während der Nikkei 225 um 1,1 Prozent nachgab. Gold stieg um 1,76 Prozent auf 3.864 US-Dollar, der Euro notiert mit 1,0896 Dollar 0,23 Prozent höher.",
  "markets": [
   {
    "name": "DAX",
@@ -132,13 +137,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7232.6,
-   "change_pct": -0.34
+   "value": 7258.07,
+   "change_pct": 0.01
   },
   {
    "name": "Nasdaq",
-   "value": 23980.03,
-   "change_pct": -0.19
+   "value": 24063.38,
+   "change_pct": 0.16
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3810.8,
-   "change_pct": 0.36
+   "value": 3864.0,
+   "change_pct": 1.76
   },
   {
    "name": "EUR/USD",
-   "value": 1.088,
-   "change_pct": 0.08
+   "value": 1.0896,
+   "change_pct": 0.23
   }
  ]
 }
