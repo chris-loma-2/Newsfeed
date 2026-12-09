@@ -1,50 +1,56 @@
 {
- "updated": "2026-12-09T10:48:33+00:00",
+ "updated": "2026-12-09T12:27:02+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt; fünf Stimmen kamen aus anderen Fraktionen. Merz spricht von einer „tiefen Zäsur“, es gab bundesweite Proteste.",
+   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund ist mit fünf Stimmen aus anderen Fraktionen zum Ministerpräsidenten gewählt worden. Kanzler Merz spricht von einer \"tiefen Zäsur\", Tausende protestieren bundesweit.",
    "sources": [
     "Deutsche Welle",
     "ZDFheute",
-    "Tagesschau"
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1698084.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Merz will Mike Mohring nach Posten in AfD-Regierung aus der CDU ausschließen",
-   "summary": "Der Kanzler will Mohring ausschließen, weil dieser einen Posten in Sachsen-Anhalts neuer AfD-Regierung übernimmt. Söder schließt CDU-Stimmen für Siegmund dagegen nicht aus.",
+   "title": "CDU-Streit nach Siegmund-Wahl: Merz will Mohring ausschließen",
+   "summary": "Merz will Mike Mohring aus der CDU ausschließen, weil er einen Posten in der AfD-Regierung übernimmt. Söder schließt CDU-Stimmen für Siegmund nicht aus und widerspricht dem Kanzler.",
    "sources": [
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1698208.html"
     }
    ]
   },
   {
    "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt mindestens 13 Menschen",
-   "summary": "Die vom Iran unterstützte Huthi-Miliz traf den Wolkenkratzer in Riad. Es ist laut Guardian der dritte Angriff auf ein großes Hochhaus der Stadt innerhalb einer Woche.",
+   "summary": "Die vom Iran unterstützte Huthi-Miliz hat das Hochhaus Kingdom Tower in Riad angegriffen, mindestens 13 Menschen wurden verletzt. Es ist der zweite Treffer binnen weniger Tage.",
    "sources": [
     "BBC World",
-    "The Guardian",
     "NPR",
+    "Al Jazeera",
+    "France 24",
     "Deutsche Welle"
    ],
    "links": [
@@ -53,12 +59,16 @@
      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
     },
     {
      "source": "Deutsche Welle",
@@ -67,13 +77,14 @@
    ]
   },
   {
-   "title": "Iran-Krieg belastet Energieversorgung und Luftfahrt",
-   "summary": "Iran schließt Behörden und Betriebe wegen Gasknappheit. Airlines mussten laut einer Studie wegen des Kriegs 73 Millionen Kilometer Umweg fliegen.",
+   "title": "Iran-Krieg belastet Energieversorgung und Luftverkehr",
+   "summary": "Iran legt wegen Treibstoff- und Gasmangel Behörden und Betriebe lahm. Airlines fliegen laut Studie 73 Millionen Kilometer Umweg, zudem verhängen die USA neue Sanktionen gegen den iranischen Ölhandel.",
    "sources": [
     "The Guardian",
     "BBC World",
     "Tagesschau",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -91,39 +102,38 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Israel: Knesset stimmt über Eisenkot-Regierung ab, Netanyahu ruft zu Protest auf",
-   "summary": "Die Vertrauensabstimmung am Donnerstag könnte an einer einzigen Stimme hängen. Eisenkots Bündnis würde Netanyahu ablösen; Eisenkot verhandelt mit einer ultraorthodoxen Partei.",
+   "title": "Israels Knesset kippt Netanjahus Justizreform",
+   "summary": "Die Knesset hat das umstrittene Gesetz von 2025 aufgehoben, was als erster großer Gesetzeserfolg von Eisenkot gilt. Netanjahus Machtbasis schwindet laut Al Jazeera.",
    "sources": [
-    "France 24",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,54 Prozent auf 25.899 Punkte zu, der Euro Stoxx 50 gewann 0,19 Prozent. In den USA stieg der S&P 500 um 0,48 Prozent, der Nasdaq um 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold stieg um 0,11 Prozent auf 3.801 US-Dollar, der Euro notierte bei 1,0868 US-Dollar (-0,03 Prozent).",
+ "markets_summary": "Die Börsen zeigten sich überwiegend leicht fester: Der DAX legte um 0,32 Prozent auf 25.841,98 Punkte zu, der Euro Stoxx 50 blieb bei 0,0 Prozent unverändert. In den USA gewannen der S&P 500 0,48 Prozent und der Nasdaq 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold notierte mit 3.796,7 US-Dollar kaum verändert (-0,01 Prozent), der Euro stand bei 1,0874 US-Dollar (+0,02 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25899.12,
-   "change_pct": 0.54
+   "value": 25841.98,
+   "change_pct": 0.32
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6185.4,
-   "change_pct": 0.19
+   "value": 6174.01,
+   "change_pct": 0.0
   },
   {
    "name": "S&P 500",
@@ -142,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3801.4,
-   "change_pct": 0.11
+   "value": 3796.7,
+   "change_pct": -0.01
   },
   {
    "name": "EUR/USD",
-   "value": 1.0868,
-   "change_pct": -0.03
+   "value": 1.0874,
+   "change_pct": 0.02
   }
  ]
 }
