@@ -1,49 +1,111 @@
 {
- "updated": "2026-12-09T14:47:57+00:00",
+ "updated": "2026-12-09T16:35:06+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund ist zum Ministerpräsidenten gewählt worden. Merz spricht von einer „tiefen Zäsur“, sieht die Demokratie aber nicht gefährdet und bestreitet Stimmen aus der CDU. Tausende demonstrierten.",
+   "title": "AfD stellt mit Siegmund erstmals Ministerpräsidenten in Sachsen-Anhalt",
+   "summary": "Der Landtag wählte AfD-Politiker Ulrich Siegmund zum Ministerpräsidenten. Merz weist Berichte über Stimmen aus der CDU zurück, im Ausland gibt es besorgte Reaktionen, Merkel spricht von einem \"Einschnitt\".",
    "sources": [
-    "Deutsche Welle",
-    "The Guardian",
+    "Tagesschau",
     "ZDFheute",
-    "France 24",
-    "Tagesschau"
+    "BBC World",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
     }
    ]
   },
   {
-   "title": "Iran-Krieg: Teheran legt Behörden still, Houthis treffen Hochhaus in Riad",
-   "summary": "Iran verhängt wegen Energieknappheit einen Stillstand. Die Revolutionsgarden wollen die Straße von Hormus „für immer“ kontrollieren. Ein Houthi-Angriff auf einen Wolkenkratzer in Riad verletzte mindestens 13 Menschen.",
+   "title": "Kabinett Siegmund: Minister mit Neonazi-Vergangenheit, Kündigung der Staatsverträge",
+   "summary": "Siegmund berief acht Männer ins Kabinett, darunter Laurens Nothdurft als Chef der Staatskanzlei mit Neonazi-Vergangenheit. Zudem will er die medienrechtlichen Staatsverträge kündigen.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/sachsenanhalt/afd-landesregierung-ministerpraesident-minister,siegmunds-kabinett-akt-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/afd-nothdurft-leiter-staatskanzlei-sachsen-anhalt-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierung-in-sachsen-anhalt-wie-radikal-ist-sie/a-80178644?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Merz stellt sich im Bundestag nach Siegmund-Wahl, Linke stört mit Plakaten",
+   "summary": "In der hitzigen Regierungsbefragung musste Kanzler Merz Kritik an der Wahl in Sachsen-Anhalt abwehren. Die Linksfraktion protestierte mit Plakaten gegen den neuen AfD-Ministerpräsidenten.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/merz-befragung-tumulte-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/merz-bundestag-regierungsbefragung-sachsen-anhalt-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Eisenkot einigt sich mit Ultraorthodoxen, Knesset kippt Justizreform",
+   "summary": "Oppositionsführer Eisenkot schloss eine Koalitionsvereinbarung mit einer ultraorthodoxen Partei. Am Donnerstag soll die Vertrauensabstimmung zur Ablösung Netanjahus stattfinden; die Knesset hob zudem dessen Justizreform auf.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-israel-s-eisenkot-set-to-oust-netanyahu-after-sealing-deal-with-ultra-orthodox-party"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-israel-koalition-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Iran: Energieengpässe legen Behörden und Wirtschaft lahm",
+   "summary": "Iran ließ Behörden und Betriebe für einen Tag schließen, um Brennstoff zu sparen. Der Krieg und US-Angriffe auf die Gasinfrastruktur belasten die Versorgung, die Führung warnt vor einem schlimmeren Winter.",
    "sources": [
     "The Guardian",
-    "France 24",
-    "Al Jazeera",
-    "NPR",
-    "BBC World"
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
@@ -51,109 +113,37 @@
      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Israels Parlament kippt Teile der Justizreform, Eisenkot sammelt Mehrheit",
-   "summary": "Die Knesset hat eine von Netanjahu getragene Regelung zur Richterernennung aufgehoben. Oppositionsführer Eisenkot erweitert vor einem für Donnerstag angesetzten Misstrauensvotum seine Koalition.",
-   "sources": [
-    "Al Jazeera",
-    "Tagesschau",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "EU stellt schnelle Handelsinstrumente samt „Kill Switch“ vor",
-   "summary": "Die Kommission schlägt Instrumente vor, um bei Bedarf Marktzugang zu beschränken und Abhängigkeiten im Handel frühzeitig zu begegnen. Analysten fragen, ob das abschreckt oder einen Handelskrieg befördert.",
-   "sources": [
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Iran hinter Cyberangriff auf britische Firma, Hackerangriffe auf Wasserwerke in den USA",
-   "summary": "Laut britischem Sicherheitsminister Jarvis steckt „sehr wahrscheinlich“ Iran hinter einer globalen Cyberkampagne im Juli. In den USA waren laut Forschern Tausende Wasseranlagen betroffen, nicht nur Hunderte.",
-   "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
+     "url": "https://www.france24.com/en/video/20261209-economic-asphyxiation-iran-shuts-govt-amid-energy-shortages"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,77 Prozent auf 25.956,59 Punkte zu, der Euro Stoxx 50 gewann 0,47 Prozent. In den USA stiegen der S&P 500 um 0,19 und der Nasdaq um 0,06 Prozent, während der Nikkei 225 um 1,10 Prozent nachgab. Gold stieg um 0,31 Prozent auf 3.808,90 US-Dollar, der Euro notierte mit 1,0884 Dollar um 0,12 Prozent höher.",
+ "markets_summary": "Der DAX legte um 1,08 Prozent auf 26.037,96 Punkte zu, der Euro Stoxx 50 gewann 0,8 Prozent auf 6.223,24 Punkte. In den USA bewegten sich die Indizes kaum: Der S&P 500 gab 0,01 Prozent nach, der Nasdaq stieg um 0,15 Prozent. Der Nikkei 225 verlor 1,1 Prozent, Gold stieg um 0,33 Prozent auf 3.809,80 US-Dollar, der Euro notierte mit 1,088 Dollar 0,08 Prozent höher.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25956.59,
-   "change_pct": 0.77
+   "value": 26037.96,
+   "change_pct": 1.08
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6202.64,
-   "change_pct": 0.47
+   "value": 6223.24,
+   "change_pct": 0.8
   },
   {
    "name": "S&P 500",
-   "value": 7271.02,
-   "change_pct": 0.19
+   "value": 7256.71,
+   "change_pct": -0.01
   },
   {
    "name": "Nasdaq",
-   "value": 24039.39,
-   "change_pct": 0.06
+   "value": 24062.02,
+   "change_pct": 0.15
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3808.9,
-   "change_pct": 0.31
+   "value": 3809.8,
+   "change_pct": 0.33
   },
   {
    "name": "EUR/USD",
-   "value": 1.0884,
-   "change_pct": 0.12
+   "value": 1.088,
+   "change_pct": 0.08
   }
  ]
 }
