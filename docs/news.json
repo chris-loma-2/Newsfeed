@@ -1,14 +1,16 @@
 {
- "updated": "2026-12-09T12:27:02+00:00",
+ "updated": "2026-12-09T14:47:57+00:00",
  "ai": true,
  "items": [
   {
    "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund ist mit fünf Stimmen aus anderen Fraktionen zum Ministerpräsidenten gewählt worden. Kanzler Merz spricht von einer \"tiefen Zäsur\", Tausende protestieren bundesweit.",
+   "summary": "Ulrich Siegmund ist zum Ministerpräsidenten gewählt worden. Merz spricht von einer „tiefen Zäsur“, sieht die Demokratie aber nicht gefährdet und bestreitet Stimmen aus der CDU. Tausende demonstrierten.",
    "sources": [
     "Deutsche Welle",
+    "The Guardian",
     "ZDFheute",
-    "Al Jazeera"
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -16,75 +18,32 @@
      "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/09/europe-ukraine-russia-trump-zelenskyy-us-germany-merz-afd-sweden-latest-news-updates"
+    },
+    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/thousands-protest-afds-historic-rise-to-power-in-german-state?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "CDU-Streit nach Siegmund-Wahl: Merz will Mohring ausschließen",
-   "summary": "Merz will Mike Mohring aus der CDU ausschließen, weil er einen Posten in der AfD-Regierung übernimmt. Söder schließt CDU-Stimmen für Siegmund nicht aus und widerspricht dem Kanzler.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-thousands-rally-across-germany-after-far-right-takes-power-in-saxony-anhalt"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1698208.html"
+     "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-102.html"
     }
    ]
   },
   {
-   "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt mindestens 13 Menschen",
-   "summary": "Die vom Iran unterstützte Huthi-Miliz hat das Hochhaus Kingdom Tower in Riad angegriffen, mindestens 13 Menschen wurden verletzt. Es ist der zweite Treffer binnen weniger Tage.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "Al Jazeera",
-    "France 24",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/damage-seen-at-saudi-arabias-kingdom-tower-after-houthi-attack?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261209-houthis-strike-iconic-saudi-skyscraper-second-hit-in-less-than-a-week"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-13-verletzte-durch-huthi-angriff-auf-riad/a-80175288?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Iran-Krieg belastet Energieversorgung und Luftverkehr",
-   "summary": "Iran legt wegen Treibstoff- und Gasmangel Behörden und Betriebe lahm. Airlines fliegen laut Studie 73 Millionen Kilometer Umweg, zudem verhängen die USA neue Sanktionen gegen den iranischen Ölhandel.",
+   "title": "Iran-Krieg: Teheran legt Behörden still, Houthis treffen Hochhaus in Riad",
+   "summary": "Iran verhängt wegen Energieknappheit einen Stillstand. Die Revolutionsgarden wollen die Straße von Hormus „für immer“ kontrollieren. Ein Houthi-Angriff auf einen Wolkenkratzer in Riad verletzte mindestens 13 Menschen.",
    "sources": [
     "The Guardian",
-    "BBC World",
-    "Tagesschau",
-    "Deutsche Welle",
-    "Al Jazeera"
+    "France 24",
+    "Al Jazeera",
+    "NPR",
+    "BBC World"
    ],
    "links": [
     {
@@ -92,58 +51,109 @@
      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/luftfahrt-umwege-irankrieg-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/luftfahrt-irankrieg-zwingt-airlines-zu-millionen-extra-kilometern/a-80175716?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261209-iran-declares-public-holiday-govt-shutdown-amid-energy-shortages"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/new-us-sanctions-on-irans-oil-trade-what-are-they-whom-do-they-target?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/iran-declares-strait-of-hormuz-will-remain-under-its-control?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6070451/houthi-strike-skyscraper-saudi-capital"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Israels Knesset kippt Netanjahus Justizreform",
-   "summary": "Die Knesset hat das umstrittene Gesetz von 2025 aufgehoben, was als erster großer Gesetzeserfolg von Eisenkot gilt. Netanjahus Machtbasis schwindet laut Al Jazeera.",
+   "title": "Israels Parlament kippt Teile der Justizreform, Eisenkot sammelt Mehrheit",
+   "summary": "Die Knesset hat eine von Netanjahu getragene Regelung zur Richterernennung aufgehoben. Oppositionsführer Eisenkot erweitert vor einem für Donnerstag angesetzten Misstrauensvotum seine Koalition.",
    "sources": [
-    "Al Jazeera"
+    "Al Jazeera",
+    "Tagesschau",
+    "BBC World"
    ],
    "links": [
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/9/israels-knesset-overturns-netanyahus-judicial-reforms?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/9-12-clip-israel-knesset-repeals-netanyahu-judicial-selection-law?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-parlament-kippt-justizreform-teilweise-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "EU stellt schnelle Handelsinstrumente samt „Kill Switch“ vor",
+   "summary": "Die Kommission schlägt Instrumente vor, um bei Bedarf Marktzugang zu beschränken und Abhängigkeiten im Handel frühzeitig zu begegnen. Analysten fragen, ob das abschreckt oder einen Handelskrieg befördert.",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/09/european-commission-reveals-rapid-action-trade-war-tools-including-kill-switch"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/eus-trade-kill-switch-a-deterrent-or-a-step-towards-a-trade-war?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Iran hinter Cyberangriff auf britische Firma, Hackerangriffe auf Wasserwerke in den USA",
+   "summary": "Laut britischem Sicherheitsminister Jarvis steckt „sehr wahrscheinlich“ Iran hinter einer globalen Cyberkampagne im Juli. In den USA waren laut Forschern Tausende Wasseranlagen betroffen, nicht nur Hunderte.",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/09/iran-highly-likely-behind-cyber-attack-uk-company-security-minister"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/iran-highly-likely-behind-cyberattack-hitting-industrial-devices-uk-says?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6069939/cyberattack-water-facilities-research"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich überwiegend leicht fester: Der DAX legte um 0,32 Prozent auf 25.841,98 Punkte zu, der Euro Stoxx 50 blieb bei 0,0 Prozent unverändert. In den USA gewannen der S&P 500 0,48 Prozent und der Nasdaq 0,84 Prozent, während der Nikkei 225 um 1,1 Prozent nachgab. Gold notierte mit 3.796,7 US-Dollar kaum verändert (-0,01 Prozent), der Euro stand bei 1,0874 US-Dollar (+0,02 Prozent).",
+ "markets_summary": "Der DAX legte um 0,77 Prozent auf 25.956,59 Punkte zu, der Euro Stoxx 50 gewann 0,47 Prozent. In den USA stiegen der S&P 500 um 0,19 und der Nasdaq um 0,06 Prozent, während der Nikkei 225 um 1,10 Prozent nachgab. Gold stieg um 0,31 Prozent auf 3.808,90 US-Dollar, der Euro notierte mit 1,0884 Dollar um 0,12 Prozent höher.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25841.98,
-   "change_pct": 0.32
+   "value": 25956.59,
+   "change_pct": 0.77
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6174.01,
-   "change_pct": 0.0
+   "value": 6202.64,
+   "change_pct": 0.47
   },
   {
    "name": "S&P 500",
-   "value": 7257.08,
-   "change_pct": 0.48
+   "value": 7271.02,
+   "change_pct": 0.19
   },
   {
    "name": "Nasdaq",
-   "value": 24026.1,
-   "change_pct": 0.84
+   "value": 24039.39,
+   "change_pct": 0.06
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3796.7,
-   "change_pct": -0.01
+   "value": 3808.9,
+   "change_pct": 0.31
   },
   {
    "name": "EUR/USD",
-   "value": 1.0874,
-   "change_pct": 0.02
+   "value": 1.0884,
+   "change_pct": 0.12
   }
  ]
 }
