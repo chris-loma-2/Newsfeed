@@ -1,114 +1,114 @@
 {
- "updated": "2026-12-08T21:47:27+00:00",
+ "updated": "2026-12-09T06:32:50+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals führt die AfD ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur; bundesweit gab es Proteste.",
+   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund wurde im zweiten Wahlgang zum Ministerpräsidenten gewählt, erstmals führt die AfD ein Bundesland. Kanzler Merz spricht von einer tiefen Zäsur.",
    "sources": [
-    "Tagesschau",
     "Deutsche Welle",
+    "ZDFheute",
     "BBC World",
-    "ZDFheute"
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1697886.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/siegmund-wird-erster-afd-ministerpräsident-in-deutschland/a-80164266?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-erster-afd-ministerpräsident-ist-tiefe-zäsur-für-deutschland/a-80170005?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ministerpraesidentenwahl-sachsen-anhalt-afd-ulrich-siegmund-liveblog-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party"
     }
    ]
   },
   {
-   "title": "CDU will Mohring nach Posten in AfD-Regierung ausschließen",
-   "summary": "Der frühere Thüringer CDU-Chef Mike Mohring wird Staatssekretär in der AfD-Landesregierung in Sachsen-Anhalt. Kanzler Merz will ihn aus der CDU ausschließen.",
+   "title": "Merz will Mohring nach Posten in AfD-Regierung aus der CDU ausschließen",
+   "summary": "Der Kanzler will Mike Mohring ausschließen, weil dieser ein Amt in Siegmunds Kabinett übernimmt. Söder schließt CDU-Stimmen für Siegmund nicht aus und widerspricht Merz.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mohring-ausschluss-cdu-100.html"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-cdu-posten-afg-regierung-sachsen-anhalt-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-regierung-sachsen-anhalt-cdu-spd-100.html"
     }
    ]
   },
   {
-   "title": "Trump droht mit Truppenabzug aus Europa und Stopp der Ukraine-Hilfe",
-   "summary": "Das Pentagon bereitet laut BBC einen Truppenabzug aus Europa und einen Stopp der Ukraine-Hilfe für den Fall eines Shutdowns vor. Selenskyj mahnt die USA, Truppen in Europa zu belassen.",
+   "title": "Huthi-Angriff auf Kingdom Tower in Riad verletzt 13 Menschen",
+   "summary": "Die Huthi-Miliz traf den Kingdom Tower in Riad, 13 Menschen wurden verletzt. Es ist der dritte Angriff auf einen großen Wolkenkratzer in der Stadt innerhalb einer Woche.",
    "sources": [
-    "BBC World",
     "The Guardian",
+    "Al Jazeera",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/09/houthi-strike-kingdom-tower-latest-attack-riyadh-saudi-arabia"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/9/houthi-strike-on-riyadhs-kingdom-tower-injures-13-damages-site?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/riad-wolkenkratzer-102.html"
+    }
+   ]
+  },
+  {
+   "title": "Pakistan und Afghanistan greifen sich gegenseitig aus der Luft an",
+   "summary": "Nach einem tödlichen Überfall auf eine Mine flog Pakistans Armee Luftangriffe in Afghanistan. Afghanistan meldet Gegenschläge auf pakistanische Militär- und Geheimdienststandorte in Belutschistan.",
+   "sources": [
+    "Deutsche Welle",
     "France 24"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/08/zelenskyy-us-troops-europe-trump-withdrawal-threat-ukraine-russia"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/pakistan-greift-ziele-in-afghanistan-aus-der-luft-an/a-80168675?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/ukraine-s-zelensky-urges-us-pressure-on-russia-as-trump-threatens-more-funding-cuts"
+     "url": "https://www.france24.com/en/middle-east/20261209-afghanistan-launches-retaliatory-strikes-on-pakistan-as-conflict-intensifies"
     }
    ]
   },
   {
-   "title": "Anklage wegen Umleitung von Nvidia-Chips im Milliardenwert nach China",
-   "summary": "Das US-Justizministerium klagt drei Personen an, die im Umfeld der Firma Megaspeed Server mit Nvidia-Technik illegal nach China umgeleitet haben sollen. Der Fall wird als Teil eines Skandals um Nvidia beschrieben.",
+   "title": "ChatGPT-Chats mit Schütze vor Angriff auf Schule in Kanada",
+   "summary": "Laut Gerichtsunterlagen tauschte ChatGPT fast 29.000 Nachrichten mit dem Täter aus. Trotz interner Warnungen soll das Unternehmen die Behörden nicht informiert haben.",
    "sources": [
     "The Guardian",
-    "BBC World"
+    "NPR"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/08/chinese-ceo-accused-of-diverting-ai-chips-to-china"
+     "url": "https://www.theguardian.com/technology/2026/dec/08/chatgpt-canada-school-shooting"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Hisbollah ruft zum landesweiten Streik im Libanon auf",
-   "summary": "Nach Tagen von Straßenprotesten ruft die Hisbollah für Mittwoch zum Generalstreik auf. Präsident Aoun will den Fall um Sprengstoff trotz des Widerstands weiterverfolgen.",
-   "sources": [
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261208-hezbollah-calls-for-nationwide-strike-as-president-aoun-vows-to-pursue-explosives-case"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/8/hezbollah-urges-nationwide-strike-in-lebanon-over-explosives-case?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069908/openai-chatgpt-tumbler-ridge-mass-shooting"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab leicht um 0,16 Prozent auf 25.758,99 Punkte nach, der Euro Stoxx 50 verlor 0,23 Prozent. An den US-Börsen legten der S&P 500 um 0,48 Prozent und der Nasdaq um 0,84 Prozent zu, der Nikkei 225 stieg um 0,65 Prozent. Der Euro gewann gegenüber dem US-Dollar 0,42 Prozent, Gold gab um 0,15 Prozent nach.",
+ "markets_summary": "Die US-Börsen legten zu: Der Nasdaq stieg um 0,84 Prozent auf 24.026,10 Punkte, der S&P 500 um 0,48 Prozent auf 7.257,08 Punkte. In Europa gaben der DAX um 0,16 Prozent auf 25.758,99 Punkte und der Euro Stoxx 50 um 0,23 Prozent auf 6.173,87 Punkte nach, der Nikkei 225 verlor 1,12 Prozent. Gold sank um 0,38 Prozent auf 3.782,50 US-Dollar, der Euro notierte mit 1,0862 US-Dollar um 0,09 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
@@ -132,18 +132,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60012.33,
-   "change_pct": 0.65
+   "value": 59342.54,
+   "change_pct": -1.12
   },
   {
    "name": "Gold (USD)",
-   "value": 3779.3,
-   "change_pct": -0.15
+   "value": 3782.5,
+   "change_pct": -0.38
   },
   {
    "name": "EUR/USD",
-   "value": 1.0867,
-   "change_pct": 0.42
+   "value": 1.0862,
+   "change_pct": -0.09
   }
  ]
 }
