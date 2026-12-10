@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-10T14:50:26+00:00",
+ "updated": "2026-12-10T16:32:27+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident Siegmund bei Ministerpräsidentenkonferenz",
-   "summary": "Ulrich Siegmund nimmt als gewählter AfD-Ministerpräsident von Sachsen-Anhalt erstmals an der Ministerpräsidentenkonferenz teil. Die AfD-Fraktion will Rundfunkverträge kündigen; laut ZDF-Politbarometer lehnt eine klare Mehrheit die AfD-Regierung ab.",
+   "title": "Erster AfD-Ministerpräsident Siegmund nimmt an Länderchefkonferenz teil",
+   "summary": "Ulrich Siegmund (AfD) nahm als neu gewählter Ministerpräsident Sachsen-Anhalts erstmals an der Ministerpräsidentenkonferenz teil. Die AfD-Fraktion beantragt die Kündigung der Medienstaatsverträge, der Finanzminister verhängt eine Haushaltssperre.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -26,19 +26,53 @@
    ]
   },
   {
-   "title": "Israels Knesset stimmt über Regierung unter Gadi Eisenkot ab",
-   "summary": "Der frühere Militärchef Eisenkot soll Netanjahu als Ministerpräsident ablösen und eine Koalition von links bis rechts führen. Er wird laut Berichten knapp die Mehrheit erreichen; Netanjahu ruft seine Anhänger zum Kampf auf.",
+   "title": "Putin gibt sich bei Jahrespressekonferenz siegessicher",
+   "summary": "Putin nannte die Einnahme des Donbass „unausweichlich“, nannte keinen Zeitplan für ein Kriegsende und verwies auf die Überlegenheit Russlands bei taktischen Atomwaffen. Ein russischer Luftangriff traf ein Einkaufszentrum in Tschernihiw.",
    "sources": [
-    "France 24",
+    "Tagesschau",
+    "BBC World",
     "The Guardian",
     "NPR",
-    "Deutsche Welle"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/putin-donbass-100.html"
     },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Knesset stimmt über Regierung unter Gadi Eisenkot ab",
+   "summary": "Das Parlament entscheidet über eine neue Regierung unter dem früheren Militärchef Eisenkot, die Netanjahu ablösen würde. Berichten zufolge handelt es sich um eine Minderheitsregierung aus sehr unterschiedlichen politischen Lagern.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Deutsche Welle",
+    "France 24"
+   ],
+   "links": [
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
@@ -49,43 +83,20 @@
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Putin gibt sich bei Jahrespressekonferenz kompromisslos",
-   "summary": "Russlands Präsident Putin sieht sein Land in der Ukraine auf dem Vormarsch und nennt keinen Zeitplan für ein Kriegsende. Er verwies auf Russlands Überlegenheit bei taktischen Atomwaffen gegenüber der NATO.",
-   "sources": [
-    "The Guardian",
-    "NPR",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
+     "url": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter"
+     "url": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum"
     }
    ]
   },
   {
-   "title": "Fed erhöht Zinsen trotz Kritik von Trump",
-   "summary": "Die US-Notenbank hebt die Zinsen an und stellt sich damit gegen Forderungen von Präsident Trump. Die Inflation in den USA lag im November bei 3,7 Prozent.",
+   "title": "Fed erhöht Zinsen trotz Kritik Trumps, US-Inflation bei 3,7 Prozent",
+   "summary": "Die US-Notenbank hob die Zinsen an und widersetzte sich damit den Forderungen von Präsident Trump. Die Inflation lag im November bei 3,7 Prozent und damit im Rahmen der Erwartungen.",
    "sources": [
     "Deutsche Welle",
+    "Al Jazeera",
     "NPR"
    ],
    "links": [
@@ -94,56 +105,55 @@
      "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
     }
    ]
   },
   {
-   "title": "Nvidia-Chef Huang nach mutmaßlicher China-Spionageaffäre unter Druck",
-   "summary": "Nvidia kürzt das Gehalt von Konzernchef Jensen Huang auf einen Dollar und warnt vor möglichen Strafen. Huang sagt heute in einer geheimen Anhörung vor US-Abgeordneten aus.",
+   "title": "EU verschiebt Entscheidung über Haushalt auf Januar",
+   "summary": "Die EU konnte sich nicht auf den Haushalt von bis zu zwei Billionen Euro einigen; die Entscheidung wurde auf Januar vertagt. Auch die Gespräche zur Ukraine-Finanzierung für 2027 wurden verschoben.",
    "sources": [
-    "BBC World",
-    "NPR",
-    "France 24"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,45 Prozent auf 25.858 Punkte, der Euro Stoxx 50 0,41 Prozent auf 6.185 Punkte. In den USA fiel der S&P 500 um 0,36 Prozent, während der Nasdaq mit plus 0,08 Prozent knapp im Plus lag; der Nikkei 225 legte um 0,77 Prozent zu. Der Euro gab um 0,51 Prozent auf 1,0811 US-Dollar nach, Gold verbilligte sich um 0,21 Prozent auf 3.794 US-Dollar.",
+ "markets_summary": "Die Börsen gaben deutlich nach: Der DAX schloss mit 25.660 Punkten 1,21 Prozent im Minus, der Euro Stoxx 50 verlor 1,26 Prozent. An der Wall Street fielen der S&P 500 um 1,79 Prozent und der Nasdaq um 1,68 Prozent. Der Nikkei legte um 0,77 Prozent zu, Gold gab um 0,91 Prozent nach und der Euro verlor 0,66 Prozent auf 1,0794 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25858.32,
-   "change_pct": -0.45
+   "value": 25660.44,
+   "change_pct": -1.21
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6185.12,
-   "change_pct": -0.41
+   "value": 6132.11,
+   "change_pct": -1.26
   },
   {
    "name": "S&P 500",
-   "value": 7231.74,
-   "change_pct": -0.36
+   "value": 7128.14,
+   "change_pct": -1.79
   },
   {
    "name": "Nasdaq",
-   "value": 24081.67,
-   "change_pct": 0.08
+   "value": 23659.88,
+   "change_pct": -1.68
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3794.0,
-   "change_pct": -0.21
+   "value": 3767.1,
+   "change_pct": -0.91
   },
   {
    "name": "EUR/USD",
-   "value": 1.0811,
-   "change_pct": -0.51
+   "value": 1.0794,
+   "change_pct": -0.66
   }
  ]
 }
