@@ -1,61 +1,94 @@
 {
- "updated": "2026-12-10T20:19:58+00:00",
+ "updated": "2026-12-10T22:09:28+00:00",
  "ai": true,
  "items": [
   {
-   "title": "AfD-Politiker Siegmund als Ministerpräsident bei Ministerpräsidentenkonferenz",
-   "summary": "Erstmals nimmt ein AfD-Regierungschef an der MPK teil. Die Länder schließen eine Zusammenarbeit mit der AfD-Regierung in Sachsen-Anhalt aus; Finanzminister Kurth verhängt eine Haushaltssperre.",
+   "title": "Gadi Eisenkot löst Netanjahu als Israels Premierminister ab",
+   "summary": "Die Knesset sprach der Regierung des Oppositionsführers und früheren Generalstabschefs Eisenkot mit 58 zu 50 Stimmen das Vertrauen aus. Er wurde vereidigt und kündigte an, die Spaltung des Landes überwinden zu wollen.",
    "sources": [
     "Tagesschau",
+    "Al Jazeera",
     "The Guardian",
-    "Deutsche Welle",
-    "ZDFheute"
+    "France 24",
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699240.html"
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund",
+   "summary": "Die Länder schließen eine Zusammenarbeit mit der AfD-Regierung in Sachsen-Anhalt aus, wollen aber eine gemeinsame Linie finden. Finanzminister Kurth verhängte eine Haushaltssperre.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Israel vor Machtwechsel: Knesset stimmt über Eisenkot als Ministerpräsident ab",
-   "summary": "Im Parlament in Jerusalem entscheidet sich, ob Gadi Eisenkot Netanjahu als Ministerpräsident ablöst. Netanjahu kündigt an, eine Regierung Eisenkot werde bald zerbrechen.",
+   "title": "SPD-Spitze: Klingbeil erwägt Rückzug, Bovenschulte als Nachfolger im Gespräch",
+   "summary": "Laut ARD-Hauptstadtstudio erwägt Lars Klingbeil einen Rückzug vom SPD-Vorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger im Blick. Auch Manuela Schwesig will den Vorsitz.",
    "sources": [
-    "The Guardian",
-    "Deutsche Welle",
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699236.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-kandidaten-schwesig-100.html"
     }
    ]
   },
   {
-   "title": "Putin hält Eroberung der Ostukraine für unausweichlich",
-   "summary": "In seiner jährlichen Pressekonferenz kündigt Putin an, den Krieg bis zum Sieg fortzusetzen, und verweist auf Fortschritte im Donezk-Gebiet sowie auf Russlands Atomwaffen.",
+   "title": "Putin: Eroberung der Ostukraine \"unvermeidlich\"",
+   "summary": "Bei seiner Jahrespressekonferenz kündigte Putin an, den Krieg bis zum Sieg fortzusetzen, und nannte das Frühjahr als Ziel für die volle Kontrolle über Donezk. Zudem verwies er auf Russlands Atomwaffenarsenal.",
    "sources": [
     "BBC World",
     "NPR",
@@ -82,26 +115,8 @@
    ]
   },
   {
-   "title": "Fed erhöht Zinsen trotz Kritik von Trump, US-Inflation bei 3,7 Prozent",
-   "summary": "Die US-Notenbank hebt die Zinsen entgegen den Forderungen des Präsidenten an. Die Inflation lag im November bei 3,7 Prozent, obwohl die Benzinpreise fielen.",
-   "sources": [
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
-    }
-   ]
-  },
-  {
    "title": "Trump will Zollpause mit China verlängern",
-   "summary": "Die derzeitige Zollpause im Streit zwischen den USA und China endet im Januar. Trump will sie verlängern, weitere Gespräche sind geplant.",
+   "summary": "Die Pause im Zollstreit zwischen den USA und China endet im Januar. US-Präsident Trump will sie verlängern, weitere Gespräche sind geplant.",
    "sources": [
     "Tagesschau"
    ],
@@ -113,7 +128,7 @@
    ]
   }
  ],
- "markets_summary": "An den Börsen dominierten Verluste: Der DAX gab 1,43 Prozent auf 25.605 Punkte nach, der Euro Stoxx 50 verlor 1,44 Prozent. In den USA fielen der S&P 500 um 2,72 Prozent und der Nasdaq um 2,83 Prozent, während der Nikkei 225 um 0,77 Prozent zulegte. Gold sank um 2,12 Prozent auf 3.721 US-Dollar, der Euro lag mit 1,0762 Dollar um 0,96 Prozent im Minus.",
+ "markets_summary": "Die Börsen standen unter deutlichem Druck: Der DAX fiel um 1,43 Prozent auf 25.605 Punkte, der Euro Stoxx 50 um 1,44 Prozent. An der Wall Street verloren der S&P 500 2,91 Prozent und der Nasdaq 3,03 Prozent. Gold gab um 2,56 Prozent auf 3.704,5 US-Dollar nach, der Euro schwächte sich um 0,85 Prozent auf 1,0774 US-Dollar ab; nur der Nikkei 225 legte um 0,77 Prozent zu.",
  "markets": [
   {
    "name": "DAX",
@@ -127,13 +142,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7060.7,
-   "change_pct": -2.72
+   "value": 7046.57,
+   "change_pct": -2.91
   },
   {
    "name": "Nasdaq",
-   "value": 23382.56,
-   "change_pct": -2.83
+   "value": 23334.34,
+   "change_pct": -3.03
   },
   {
    "name": "Nikkei 225",
@@ -142,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3721.3,
-   "change_pct": -2.12
+   "value": 3704.5,
+   "change_pct": -2.56
   },
   {
    "name": "EUR/USD",
-   "value": 1.0762,
-   "change_pct": -0.96
+   "value": 1.0774,
+   "change_pct": -0.85
   }
  ]
 }
