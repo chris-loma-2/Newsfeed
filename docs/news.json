@@ -1,40 +1,95 @@
 {
- "updated": "2026-12-10T16:32:27+00:00",
+ "updated": "2026-12-10T18:20:18+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident Siegmund nimmt an Länderchefkonferenz teil",
-   "summary": "Ulrich Siegmund (AfD) nahm als neu gewählter Ministerpräsident Sachsen-Anhalts erstmals an der Ministerpräsidentenkonferenz teil. Die AfD-Fraktion beantragt die Kündigung der Medienstaatsverträge, der Finanzminister verhängt eine Haushaltssperre.",
+   "title": "Israels Knesset stimmt über Minderheitsregierung unter Eisenkot ab",
+   "summary": "Der frühere Militärchef Gadi Eisenkot will Netanjahu als Ministerpräsident ablösen. Das Parlament stimmt über seine Minderheitskoalition ab; Netanjahu sagt, sie werde bald scheitern.",
+   "sources": [
+    "Deutsche Welle",
+    "The Guardian",
+    "Al Jazeera",
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkot-addresses-knesset-ahead-of-confidence-vote-to-unseat-netanyahu?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261210-replay-israel-s-eisenkot-addresses-knesset-ahead-of-vote-on-new-govt"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1699040.html"
+    }
+   ]
+  },
+  {
+   "title": "Erster AfD-Ministerpräsident Siegmund nimmt an Ministerpräsidentenkonferenz teil",
+   "summary": "Ulrich Siegmund aus Sachsen-Anhalt ist erstmals bei der Runde der 16 Länderchefs in Berlin dabei. Die anderen Länderchefs sind uneins über den Umgang mit ihm.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Al Jazeera"
+    "The Guardian",
+    "Al Jazeera",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1698972.html"
+     "url": "https://www.tagesschau.de/video/video-1699034.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/afd-leader-joins-talks-with-state-premiers-for-first-time?traffic_source=rss"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Sachsen-Anhalt: Haushaltssperre und geplante Kündigung der Medienstaatsverträge",
+   "summary": "Finanzminister Peter Kurth stoppt wegen der unklaren Finanzlage Ausgaben ohne rechtliche Verpflichtung. Die AfD-Fraktion beantragt zudem die Kündigung der Medienstaatsverträge.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/kurth-haushaltssperre-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-haushaltssperre-afd-100.html"
     }
    ]
   },
   {
    "title": "Putin gibt sich bei Jahrespressekonferenz siegessicher",
-   "summary": "Putin nannte die Einnahme des Donbass „unausweichlich“, nannte keinen Zeitplan für ein Kriegsende und verwies auf die Überlegenheit Russlands bei taktischen Atomwaffen. Ein russischer Luftangriff traf ein Einkaufszentrum in Tschernihiw.",
+   "summary": "Putin nennt die Einnahme des Donbass „unausweichlich“ und nennt keinen Zeitplan für ein Kriegsende. Er verweist auf Russlands große Zahl an taktischen Atomwaffen.",
    "sources": [
     "Tagesschau",
     "BBC World",
     "The Guardian",
     "NPR",
-    "France 24",
-    "Al Jazeera"
+    "France 24"
    ],
    "links": [
     {
@@ -56,104 +111,54 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261210-putin-declines-to-give-timeline-to-end-ukraine-war-at-annual-end-of-year-news-conference"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Israel: Knesset stimmt über Regierung unter Gadi Eisenkot ab",
-   "summary": "Das Parlament entscheidet über eine neue Regierung unter dem früheren Militärchef Eisenkot, die Netanjahu ablösen würde. Berichten zufolge handelt es sich um eine Minderheitsregierung aus sehr unterschiedlichen politischen Lagern.",
+   "title": "US-Inflation liegt im November bei 3,7 Prozent, Fed erhöht Zinsen",
+   "summary": "Die Teuerung bleibt trotz sinkender Benzinpreise hoch und entspricht den Erwartungen. Die Fed erhöhte die Zinsen entgegen den Forderungen von US-Präsident Trump.",
    "sources": [
-    "The Guardian",
     "NPR",
-    "Deutsche Welle",
-    "France 24"
+    "Al Jazeera",
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
-    },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/israel-strange-coalition-of-different-ideologies-and-political-outlooks-across-political-spectrum"
-    }
-   ]
-  },
-  {
-   "title": "Fed erhöht Zinsen trotz Kritik Trumps, US-Inflation bei 3,7 Prozent",
-   "summary": "Die US-Notenbank hob die Zinsen an und widersetzte sich damit den Forderungen von Präsident Trump. Die Inflation lag im November bei 3,7 Prozent und damit im Rahmen der Erwartungen.",
-   "sources": [
-    "Deutsche Welle",
-    "Al Jazeera",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/10/us-consumer-inflation-eases-slightly-in-november-but-stays-stubbornly-high?traffic_source=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
-    }
-   ]
-  },
-  {
-   "title": "EU verschiebt Entscheidung über Haushalt auf Januar",
-   "summary": "Die EU konnte sich nicht auf den Haushalt von bis zu zwei Billionen Euro einigen; die Entscheidung wurde auf Januar vertagt. Auch die Gespräche zur Ukraine-Finanzierung für 2027 wurden verschoben.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-gipfel-verschoben-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/eu-delays-budget-talks-to-january-as-spain-unable-to-negotiate?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben deutlich nach: Der DAX schloss mit 25.660 Punkten 1,21 Prozent im Minus, der Euro Stoxx 50 verlor 1,26 Prozent. An der Wall Street fielen der S&P 500 um 1,79 Prozent und der Nasdaq um 1,68 Prozent. Der Nikkei legte um 0,77 Prozent zu, Gold gab um 0,91 Prozent nach und der Euro verlor 0,66 Prozent auf 1,0794 US-Dollar.",
+ "markets_summary": "Die Börsen gaben deutlich nach: Der DAX verlor 1,43 Prozent auf 25.605 Punkte, der Euro Stoxx 50 fiel um 1,44 Prozent. In den USA sanken der S&P 500 um 2,43 Prozent und der Nasdaq um 2,47 Prozent, Gold gab um 1,41 Prozent nach, der Euro um 0,66 Prozent zum Dollar. Nur der Nikkei 225 legte um 0,77 Prozent zu; die Meldungen nennen als Hintergrund die Zinserhöhung der Fed und die weiter hohe US-Inflation.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25660.44,
-   "change_pct": -1.21
+   "value": 25605.05,
+   "change_pct": -1.43
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6132.11,
-   "change_pct": -1.26
+   "value": 6120.96,
+   "change_pct": -1.44
   },
   {
    "name": "S&P 500",
-   "value": 7128.14,
-   "change_pct": -1.79
+   "value": 7081.99,
+   "change_pct": -2.43
   },
   {
    "name": "Nasdaq",
-   "value": 23659.88,
-   "change_pct": -1.68
+   "value": 23469.77,
+   "change_pct": -2.47
   },
   {
    "name": "Nikkei 225",
@@ -162,8 +167,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3767.1,
-   "change_pct": -0.91
+   "value": 3748.1,
+   "change_pct": -1.41
   },
   {
    "name": "EUR/USD",
