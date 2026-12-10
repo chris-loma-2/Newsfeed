@@ -1,108 +1,71 @@
 {
- "updated": "2026-12-10T06:40:38+00:00",
+ "updated": "2026-12-10T09:04:42+00:00",
  "ai": true,
  "items": [
   {
-   "title": "AfD stellt erstmals Ministerpräsidenten: Siegmund in Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund (AfD) ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt worden und nimmt erstmals an der Ministerpräsidentenkonferenz teil. Kanzler Merz weist den Vorwurf zurück, die CDU habe der AfD zur Macht verholfen.",
+   "title": "Israel vor Machtwechsel: Knesset stimmt über Regierung Eisenkot ab",
+   "summary": "Die Knesset entscheidet über das Vertrauen für die Minderheitsregierung von Oppositionschef Gadi Eisenkot. Er benötigt eine einfache Mehrheit, um Premier Netanjahu abzulösen.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "BBC World",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1698666.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/liveblog-sachsen-anhalt-ulrich-siegmund-ministerpraesidentenkonferenz-berlin-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Knesset stimmt über Machtwechsel von Netanjahu zu Eisenkot ab",
-   "summary": "Oppositionschef Gadi Eisenkot braucht in der Vertrauensabstimmung eine einfache Mehrheit, um Netanjahu abzulösen. Er hat seine Koalition um eine ultraorthodoxe Partei erweitert.",
-   "sources": [
-    "Tagesschau",
     "BBC World",
     "France 24",
+    "Tagesschau",
+    "Deutsche Welle",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Nvidia kürzt Huangs Gehalt auf einen Dollar und warnt vor Strafen",
-   "summary": "Nvidia senkt das Gehalt von Konzernchef Jensen Huang auf 1 Dollar und warnt im Quartalsbericht vor erheblichen Strafen und Ermittlungen. Huang verzichtet zudem auf Aktien im Wert von 189 Millionen Dollar.",
+   "title": "AfD stellt in Sachsen-Anhalt erstmals die Landesregierung",
+   "summary": "Die AfD regiert erstmals ein Bundesland. Laut ZDF-Politbarometer lehnt eine klare Mehrheit das ab; Kanzler Merz weist im Bundestag zurück, dass CDU-Stimmen der AfD zur Macht verholfen hätten.",
    "sources": [
-    "NPR",
-    "Al Jazeera",
-    "France 24",
-    "BBC World",
-    "Tagesschau",
-    "ZDFheute"
+    "The Guardian",
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/politbarometer-afd-regierung-zweifel-an-reformschritten-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "US-Notenbank Fed erhöht trotz Trumps Kritik erneut den Leitzins",
-   "summary": "Die Fed hat den Leitzins um einen Viertelprozentpunkt angehoben, um den Preisauftrieb zu bremsen, und signalisiert für 2027 weitere Erhöhungen. US-Präsident Trump hatte höhere Zinsen als „sehr unfair“ kritisiert.",
+   "title": "Fed erhöht Leitzins trotz Kritik von Trump",
+   "summary": "Die US-Notenbank hebt den Leitzins um 0,25 Prozentpunkte an und signalisiert weitere Erhöhungen 2027. Präsident Trump hatte höhere Zinsen als unfair kritisiert und schimpft nach dem Entscheid über die Fed.",
    "sources": [
     "NPR",
     "BBC World",
-    "France 24"
+    "Deutsche Welle",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -114,41 +77,73 @@
      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
     }
    ]
   },
   {
-   "title": "Digitaler Euro: Rechtsrahmen steht, Start für 2029 geplant",
-   "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen für den digitalen Euro geeinigt. Er soll als elektronische Ergänzung zum Bargeld 2029 starten.",
+   "title": "Nvidia kürzt Gehalt von Konzernchef Huang auf einen Dollar",
+   "summary": "Huang verzichtet nach einer Affäre auf Aktienpakete im Wert von 189 Millionen Dollar. Nvidia warnt vor Ermittlungen und möglichen Strafen, auch wegen Lieferungen nach Taiwan.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "NPR",
+    "BBC World",
+    "France 24",
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
+    }
+   ]
+  },
+  {
+   "title": "EU einigt sich auf Rechtsrahmen für den digitalen Euro",
+   "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt. Der digitale Euro soll 2029 als Ergänzung zum Bargeld kommen.",
+   "sources": [
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte; der Nikkei 225 stieg um 0,80 Prozent auf 59.830 Punkte. In den USA bewegten sich die Indizes kaum: Der S&P 500 lag mit 0,01 Prozent im Plus, der Nasdaq mit 0,16 Prozent. Gold gab um 0,11 Prozent auf 3.798 US-Dollar nach, der Euro stieg um 0,18 Prozent auf 1,0886 US-Dollar.",
+ "markets_summary": "Der DAX schloss 0,5 Prozent im Minus bei 25.845 Punkten, der Euro Stoxx 50 verlor 0,67 Prozent. In den USA blieben die Indizes nahezu unverändert (S&P 500 +0,01 Prozent, Nasdaq +0,16 Prozent), der Nikkei 225 legte 0,77 Prozent zu. Gold gab um 0,32 Prozent nach, der Euro notierte 0,1 Prozent schwächer bei 1,0855 US-Dollar; laut Tagesschau blicken Anleger nach dem Fed-Entscheid auf die EZB in der kommenden Woche.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25975.26,
-   "change_pct": 0.84
+   "value": 25845.02,
+   "change_pct": -0.5
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6210.3,
-   "change_pct": 0.59
+   "value": 6168.56,
+   "change_pct": -0.67
   },
   {
    "name": "S&P 500",
@@ -162,18 +157,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59830.19,
-   "change_pct": 0.8
+   "value": 59814.04,
+   "change_pct": 0.77
   },
   {
    "name": "Gold (USD)",
-   "value": 3797.8,
-   "change_pct": -0.11
+   "value": 3789.8,
+   "change_pct": -0.32
   },
   {
    "name": "EUR/USD",
-   "value": 1.0886,
-   "change_pct": 0.18
+   "value": 1.0855,
+   "change_pct": -0.1
   }
  ]
 }
