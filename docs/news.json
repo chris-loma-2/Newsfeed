@@ -1,21 +1,47 @@
 {
- "updated": "2026-12-10T12:28:26+00:00",
+ "updated": "2026-12-10T14:50:26+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel vor Machtwechsel: Knesset stimmt über Eisenkot-Regierung ab",
-   "summary": "Die Knesset entscheidet am Donnerstag über die Koalition von Gadi Eisenkot. Der frühere Militärchef könnte Netanjahu als Ministerpräsident ablösen; sein Bündnis aus rechten, zentristischen und linken Parteien gilt als knapp.",
+   "title": "Erster AfD-Ministerpräsident Siegmund bei Ministerpräsidentenkonferenz",
+   "summary": "Ulrich Siegmund nimmt als gewählter AfD-Ministerpräsident von Sachsen-Anhalt erstmals an der Ministerpräsidentenkonferenz teil. Die AfD-Fraktion will Rundfunkverträge kündigen; laut ZDF-Politbarometer lehnt eine klare Mehrheit die AfD-Regierung ab.",
    "sources": [
-    "France 24",
-    "NPR",
-    "Deutsche Welle",
+    "Tagesschau",
     "ZDFheute",
     "Al Jazeera"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1698972.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/mpk-ministerpraesidenten-siegmund-afd-merz-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/germanys-far-right-afd-now-has-a-state-government-whats-next?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Israels Knesset stimmt über Regierung unter Gadi Eisenkot ab",
+   "summary": "Der frühere Militärchef Eisenkot soll Netanjahu als Ministerpräsident ablösen und eine Koalition von links bis rechts führen. Er wird laut Berichten knapp die Mehrheit erreichen; Netanjahu ruft seine Anhänger zum Kampf auf.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government"
+     "url": "https://www.france24.com/en/video/20261210-eisenkot-on-course-to-become-israel-pm-ousting-netanyahu"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates"
     },
     {
      "source": "NPR",
@@ -24,131 +50,100 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Putin gibt sich bei Jahrespressekonferenz kompromisslos",
+   "summary": "Russlands Präsident Putin sieht sein Land in der Ukraine auf dem Vormarsch und nennt keinen Zeitplan für ein Kriegsende. Er verwies auf Russlands Überlegenheit bei taktischen Atomwaffen gegenüber der NATO.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/vladimir-putin-ukraine-war-veiled-nuclear-threat-annual-press-conference"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "AfD übernimmt Regierung in Sachsen-Anhalt",
-   "summary": "Die AfD stellt erstmals eine Landesregierung, hat aber keine eigene Landtagsmehrheit. Laut ZDF-Politbarometer findet eine klare Mehrheit das schlecht; die jüdische Gemeinschaft äußert Sorgen.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/mehrheit-parlament,afd-regierung-was-geht-allein-100.html"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/putin-refuses-to-give-timeline-for-ending-ukraine-war?traffic_source=rss"
     },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/politbarometer-afd-regierung-zweifel-an-reformschritten-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpräsidenten-besorgt-jüdinnen-und-juden/a-80180300?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next"
-    }
-   ]
-  },
-  {
-   "title": "Putin gibt sich bei Jahrespressekonferenz unnachgiebig",
-   "summary": "Putin nannte keinen Zeitpunkt für ein Kriegsende in der Ukraine, zeigte sich aber bereit zu Sicherheitsgarantien. Er kündigte modernisierte Militärmittel in Kaliningrad an.",
-   "sources": [
-    "France 24",
-    "Al Jazeera",
-    "The Guardian",
-    "Tagesschau"
-   ],
-   "links": [
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1698878.html"
     }
    ]
   },
   {
-   "title": "US-Notenbank Fed erhöht Leitzins trotz Druck von Trump",
-   "summary": "Die Federal Reserve hob den Leitzins um einen Viertelprozentpunkt an, um steigende Preise einzudämmen. Präsident Trump hatte zuvor eine Zinssenkung gefordert.",
+   "title": "Fed erhöht Zinsen trotz Kritik von Trump",
+   "summary": "Die US-Notenbank hebt die Zinsen an und stellt sich damit gegen Forderungen von Präsident Trump. Die Inflation in den USA lag im November bei 3,7 Prozent.",
    "sources": [
-    "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "NPR"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve"
     }
    ]
   },
   {
-   "title": "EU einigt sich auf Vorrang für Militärtransporte im Krisenfall",
-   "summary": "Die EU-Staaten haben ein Notfallsystem vereinbart, das Militärtransporten im Krisenfall Vorfahrt einräumt, etwa Zügen mit Panzern vor Personenzügen. Hintergrund sind Sorgen vor russischen Bedrohungen.",
+   "title": "Nvidia-Chef Huang nach mutmaßlicher China-Spionageaffäre unter Druck",
+   "summary": "Nvidia kürzt das Gehalt von Konzernchef Jensen Huang auf einen Dollar und warnt vor möglichen Strafen. Huang sagt heute in einer geheimen Anhörung vor US-Abgeordneten aus.",
    "sources": [
-    "Tagesschau",
-    "Al Jazeera"
+    "BBC World",
+    "NPR",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261210-us-lawmakers-to-grill-nvidia-ceo-in-classified-intelligence-briefing"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab um 0,67 Prozent auf 25.801,9 Punkte nach, der Euro Stoxx 50 verlor 0,61 Prozent auf 6.172,64 Punkte. In den USA bewegten sich der S&P 500 (+0,01 Prozent) und der Nasdaq (+0,16 Prozent) kaum, der Nikkei 225 legte um 0,77 Prozent zu. Gold stieg um 0,06 Prozent auf 3.804,2 US-Dollar, der Euro notierte mit 1,0873 US-Dollar 0,06 Prozent höher.",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,45 Prozent auf 25.858 Punkte, der Euro Stoxx 50 0,41 Prozent auf 6.185 Punkte. In den USA fiel der S&P 500 um 0,36 Prozent, während der Nasdaq mit plus 0,08 Prozent knapp im Plus lag; der Nikkei 225 legte um 0,77 Prozent zu. Der Euro gab um 0,51 Prozent auf 1,0811 US-Dollar nach, Gold verbilligte sich um 0,21 Prozent auf 3.794 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25801.9,
-   "change_pct": -0.67
+   "value": 25858.32,
+   "change_pct": -0.45
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6172.64,
-   "change_pct": -0.61
+   "value": 6185.12,
+   "change_pct": -0.41
   },
   {
    "name": "S&P 500",
-   "value": 7258.07,
-   "change_pct": 0.01
+   "value": 7231.74,
+   "change_pct": -0.36
   },
   {
    "name": "Nasdaq",
-   "value": 24063.38,
-   "change_pct": 0.16
+   "value": 24081.67,
+   "change_pct": 0.08
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3804.2,
-   "change_pct": 0.06
+   "value": 3794.0,
+   "change_pct": -0.21
   },
   {
    "name": "EUR/USD",
-   "value": 1.0873,
-   "change_pct": 0.06
+   "value": 1.0811,
+   "change_pct": -0.51
   }
  ]
 }
