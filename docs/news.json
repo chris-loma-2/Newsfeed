@@ -1,25 +1,20 @@
 {
- "updated": "2026-12-09T21:59:35+00:00",
+ "updated": "2026-12-10T06:40:38+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Erster AfD-Ministerpräsident in Sachsen-Anhalt gewählt, Merz weist Mitschuld der CDU zurück",
-   "summary": "Der Landtag wählte Ulrich Siegmund zum Ministerpräsidenten, die AfD regiert erstmals ein Bundesland. Kanzler Merz bestreitet im Bundestag, dass CDU-Stimmen geholfen haben, und droht mit Parteiausschluss.",
+   "title": "AfD stellt erstmals Ministerpräsidenten: Siegmund in Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund (AfD) ist zum Ministerpräsidenten von Sachsen-Anhalt gewählt worden und nimmt erstmals an der Ministerpräsidentenkonferenz teil. Kanzler Merz weist den Vorwurf zurück, die CDU habe der AfD zur Macht verholfen.",
    "sources": [
-    "ZDFheute",
-    "The Guardian",
+    "Tagesschau",
     "Deutsche Welle",
     "BBC World",
-    "Al Jazeera"
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/reaktionen-ministerpraesidentenwahl-sachsen-anhalt-afd-siegmund-liveblog-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/germany-friedrich-merz-afd-saxony-anhalt"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1698666.html"
     },
     {
      "source": "Deutsche Welle",
@@ -30,42 +25,84 @@
      "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/9/why-has-the-far-right-won-power-in?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/liveblog-sachsen-anhalt-ulrich-siegmund-ministerpraesidentenkonferenz-berlin-100.html"
     }
    ]
   },
   {
-   "title": "Bundestag beschließt Widerspruchslösung bei der Organspende",
-   "summary": "Der Bundestag hat eine Umkehr der bisherigen Regel beschlossen: Wer nicht widerspricht, gilt künftig als Organspender. Tausende Schwerkranke warten bislang oft vergeblich auf ein Spenderorgan.",
+   "title": "Israel: Knesset stimmt über Machtwechsel von Netanjahu zu Eisenkot ab",
+   "summary": "Oppositionschef Gadi Eisenkot braucht in der Vertrauensabstimmung eine einfache Mehrheit, um Netanjahu abzulösen. Er hat seine Koalition um eine ultraorthodoxe Partei erweitert.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
+    "BBC World",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/widerspruchsloesung-organspende-102.html"
+     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/organspende-bundestag-widerspruch-einverstaendnis-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bundestag-jeder-wird-zum-organspender/a-80181463?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/israeli-who-lost-parents-on-october-7-holds-government-accountable?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "US-Notenbank Fed erhöht den Leitzins trotz Druck von Trump",
-   "summary": "Die Fed hob den Leitzins um einen Viertelprozentpunkt an, um die Inflation einzudämmen. Laut BBC signalisiert sie weitere Erhöhungen für 2027; Trump hatte höhere Zinsen als „sehr unfair“ kritisiert.",
+   "title": "Nvidia kürzt Huangs Gehalt auf einen Dollar und warnt vor Strafen",
+   "summary": "Nvidia senkt das Gehalt von Konzernchef Jensen Huang auf 1 Dollar und warnt im Quartalsbericht vor erheblichen Strafen und Ermittlungen. Huang verzichtet zudem auf Aktien im Wert von 189 Millionen Dollar.",
+   "sources": [
+    "NPR",
+    "Al Jazeera",
+    "France 24",
+    "BBC World",
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Notenbank Fed erhöht trotz Trumps Kritik erneut den Leitzins",
+   "summary": "Die Fed hat den Leitzins um einen Viertelprozentpunkt angehoben, um den Preisauftrieb zu bremsen, und signalisiert für 2027 weitere Erhöhungen. US-Präsident Trump hatte höhere Zinsen als „sehr unfair“ kritisiert.",
    "sources": [
     "NPR",
     "BBC World",
-    "Tagesschau",
-    "Al Jazeera"
+    "France 24"
    ],
    "links": [
     {
@@ -77,18 +114,14 @@
      "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/fed-zinserhoehung-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/federal-reserve-defies-trump-with-second-rate-hike"
     }
    ]
   },
   {
-   "title": "Schwesig kandidiert für den SPD-Parteivorsitz",
-   "summary": "Mecklenburg-Vorpommerns Regierungschefin Manuela Schwesig will SPD-Vorsitzende werden und gab dies auf Instagram bekannt. Mitte Januar wird die SPD-Spitze auf einem Bundesparteitag neu gewählt; auch Ex-Minister Heil tritt an.",
+   "title": "Digitaler Euro: Rechtsrahmen steht, Start für 2029 geplant",
+   "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen für den digitalen Euro geeinigt. Er soll als elektronische Ergänzung zum Bargeld 2029 starten.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -96,34 +129,16 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-schwesig-kandidatur-100.html"
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/manuela-schwesig-spd-parteivorsitz-kandidatur-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Knesset stimmt über neue Regierung unter Eisenkot ab",
-   "summary": "Oppositionsführer Eisenkot braucht in einem Vertrauensvotum am Donnerstag eine einfache Mehrheit, um Netanjahu abzulösen. Er erweiterte seine Koalition durch eine Einigung mit einer ultraorthodoxen Partei.",
-   "sources": [
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/09/knesset-vote-new-israel-government-gadi-eisenkot-netanyahu"
+     "url": "https://www.zdfheute.de/wirtschaft/eu-digitaler-euro-rechtsrahmen-einigung-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent. In den USA blieben der S&P 500 (+0,01 Prozent) und der Nasdaq (+0,16 Prozent) nahezu unverändert, während der Nikkei 225 um 1,1 Prozent nachgab. Gold stieg um 1,76 Prozent auf 3.864 US-Dollar, der Euro notiert mit 1,0896 Dollar 0,23 Prozent höher.",
+ "markets_summary": "Der DAX legte um 0,84 Prozent auf 25.975 Punkte zu, der Euro Stoxx 50 gewann 0,59 Prozent auf 6.210 Punkte; der Nikkei 225 stieg um 0,80 Prozent auf 59.830 Punkte. In den USA bewegten sich die Indizes kaum: Der S&P 500 lag mit 0,01 Prozent im Plus, der Nasdaq mit 0,16 Prozent. Gold gab um 0,11 Prozent auf 3.798 US-Dollar nach, der Euro stieg um 0,18 Prozent auf 1,0886 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -147,18 +162,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59354.99,
-   "change_pct": -1.1
+   "value": 59830.19,
+   "change_pct": 0.8
   },
   {
    "name": "Gold (USD)",
-   "value": 3864.0,
-   "change_pct": 1.76
+   "value": 3797.8,
+   "change_pct": -0.11
   },
   {
    "name": "EUR/USD",
-   "value": 1.0896,
-   "change_pct": 0.23
+   "value": 1.0886,
+   "change_pct": 0.18
   }
  ]
 }
