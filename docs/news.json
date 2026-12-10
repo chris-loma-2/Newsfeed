@@ -1,52 +1,53 @@
 {
- "updated": "2026-12-10T09:04:42+00:00",
+ "updated": "2026-12-10T12:28:26+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel vor Machtwechsel: Knesset stimmt über Regierung Eisenkot ab",
-   "summary": "Die Knesset entscheidet über das Vertrauen für die Minderheitsregierung von Oppositionschef Gadi Eisenkot. Er benötigt eine einfache Mehrheit, um Premier Netanjahu abzulösen.",
+   "title": "Israel vor Machtwechsel: Knesset stimmt über Eisenkot-Regierung ab",
+   "summary": "Die Knesset entscheidet am Donnerstag über die Koalition von Gadi Eisenkot. Der frühere Militärchef könnte Netanjahu als Ministerpräsident ablösen; sein Bündnis aus rechten, zentristischen und linken Parteien gilt als knapp.",
    "sources": [
-    "BBC World",
     "France 24",
-    "Tagesschau",
+    "NPR",
     "Deutsche Welle",
+    "ZDFheute",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261210-israeli-parliament-to-vote-on-installing-new-government-led-by-gadi-eisenkot"
+     "url": "https://www.france24.com/en/video/20261210-israeli-parliament-set-to-vote-on-eisenkot-coalition-government"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-eisenkot-machtwechsel-abstimmung-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-israel-steht-vor-einem-möglichen-machtwechsel/a-80186298?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/eisenkot-bereitet-machtübernahme-in-israel-vor/a-80188530?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/10/eisenkots-minority-government-set-for-confidence-vote?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/10/ahead-of-eisenkots-vote-of-confidence-who-stands-where-in-the-knesset?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "AfD stellt in Sachsen-Anhalt erstmals die Landesregierung",
-   "summary": "Die AfD regiert erstmals ein Bundesland. Laut ZDF-Politbarometer lehnt eine klare Mehrheit das ab; Kanzler Merz weist im Bundestag zurück, dass CDU-Stimmen der AfD zur Macht verholfen hätten.",
+   "title": "AfD übernimmt Regierung in Sachsen-Anhalt",
+   "summary": "Die AfD stellt erstmals eine Landesregierung, hat aber keine eigene Landtagsmehrheit. Laut ZDF-Politbarometer findet eine klare Mehrheit das schlecht; die jüdische Gemeinschaft äußert Sorgen.",
    "sources": [
-    "The Guardian",
+    "Tagesschau",
     "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next"
+     "source": "Tagesschau",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landespolitik/mehrheit-parlament,afd-regierung-was-geht-allein-100.html"
     },
     {
      "source": "ZDFheute",
@@ -54,18 +55,48 @@
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-im-bundestag-zu-sachsen-anhalt-keine-cdu-stimmen-für-die-afd/a-80182271?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/die-wahl-des-ersten-afd-ministerpräsidenten-besorgt-jüdinnen-und-juden/a-80180300?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/10/thursday-briefing-in-one-german-state-the-far-right-afd-is-now-in-power-what-happens-next"
     }
    ]
   },
   {
-   "title": "Fed erhöht Leitzins trotz Kritik von Trump",
-   "summary": "Die US-Notenbank hebt den Leitzins um 0,25 Prozentpunkte an und signalisiert weitere Erhöhungen 2027. Präsident Trump hatte höhere Zinsen als unfair kritisiert und schimpft nach dem Entscheid über die Fed.",
+   "title": "Putin gibt sich bei Jahrespressekonferenz unnachgiebig",
+   "summary": "Putin nannte keinen Zeitpunkt für ein Kriegsende in der Ukraine, zeigte sich aber bereit zu Sicherheitsgarantien. Er kündigte modernisierte Militärmittel in Kaliningrad an.",
+   "sources": [
+    "France 24",
+    "Al Jazeera",
+    "The Guardian",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261210-ukraine-weighs-putin-s-year-end-remarks-as-war-enters-another-winter"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/russia-to-deploy-upgraded-military-assets-in-kaliningrad-putin?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/10/vladimir-putin-conference-russia-ukraine-europe-latest-news-updates"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1698878.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Notenbank Fed erhöht Leitzins trotz Druck von Trump",
+   "summary": "Die Federal Reserve hob den Leitzins um einen Viertelprozentpunkt an, um steigende Preise einzudämmen. Präsident Trump hatte zuvor eine Zinssenkung gefordert.",
    "sources": [
     "NPR",
-    "BBC World",
-    "Deutsche Welle",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -73,77 +104,41 @@
      "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/fed-stemmt-sich-mit-zinserhöhung-gegen-forderungen-trumps/a-80186963?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/leitzinserhoehung-trump-us-notenbank-100.html"
     }
    ]
   },
   {
-   "title": "Nvidia kürzt Gehalt von Konzernchef Huang auf einen Dollar",
-   "summary": "Huang verzichtet nach einer Affäre auf Aktienpakete im Wert von 189 Millionen Dollar. Nvidia warnt vor Ermittlungen und möglichen Strafen, auch wegen Lieferungen nach Taiwan.",
+   "title": "EU einigt sich auf Vorrang für Militärtransporte im Krisenfall",
+   "summary": "Die EU-Staaten haben ein Notfallsystem vereinbart, das Militärtransporten im Krisenfall Vorfahrt einräumt, etwa Zügen mit Panzern vor Personenzügen. Hintergrund sind Sorgen vor russischen Bedrohungen.",
    "sources": [
-    "NPR",
-    "BBC World",
-    "France 24",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/09/nx-s1-6071012/nvidia-jensen-huang-salary"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/business/20261210-nvidia-cuts-jensen-huang-pay-to-1-warns-of-potential-probes-and-export-penalties"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/nvidia-jensen-huang-jahresgehalt-ein-dollar-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-quartalsbericht-100.html"
-    }
-   ]
-  },
-  {
-   "title": "EU einigt sich auf Rechtsrahmen für den digitalen Euro",
-   "summary": "EU-Parlament und Mitgliedstaaten haben sich auf einen Rechtsrahmen geeinigt. Der digitale Euro soll 2029 als Ergänzung zum Bargeld kommen.",
-   "sources": [
-    "Tagesschau"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/eu-digitaler-euro-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eu-militaertransporte-krisenfall-102.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/10/eu-states-agree-deal-to-fast-track-military-movement-across-europe?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss 0,5 Prozent im Minus bei 25.845 Punkten, der Euro Stoxx 50 verlor 0,67 Prozent. In den USA blieben die Indizes nahezu unverändert (S&P 500 +0,01 Prozent, Nasdaq +0,16 Prozent), der Nikkei 225 legte 0,77 Prozent zu. Gold gab um 0,32 Prozent nach, der Euro notierte 0,1 Prozent schwächer bei 1,0855 US-Dollar; laut Tagesschau blicken Anleger nach dem Fed-Entscheid auf die EZB in der kommenden Woche.",
+ "markets_summary": "Der DAX gab um 0,67 Prozent auf 25.801,9 Punkte nach, der Euro Stoxx 50 verlor 0,61 Prozent auf 6.172,64 Punkte. In den USA bewegten sich der S&P 500 (+0,01 Prozent) und der Nasdaq (+0,16 Prozent) kaum, der Nikkei 225 legte um 0,77 Prozent zu. Gold stieg um 0,06 Prozent auf 3.804,2 US-Dollar, der Euro notierte mit 1,0873 US-Dollar 0,06 Prozent höher.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25845.02,
-   "change_pct": -0.5
+   "value": 25801.9,
+   "change_pct": -0.67
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6168.56,
-   "change_pct": -0.67
+   "value": 6172.64,
+   "change_pct": -0.61
   },
   {
    "name": "S&P 500",
@@ -162,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3789.8,
-   "change_pct": -0.32
+   "value": 3804.2,
+   "change_pct": 0.06
   },
   {
    "name": "EUR/USD",
-   "value": 1.0855,
-   "change_pct": -0.1
+   "value": 1.0873,
+   "change_pct": 0.06
   }
  ]
 }
