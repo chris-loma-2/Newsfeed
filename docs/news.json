@@ -1,66 +1,38 @@
 {
- "updated": "2026-12-11T14:43:34+00:00",
+ "updated": "2026-12-11T16:26:08+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
-   "summary": "Der Ex-Militärchef wurde in einer knappen Vertrauensabstimmung zum Premier einer Minderheitsregierung gewählt. Netanjahu kündigt Widerstand an, Trump lädt Eisenkot ins Weiße Haus ein.",
+   "title": "Schwere russische Angriffe auf Ukraine: Busse in Saporischschja, Autobombe in Kiew",
+   "summary": "Bei russischen Angriffen auf Busse in Saporischschja wurden mindestens 25 Menschen getötet. Bei einer Autobombe im Zentrum Kiews starben vier Menschen, darunter drei hochrangige Militärs.",
    "sources": [
-    "ZDFheute",
-    "France 24",
-    "BBC World",
     "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Autobombe in Kiew tötet hochrangigen ukrainischen General",
-   "summary": "Bei einer Explosion im Zentrum Kiews starben vier Menschen, darunter Brigadegeneral Serhij Sirtschenko. Russland greift zugleich weiter die Infrastruktur mehrerer Regionen an, die Südbrücke in Kiew wurde getroffen.",
-   "sources": [
     "The Guardian",
     "BBC World",
+    "France 24",
     "Al Jazeera",
-    "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+    },
+    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+     "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
     },
     {
      "source": "Deutsche Welle",
@@ -69,8 +41,46 @@
    ]
   },
   {
-   "title": "Bundestag beschließt Pflegereform und Spritpreisdeckel",
-   "summary": "Der Bundestag hat die Pflegereform der Koalition beschlossen, die eine Milliardenlücke der Pflegeversicherung schließen soll. Zudem kommen ein Spritpreisdeckel und eine Wohngeldreform ohne Erhöhung 2027.",
+   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
+   "summary": "Israel hat eine neue Minderheitsregierung unter Gadi Eisenkot. Trump und EU-Staaten gratulierten, Netanjahu kündigte an, die Regierung zu bekämpfen. In Gaza und im Westjordanland gab es weiter Angriffe.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "BBC World",
+    "NPR",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever"
+    }
+   ]
+  },
+  {
+   "title": "Siegmund erster AfD-Ministerpräsident: Debatte über Folgen und Verbotsprüfung",
+   "summary": "Nach der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird über die Herkunft der Stimmen debattiert. Justizministerin Hubig will ein mögliches AfD-Verbotsverfahren prüfen lassen.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -78,67 +88,67 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"
+     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
     }
    ]
   },
   {
-   "title": "Nach Siegmunds Wahl zum AfD-Ministerpräsidenten: Debatte über AfD-Verbot",
-   "summary": "Justizministerin Hubig will ein mögliches AfD-Verbotsverfahren prüfen lassen. Andere Ministerpräsidenten misstrauen Siegmund, zudem wird über die Herkunft seiner Stimmen gestritten.",
+   "title": "Klingbeil tritt nicht erneut als SPD-Vorsitzender an",
+   "summary": "SPD-Chef Lars Klingbeil, Vizekanzler und Bundesfinanzminister, zieht sich aus der Doppelspitze der Partei zurück. Das teilte er in einem Video mit.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/illner-hubig-afd-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+     "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
     }
    ]
   },
   {
-   "title": "Frankreichs Premier Lecornu übersteht Misstrauensvoten",
-   "summary": "Sébastien Lecornu überstand zwei Misstrauensvoten, da die extreme Rechte ihn nicht stürzte. Er setzte erneut per Sonderbefugnis Haushaltspläne ohne Abstimmung durch.",
+   "title": "Nvidia-Chef Huang verärgert US-Abgeordnete trotz Entschuldigung",
+   "summary": "Jensen Huang entschuldigte sich für \"schlechtes Urteilsvermögen bei der Sicherheit\" und kündigte Änderungen beim Chipverkauf an. Zuvor hatte er eingeräumt, dass KI-Chips nach China geschmuggelt wurden.",
    "sources": [
+    "BBC World",
     "France 24"
    ],
    "links": [
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt"
+     "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben deutlich nach: Der DAX verlor 1,64 Prozent auf 25.185,82 Punkte, der Euro Stoxx 50 1,53 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein. Die US-Indizes blieben nahezu unverändert (S&P 500 +0,07 Prozent, Nasdaq +0,08 Prozent), der Euro gab zum Dollar um 0,81 Prozent auf 1,0804 nach, Gold lag fast unverändert (-0,03 Prozent) bei 3.744,50 US-Dollar.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,45 Prozent auf 25.234 Punkte, der Euro Stoxx 50 gab 1,06 Prozent nach, und der Nikkei 225 fiel um 3,76 Prozent. In den USA legten der S&P 500 um 0,9 Prozent und der Nasdaq um 1,36 Prozent zu. Gold verlor 0,4 Prozent, der Euro gab gegenüber dem Dollar um 0,9 Prozent auf 1,0794 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25185.82,
-   "change_pct": -1.64
+   "value": 25234.4,
+   "change_pct": -1.45
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6027.59,
-   "change_pct": -1.53
+   "value": 6055.86,
+   "change_pct": -1.06
   },
   {
    "name": "S&P 500",
-   "value": 7051.25,
-   "change_pct": 0.07
+   "value": 7110.23,
+   "change_pct": 0.9
   },
   {
    "name": "Nasdaq",
-   "value": 23352.85,
-   "change_pct": 0.08
+   "value": 23652.31,
+   "change_pct": 1.36
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3744.5,
-   "change_pct": -0.03
+   "value": 3730.9,
+   "change_pct": -0.4
   },
   {
    "name": "EUR/USD",
-   "value": 1.0804,
-   "change_pct": -0.81
+   "value": 1.0794,
+   "change_pct": -0.9
   }
  ]
 }
