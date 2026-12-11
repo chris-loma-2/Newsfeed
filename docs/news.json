@@ -1,14 +1,15 @@
 {
- "updated": "2026-12-11T20:18:30+00:00",
+ "updated": "2026-12-11T21:58:05+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump: Putin stimmt zwei befristeten Feuerpausen im Ukraine-Krieg zu",
-   "summary": "Nach Angaben von US-Präsident Trump hat Kremlchef Putin in einem Telefonat zwei zeitlich begrenzten Feuerpausen zugestimmt. Kushner sieht noch erhebliche Arbeit bis zu einem Kriegsende.",
+   "title": "Putin stimmt laut Trump zwei befristeten Feuerpausen in der Ukraine zu",
+   "summary": "Laut Trump hat Putin zwei zeitlich begrenzten Feuerpausen zugestimmt, über Neujahr und das orthodoxe Weihnachtsfest. Auch Selenskyj unterstützt den Vorschlag und sieht darin eine Chance für einen dauerhaften Frieden.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -16,22 +17,26 @@
      "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/kushner-says-considerable-work-left-to-end-ukraine-war?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Russische Angriffe auf Busse in Saporischschja, Autobombe in Kiew",
-   "summary": "Bei russischen Angriffen auf zwei Busse in Saporischschja wurden mindestens 25 Menschen getötet. In Kiew starben bei einer Autoexplosion ranghohe Militärs; die Ukraine spricht von einem Terroranschlag.",
+   "title": "Russische Angriffe auf Busse in Saporischschja und Autobombe in Kiew töten viele",
+   "summary": "Bei russischen Angriffen auf Busse in Saporischschja starben mindestens 20 bis 25 Menschen. In Kiew kamen bei einem mutmaßlich gezielten Autobombenanschlag vier Menschen ums Leben, darunter hochrangige Militärs.",
    "sources": [
     "BBC World",
-    "France 24",
     "The Guardian",
+    "Al Jazeera",
     "Tagesschau",
     "Deutsche Welle"
    ],
@@ -41,16 +46,16 @@
      "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699826.html"
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699914.html"
     },
     {
      "source": "Deutsche Welle",
@@ -59,13 +64,31 @@
    ]
   },
   {
-   "title": "Eisenkot wird neuer israelischer Ministerpräsident, Netanjahu kündigt Widerstand an",
-   "summary": "Israel hat eine neue Regierung unter Gadi Eisenkot bestätigt, Netanjahu wurde abgelöst und ruft zum Protest auf. Trump gratulierte und lud Eisenkot ins Weiße Haus ein.",
+   "title": "Klingbeil kandidiert nicht erneut für den SPD-Vorsitz",
+   "summary": "SPD-Chef Lars Klingbeil tritt auf dem Parteitag im Januar nicht wieder an. Als gesetzt für eine neue Doppelspitze gilt Manuela Schwesig, die Frage nach dem Co-Vorsitz ist offen.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1699944.html"
+    }
+   ]
+  },
+  {
+   "title": "Eisenkot wird neuer israelischer Ministerpräsident, Netanyahu kündigt Widerstand an",
+   "summary": "Israel hat eine neue Regierung unter Gadi Eisenkot bestätigt, Netanyahu wurde abgelöst, will aber weiterkämpfen. Eisenkot kündigte einen Ausbau des Militärs an; am ersten Tag gab es israelische Angriffe in Gaza mit zehn Toten.",
    "sources": [
     "BBC World",
     "NPR",
     "France 24",
-    "Tagesschau",
+    "The Guardian",
     "Al Jazeera"
    ],
    "links": [
@@ -82,58 +105,40 @@
      "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699828.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/israels-ambassador-to-the-us-to-resign-amid-change-of-govt-reports?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "SPD-Chef Klingbeil kandidiert nicht erneut für den Parteivorsitz",
-   "summary": "Lars Klingbeil will beim Parteitag im Januar nicht wieder als SPD-Vorsitzender antreten. Als gesetzt für eine neue Doppelspitze gilt Manuela Schwesig.",
+   "title": "Schüsse auf Islamisches Zentrum in Milwaukee, zwei Tote",
+   "summary": "Bei einer Schießerei im Islamic Dawah Center in Milwaukee kamen laut AP zwei Menschen ums Leben, darunter der mutmaßliche Schütze. Die Polizei war zunächst von möglicherweise mehreren Opfern ausgegangen.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "France 24",
+    "Al Jazeera",
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1699804.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Sachsen-Anhalt: Neue AfD-Regierung, CDU will Mitglied ausschließen",
-   "summary": "Die neue AfD-Regierung in Sachsen-Anhalt will eigene Verfassungsschutz-Akten einsehen und streicht Staatssekretärsposten. Die CDU leitet den Ausschluss von Mike Möhring ein, der unter AfD-Landeschef Siegmund ein Amt übernahm.",
-   "sources": [
-    "Tagesschau",
-    "The Guardian",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-buettnerhaushaltssperre-verfassungsschutz,pressekonferenz-regierung-akt-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/illner-hubig-afd-video-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab um 1,13 Prozent auf 25.315,6 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein, während in den USA der S&P 500 um 0,26 Prozent und der Nasdaq um 0,87 Prozent zulegten. Der Euro fiel gegenüber dem Dollar um 0,96 Prozent auf 1,0787, Gold gab um 0,14 Prozent auf 3.740,5 US-Dollar nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.316 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu, Gold stieg leicht um 0,14 Prozent; der Euro fiel gegenüber dem Dollar um 0,95 Prozent auf 1,0789.",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +152,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7065.12,
-   "change_pct": 0.26
+   "value": 7066.17,
+   "change_pct": 0.28
   },
   {
    "name": "Nasdaq",
-   "value": 23537.66,
-   "change_pct": 0.87
+   "value": 23587.96,
+   "change_pct": 1.09
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +167,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3740.5,
-   "change_pct": -0.14
+   "value": 3751.2,
+   "change_pct": 0.14
   },
   {
    "name": "EUR/USD",
-   "value": 1.0787,
-   "change_pct": -0.96
+   "value": 1.0789,
+   "change_pct": -0.95
   }
  ]
 }
