@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-11T10:34:23+00:00",
+ "updated": "2026-12-11T12:16:33+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
-   "summary": "Die Knesset hat der Regierung des pensionierten Generals Gadi Eisenkot knapp das Vertrauen ausgesprochen. Trump gratulierte und lud ihn ins Weiße Haus ein; Netanjahu kündigt an, weiterzukämpfen.",
+   "title": "Gadi Eisenkot wird neuer Ministerpräsident Israels und löst Netanjahu ab",
+   "summary": "Die Knesset hat der Regierung des früheren Generals Gadi Eisenkot knapp das Vertrauen ausgesprochen. Netanjahu kündigt Widerstand an und ruft zu Protesten auf; US-Präsident Trump gratuliert.",
    "sources": [
     "France 24",
     "Deutsche Welle",
@@ -26,38 +26,16 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "AfD-Ministerpräsident in Sachsen-Anhalt erschüttert die Bundespolitik",
-   "summary": "Die Wahl von Siegmund zum AfD-Ministerpräsidenten setzt die Bundesregierung unter Druck. Die Bund-Länder-Arbeitsgruppe zu einem AfD-Verbotsverfahren soll nächste Woche im Bundesrat beantragt werden.",
-   "sources": [
-    "Deutsche Welle",
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Russland greift Kiew und weitere ukrainische Regionen mit Raketen an",
-   "summary": "Die Südbrücke in Kiew wurde bei nächtlichen Raketenangriffen getroffen, auch Dnipro wurde beschossen. Eine Autoexplosion im Zentrum Kiews tötete laut Bürgermeister vier Menschen.",
+   "title": "Russland greift Ukraine mit Raketen an und trifft Brücken in Kiew und Dnipro",
+   "summary": "Bei russischen Angriffen auf Infrastruktur wurde die Südbrücke in Kiew beschädigt, mindestens 16 Menschen starben. Selenskyj sagt, Russland wolle das Land durch Angriffe auf Brücken teilen.",
    "sources": [
     "Tagesschau",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -66,59 +44,91 @@
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
     }
    ]
   },
   {
-   "title": "Asiens Börsen brechen ein, auch Europa und USA deutlich im Minus",
-   "summary": "Angesichts von KI- und Zinssorgen fielen in Taiwan und Südkorea die Leitindizes um 5,3 Prozent. Auch in Europa und den USA gab es deutliche Verluste.",
+   "title": "Bundestag beschließt Pflegereform und Spritpreisdeckel",
+   "summary": "Der Bundestag billigte die Pflegereform der Koalition, die eine Milliardenlücke schließen soll; Gutverdiener und Kinderlose zahlen mehr. Der Spritpreisdeckel soll ab Januar 2027 gelten.",
    "sources": [
-    "Al Jazeera",
-    "NPR"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-pflegereform-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6064819/morning-news-brief"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/pflegereform-bundestag-erste-stufe-100.html"
     }
    ]
   },
   {
-   "title": "Frankreichs Premier Lecornu steht vor Misstrauensvoten zum Sozialbudget 2027",
-   "summary": "Lecornu setzte das Sozialversicherungsgesetz per Artikel 49.3 durch und dürfte zwei Misstrauensvoten am Freitag mit Unterstützung der extremen Rechten überstehen.",
+   "title": "AfD-Ministerpräsident in Sachsen-Anhalt gewählt, Bundesregierung unter Druck",
+   "summary": "Die Wahl von Siegmund zum AfD-Ministerpräsidenten erschüttert auch die Koalition in Berlin. Andere Länderchefs haben kein Vertrauen in ihn; Justizministerin Hubig wirbt für eine Arbeitsgruppe zum AfD-Verbotsverfahren.",
    "sources": [
-    "France 24",
-    "The Guardian"
+    "Deutsche Welle",
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1699464.html"
+    }
+   ]
+  },
+  {
+   "title": "Serie von Cyberangriffen in USA und Australien alarmiert Regierungen",
+   "summary": "In den USA sind Pentagon, Militär und Geheimdienste von Hackerangriffen betroffen. In Australien nennt die Regierung KI in den Händen krimineller Banden als Ursache; Kaufhaus David Jones meldet Datendiebstahl.",
+   "sources": [
+    "Deutsche Welle",
+    "The Guardian",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 2,27 Prozent auf 25.023,85 Punkte, der Euro Stoxx 50 gab 2,14 Prozent nach. In den USA sank der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent; der Nikkei 225 verlor 3,76 Prozent. Als Gründe nennen die Meldungen KI- und Zinssorgen; Gold gab leicht um 0,09 Prozent nach, der Euro fiel gegenüber dem Dollar um 0,51 Prozent auf 1,0837.",
+ "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 1,43 Prozent auf 25.240 Punkte, der Euro Stoxx 50 gab 1,3 Prozent nach. In den USA fielen der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent, der Nikkei 225 büßte 3,76 Prozent ein. Gold legte 0,27 Prozent auf 3.755,80 US-Dollar zu, der Euro gab 0,59 Prozent auf 1,0828 Dollar nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25023.85,
-   "change_pct": -2.27
+   "value": 25240.03,
+   "change_pct": -1.43
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 5990.08,
-   "change_pct": -2.14
+   "value": 6041.67,
+   "change_pct": -1.3
   },
   {
    "name": "S&P 500",
@@ -137,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3742.4,
-   "change_pct": -0.09
+   "value": 3755.8,
+   "change_pct": 0.27
   },
   {
    "name": "EUR/USD",
-   "value": 1.0837,
-   "change_pct": -0.51
+   "value": 1.0828,
+   "change_pct": -0.59
   }
  ]
 }
