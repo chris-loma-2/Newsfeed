@@ -1,61 +1,56 @@
 {
- "updated": "2026-12-11T06:29:40+00:00",
+ "updated": "2026-12-11T08:51:33+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
-   "summary": "Das Parlament sprach Eisenkots Regierung mit 58 zu 50 Stimmen das Vertrauen aus. Der frühere Generalstabschef führt ein ungewöhnlich breites Bündnis und kündigt einen politischen Neuanfang an.",
+   "title": "Israel: Gadi Eisenkot löst Netanjahu als Ministerpräsident ab",
+   "summary": "Die Knesset hat Gadi Eisenkot das Vertrauen ausgesprochen, er wurde vereidigt. Er führt die bislang vielfältigste Koalition Israels und verspricht, die nationale Spaltung zu überwinden.",
    "sources": [
-    "Tagesschau",
     "The Guardian",
-    "France 24",
     "ZDFheute",
+    "Deutsche Welle",
     "BBC World",
-    "Deutsche Welle"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/israel-parliament-approves-eisenkot-as-prime-minister-ousting-netanyahu"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html"
     }
    ]
   },
   {
    "title": "AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde möglicherweise auch mit Stimmen von CDU-Abgeordneten gewählt. Die Wahl erschüttert die Koalition in Berlin; andere Länderchefs äußern Misstrauen.",
+   "summary": "Ulrich Siegmund wurde möglicherweise auch mit Stimmen von CDU-Abgeordneten gewählt. Die Wahl setzt die Bundesregierung unter Druck; andere Ministerpräsidenten bringen ihm kein Vertrauen entgegen.",
    "sources": [
-    "Tagesschau",
     "Deutsche Welle",
+    "Tagesschau",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-cdu-siegmund-wahl-100.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-cdu-siegmund-wahl-100.html"
     },
     {
      "source": "ZDFheute",
@@ -64,8 +59,31 @@
    ]
   },
   {
-   "title": "Russland greift Kiew an, Frankreich bittet China um Hilfe gegen Eskalation",
-   "summary": "Bei einem russischen Raketenangriff wurde die Südbrücke in Kiew getroffen, Infrastruktur in mehreren Regionen war Ziel. Frankreichs Außenminister Barrot rief China in Peking zur Hilfe gegen eine Eskalation auf.",
+   "title": "Nvidia-Chef Huang kündigt nach Chip-Schmuggel nach China neue Lieferregeln an",
+   "summary": "Jensen Huang will den Vertrieb von KI-Chips umbauen, nachdem er Schmuggel nach China eingeräumt hat. US-Abgeordnete sprechen nach der Anhörung von einer „Spionageabwehr-Katastrophe“.",
+   "sources": [
+    "France 24",
+    "BBC World",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+    }
+   ]
+  },
+  {
+   "title": "Russland greift Ukraine erneut mit Raketen an, Südbrücke in Kiew getroffen",
+   "summary": "Russland nahm bei nächtlichen Angriffen auf Kiew, Dnipro und weitere Regionen vor allem die Infrastruktur ins Visier. Frankreichs Außenminister bat China in Peking, eine Eskalation zu vermeiden.",
    "sources": [
     "Tagesschau",
     "France 24",
@@ -78,7 +96,7 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
+     "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
     },
     {
      "source": "ZDFheute",
@@ -87,53 +105,35 @@
    ]
   },
   {
-   "title": "Nvidia-Affäre: Huang kündigt neue Schutzmaßnahmen gegen Chip-Schmuggel nach China an",
-   "summary": "Nach einer Anhörung im US-Repräsentantenhaus versprach Nvidia-Chef Huang, die Lieferkette für KI-Chips umzubauen. Abgeordnete sprechen von einer \"Gegenspionage-Katastrophe\".",
+   "title": "Zyklon „Kaani“ trifft die Malediven, Landesweiter Katastrophenzustand",
+   "summary": "Die Malediven sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen und haben den nationalen Katastrophenzustand ausgerufen. Zuvor hatte der Zyklon in Sri Lanka Überschwemmungen ausgelöst.",
    "sources": [
-    "NPR",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
-    }
-   ]
-  },
-  {
-   "title": "Australien: Massive Cyberangriffe, Regierung macht KI in Händen von Kriminellen verantwortlich",
-   "summary": "Hacker griffen Supermärkte und Dienste an; ein Geheimdienstchef spricht von Hunderten beteiligten kriminellen Akteuren. Premier Albanese will das Thema beim G20-Gipfel in Miami ansprechen.",
-   "sources": [
-    "The Guardian",
+    "Tagesschau",
     "BBC World"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 1,43 Prozent auf 25.605 Punkte, der Euro Stoxx 50 gab 1,44 Prozent nach. In den USA fielen der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent, der Nikkei 225 büßte 3,6 Prozent ein. Gold verbilligte sich um 1,99 Prozent auf 3.671 US-Dollar, der Euro gab gegenüber dem Dollar um 1,04 Prozent auf 1,0779 nach.",
+ "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX fiel um 2,14 Prozent auf 25.058 Punkte, der Euro Stoxx 50 verlor 2,08 Prozent. In den USA gaben der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent nach, der Nikkei 225 sank um 3,76 Prozent. Laut Al Jazeera belasteten in Asien Sorgen um KI und Zinsen die Märkte; Gold gab um 0,37 Prozent nach, der Euro um 0,53 Prozent auf 1,0834 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25605.05,
-   "change_pct": -1.43
+   "value": 25058.08,
+   "change_pct": -2.14
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6120.96,
-   "change_pct": -1.44
+   "value": 5993.61,
+   "change_pct": -2.08
   },
   {
    "name": "S&P 500",
@@ -147,18 +147,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 57660.82,
-   "change_pct": -3.6
+   "value": 57564.61,
+   "change_pct": -3.76
   },
   {
    "name": "Gold (USD)",
-   "value": 3671.2,
-   "change_pct": -1.99
+   "value": 3732.0,
+   "change_pct": -0.37
   },
   {
    "name": "EUR/USD",
-   "value": 1.0779,
-   "change_pct": -1.04
+   "value": 1.0834,
+   "change_pct": -0.53
   }
  ]
 }
