@@ -1,26 +1,22 @@
 {
- "updated": "2026-12-10T22:09:28+00:00",
+ "updated": "2026-12-11T06:29:40+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gadi Eisenkot löst Netanjahu als Israels Premierminister ab",
-   "summary": "Die Knesset sprach der Regierung des Oppositionsführers und früheren Generalstabschefs Eisenkot mit 58 zu 50 Stimmen das Vertrauen aus. Er wurde vereidigt und kündigte an, die Spaltung des Landes überwinden zu wollen.",
+   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
+   "summary": "Das Parlament sprach Eisenkots Regierung mit 58 zu 50 Stimmen das Vertrauen aus. Der frühere Generalstabschef führt ein ungewöhnlich breites Bündnis und kündigt einen politischen Neuanfang an.",
    "sources": [
     "Tagesschau",
-    "Al Jazeera",
     "The Guardian",
     "France 24",
     "ZDFheute",
+    "BBC World",
     "Deutsche Welle"
    ],
    "links": [
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-wird-premier-in-israel-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss"
     },
     {
      "source": "The Guardian",
@@ -35,100 +31,99 @@
      "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Erste Ministerpräsidentenkonferenz mit AfD-Regierungschef Siegmund",
-   "summary": "Die Länder schließen eine Zusammenarbeit mit der AfD-Regierung in Sachsen-Anhalt aus, wollen aber eine gemeinsame Linie finden. Finanzminister Kurth verhängte eine Haushaltssperre.",
+   "title": "AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
+   "summary": "Ulrich Siegmund wurde möglicherweise auch mit Stimmen von CDU-Abgeordneten gewählt. Die Wahl erschüttert die Koalition in Berlin; andere Länderchefs äußern Misstrauen.",
    "sources": [
     "Tagesschau",
-    "The Guardian",
-    "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/mpk-siegmund-100.html"
+     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-cdu-siegmund-wahl-100.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/afd-ulrich-siegmund-germany-state-leaders-meeting-merz"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-wie-setzt-das-die-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "SPD-Spitze: Klingbeil erwägt Rückzug, Bovenschulte als Nachfolger im Gespräch",
-   "summary": "Laut ARD-Hauptstadtstudio erwägt Lars Klingbeil einen Rückzug vom SPD-Vorsitz und hat Bremens Bürgermeister Bovenschulte als möglichen Nachfolger im Blick. Auch Manuela Schwesig will den Vorsitz.",
+   "title": "Russland greift Kiew an, Frankreich bittet China um Hilfe gegen Eskalation",
+   "summary": "Bei einem russischen Raketenangriff wurde die Südbrücke in Kiew getroffen, Infrastruktur in mehreren Regionen war Ziel. Frankreichs Außenminister Barrot rief China in Peking zur Hilfe gegen eine Eskalation auf.",
    "sources": [
     "Tagesschau",
+    "France 24",
     "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/spd-vorsitz-klingbeil-bovenschulte-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261211-live-french-fm-calls-on-china-to-help-avoid-ukraine-war-escalation"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-kandidaten-schwesig-100.html"
+     "url": "https://www.zdfheute.de/politik/ausland/front-lage-reisner-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Putin: Eroberung der Ostukraine \"unvermeidlich\"",
-   "summary": "Bei seiner Jahrespressekonferenz kündigte Putin an, den Krieg bis zum Sieg fortzusetzen, und nannte das Frühjahr als Ziel für die volle Kontrolle über Donezk. Zudem verwies er auf Russlands Atomwaffenarsenal.",
+   "title": "Nvidia-Affäre: Huang kündigt neue Schutzmaßnahmen gegen Chip-Schmuggel nach China an",
+   "summary": "Nach einer Anhörung im US-Repräsentantenhaus versprach Nvidia-Chef Huang, die Lieferkette für KI-Chips umzubauen. Abgeordnete sprechen von einer \"Gegenspionage-Katastrophe\".",
    "sources": [
-    "BBC World",
     "NPR",
-    "Al Jazeera",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxvg2mq375leo?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/wladimir-putin-pressekonferenz-2026-ukraine-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
     }
    ]
   },
   {
-   "title": "Trump will Zollpause mit China verlängern",
-   "summary": "Die Pause im Zollstreit zwischen den USA und China endet im Januar. US-Präsident Trump will sie verlängern, weitere Gespräche sind geplant.",
+   "title": "Australien: Massive Cyberangriffe, Regierung macht KI in Händen von Kriminellen verantwortlich",
+   "summary": "Hacker griffen Supermärkte und Dienste an; ein Geheimdienstchef spricht von Hunderten beteiligten kriminellen Akteuren. Premier Albanese will das Thema beim G20-Gipfel in Miami ansprechen.",
    "sources": [
-    "Tagesschau"
+    "The Guardian",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/usa-china-zollstreit-pause-trump-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen standen unter deutlichem Druck: Der DAX fiel um 1,43 Prozent auf 25.605 Punkte, der Euro Stoxx 50 um 1,44 Prozent. An der Wall Street verloren der S&P 500 2,91 Prozent und der Nasdaq 3,03 Prozent. Gold gab um 2,56 Prozent auf 3.704,5 US-Dollar nach, der Euro schwächte sich um 0,85 Prozent auf 1,0774 US-Dollar ab; nur der Nikkei 225 legte um 0,77 Prozent zu.",
+ "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 1,43 Prozent auf 25.605 Punkte, der Euro Stoxx 50 gab 1,44 Prozent nach. In den USA fielen der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent, der Nikkei 225 büßte 3,6 Prozent ein. Gold verbilligte sich um 1,99 Prozent auf 3.671 US-Dollar, der Euro gab gegenüber dem Dollar um 1,04 Prozent auf 1,0779 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -152,18 +147,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59814.04,
-   "change_pct": 0.77
+   "value": 57660.82,
+   "change_pct": -3.6
   },
   {
    "name": "Gold (USD)",
-   "value": 3704.5,
-   "change_pct": -2.56
+   "value": 3671.2,
+   "change_pct": -1.99
   },
   {
    "name": "EUR/USD",
-   "value": 1.0774,
-   "change_pct": -0.85
+   "value": 1.0779,
+   "change_pct": -1.04
   }
  ]
 }
