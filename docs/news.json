@@ -1,25 +1,20 @@
 {
- "updated": "2026-12-11T08:51:33+00:00",
+ "updated": "2026-12-11T10:34:23+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Gadi Eisenkot löst Netanjahu als Ministerpräsident ab",
-   "summary": "Die Knesset hat Gadi Eisenkot das Vertrauen ausgesprochen, er wurde vereidigt. Er führt die bislang vielfältigste Koalition Israels und verspricht, die nationale Spaltung zu überwinden.",
+   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
+   "summary": "Die Knesset hat der Regierung des pensionierten Generals Gadi Eisenkot knapp das Vertrauen ausgesprochen. Trump gratulierte und lud ihn ins Weiße Haus ein; Netanjahu kündigt an, weiterzukämpfen.",
    "sources": [
-    "The Guardian",
-    "ZDFheute",
+    "France 24",
     "Deutsche Welle",
     "BBC World",
-    "Tagesschau"
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/10/gadi-eisenkot-sworn-in-as-israel-pm-ousting-benjamin-netanyahu"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
     },
     {
      "source": "Deutsche Welle",
@@ -27,17 +22,17 @@
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-premierminister-eisenkot-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/11/whos-who-in-israeli-prime-minister-gadi-eisenkots-new-cabinet?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "AfD-Politiker Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt",
-   "summary": "Ulrich Siegmund wurde möglicherweise auch mit Stimmen von CDU-Abgeordneten gewählt. Die Wahl setzt die Bundesregierung unter Druck; andere Ministerpräsidenten bringen ihm kein Vertrauen entgegen.",
+   "title": "AfD-Ministerpräsident in Sachsen-Anhalt erschüttert die Bundespolitik",
+   "summary": "Die Wahl von Siegmund zum AfD-Ministerpräsidenten setzt die Bundesregierung unter Druck. Die Bund-Länder-Arbeitsgruppe zu einem AfD-Verbotsverfahren soll nächste Woche im Bundesrat beantragt werden.",
    "sources": [
     "Deutsche Welle",
     "Tagesschau",
@@ -50,7 +45,7 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/multimedia/podcast/11km/podcast-11km-cdu-siegmund-wahl-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/hubig-afd-verbot-100.html"
     },
     {
      "source": "ZDFheute",
@@ -59,35 +54,11 @@
    ]
   },
   {
-   "title": "Nvidia-Chef Huang kündigt nach Chip-Schmuggel nach China neue Lieferregeln an",
-   "summary": "Jensen Huang will den Vertrieb von KI-Chips umbauen, nachdem er Schmuggel nach China eingeräumt hat. US-Abgeordnete sprechen nach der Anhörung von einer „Spionageabwehr-Katastrophe“.",
-   "sources": [
-    "France 24",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261211-nvidia-huang-pledges-new-safeguards-to-prevent-chip-smuggling-to-china"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
-    }
-   ]
-  },
-  {
-   "title": "Russland greift Ukraine erneut mit Raketen an, Südbrücke in Kiew getroffen",
-   "summary": "Russland nahm bei nächtlichen Angriffen auf Kiew, Dnipro und weitere Regionen vor allem die Infrastruktur ins Visier. Frankreichs Außenminister bat China in Peking, eine Eskalation zu vermeiden.",
+   "title": "Russland greift Kiew und weitere ukrainische Regionen mit Raketen an",
+   "summary": "Die Südbrücke in Kiew wurde bei nächtlichen Raketenangriffen getroffen, auch Dnipro wurde beschossen. Eine Autoexplosion im Zentrum Kiews tötete laut Bürgermeister vier Menschen.",
    "sources": [
     "Tagesschau",
-    "France 24",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
     {
@@ -97,43 +68,57 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/front-lage-reisner-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Zyklon „Kaani“ trifft die Malediven, Landesweiter Katastrophenzustand",
-   "summary": "Die Malediven sind erstmals seit 150 Jahren von einem heftigen Wirbelsturm betroffen und haben den nationalen Katastrophenzustand ausgerufen. Zuvor hatte der Zyklon in Sri Lanka Überschwemmungen ausgelöst.",
+   "title": "Asiens Börsen brechen ein, auch Europa und USA deutlich im Minus",
+   "summary": "Angesichts von KI- und Zinssorgen fielen in Taiwan und Südkorea die Leitindizes um 5,3 Prozent. Auch in Europa und den USA gab es deutliche Verluste.",
    "sources": [
-    "Tagesschau",
-    "BBC World"
+    "Al Jazeera",
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/malediven-zyklon-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/11/asias-stock-markets-plunge-as-ai-interest-rate-fears-rattle-investors?traffic_source=rss"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/11/nx-s1-6064819/morning-news-brief"
+    }
+   ]
+  },
+  {
+   "title": "Frankreichs Premier Lecornu steht vor Misstrauensvoten zum Sozialbudget 2027",
+   "summary": "Lecornu setzte das Sozialversicherungsgesetz per Artikel 49.3 durch und dürfte zwei Misstrauensvoten am Freitag mit Unterstützung der extremen Rechten überstehen.",
+   "sources": [
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-french-pm-lecornu-set-to-survive-no-confidence-votes-with-far-right-support"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX fiel um 2,14 Prozent auf 25.058 Punkte, der Euro Stoxx 50 verlor 2,08 Prozent. In den USA gaben der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent nach, der Nikkei 225 sank um 3,76 Prozent. Laut Al Jazeera belasteten in Asien Sorgen um KI und Zinsen die Märkte; Gold gab um 0,37 Prozent nach, der Euro um 0,53 Prozent auf 1,0834 US-Dollar.",
+ "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 2,27 Prozent auf 25.023,85 Punkte, der Euro Stoxx 50 gab 2,14 Prozent nach. In den USA sank der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent; der Nikkei 225 verlor 3,76 Prozent. Als Gründe nennen die Meldungen KI- und Zinssorgen; Gold gab leicht um 0,09 Prozent nach, der Euro fiel gegenüber dem Dollar um 0,51 Prozent auf 1,0837.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25058.08,
-   "change_pct": -2.14
+   "value": 25023.85,
+   "change_pct": -2.27
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 5993.61,
-   "change_pct": -2.08
+   "value": 5990.08,
+   "change_pct": -2.14
   },
   {
    "name": "S&P 500",
@@ -152,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3732.0,
-   "change_pct": -0.37
+   "value": 3742.4,
+   "change_pct": -0.09
   },
   {
    "name": "EUR/USD",
-   "value": 1.0834,
-   "change_pct": -0.53
+   "value": 1.0837,
+   "change_pct": -0.51
   }
  ]
 }
