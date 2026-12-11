@@ -1,61 +1,76 @@
 {
- "updated": "2026-12-11T12:16:33+00:00",
+ "updated": "2026-12-11T14:43:34+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gadi Eisenkot wird neuer Ministerpräsident Israels und löst Netanjahu ab",
-   "summary": "Die Knesset hat der Regierung des früheren Generals Gadi Eisenkot knapp das Vertrauen ausgesprochen. Netanjahu kündigt Widerstand an und ruft zu Protesten auf; US-Präsident Trump gratuliert.",
+   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
+   "summary": "Der Ex-Militärchef wurde in einer knappen Vertrauensabstimmung zum Premier einer Minderheitsregierung gewählt. Netanjahu kündigt Widerstand an, Trump lädt Eisenkot ins Weiße Haus ein.",
    "sources": [
+    "ZDFheute",
     "France 24",
-    "Deutsche Welle",
     "BBC World",
+    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-machtwechsel-eisenkot-netanjahu-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israels-neue-regierung-fünf-parteien-fünf-politische-welten/a-80193019?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-gadi-eisenkot-becomes-israel-s-prime-minister-unseating-benjamin-netanyahu"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Russland greift Ukraine mit Raketen an und trifft Brücken in Kiew und Dnipro",
-   "summary": "Bei russischen Angriffen auf Infrastruktur wurde die Südbrücke in Kiew beschädigt, mindestens 16 Menschen starben. Selenskyj sagt, Russland wolle das Land durch Angriffe auf Brücken teilen.",
+   "title": "Autobombe in Kiew tötet hochrangigen ukrainischen General",
+   "summary": "Bei einer Explosion im Zentrum Kiews starben vier Menschen, darunter Brigadegeneral Serhij Sirtschenko. Russland greift zugleich weiter die Infrastruktur mehrerer Regionen an, die Südbrücke in Kiew wurde getroffen.",
    "sources": [
-    "Tagesschau",
+    "The Guardian",
+    "BBC World",
     "Al Jazeera",
-    "France 24"
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-finnland-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/extremely-loud-ballistic-missile-attack-on-dnipro-kyiv-s-southern-bridge-damaged"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
    "title": "Bundestag beschließt Pflegereform und Spritpreisdeckel",
-   "summary": "Der Bundestag billigte die Pflegereform der Koalition, die eine Milliardenlücke schließen soll; Gutverdiener und Kinderlose zahlen mehr. Der Spritpreisdeckel soll ab Januar 2027 gelten.",
+   "summary": "Der Bundestag hat die Pflegereform der Koalition beschlossen, die eine Milliardenlücke der Pflegeversicherung schließen soll. Zudem kommen ein Spritpreisdeckel und eine Wohngeldreform ohne Erhöhung 2027.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -72,73 +87,58 @@
    ]
   },
   {
-   "title": "AfD-Ministerpräsident in Sachsen-Anhalt gewählt, Bundesregierung unter Druck",
-   "summary": "Die Wahl von Siegmund zum AfD-Ministerpräsidenten erschüttert auch die Koalition in Berlin. Andere Länderchefs haben kein Vertrauen in ihn; Justizministerin Hubig wirbt für eine Arbeitsgruppe zum AfD-Verbotsverfahren.",
+   "title": "Nach Siegmunds Wahl zum AfD-Ministerpräsidenten: Debatte über AfD-Verbot",
+   "summary": "Justizministerin Hubig will ein mögliches AfD-Verbotsverfahren prüfen lassen. Andere Ministerpräsidenten misstrauen Siegmund, zudem wird über die Herkunft seiner Stimmen gestritten.",
    "sources": [
-    "Deutsche Welle",
     "ZDFheute",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-in-sachsen-anhalt-bundesregierung-unter-druck/a-80190186?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
+     "url": "https://www.zdfheute.de/video/illner-hubig-afd-video-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1699464.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
     }
    ]
   },
   {
-   "title": "Serie von Cyberangriffen in USA und Australien alarmiert Regierungen",
-   "summary": "In den USA sind Pentagon, Militär und Geheimdienste von Hackerangriffen betroffen. In Australien nennt die Regierung KI in den Händen krimineller Banden als Ursache; Kaufhaus David Jones meldet Datendiebstahl.",
+   "title": "Frankreichs Premier Lecornu übersteht Misstrauensvoten",
+   "summary": "Sébastien Lecornu überstand zwei Misstrauensvoten, da die extreme Rechte ihn nicht stürzte. Er setzte erneut per Sonderbefugnis Haushaltspläne ohne Abstimmung durch.",
    "sources": [
-    "Deutsche Welle",
-    "The Guardian",
-    "BBC World"
+    "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmx27xwnvyq1o?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261211-french-pm-survives-no-confidence-votes-as-far-right-declines-to-topple-govt"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen standen deutlich unter Druck: Der DAX verlor 1,43 Prozent auf 25.240 Punkte, der Euro Stoxx 50 gab 1,3 Prozent nach. In den USA fielen der S&P 500 um 2,91 Prozent und der Nasdaq um 3,03 Prozent, der Nikkei 225 büßte 3,76 Prozent ein. Gold legte 0,27 Prozent auf 3.755,80 US-Dollar zu, der Euro gab 0,59 Prozent auf 1,0828 Dollar nach.",
+ "markets_summary": "Die europäischen Börsen gaben deutlich nach: Der DAX verlor 1,64 Prozent auf 25.185,82 Punkte, der Euro Stoxx 50 1,53 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein. Die US-Indizes blieben nahezu unverändert (S&P 500 +0,07 Prozent, Nasdaq +0,08 Prozent), der Euro gab zum Dollar um 0,81 Prozent auf 1,0804 nach, Gold lag fast unverändert (-0,03 Prozent) bei 3.744,50 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25240.03,
-   "change_pct": -1.43
+   "value": 25185.82,
+   "change_pct": -1.64
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6041.67,
-   "change_pct": -1.3
+   "value": 6027.59,
+   "change_pct": -1.53
   },
   {
    "name": "S&P 500",
-   "value": 7046.57,
-   "change_pct": -2.91
+   "value": 7051.25,
+   "change_pct": 0.07
   },
   {
    "name": "Nasdaq",
-   "value": 23334.34,
-   "change_pct": -3.03
+   "value": 23352.85,
+   "change_pct": 0.08
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3755.8,
-   "change_pct": 0.27
+   "value": 3744.5,
+   "change_pct": -0.03
   },
   {
    "name": "EUR/USD",
-   "value": 1.0828,
-   "change_pct": -0.59
+   "value": 1.0804,
+   "change_pct": -0.81
   }
  ]
 }
