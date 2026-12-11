@@ -1,38 +1,71 @@
 {
- "updated": "2026-12-11T16:26:08+00:00",
+ "updated": "2026-12-11T18:18:16+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere russische Angriffe auf Ukraine: Busse in Saporischschja, Autobombe in Kiew",
-   "summary": "Bei russischen Angriffen auf Busse in Saporischschja wurden mindestens 25 Menschen getötet. Bei einer Autobombe im Zentrum Kiews starben vier Menschen, darunter drei hochrangige Militärs.",
+   "title": "Eisenkot löst Netanjahu als Israels Regierungschef ab",
+   "summary": "Ex-Generalstabschef Gadi Eisenkot ist neuer Premierminister Israels. Er verspricht Versöhnung, will aber das Militär ausbauen; Netanjahu kündigt an, die neue Regierung zu Fall bringen zu wollen.",
    "sources": [
+    "ZDFheute",
     "Tagesschau",
-    "The Guardian",
     "BBC World",
     "France 24",
-    "Al Jazeera",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/israel-regierungsbildung-analyse-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/palestinians-in-gaza-sceptical-of-change-under-new-pm-eisenkot?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Autobombe in Kiew tötet hochrangige Militärs, Angriffe auf Saporischschja",
+   "summary": "Bei einem Autobombenanschlag in Kiew starben nach BBC-Angaben drei ranghohe ukrainische Militärs. Russische Angriffe auf Busse in Saporischschja töteten laut ukrainischen Angaben mindestens 25 Menschen.",
+   "sources": [
+    "BBC World",
+    "Tagesschau",
+    "The Guardian",
+    "France 24",
     "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-bus-explosion-kiew-100.html"
+     "url": "https://www.tagesschau.de/video/video-1699612.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-deadly-russian-strikes-across-ukraine-as-car-blast-rocks-kyiv"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/four-killed-in-suspected-car-bombing-in-central-kyiv?traffic_source=rss"
+     "url": "https://www.france24.com/en/video/20261211-war-in-ukraine-russian-insane-savage-strikes-on-zaporizhzhia-buses-kill-at-least-25"
     },
     {
      "source": "Deutsche Welle",
@@ -41,46 +74,31 @@
    ]
   },
   {
-   "title": "Gadi Eisenkot löst Netanjahu als Israels Ministerpräsident ab",
-   "summary": "Israel hat eine neue Minderheitsregierung unter Gadi Eisenkot. Trump und EU-Staaten gratulierten, Netanjahu kündigte an, die Regierung zu bekämpfen. In Gaza und im Westjordanland gab es weiter Angriffe.",
+   "title": "Putin: Feuerpausen laut Trump, Jahrespressekonferenz mit Eroberungsplänen",
+   "summary": "Laut Trump hat Putin zwei zeitlich begrenzten Feuerpausen zugestimmt. In seiner Jahrespressekonferenz kündigte Putin an, weiter die Ost-Ukraine erobern zu wollen; danach folgten heftige Angriffe auf die Ukraine.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "BBC World",
-    "NPR",
-    "Al Jazeera",
-    "France 24"
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-minister-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-102.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-bye-bye-bibi-in-israel-a-netanyahu-comeback-looks-harder-than-ever"
+     "url": "https://www.aljazeera.com/video/the-bottom-line/2026/12/11/russias-lavrov-west-has-been-absolutely-hypocritical-on-ukraine?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Siegmund erster AfD-Ministerpräsident: Debatte über Folgen und Verbotsprüfung",
-   "summary": "Nach der Wahl Siegmunds zum ersten AfD-Ministerpräsidenten wird über die Herkunft der Stimmen debattiert. Justizministerin Hubig will ein mögliches AfD-Verbotsverfahren prüfen lassen.",
+   "title": "Klingbeil kandidiert nicht erneut als SPD-Vorsitzender",
+   "summary": "SPD-Chef Lars Klingbeil will auf dem Parteitag im Januar nicht erneut für den Parteivorsitz antreten. Der frühere Generalsekretär Kühnert zweifelt, dass ein Personalwechsel allein genügt.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -88,21 +106,8 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-stimmen-siegmund-100.html"
+     "url": "https://www.tagesschau.de/inland/klingbeil-spd-vorsitz-100.html"
     },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-siegmund-ministerpraesidentenkonferenz-vertrauen-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Klingbeil tritt nicht erneut als SPD-Vorsitzender an",
-   "summary": "SPD-Chef Lars Klingbeil, Vizekanzler und Bundesfinanzminister, zieht sich aus der Doppelspitze der Partei zurück. Das teilte er in einem Video mit.",
-   "sources": [
-    "ZDFheute"
-   ],
-   "links": [
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
@@ -110,45 +115,45 @@
    ]
   },
   {
-   "title": "Nvidia-Chef Huang verärgert US-Abgeordnete trotz Entschuldigung",
-   "summary": "Jensen Huang entschuldigte sich für \"schlechtes Urteilsvermögen bei der Sicherheit\" und kündigte Änderungen beim Chipverkauf an. Zuvor hatte er eingeräumt, dass KI-Chips nach China geschmuggelt wurden.",
+   "title": "CDU schließt Mohring nach Posten unter AfD-Landeschef aus der Partei aus",
+   "summary": "Der CDU-Bundesvorstand entzieht Mike Mohring die Mitgliedsrechte, weil er Staatssekretär unter dem AfD-Politiker Ulrich Siegmund wurde. Justizministerin Hubig wirbt zudem für die Prüfung eines AfD-Verbotsverfahrens.",
    "sources": [
-    "BBC World",
-    "France 24"
+    "ZDFheute",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/mike-mohring-ausschluss-cdu-afd-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261211-nvidia-ceo-jensen-huang-s-apology-does-little-to-calm-lawmakers-anger"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/germany-christian-democrats-expel-mike-mohring-afd-state-leader"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,45 Prozent auf 25.234 Punkte, der Euro Stoxx 50 gab 1,06 Prozent nach, und der Nikkei 225 fiel um 3,76 Prozent. In den USA legten der S&P 500 um 0,9 Prozent und der Nasdaq um 1,36 Prozent zu. Gold verlor 0,4 Prozent, der Euro gab gegenüber dem Dollar um 0,9 Prozent auf 1,0794 nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: In Europa gab der DAX um 1,13 Prozent auf 25.315,6 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent. In den USA legten der S&P 500 um 0,84 Prozent und der Nasdaq um 1,38 Prozent zu, während der Nikkei 225 um 3,76 Prozent einbrach. Der Euro fiel gegenüber dem Dollar um 1,02 Prozent auf 1,0781, Gold blieb mit 3.745,3 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25234.4,
-   "change_pct": -1.45
+   "value": 25315.6,
+   "change_pct": -1.13
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6055.86,
-   "change_pct": -1.06
+   "value": 6075.43,
+   "change_pct": -0.74
   },
   {
    "name": "S&P 500",
-   "value": 7110.23,
-   "change_pct": 0.9
+   "value": 7105.64,
+   "change_pct": 0.84
   },
   {
    "name": "Nasdaq",
-   "value": 23652.31,
-   "change_pct": 1.36
+   "value": 23655.21,
+   "change_pct": 1.38
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3730.9,
-   "change_pct": -0.4
+   "value": 3745.3,
+   "change_pct": -0.01
   },
   {
    "name": "EUR/USD",
-   "value": 1.0794,
-   "change_pct": -0.9
+   "value": 1.0781,
+   "change_pct": -1.02
   }
  ]
 }
