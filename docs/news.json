@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-12T15:53:42+00:00",
+ "updated": "2026-12-12T17:55:57+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Explosionen in Sprengstofffabrik bei Belgrad: Elf Tote, über 1.600 Verletzte",
-   "summary": "Bei Explosionen in einer Sprengstofffabrik in Barič nahe Belgrad starben nach Behördenangaben elf Menschen, mehr als 1.600 wurden verletzt. Die Ursache ist unklar, Sabotage wird nicht ausgeschlossen.",
+   "title": "Explosionsserie in Sprengstofffabrik bei Belgrad: Elf Tote, fast 1.800 Verletzte",
+   "summary": "Bei Explosionen in der staatlichen Rüstungsfabrik in Barič nahe Belgrad starben mindestens elf Menschen, rund 1.700 bis 1.800 wurden verletzt. Die Ursache ist unklar, auch Sabotage wird untersucht.",
    "sources": [
     "ZDFheute",
     "The Guardian",
-    "Deutsche Welle",
+    "BBC World",
     "NPR",
-    "France 24"
+    "Al Jazeera",
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -19,29 +21,88 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+     "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crjeqjz25z27o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/serbia-factory-blast-what-we-know-about-the-disaster-and-its-implications?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1700144.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: Russland und Ukraine signalisieren Feuerpausen über die Feiertage",
-   "summary": "Nach Gesprächen von Putin und Selenskyj mit Trump zeigen sich beide Seiten offen für Waffenruhen an Weihnachten und Neujahr. Genaue Termine stehen noch aus; zugleich griff Russland die Ukraine weiter heftig an.",
+   "title": "AfD stellt Ministerpräsidenten in Sachsen-Anhalt: Zehntausende demonstrieren",
+   "summary": "Nach der Wahl des ersten AfD-Ministerpräsidenten gingen bundesweit laut Veranstaltern über 130.000 Menschen auf die Straße. Die AfD führt künftig das Justizministerium, in der CDU wächst die Unruhe.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-proteste-afd-landesregierung-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
+    }
+   ]
+  },
+  {
+   "title": "Belgiens Regierung unter De Wever tritt nach Haushaltsstreit zurück",
+   "summary": "Premier Bart De Wever reichte nach monatelangem Streit in der Fünf-Parteien-Koalition über ein Sparpaket seinen Rücktritt ein. König Philippe nahm ihn an.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: Russland und Ukraine signalisieren Feuerpausen über die Festtage",
+   "summary": "Putin und Selenskyj sprachen getrennt mit Trump über einen Gefangenenaustausch und Waffenruhen zu Weihnachten und Neujahr. Eine Vereinbarung gibt es noch nicht; zugleich greift Russland weiter an und blockiert Getreideexporte.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -53,55 +114,14 @@
      "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
-    }
-   ]
-  },
-  {
-   "title": "Sachsen-Anhalt: AfD führt künftig das Justizministerium, Kanzler Merz unter Druck",
-   "summary": "Nach der Ministerpräsidentenwahl in Sachsen-Anhalt übernimmt die AfD das Justizressort. Merz verweist auf wehrhafte Institutionen, in der CDU wächst laut Bericht die Unruhe. In der SPD läuft die Suche nach einer neuen Parteispitze.",
-   "sources": [
-    "Tagesschau",
-    "The Guardian",
-    "ZDFheute"
-   ],
-   "links": [
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-getreideexporte-100.html"
     }
    ]
   },
   {
-   "title": "Belgische Regierung unter De Wever tritt nach Haushaltsstreit zurück",
-   "summary": "Premier Bart De Wever ist nach monatelangem Streit in der Fünf-Parteien-Koalition über ein Sparpaket zurückgetreten. Der Palast bestätigte den Rücktritt.",
-   "sources": [
-    "Tagesschau",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
-    }
-   ]
-  },
-  {
-   "title": "Puigdemont kehrt nach neun Jahren im Exil nach Spanien zurück",
-   "summary": "Der katalanische Separatistenführer Carles Puigdemont ist nach der Flucht 2017 nach Spanien zurückgekehrt. Er erneuerte vor Tausenden Anhängern seine Forderung nach einem unabhängigen Katalonien.",
+   "title": "Puigdemont kehrt nach neun Jahren Exil nach Spanien zurück",
+   "summary": "Der frühere katalanische Regionalpräsident Carles Puigdemont ist nach Spanien zurückgekehrt und wurde von Tausenden Anhängern empfangen. Er erneuerte seine Forderung nach einem unabhängigen Katalonien.",
    "sources": [
     "The Guardian",
     "NPR",
@@ -128,7 +148,7 @@
    ]
   }
  ],
- "markets_summary": "Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach. In Asien brach der Nikkei 225 um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent nahezu unverändert.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach. In den USA legte der S&P 500 um 0,28 Prozent zu, der Nasdaq um 1,09 Prozent, während der Nikkei 225 um 3,76 Prozent einbrach. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent bei 3.743,7 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
