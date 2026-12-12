@@ -1,52 +1,57 @@
 {
- "updated": "2026-12-12T06:21:41+00:00",
+ "updated": "2026-12-12T08:40:28+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump: Putin und Selenskyj stimmen zwei zeitlich begrenzten Feuerpausen zu",
-   "summary": "Laut Trump hat Putin zwei kurzen Feuerpausen zugestimmt, ein Gefangenenaustausch ist geplant. Auch die Ukraine unterstützt die Vorschläge für Feiertags-Waffenruhen.",
+   "title": "Eisenkot wird neuer israelischer Ministerpräsident, Netanjahu kündigt Widerstand an",
+   "summary": "Israel hat die Regierung unter Gadi Eisenkot bestätigt. Er will das Militär und die Reservisten ausbauen und traf Netanjahu; dieser will die Regierung zu Fall bringen. Die USA setzen auf Eisenkot, Trump lobt ihn.",
    "sources": [
-    "BBC World",
-    "Al Jazeera",
+    "NPR",
     "France 24",
-    "ZDFheute",
-    "Tagesschau"
+    "Tagesschau",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html"
+     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
     }
    ]
   },
   {
-   "title": "Russische Angriffe auf Busse in Saporischschja und Autobombe in Kyjiw",
-   "summary": "Bei russischen Angriffen auf Busse in Saporischschja kamen mindestens 25 Menschen ums Leben. In Kyjiw starben bei einem Autobombenanschlag drei ranghohe Militärs.",
+   "title": "Ukraine-Krieg: Weihnachts- und Neujahrs-Feuerpausen angekündigt, Angriffe dauern an",
+   "summary": "Laut Trump haben Putin und Selenskyj zwei befristeten Feuerpausen zugestimmt, auch ein Gefangenenaustausch ist geplant. Zugleich griff Russland weiter an; in Saporischschja starben bei Angriffen auf Busse 25 Menschen.",
    "sources": [
+    "Tagesschau",
     "BBC World",
+    "France 24",
     "The Guardian",
     "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261211-zelensky-says-proposed-holiday-ceasefires-an-opportunity-to-negotiate-a-lasting-peace"
     },
     {
      "source": "The Guardian",
@@ -59,86 +64,96 @@
    ]
   },
   {
-   "title": "Tödlicher Anschlag auf Moschee in Milwaukee",
-   "summary": "Ein 19-jähriger Bewaffneter mit Hakenkreuz-Schutzweste tötete vor einem islamischen Zentrum einen Menschen. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
+   "title": "Schwere Explosionen in serbischer Sprengstofffabrik bei Belgrad",
+   "summary": "Bei Explosionen in einer Sprengstofffabrik nahe Belgrad wurden Hunderte Menschen verletzt, Berichten zufolge etwa 700. Es gab Todesopfer, die Krankenhäuser in Belgrad arbeiten im Notbetrieb.",
    "sources": [
-    "BBC World",
-    "NPR",
+    "The Guardian",
+    "France 24",
     "Al Jazeera",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/huge-blasts-at-serbian-explosives-factory-force-evacuation-of-residents?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Anschlag auf islamisches Zentrum in Milwaukee: Ein Toter",
+   "summary": "Ein 19-jähriger Bewaffneter mit Schutzweste mit Hakenkreuz erschoss in Milwaukee vor einer Moschee einen Menschen. Der Täter wurde getötet; die Behörden sprechen von einem gezielten Angriff auf Muslime.",
+   "sources": [
+    "Tagesschau",
+    "NPR",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
     }
    ]
   },
   {
-   "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
-   "summary": "Der Senat verabschiedete kurz vor Fristende eine Übergangsfinanzierung, die bereits das Repräsentantenhaus passiert hatte. Das Gesetz geht nun an Präsident Trump.",
+   "title": "US-Kongress verabschiedet Übergangshaushalt und wendet Shutdown ab",
+   "summary": "Wenige Stunden vor Fristablauf stimmte der Senat dem bereits vom Repräsentantenhaus beschlossenen Gesetz zu. Es sichert die Finanzierung der Bundesbehörden bis zum 19. März und geht nun an Trump.",
    "sources": [
+    "Tagesschau",
+    "ZDFheute",
     "BBC World",
-    "France 24",
-    "Tagesschau"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Cyberangriffe auf Fluggesellschaften, US-Behörden und Unternehmen",
-   "summary": "Ryanair bestätigte einen Datenabfluss bei 500.000 Kunden, auch Wizz Air und Jet2 sind betroffen. Zudem gab es Angriffe auf das Pentagon, und Maryland rief den Notstand aus.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss 1,13 Prozent im Minus bei 25.315,6 Punkten, der Euro Stoxx 50 verlor 0,74 Prozent. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, während der Nikkei 225 um 3,76 Prozent einbrach. Der Euro gab zum US-Dollar um 0,93 Prozent auf 1,0791 nach, Gold blieb mit minus 0,06 Prozent bei 3.743,7 US-Dollar nahezu unverändert.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach. In Asien fiel der Nikkei 225 um 3,76 Prozent, während in den USA der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zulegten. Der Euro schwächte sich um 0,93 Prozent auf 1,0791 US-Dollar ab, Gold lag mit minus 0,06 Prozent bei 3.743,7 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
