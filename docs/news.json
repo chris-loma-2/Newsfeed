@@ -1,23 +1,19 @@
 {
- "updated": "2026-12-12T10:10:59+00:00",
+ "updated": "2026-12-12T11:59:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere Explosionen in Sprengstofffabrik bei Belgrad mit Toten und Hunderten Verletzten",
-   "summary": "In der serbischen Ortschaft Barič kam es in einer Sprengstofffabrik zu mehreren Explosionen. Es gibt Tote und mehrere Hundert Verletzte, Häuser wurden beschädigt; der Verteidigungsminister schließt Sabotage nicht aus.",
+   "title": "Schwere Explosionen in Sprengstofffabrik bei Belgrad: Tote und über 1.000 Verletzte",
+   "summary": "In einer Sprengstofffabrik im serbischen Barič kam es zu mehreren Explosionen mit Toten und Berichten von mehr als 1.000 Verletzten. Häuser wurden zerstört, Anwohner evakuiert; Sabotage wird nicht ausgeschlossen.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
     "The Guardian",
     "Deutsche Welle",
+    "Tagesschau",
     "NPR",
-    "Al Jazeera"
+    "France 24"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eilmeldung-serbien-explosion-ruestungsfabrik-tote-hunderte-verletzte-100.html"
-    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
@@ -28,59 +24,55 @@
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-explosionen-an-sprengstofffabrik-in-serbien/a-80207094?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/12/serbia-live-explosion-at-serbia-defence-facility-injures-700?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
     }
    ]
   },
   {
-   "title": "US-Kongress verabschiedet Haushalt und wendet Shutdown ab",
-   "summary": "Kurz vor Fristablauf haben Senat und Repräsentantenhaus ein Haushaltsgesetz beschlossen. Es sichert die Finanzierung der Bundesbehörden bis zum 19. März und geht nun an Präsident Trump.",
+   "title": "Ukraine und Russland signalisieren Zustimmung zu Feuerpausen über die Festtage",
+   "summary": "Nach Gesprächen mit Trump zeigen sich Putin und Selenskyj offen für Waffenruhen an Weihnachten und Neujahr. Die genauen Termine sind noch nicht vereinbart; ein Gefangenenaustausch ist geplant.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
     "BBC World",
+    "Deutsche Welle",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/putin-agrees-to-holiday-ceasefire"
+    }
+   ]
+  },
+  {
+   "title": "Milwaukee: Tödlicher gezielter Angriff auf Moschee durch 19-jährigen Täter",
+   "summary": "Ein 19-Jähriger mit Schutzweste samt Hakenkreuz griff ein islamisches Zentrum an und tötete eine Person. Der Täter wurde von einem Bewaffneten erschossen; die Polizei spricht von einem gezielten Angriff auf Muslime.",
+   "sources": [
+    "BBC World",
+    "NPR",
+    "France 24",
     "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/usa-kongress-haushalt-einigung-102.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Anschlag auf Moschee in Milwaukee: Ein Toter, Täter trug Hakenkreuz-Weste",
-   "summary": "In Milwaukee hat ein 19-jähriger Bewaffneter mit Schutzweste und Hakenkreuz vor einem islamischen Zentrum einen Menschen getötet. Die Behörden sprechen von einem gezielten Angriff auf Muslime.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
@@ -88,47 +80,75 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Cyberangriffe auf Fluggesellschaften: Daten von über 575.000 Passagieren betroffen",
-   "summary": "Ryanair und Jet2 meldeten Datenlecks bei rund 500.000 bzw. 75.000 Kunden. Auch Wizz Air ist betroffen und fordert seine Kunden zu Vorsichtsmaßnahmen auf.",
+   "title": "Israel: Neuer Premier Eisenkot im Amt, weiter Luftangriffe auf Gaza",
+   "summary": "Gadi Eisenkot hat das Amt von Netanjahu übernommen und will Siedlergewalt im Westjordanland eindämmen. Zugleich wurden bei israelischen Angriffen im Gazastreifen am ersten Tag mindestens zehn Menschen getötet.",
    "sources": [
+    "The Guardian",
+    "France 24",
     "BBC World",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
     }
    ]
   },
   {
-   "title": "Eisenkot neuer israelischer Regierungschef, Trump lädt ihn in die USA ein",
-   "summary": "Nach dem Sturz Netanjahus hat Gadi Eisenkot das Amt des Ministerpräsidenten übernommen. Trump lobt ihn und hat ihn in die USA eingeladen; am ersten Amtstag wurden bei israelischen Angriffen im Gazastreifen mindestens 10 Menschen getötet.",
+   "title": "US-Senat verabschiedet Übergangshaushalt und verhindert Shutdown",
+   "summary": "Der Senat beschloss den bereits vom Repräsentantenhaus verabschiedeten Finanzierungsentwurf, der Bundesbehörden bis zum 19. März finanziert. Das Gesetz geht nun an Präsident Trump.",
    "sources": [
-    "Tagesschau",
-    "The Guardian"
+    "BBC World",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/netanyahu-fall-eisenkot-bring-relief-palestine-but-occupation-no-end-in-sight"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent auf 3.743,7 US-Dollar nach.",
+ "markets_summary": "Der DAX gab 1,13 Prozent auf 25.316 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent; in Japan brach der Nikkei 225 um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
