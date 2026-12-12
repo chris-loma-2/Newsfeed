@@ -1,24 +1,25 @@
 {
- "updated": "2026-12-11T21:58:05+00:00",
+ "updated": "2026-12-12T06:21:41+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Putin stimmt laut Trump zwei befristeten Feuerpausen in der Ukraine zu",
-   "summary": "Laut Trump hat Putin zwei zeitlich begrenzten Feuerpausen zugestimmt, über Neujahr und das orthodoxe Weihnachtsfest. Auch Selenskyj unterstützt den Vorschlag und sieht darin eine Chance für einen dauerhaften Frieden.",
+   "title": "Trump: Putin und Selenskyj stimmen zwei zeitlich begrenzten Feuerpausen zu",
+   "summary": "Laut Trump hat Putin zwei kurzen Feuerpausen zugestimmt, ein Gefangenenaustausch ist geplant. Auch die Ukraine unterstützt die Vorschläge für Feiertags-Waffenruhen.",
    "sources": [
-    "Tagesschau",
+    "BBC World",
     "Al Jazeera",
     "France 24",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/russia-ukraine-agree-to-trump-mediated-holiday-ceasefires?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -27,17 +28,19 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/trump-putin-waffenruhe-ukraine-krieg-russland-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
     }
    ]
   },
   {
-   "title": "Russische Angriffe auf Busse in Saporischschja und Autobombe in Kiew töten viele",
-   "summary": "Bei russischen Angriffen auf Busse in Saporischschja starben mindestens 20 bis 25 Menschen. In Kiew kamen bei einem mutmaßlich gezielten Autobombenanschlag vier Menschen ums Leben, darunter hochrangige Militärs.",
+   "title": "Russische Angriffe auf Busse in Saporischschja und Autobombe in Kyjiw",
+   "summary": "Bei russischen Angriffen auf Busse in Saporischschja kamen mindestens 25 Menschen ums Leben. In Kyjiw starben bei einem Autobombenanschlag drei ranghohe Militärs.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Al Jazeera",
-    "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
@@ -50,95 +53,92 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1699914.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/nach-putins-jahrespressekonferenz-heftige-angriffe-auf-ukraine/a-80199622?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Klingbeil kandidiert nicht erneut für den SPD-Vorsitz",
-   "summary": "SPD-Chef Lars Klingbeil tritt auf dem Parteitag im Januar nicht wieder an. Als gesetzt für eine neue Doppelspitze gilt Manuela Schwesig, die Frage nach dem Co-Vorsitz ist offen.",
+   "title": "Tödlicher Anschlag auf Moschee in Milwaukee",
+   "summary": "Ein 19-jähriger Bewaffneter mit Hakenkreuz-Schutzweste tötete vor einem islamischen Zentrum einen Menschen. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
    "sources": [
-    "ZDFheute",
+    "BBC World",
+    "NPR",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/klingbeil-spd-chef-keine-kandidatur-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1699944.html"
-    }
-   ]
-  },
-  {
-   "title": "Eisenkot wird neuer israelischer Ministerpräsident, Netanyahu kündigt Widerstand an",
-   "summary": "Israel hat eine neue Regierung unter Gadi Eisenkot bestätigt, Netanyahu wurde abgelöst, will aber weiterkämpfen. Eisenkot kündigte einen Ausbau des Militärs an; am ersten Tag gab es israelische Angriffe in Gaza mit zehn Toten.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "France 24",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261211-israel-s-new-pm-eisenkot-vows-to-boost-military-meets-netanyahu-on-first-day-in-office"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Schüsse auf Islamisches Zentrum in Milwaukee, zwei Tote",
-   "summary": "Bei einer Schießerei im Islamic Dawah Center in Milwaukee kamen laut AP zwei Menschen ums Leben, darunter der mutmaßliche Schütze. Die Polizei war zunächst von möglicherweise mehreren Opfern ausgegangen.",
-   "sources": [
-    "France 24",
-    "Al Jazeera",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261211-shooting-at-milwaukee-islamic-center-appears-to-have-multiple-victims-says-mayor-s-office"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+   "summary": "Der Senat verabschiedete kurz vor Fristende eine Übergangsfinanzierung, die bereits das Repräsentantenhaus passiert hatte. Das Gesetz geht nun an Präsident Trump.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Cyberangriffe auf Fluggesellschaften, US-Behörden und Unternehmen",
+   "summary": "Ryanair bestätigte einen Datenabfluss bei 500.000 Kunden, auch Wizz Air und Jet2 sind betroffen. Zudem gab es Angriffe auf das Pentagon, und Maryland rief den Notstand aus.",
+   "sources": [
+    "Tagesschau",
+    "Al Jazeera",
+    "Deutsche Welle",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-hackerangriffe-auf-pentagon-militär-und-geheimdienste/a-80197917?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.316 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu, Gold stieg leicht um 0,14 Prozent; der Euro fiel gegenüber dem Dollar um 0,95 Prozent auf 1,0789.",
+ "markets_summary": "Der DAX schloss 1,13 Prozent im Minus bei 25.315,6 Punkten, der Euro Stoxx 50 verlor 0,74 Prozent. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, während der Nikkei 225 um 3,76 Prozent einbrach. Der Euro gab zum US-Dollar um 0,93 Prozent auf 1,0791 nach, Gold blieb mit minus 0,06 Prozent bei 3.743,7 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
@@ -167,13 +167,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3751.2,
-   "change_pct": 0.14
+   "value": 3743.7,
+   "change_pct": -0.06
   },
   {
    "name": "EUR/USD",
-   "value": 1.0789,
-   "change_pct": -0.95
+   "value": 1.0791,
+   "change_pct": -0.93
   }
  ]
 }
