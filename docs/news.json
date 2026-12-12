@@ -1,54 +1,59 @@
 {
- "updated": "2026-12-12T11:59:00+00:00",
+ "updated": "2026-12-12T14:20:30+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere Explosionen in Sprengstofffabrik bei Belgrad: Tote und über 1.000 Verletzte",
-   "summary": "In einer Sprengstofffabrik im serbischen Barič kam es zu mehreren Explosionen mit Toten und Berichten von mehr als 1.000 Verletzten. Häuser wurden zerstört, Anwohner evakuiert; Sabotage wird nicht ausgeschlossen.",
+   "title": "Explosionen in Sprengstofffabrik bei Belgrad: Mindestens 11 Tote, über 1.600 Verletzte",
+   "summary": "Bei Explosionen in einer Sprengstofffabrik im serbischen Barič nahe Belgrad starben nach jüngsten Angaben mindestens elf Menschen, über 1.600 wurden verletzt. Die Behörden prüfen alle Ursachen, auch Sabotage.",
    "sources": [
-    "ZDFheute",
     "The Guardian",
-    "Deutsche Welle",
     "Tagesschau",
+    "ZDFheute",
     "NPR",
+    "Deutsche Welle",
     "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261212-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+     "url": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town"
     }
    ]
   },
   {
-   "title": "Ukraine und Russland signalisieren Zustimmung zu Feuerpausen über die Festtage",
-   "summary": "Nach Gesprächen mit Trump zeigen sich Putin und Selenskyj offen für Waffenruhen an Weihnachten und Neujahr. Die genauen Termine sind noch nicht vereinbart; ein Gefangenenaustausch ist geplant.",
+   "title": "Russland und Ukraine signalisieren Feuerpausen über Weihnachten und Neujahr",
+   "summary": "Nach Telefonaten mit Trump zeigen sich Moskau und Kiew offen für zwei kurze Waffenruhen und einen Austausch von 3.404 Gefangenen. Genaue Daten stehen noch nicht fest; zugleich gab es heftige russische Angriffe.",
    "sources": [
+    "Al Jazeera",
     "BBC World",
     "Deutsche Welle",
     "France 24"
    ],
    "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
@@ -64,42 +69,73 @@
    ]
   },
   {
-   "title": "Milwaukee: Tödlicher gezielter Angriff auf Moschee durch 19-jährigen Täter",
-   "summary": "Ein 19-Jähriger mit Schutzweste samt Hakenkreuz griff ein islamisches Zentrum an und tötete eine Person. Der Täter wurde von einem Bewaffneten erschossen; die Polizei spricht von einem gezielten Angriff auf Muslime.",
+   "title": "Katalanischer Separatistenführer Puigdemont kehrt aus dem Exil nach Spanien zurück",
+   "summary": "Carles Puigdemont ist nach neun Jahren im belgischen Exil nach Barcelona zurückgekehrt, nachdem das Oberste Gericht eine Amnestie entschieden hat. Er erneuerte seinen Ruf nach Unabhängigkeit.",
    "sources": [
-    "BBC World",
+    "Al Jazeera",
     "NPR",
-    "France 24",
-    "Al Jazeera"
+    "BBC World",
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/11/nx-s1-6076309/milwaukee-shooting-islamic-center"
+     "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261212-gunman-with-swastika-conducts-deadly-targeted-attack-at-milwaukee-mosque"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/david-alston-victim-in-uss-milwaukee-shooting-remembered-as-true-hero?traffic_source=rss"
+     "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
     }
    ]
   },
   {
-   "title": "Israel: Neuer Premier Eisenkot im Amt, weiter Luftangriffe auf Gaza",
-   "summary": "Gadi Eisenkot hat das Amt von Netanjahu übernommen und will Siedlergewalt im Westjordanland eindämmen. Zugleich wurden bei israelischen Angriffen im Gazastreifen am ersten Tag mindestens zehn Menschen getötet.",
+   "title": "AfD gewinnt Sachsen-Anhalt, SPD sucht Spitze, Debatte über AfD-Verbot",
+   "summary": "Nach dem Wahlerfolg der AfD in Sachsen-Anhalt gerät in der CDU die Stimmung in Bewegung. Die SPD gab Manuela Schwesig das Vorschlagsrecht für eine Doppelspitze; Justizministerin Hubig will ein AfD-Verbot prüfen lassen.",
+   "sources": [
+    "Tagesschau",
+    "Al Jazeera",
+    "ZDFheute",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
+    }
+   ]
+  },
+  {
+   "title": "Gadi Eisenkot als neuer israelischer Premier: Weiter Luftangriffe auf Gaza",
+   "summary": "Am ersten Tag von Eisenkots Amtszeit töteten israelische Angriffe laut Guardian zehn Menschen in Gaza. Der neue Premier will zugleich die Gewalt im Westjordanland eindämmen und führt Verwaltungshaft für Siedler wieder ein.",
    "sources": [
     "The Guardian",
-    "France 24",
     "BBC World",
-    "Al Jazeera",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
     {
@@ -107,48 +143,17 @@
      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/pregnant-woman-and-husband-among-five-killed-in-israeli-attacks-on-gaza?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-israel-beziehungen-trump-eisenkot-100.html"
-    }
-   ]
-  },
-  {
-   "title": "US-Senat verabschiedet Übergangshaushalt und verhindert Shutdown",
-   "summary": "Der Senat beschloss den bereits vom Repräsentantenhaus verabschiedeten Finanzierungsentwurf, der Bundesbehörden bis zum 19. März finanziert. Das Gesetz geht nun an Präsident Trump.",
-   "sources": [
-    "BBC World",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/us-senate-passes-bill-to-avert-government-shutdown-sending-it-to-trump?traffic_source=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261212-us-senate-passes-stopgap-funding-bill-to-avert-christmas-shutdown"
+     "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab 1,13 Prozent auf 25.316 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent; in Japan brach der Nikkei 225 um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent nahezu unverändert.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem US-Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
