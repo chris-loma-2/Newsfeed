@@ -1,13 +1,15 @@
 {
- "updated": "2026-12-12T20:15:51+00:00",
- "ai": false,
+ "updated": "2026-12-12T21:58:44+00:00",
+ "ai": true,
  "items": [
   {
-   "title": "Blast at Serbia explosives factory kills 11 and injures more than 1,700",
-   "summary": "Three days of national mourning have been declared after the overnight explosion in Barič near Belgrade.",
+   "title": "Verheerende Explosionen in Sprengstofffabrik bei Belgrad: Elf Tote, rund 1.800 Verletzte",
+   "summary": "In Barič nahe Belgrad starben bei Explosionen in einer Sprengstofffabrik mindestens elf Menschen, fast 1.800 wurden verletzt. Die Ursache ist unklar, die Behörden prüfen auch Sabotage; es gilt Staatstrauer.",
    "sources": [
     "BBC World",
+    "ZDFheute",
     "The Guardian",
+    "Deutsche Welle",
     "NPR",
     "France 24"
    ],
@@ -17,8 +19,16 @@
      "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "NPR",
@@ -31,44 +41,59 @@
    ]
   },
   {
-   "title": "Serbien: Tote und mehr als 1.700 Verletzte bei Explosionen in Sprengstofffabrik",
-   "summary": "Apokalyptische Bilder in Serbien: Bei Explosionen in einer Sprengstofffabrik nahe Belgrad hat es mehrere Todesopfer gegeben. Mehr als 1.700 Menschen wurden verletzt. Der Verteidigungsminister schließt Sabotage nicht aus.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Belgium's prime minister resigns after failed budget negotiations",
-   "summary": "Bart De Wever quits after months of failed negotiations over the country's budget.",
+   "title": "Trump: Putin stimmt befristeten Feuerpausen im Ukraine-Krieg zu",
+   "summary": "Russland und die Ukraine signalisieren Unterstützung für von Trump unterstützte Feuerpausen über Weihnachten und Neujahr. Eine genaue Vereinbarung gibt es laut DW noch nicht; Trump drängt Selenskyj zu einer Einigung.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "France 24"
+    "Deutsche Welle",
+    "Tagesschau",
+    "France 24",
+    "Al Jazeera",
+    "The Guardian"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1700284.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/12-12-clip-trump-zelenskyy-ukraine-war-peace-deal?traffic_source=rss"
     },
     {
      "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+    }
+   ]
+  },
+  {
+   "title": "Belgiens Regierung zerbricht: Premier De Wever tritt nach Haushaltsstreit zurück",
+   "summary": "Premierminister Bart De Wever hat dem König seinen Rücktritt angeboten, nachdem die Fünf-Parteien-Koalition sich nicht auf ein Sparbudget einigen konnte. Der König nahm den Rücktritt an.",
+   "sources": [
+    "The Guardian",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
@@ -77,35 +102,27 @@
    ]
   },
   {
-   "title": "Gaza baby saved by C-section after Israeli airstrike kills mother",
-   "summary": "Doctors perform emergency surgery after detecting vital signs from baby, whose father was also killed in the attack Doctors in Gaza managed to save a baby from his mother’s womb, delivering him successfully shortly…",
+   "title": "Zehntausende demonstrieren bundesweit gegen die AfD",
+   "summary": "In rund 40 Städten protestierten trotz Regen und Kälte Zehntausende gegen die AfD und für ein mögliches Verbotsverfahren.",
    "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
     }
    ]
   },
   {
-   "title": "Catalan separatist leader returns to Spain after nine years in exile",
-   "summary": "Carles Puigdemont reiterates call for an independent Catalonia as he is greeted by thousands of supporters Carles Puigdemont, the leader of Catalonia’s failed attempt at independence in 2017, returned to Spain after…",
+   "title": "Puigdemont kehrt nach neun Jahren Exil nach Spanien zurück",
+   "summary": "Der katalanische Separatistenführer Carles Puigdemont ist aus Belgien zurückgekehrt und wurde von Unterstützern empfangen. Er kündigte an, weiter für die Unabhängigkeit Kataloniens zu kämpfen.",
    "sources": [
     "The Guardian",
+    "BBC World",
     "NPR",
-    "France 24"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -113,17 +130,25 @@
      "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-katalonien-spanien-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/12/our-victory-and-their-defeat-catalan-separatist-leader-upon-return?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": null,
+ "markets_summary": "Der DAX schloss mit einem Minus von 1,13 Prozent bei 25.315,6 Punkten, der Euro Stoxx 50 verlor 0,74 Prozent. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, während der Nikkei 225 um 3,76 Prozent fiel. Der Euro gab zum Dollar um 0,93 Prozent auf 1,0791 nach, Gold lag mit 3.743,7 US-Dollar nahezu unverändert (-0,06 Prozent).",
  "markets": [
   {
    "name": "DAX",
