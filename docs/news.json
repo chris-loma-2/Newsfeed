@@ -1,59 +1,49 @@
 {
- "updated": "2026-12-12T14:20:30+00:00",
+ "updated": "2026-12-12T15:53:42+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Explosionen in Sprengstofffabrik bei Belgrad: Mindestens 11 Tote, über 1.600 Verletzte",
-   "summary": "Bei Explosionen in einer Sprengstofffabrik im serbischen Barič nahe Belgrad starben nach jüngsten Angaben mindestens elf Menschen, über 1.600 wurden verletzt. Die Behörden prüfen alle Ursachen, auch Sabotage.",
+   "title": "Explosionen in Sprengstofffabrik bei Belgrad: Elf Tote, über 1.600 Verletzte",
+   "summary": "Bei Explosionen in einer Sprengstofffabrik in Barič nahe Belgrad starben nach Behördenangaben elf Menschen, mehr als 1.600 wurden verletzt. Die Ursache ist unklar, Sabotage wird nicht ausgeschlossen.",
    "sources": [
-    "The Guardian",
-    "Tagesschau",
     "ZDFheute",
-    "NPR",
+    "The Guardian",
     "Deutsche Welle",
+    "NPR",
     "France 24"
    ],
    "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/12/serbia-explosvies-factory-blast-belgrade-baric-explosion-latest-news-updates"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-ruestungsfabrik-tote-verletzte-100.html"
-    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/serbien-sprengstofffabrik-explosionen-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosion-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/12/g-s1-159042/a-huge-blast-at-a-serbian-explosives-factory-causes-fatalities-and-injures-hundreds"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-what-we-know-the-serbian-factory-blast-devastating-an-entire-town"
+     "url": "https://www.france24.com/en/video/20261212-deadly-blast-hits-serbian-factory-injuring-hundreds-of-people"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine signalisieren Feuerpausen über Weihnachten und Neujahr",
-   "summary": "Nach Telefonaten mit Trump zeigen sich Moskau und Kiew offen für zwei kurze Waffenruhen und einen Austausch von 3.404 Gefangenen. Genaue Daten stehen noch nicht fest; zugleich gab es heftige russische Angriffe.",
+   "title": "Ukraine-Krieg: Russland und Ukraine signalisieren Feuerpausen über die Feiertage",
+   "summary": "Nach Gesprächen von Putin und Selenskyj mit Trump zeigen sich beide Seiten offen für Waffenruhen an Weihnachten und Neujahr. Genaue Termine stehen noch aus; zugleich griff Russland die Ukraine weiter heftig an.",
    "sources": [
-    "Al Jazeera",
     "BBC World",
     "Deutsche Welle",
     "France 24"
    ],
    "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss"
@@ -69,91 +59,76 @@
    ]
   },
   {
-   "title": "Katalanischer Separatistenführer Puigdemont kehrt aus dem Exil nach Spanien zurück",
-   "summary": "Carles Puigdemont ist nach neun Jahren im belgischen Exil nach Barcelona zurückgekehrt, nachdem das Oberste Gericht eine Amnestie entschieden hat. Er erneuerte seinen Ruf nach Unabhängigkeit.",
+   "title": "Sachsen-Anhalt: AfD führt künftig das Justizministerium, Kanzler Merz unter Druck",
+   "summary": "Nach der Ministerpräsidentenwahl in Sachsen-Anhalt übernimmt die AfD das Justizressort. Merz verweist auf wehrhafte Institutionen, in der CDU wächst laut Bericht die Unruhe. In der SPD läuft die Suche nach einer neuen Parteispitze.",
    "sources": [
-    "Al Jazeera",
-    "NPR",
-    "BBC World",
+    "Tagesschau",
+    "The Guardian",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-gerichte-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Belgische Regierung unter De Wever tritt nach Haushaltsstreit zurück",
+   "summary": "Premier Bart De Wever ist nach monatelangem Streit in der Fünf-Parteien-Koalition über ein Sparpaket zurückgetreten. Der Palast bestätigte den Rücktritt.",
+   "sources": [
     "Tagesschau",
     "France 24"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/belgien-ruecktritt-regierung-haushalt-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-belgium-government-collapses-pm-resigns-after-budget-talks-fail"
+    }
+   ]
+  },
+  {
+   "title": "Puigdemont kehrt nach neun Jahren im Exil nach Spanien zurück",
+   "summary": "Der katalanische Separatistenführer Carles Puigdemont ist nach der Flucht 2017 nach Spanien zurückgekehrt. Er erneuerte vor Tausenden Anhängern seine Forderung nach einem unabhängigen Katalonien.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/catalan-separatist-leader-carles-puigdemont-returns-to-spain-after-nine-years-in-exile"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/puigdemont-rueckkehr-barcelona-100.html"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261212-catalan-separatist-leader-puigdemont-arrives-in-spain-after-self-imposed-exile"
-    }
-   ]
-  },
-  {
-   "title": "AfD gewinnt Sachsen-Anhalt, SPD sucht Spitze, Debatte über AfD-Verbot",
-   "summary": "Nach dem Wahlerfolg der AfD in Sachsen-Anhalt gerät in der CDU die Stimmung in Bewegung. Die SPD gab Manuela Schwesig das Vorschlagsrecht für eine Doppelspitze; Justizministerin Hubig will ein AfD-Verbot prüfen lassen.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera",
-    "ZDFheute",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/kanzler-merz-rueckhalt-cdu-csu-spd-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/12/theyre-not-fascists-some-welcome-afd-win-in-germany-amid-disdain?traffic_source=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-kandidaten-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/what-does-far-right-afd-win-mean-green-agenda-germany"
-    }
-   ]
-  },
-  {
-   "title": "Gadi Eisenkot als neuer israelischer Premier: Weiter Luftangriffe auf Gaza",
-   "summary": "Am ersten Tag von Eisenkots Amtszeit töteten israelische Angriffe laut Guardian zehn Menschen in Gaza. Der neue Premier will zugleich die Gewalt im Westjordanland eindämmen und führt Verwaltungshaft für Siedler wieder ein.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y4jkvm2lkvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/gadi-eisenkot-moves-to-rein-in-settlers"
+     "url": "https://www.bbc.co.uk/news/articles/cjr4g9q5k1eko?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem US-Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
+ "markets_summary": "Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach. In Asien brach der Nikkei 225 um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
