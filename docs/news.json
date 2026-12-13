@@ -1,25 +1,7 @@
 {
- "updated": "2026-12-13T20:15:04+00:00",
+ "updated": "2026-12-13T21:54:58+00:00",
  "ai": false,
  "items": [
-  {
-   "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
-   "summary": "At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.",
-   "sources": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry"
-    }
-   ]
-  },
   {
    "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
    "summary": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel's redemption.",
@@ -34,7 +16,61 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/israel-to-probe-october-7-failures"
+     "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month"
+    }
+   ]
+  },
+  {
+   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
+   "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+    }
+   ]
+  },
+  {
+   "title": "French right-wing presidential candidate draws 15,000 people in first rally",
+   "summary": "Polls have shown David Lisnard rising in popularity as he promotes himself as 'the best antidote to the extemes'.",
+   "sources": [
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence"
+    }
+   ]
+  },
+  {
+   "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+   "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+   "sources": [
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss"
     }
    ]
   },
@@ -53,42 +89,6 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
-   "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and…",
-   "sources": [
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign"
-    }
-   ]
-  },
-  {
-   "title": "New York Archbishop named among Pope Leo's first new cardinals",
-   "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
-   "sources": [
-    "NPR",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
     }
    ]
   }
