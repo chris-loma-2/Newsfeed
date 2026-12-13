@@ -1,61 +1,66 @@
 {
- "updated": "2026-12-13T10:21:21+00:00",
+ "updated": "2026-12-13T11:59:12+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Verheerende Explosion in serbischer Sprengstofffabrik bei Belgrad",
-   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens elf Menschen, über 1.700 wurden verletzt. Sabotage ist nicht ausgeschlossen; Serbien ordnete drei Tage Staatstrauer an.",
+   "title": "Explosionen in serbischer Sprengstofffabrik bei Belgrad: 13 Tote, rund 1.800 Verletzte",
+   "summary": "Bei den Explosionen in der Fabrik Prva Iskra in Barič starben mindestens 13 Menschen, fast 1.800 wurden verletzt. Serbien trauert drei Tage; Sabotage ist laut Behörden nicht ausgeschlossen.",
    "sources": [
-    "ZDFheute",
-    "The Guardian",
     "BBC World",
+    "Tagesschau",
     "Deutsche Welle",
-    "France 24"
+    "The Guardian",
+    "France 24",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/explosion-serben-stehen-schlange-blutspende-video-100.html"
     }
    ]
   },
   {
-   "title": "G20-Gipfel in Florida: Putin nur per Video, Ukraine nicht eingeladen",
-   "summary": "Trump hatte Putin persönlich eingeladen, dieser nimmt virtuell teil. Selenskyj kritisiert den Ausschluss der Ukraine; für Kanzler Merz sind Gästeliste und Agenda ein Ärgernis.",
+   "title": "Trump empfängt G20-Gipfel in Florida: Putin per Video, Selenskyj nicht eingeladen",
+   "summary": "Zum G20-Treffen in Miami reisen Staats- und Regierungschefs an, darunter Macron. Putin wird per Zoom zugeschaltet, ein Abendessen mit Xi ist geplant. Kanzler Merz stört sich an Gästeliste und Agenda.",
    "sources": [
-    "Tagesschau",
-    "Al Jazeera",
+    "France 24",
     "Deutsche Welle",
+    "Al Jazeera",
     "The Guardian"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261213-trump-s-g20-to-feature-putin-on-zoom-dinner-with-xi-%E2%80%93-and-no-zelensky"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-für-merz/a-80199323?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/13/trump-sets-a-back-to-basics-approach-for-g20-summit?traffic_source=rss"
     },
     {
      "source": "The Guardian",
@@ -64,12 +69,52 @@
    ]
   },
   {
-   "title": "Ukraine-Krieg: Feuerpausen über die Feiertage rücken näher",
-   "summary": "Russland und die Ukraine zeigen sich offen für Waffenruhen über die Festtage, eine Vereinbarung gibt es noch nicht. Laut FT wurde Trump in einem Telefonat mit Selenskyj laut und drängte ihn zu einer Moskau-Reise.",
+   "title": "Machtwechsel in Israel: Eisenkot Ministerpräsident, Proteste und Luftangriffe in Gaza",
+   "summary": "Gadi Eisenkot ist neuer israelischer Ministerpräsident. In Tel Aviv demonstrierten Anhänger und Gegner, Netanyahu-Unterstützer gerieten mit der Polizei aneinander. Bei Angriffen in Gaza starben 10 Menschen.",
+   "sources": [
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    }
+   ]
+  },
+  {
+   "title": "Frankreich vor der Präsidentschaftswahl 2027: Lisnard, Le Pen und Mélenchon",
+   "summary": "Der Bürgermeister von Cannes, David Lisnard, gilt als ernsthafter Konkurrent von Le Pen und hält in Lyon eine Wahlkampfveranstaltung ab. Die Grünen unterstützen Mélenchon; Selenskyj äußert sich besorgt.",
+   "sources": [
+    "Tagesschau",
+    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20261213-french-right-wing-presidential-hopeful-lisnard-holds-key-campaign-rally"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/selenskyj-frankreich-wahl-macron-ukraine-krieg-russland-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Feuerpause im Ukraine-Krieg über die Feiertage rückt näher",
+   "summary": "Russland und die Ukraine zeigen sich offen für Waffenruhen über die Festtage, eine Vereinbarung gibt es noch nicht. Laut Financial Times kam es zu einem angespannten Telefonat zwischen Trump und Selenskyj.",
    "sources": [
     "Deutsche Welle",
-    "The Guardian",
-    "France 24"
+    "The Guardian"
    ],
    "links": [
     {
@@ -79,61 +124,11 @@
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Eisenkot neuer Ministerpräsident, Proteste und Ausschreitungen",
-   "summary": "Nach dem Regierungswechsel kam es zu Kundgebungen für und gegen Gadi Eisenkot; Netanjahu-Anhänger blockierten eine Straße und stießen mit der Polizei zusammen. Bei israelischen Angriffen im Gazastreifen wurden zehn Menschen getötet.",
-   "sources": [
-    "ZDFheute",
-    "France 24",
-    "The Guardian",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1700386.html"
-    }
-   ]
-  },
-  {
-   "title": "Belgiens Regierungschef De Wever tritt nach Haushaltsstreit zurück",
-   "summary": "Nach monatelang gescheiterten Haushaltsverhandlungen in der Fünf-Parteien-Koalition hat Ministerpräsident Bart De Wever seinen Rücktritt erklärt.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 sank um 0,74 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein, während in den USA der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zulegten. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach. In den USA legten der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zu, während der Nikkei 225 um 3,76 Prozent einbrach. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
