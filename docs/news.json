@@ -1,57 +1,52 @@
 {
- "updated": "2026-12-13T14:22:41+00:00",
+ "updated": "2026-12-13T15:56:17+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Explosionen in serbischer Sprengstofffabrik bei Belgrad: 13 Tote, rund 1.800 Verletzte",
-   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens 13 Menschen, fast 1.800 wurden verletzt. Serbien ruft dreitägige Staatstrauer aus; die Ursache ist unklar, Sabotage nicht ausgeschlossen.",
+   "title": "Explosion in Sprengstofffabrik bei Belgrad: 13 Tote, Staatstrauer in Serbien",
+   "summary": "Bei der Explosion in der Fabrik Prva Iskra in Barič starben mindestens 13 Menschen, fast 1.800 wurden verletzt. Die Ursache ist unklar, Sabotage ist nicht ausgeschlossen; Serbien ruft drei Tage Staatstrauer aus.",
    "sources": [
-    "The Guardian",
-    "BBC World",
-    "Tagesschau",
     "Deutsche Welle",
+    "BBC World",
+    "The Guardian",
     "France 24",
-    "Al Jazeera",
-    "ZDFheute"
+    "ZDFheute",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/serbia-mourns-as-factory-explosions-death-toll-rises-to-13?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/explosion-serben-stehen-schlange-blutspende-video-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "G20-Gipfel in Florida: Trumps Agenda sorgt für Kritik, Ukraine-Krieg fehlt offiziell",
-   "summary": "Die USA setzen auf Wachstum, Energiesicherheit und Deregulierung. Der Ukraine-Krieg steht offiziell nicht auf der Agenda, Putin soll virtuell zugeschaltet werden. Kanzler Merz reist an.",
+   "title": "G20-Gipfel in Florida: Ukraine-Krieg fehlt offiziell auf der Agenda",
+   "summary": "Trump richtet den G20-Gipfel in Florida aus; Themen sind Wachstum, Energie und Deregulierung. Putin soll virtuell teilnehmen, Kanzler Merz kritisiert Gästeliste und Agenda.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
     "Deutsche Welle",
+    "ZDFheute",
     "France 24",
     "The Guardian"
    ],
@@ -61,12 +56,12 @@
      "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-usa-trump-ukraine-100.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-für-merz/a-80199323?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-putin-videokonferenz-100.html"
     },
     {
      "source": "France 24",
@@ -79,14 +74,13 @@
    ]
   },
   {
-   "title": "Israels neue Regierung kündigt Untersuchung des 7. Oktober an",
-   "summary": "Ministerpräsident Gadi Eisenkot will die Versäumnisse beim Hamas-Überfall unabhängig untersuchen lassen, was sein Vorgänger Netanyahu abgelehnt hatte. In Tel Aviv kam es zu Protesten mit Festnahmen.",
+   "title": "Israels neue Regierung unter Eisenkot will Untersuchung des 7. Oktober",
+   "summary": "Ministerpräsident Gadi Eisenkot kündigt eine unabhängige Untersuchung zu den Versäumnissen vor dem Hamas-Überfall an, die sein Vorgänger Netanyahu blockierte. Außenminister Lapid schließt einen Palästinenserstaat aus.",
    "sources": [
     "Al Jazeera",
     "Tagesschau",
     "France 24",
-    "NPR",
-    "The Guardian"
+    "NPR"
    ],
    "links": [
     {
@@ -104,16 +98,12 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/13/violence-chants-of-death-to-arabs-israeli-anti-government-protest"
     }
    ]
   },
   {
-   "title": "Schnee und Glätte in Norddeutschland: Zwei Tote bei Busunfall auf der A24",
-   "summary": "Winterliche Straßenverhältnisse führten im Norden Deutschlands zu schweren Unfällen. Bei dem Busunglück auf der A24 starben zwei Menschen, es gab viele Verletzte.",
+   "title": "Schwerer Busunfall auf der A24 bei Schnee und Glätte: zwei Tote",
+   "summary": "Auf der schneebedeckten A24 verunglückte ein Reisebus, zwei Menschen starben. Schnee und Glätte führten vor allem im Norden Deutschlands zu weiteren schweren Unfällen mit vielen Verletzten.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle"
@@ -130,30 +120,25 @@
    ]
   },
   {
-   "title": "Frankreich vor der Präsidentschaftswahl: Lisnard wird zum Le-Pen-Konkurrenten",
-   "summary": "Bürgermeister Lisnard gilt nicht mehr als chancenlos. Die Grünen unterstützen Mélenchons Kandidatur für 2027, Selenskyj zeigt sich über mögliche Wahlsiege von Le Pen oder Mélenchon besorgt.",
+   "title": "Papst Leo XIV. ernennt erstmals Kardinäle, darunter Paris' Erzbischof",
+   "summary": "Papst Leo XIV. kündigte sieben neue Kardinäle an, es ist die erste derartige Personalentscheidung seines Pontifikats. Unter ihnen ist der Pariser Erzbischof Laurent Ulrich; Deutsche sind nicht darunter.",
    "sources": [
     "Tagesschau",
-    "France 24",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaft-kandidat-lisnard-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/france/20261213-french-green-party-members-approve-alliance-with-far-left-m%C3%A9lenchon"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/selenskyj-frankreich-wahl-macron-ukraine-krieg-russland-100.html"
+     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab um 0,74 Prozent nach. In Asien brach der Nikkei 225 um 3,76 Prozent auf 57.564,61 Punkte ein, während in den USA der S&P 500 um 0,28 Prozent und der Nasdaq um 1,09 Prozent zulegten. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold blieb mit minus 0,06 Prozent bei 3.743,7 US-Dollar nahezu unverändert.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
