@@ -1,22 +1,21 @@
 {
- "updated": "2026-12-13T08:56:34+00:00",
+ "updated": "2026-12-13T10:21:21+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Verheerende Explosionen in Sprengstofffabrik bei Belgrad: Elf Tote, rund 1.800 Verletzte",
-   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens elf Menschen, über 1.700 wurden verletzt. Serbien hat drei Tage Staatstrauer ausgerufen; Sabotage ist laut Behörden nicht ausgeschlossen.",
+   "title": "Verheerende Explosion in serbischer Sprengstofffabrik bei Belgrad",
+   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens elf Menschen, über 1.700 wurden verletzt. Sabotage ist nicht ausgeschlossen; Serbien ordnete drei Tage Staatstrauer an.",
    "sources": [
-    "Tagesschau",
+    "ZDFheute",
     "The Guardian",
     "BBC World",
-    "France 24",
     "Deutsche Welle",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
     },
     {
      "source": "The Guardian",
@@ -27,22 +26,18 @@
      "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
     }
    ]
   },
   {
    "title": "G20-Gipfel in Florida: Putin nur per Video, Ukraine nicht eingeladen",
-   "summary": "Trump hatte Putin persönlich eingeladen, der russische Präsident nimmt jedoch virtuell teil. Selenskyj kritisiert den Ausschluss der Ukraine; für Kanzler Merz sind Gästeliste und Agenda ein Ärgernis.",
+   "summary": "Trump hatte Putin persönlich eingeladen, dieser nimmt virtuell teil. Selenskyj kritisiert den Ausschluss der Ukraine; für Kanzler Merz sind Gästeliste und Agenda ein Ärgernis.",
    "sources": [
     "Tagesschau",
     "Al Jazeera",
@@ -69,14 +64,18 @@
    ]
   },
   {
-   "title": "Ukraine-Krieg: Trump setzt Selenskyj unter Druck, Feuerpausen über die Feiertage möglich",
-   "summary": "Laut Financial Times drängte Trump Selenskyj in einem angespannten Telefonat zu einer Reise nach Moskau. Russland und die Ukraine zeigen sich offen für Feuerpausen über die Festtage, eine Vereinbarung gibt es nicht.",
+   "title": "Ukraine-Krieg: Feuerpausen über die Feiertage rücken näher",
+   "summary": "Russland und die Ukraine zeigen sich offen für Waffenruhen über die Festtage, eine Vereinbarung gibt es noch nicht. Laut FT wurde Trump in einem Telefonat mit Selenskyj laut und drängte ihn zu einer Moskau-Reise.",
    "sources": [
+    "Deutsche Welle",
     "The Guardian",
-    "France 24",
-    "Deutsche Welle"
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
@@ -84,21 +83,17 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Israel: Eisenkot neuer Regierungschef, Proteste und Ausschreitungen",
-   "summary": "Gadi Eisenkot hat das Amt des Ministerpräsidenten übernommen. Anhänger Netanjahus blockierten Straßen und gerieten mit der Polizei aneinander, es gab auch Kundgebungen für Eisenkot.",
+   "title": "Israel: Eisenkot neuer Ministerpräsident, Proteste und Ausschreitungen",
+   "summary": "Nach dem Regierungswechsel kam es zu Kundgebungen für und gegen Gadi Eisenkot; Netanjahu-Anhänger blockierten eine Straße und stießen mit der Polizei zusammen. Bei israelischen Angriffen im Gazastreifen wurden zehn Menschen getötet.",
    "sources": [
     "ZDFheute",
     "France 24",
-    "Tagesschau",
-    "The Guardian"
+    "The Guardian",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -107,21 +102,21 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1700386.html"
+     "url": "https://www.france24.com/en/israelis-hold-rival-rallies-for-and-against-eisenkot"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/11/israeli-strikes-kill-10-in-gaza-on-eisenkots-first-day-as-pm"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1700386.html"
     }
    ]
   },
   {
-   "title": "USA wenden Haushaltssperre ab",
-   "summary": "Der Senat hat ein Finanzierungsgesetz verabschiedet, womit ein Shutdown vermieden wird. Trump bestätigte, dass die Regierung weiter finanziert bleibt.",
+   "title": "Belgiens Regierungschef De Wever tritt nach Haushaltsstreit zurück",
+   "summary": "Nach monatelang gescheiterten Haushaltsverhandlungen in der Fünf-Parteien-Koalition hat Ministerpräsident Bart De Wever seinen Rücktritt erklärt.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -129,16 +124,16 @@
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/belgiens-regierung-bricht-wegen-haushaltsstreit-auseinander/a-80211531?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab um 1,13 Prozent auf 25.315,6 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein, während in den USA der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zulegten. Der Euro schwächte sich gegenüber dem Dollar um 0,93 Prozent auf 1,0791 ab, Gold (USD) lag mit minus 0,06 Prozent nahezu unverändert.",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 sank um 0,74 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein, während in den USA der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zulegten. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
