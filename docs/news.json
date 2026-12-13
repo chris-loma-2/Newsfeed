@@ -1,114 +1,46 @@
 {
- "updated": "2026-12-13T17:56:24+00:00",
- "ai": true,
+ "updated": "2026-12-13T20:15:04+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "Explosion in serbischer Munitionsfabrik: 13 Tote, rund 1.700 Verletzte",
-   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič bei Belgrad starben 13 Menschen, fast 1.800 wurden verletzt. Serbien ruft drei Tage Staatstrauer aus; Sabotage ist nicht ausgeschlossen.",
+   "title": "Prva Iskra explosives factory blast: What drives Serbia’s arms trade?",
+   "summary": "At least 13 died in blasts at a plant near Belgrade. Here is what we know, and why Serbia makes so many weapons.",
    "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "The Guardian",
-    "France 24",
-    "ZDFheute",
-    "Tagesschau"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/serbia-death-toll-from-factory-blast-rises-to-13"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1700538.html"
+     "url": "https://www.france24.com/en/prva-iskra-explosives-factory-plays-strategic-role-in-serbia-s-defence-industry"
     }
    ]
   },
   {
-   "title": "G20-Gipfel in Florida: Trump setzt Agenda, Putin per Video zugeschaltet",
-   "summary": "Der Gipfel findet auf Trumps Anlagen in Florida statt; Themen sind Wachstum, Energie und Deregulierung. Der Ukraine-Krieg fehlt offiziell, Putin soll virtuell teilnehmen. Kanzler Merz sieht Agenda und Gästeliste kritisch.",
+   "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
+   "summary": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel's redemption.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "ZDFheute",
-    "France 24",
-    "The Guardian"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-deutsche-erwartungen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-für-merz/a-80199323?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-putin-videokonferenz-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant"
-    }
-   ]
-  },
-  {
-   "title": "Israels neue Regierung unter Eisenkot will den 7. Oktober untersuchen lassen",
-   "summary": "Ministerpräsident Gadi Eisenkot kündigt eine Untersuchung der Versäumnisse vor dem Hamas-Überfall an. In Tel Aviv gab es Proteste gegen die neue Regierung mit Festnahmen.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "France 24",
-    "NPR",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/israel-to-probe-october-7-failures"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "AfD stellt Ministerpräsidenten in Sachsen-Anhalt: Debatte über Migrationspläne",
-   "summary": "Die von der AfD angekündigte migrationspolitische Kehrtwende ist rechtlich teils fraglich. Wegen Ministerpräsident Siegmund ist zudem die Zukunft der Ost-Ministerpräsidentenkonferenz unklar.",
+   "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
+   "summary": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber…",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -116,44 +48,52 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/lup-medien-polizei-afd-kurs-bedeutet-video-100.html"
+     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
     }
    ]
   },
   {
-   "title": "Frankreich: Vorwahlkampf mit Lisnard, Grüne unterstützen Mélenchon",
-   "summary": "Der Bürgermeister von Cannes, David Lisnard, startet seine Präsidentschaftskampagne und steigt in Umfragen. Die Grünen ziehen ihre Kandidatin zurück und unterstützen Mélenchon; Selenskyj äußert Sorge vor einem Wahlsieg von Le Pen oder Mélenchon.",
+   "title": "Who is David Lisnard, the hardliner emerging as a challenger to Marine Le Pen?",
+   "summary": "Rightwing mayor of Cannes, who is rising in presidential polls, wants to cut public spending and has been likened to Argentina’s Javier Milei He styles himself as a marathon-running, punk-loving, anti-woke and…",
    "sources": [
-    "France 24",
     "The Guardian",
-    "Al Jazeera",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign"
-    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/replay-david-lisnard-launches-presidential-campaign"
+    }
+   ]
+  },
+  {
+   "title": "New York Archbishop named among Pope Leo's first new cardinals",
+   "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+   "sources": [
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/selenskyj-frankreich-wahl-macron-ukraine-krieg-russland-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, der Nikkei 225 brach um 3,76 Prozent ein. In den USA legte der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
