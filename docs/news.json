@@ -1,66 +1,117 @@
 {
- "updated": "2026-12-13T06:57:34+00:00",
+ "updated": "2026-12-13T08:56:34+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Verheerende Explosionen in Sprengstofffabrik bei Belgrad: Staatstrauer in Serbien",
-   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens elf Menschen, fast 1.800 wurden verletzt. Serbien ruft drei Tage Staatstrauer aus; die Behörden prüfen alle Ursachen, auch Sabotage.",
+   "title": "Verheerende Explosionen in Sprengstofffabrik bei Belgrad: Elf Tote, rund 1.800 Verletzte",
+   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič starben mindestens elf Menschen, über 1.700 wurden verletzt. Serbien hat drei Tage Staatstrauer ausgerufen; Sabotage ist laut Behörden nicht ausgeschlossen.",
    "sources": [
-    "The Guardian",
-    "France 24",
-    "ZDFheute",
     "Tagesschau",
+    "The Guardian",
     "BBC World",
-    "Deutsche Welle"
+    "France 24",
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/serbia-begins-three-days-of-national-mourning-after-deadly-explosives-plant-blast"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-ursache-untersuchung-staatstrauer-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/staatstrauer-nach-explosionen-serbien-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cwj3k6vd008jo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/barič-liegt-serbiens-rüstungsindustrie-in-schutt-und-asche/a-80209279?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/tote-und-verletzte-bei-explosionen-in-munitionsfabrik-in-serbien/a-80207586?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
     }
    ]
   },
   {
-   "title": "Machtwechsel in Israel: Eisenkot Premier, Proteste und Angriffe im Gazastreifen",
-   "summary": "Nach dem Amtsantritt von Gadi Eisenkot kam es in Tel Aviv zu rivalisierenden Kundgebungen und Zusammenstößen mit der Polizei. Am ersten Tag töteten israelische Angriffe im Gazastreifen zehn Menschen.",
+   "title": "G20-Gipfel in Florida: Putin nur per Video, Ukraine nicht eingeladen",
+   "summary": "Trump hatte Putin persönlich eingeladen, der russische Präsident nimmt jedoch virtuell teil. Selenskyj kritisiert den Ausschluss der Ukraine; für Kanzler Merz sind Gästeliste und Agenda ein Ärgernis.",
    "sources": [
-    "France 24",
     "Tagesschau",
-    "ZDFheute",
+    "Al Jazeera",
+    "Deutsche Welle",
     "The Guardian"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-virtuelle-teilnahme-g20-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/trumps-g20-to-feature-putin-on-zoom-dinner-with-xi-amid-global-tensions?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/g20-gipfel-ist-eine-provokation-für-merz/a-80199323?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: Trump setzt Selenskyj unter Druck, Feuerpausen über die Feiertage möglich",
+   "summary": "Laut Financial Times drängte Trump Selenskyj in einem angespannten Telefonat zu einer Reise nach Moskau. Russland und die Ukraine zeigen sich offen für Feuerpausen über die Festtage, eine Vereinbarung gibt es nicht.",
+   "sources": [
+    "The Guardian",
+    "France 24",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Eisenkot neuer Regierungschef, Proteste und Ausschreitungen",
+   "summary": "Gadi Eisenkot hat das Amt des Ministerpräsidenten übernommen. Anhänger Netanjahus blockierten Straßen und gerieten mit der Polizei aneinander, es gab auch Kundgebungen für Eisenkot.",
+   "sources": [
+    "ZDFheute",
+    "France 24",
+    "Tagesschau",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html"
+    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261212-israelis-hold-rival-rallies-for-and-against-eisenkot-police-clashes-erupt"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/proteste-israel-nach-machtwechsel-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html"
+     "url": "https://www.tagesschau.de/video/video-1700386.html"
     },
     {
      "source": "The Guardian",
@@ -69,71 +120,25 @@
    ]
   },
   {
-   "title": "Zehntausende demonstrieren bundesweit gegen die AfD – Linke und SPD sortieren sich",
-   "summary": "In rund 40 Städten forderten Zehntausende ein AfD-Prüfverfahren. Die Linke beschloss einen Antifaschismus-Plan; die SPD diskutiert, wer neben Manuela Schwesig die Parteispitze übernimmt.",
+   "title": "USA wenden Haushaltssperre ab",
+   "summary": "Der Senat hat ein Finanzierungsgesetz verabschiedet, womit ein Shutdown vermieden wird. Trump bestätigte, dass die Regierung weiter finanziert bleibt.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "BBC World",
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/anti-afd-demonstrationen-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/koalition-sachsen-anhalt-merz-schwesig-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Belgiens Regierungschef De Wever tritt nach gescheiterten Haushaltsverhandlungen zurück",
-   "summary": "Bart De Wever reichte dem König seinen Rücktritt ein, weil sich seine Fünf-Parteien-Koalition nicht auf Sparmaßnahmen einigen konnte. Die Regierung ist damit zerbrochen.",
-   "sources": [
-    "France 24",
-    "The Guardian",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/belgian-government-collapses-king-accepts-pm-s-resignation-after-budget-talks-fail"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget"
-    },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9772g3v4ng6o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine-Krieg: Feuerpause über die Feiertage möglich, Trump drängt Selenskyj nach Moskau",
-   "summary": "Russland und die Ukraine zeigen sich offen für eine Waffenruhe über die Festtage, eine Vereinbarung gibt es nicht. Laut Financial Times erhöhte Trump im Telefonat die Stimme gegenüber Selenskyj und riet zu einer Moskau-Reise.",
-   "sources": [
-    "Deutsche Welle",
-    "France 24",
-    "The Guardian"
-   ],
-   "links": [
+     "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/feuerpausen-im-ukraine-krieg-rücken-näher/a-80207805?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261212-trump-urges-zelensky-to-go-to-moscow-for-talks-claims-putin-will-stop-escalating-ukraine-war"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/12/trump-zelenskyy-phone-call-ukraine-russia"
+     "url": "https://www.dw.com/de/usa-schlittern-an-haushaltssperre-vorbei/a-80208474?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent auf 57.564,61 Punkte ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent auf 3.743,7 US-Dollar nach.",
+ "markets_summary": "Der DAX gab um 1,13 Prozent auf 25.315,6 Punkte nach, der Euro Stoxx 50 verlor 0,74 Prozent. In Asien brach der Nikkei 225 um 3,76 Prozent ein, während in den USA der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zulegten. Der Euro schwächte sich gegenüber dem Dollar um 0,93 Prozent auf 1,0791 ab, Gold (USD) lag mit minus 0,06 Prozent nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
