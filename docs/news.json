@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-13T15:56:17+00:00",
+ "updated": "2026-12-13T17:56:24+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Explosion in Sprengstofffabrik bei Belgrad: 13 Tote, Staatstrauer in Serbien",
-   "summary": "Bei der Explosion in der Fabrik Prva Iskra in Barič starben mindestens 13 Menschen, fast 1.800 wurden verletzt. Die Ursache ist unklar, Sabotage ist nicht ausgeschlossen; Serbien ruft drei Tage Staatstrauer aus.",
+   "title": "Explosion in serbischer Munitionsfabrik: 13 Tote, rund 1.700 Verletzte",
+   "summary": "Bei Explosionen in der Fabrik Prva Iskra in Barič bei Belgrad starben 13 Menschen, fast 1.800 wurden verletzt. Serbien ruft drei Tage Staatstrauer aus; Sabotage ist nicht ausgeschlossen.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
     "The Guardian",
     "France 24",
     "ZDFheute",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -24,7 +24,7 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/13/serbia-three-days-of-mourning-deadly-blast-explosives-factory"
     },
     {
      "source": "France 24",
@@ -35,14 +35,14 @@
      "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/residents-remain-in-shock-after-serbias-baric-explosion?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1700538.html"
     }
    ]
   },
   {
-   "title": "G20-Gipfel in Florida: Ukraine-Krieg fehlt offiziell auf der Agenda",
-   "summary": "Trump richtet den G20-Gipfel in Florida aus; Themen sind Wachstum, Energie und Deregulierung. Putin soll virtuell teilnehmen, Kanzler Merz kritisiert Gästeliste und Agenda.",
+   "title": "G20-Gipfel in Florida: Trump setzt Agenda, Putin per Video zugeschaltet",
+   "summary": "Der Gipfel findet auf Trumps Anlagen in Florida statt; Themen sind Wachstum, Energie und Deregulierung. Der Ukraine-Krieg fehlt offiziell, Putin soll virtuell teilnehmen. Kanzler Merz sieht Agenda und Gästeliste kritisch.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle",
@@ -74,22 +74,23 @@
    ]
   },
   {
-   "title": "Israels neue Regierung unter Eisenkot will Untersuchung des 7. Oktober",
-   "summary": "Ministerpräsident Gadi Eisenkot kündigt eine unabhängige Untersuchung zu den Versäumnissen vor dem Hamas-Überfall an, die sein Vorgänger Netanyahu blockierte. Außenminister Lapid schließt einen Palästinenserstaat aus.",
+   "title": "Israels neue Regierung unter Eisenkot will den 7. Oktober untersuchen lassen",
+   "summary": "Ministerpräsident Gadi Eisenkot kündigt eine Untersuchung der Versäumnisse vor dem Hamas-Überfall an. In Tel Aviv gab es Proteste gegen die neue Regierung mit Festnahmen.",
    "sources": [
-    "Al Jazeera",
     "Tagesschau",
+    "Deutsche Welle",
     "France 24",
-    "NPR"
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/eisenkot-israel-untersuchungskommission-7-oktober-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
@@ -98,47 +99,61 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/13/jerusalem-daily-israelis-protest-new-government?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Schwerer Busunfall auf der A24 bei Schnee und Glätte: zwei Tote",
-   "summary": "Auf der schneebedeckten A24 verunglückte ein Reisebus, zwei Menschen starben. Schnee und Glätte führten vor allem im Norden Deutschlands zu weiteren schweren Unfällen mit vielen Verletzten.",
+   "title": "AfD stellt Ministerpräsidenten in Sachsen-Anhalt: Debatte über Migrationspläne",
+   "summary": "Die von der AfD angekündigte migrationspolitische Kehrtwende ist rechtlich teils fraglich. Wegen Ministerpräsident Siegmund ist zudem die Zukunft der Ost-Ministerpräsidentenkonferenz unklar.",
    "sources": [
     "Tagesschau",
-    "Deutsche Welle"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/schnee-unfaelle-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-migration-102.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/zwei-tote-bei-busunglück-auf-a24-in-norddeutschland/a-80212332?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/lup-medien-polizei-afd-kurs-bedeutet-video-100.html"
     }
    ]
   },
   {
-   "title": "Papst Leo XIV. ernennt erstmals Kardinäle, darunter Paris' Erzbischof",
-   "summary": "Papst Leo XIV. kündigte sieben neue Kardinäle an, es ist die erste derartige Personalentscheidung seines Pontifikats. Unter ihnen ist der Pariser Erzbischof Laurent Ulrich; Deutsche sind nicht darunter.",
+   "title": "Frankreich: Vorwahlkampf mit Lisnard, Grüne unterstützen Mélenchon",
+   "summary": "Der Bürgermeister von Cannes, David Lisnard, startet seine Präsidentschaftskampagne und steigt in Umfragen. Die Grünen ziehen ihre Kandidatin zurück und unterstützen Mélenchon; Selenskyj äußert Sorge vor einem Wahlsieg von Le Pen oder Mélenchon.",
    "sources": [
-    "Tagesschau",
-    "France 24"
+    "France 24",
+    "The Guardian",
+    "Al Jazeera",
+    "ZDFheute"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-kardinaele-100.html"
-    },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261213-pope-leo-announces-his-first-new-cardinals-including-paris-archbishop"
+     "url": "https://www.france24.com/en/french-right-wing-mayor-lisnard-launches-presidential-campaign"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/12/david-lisnard-hardline-libertarian-challenge-le-pen"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/13/frances-greens-vote-to-back-melenchon-for-president?traffic_source=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/selenskyj-frankreich-wahl-macron-ukraine-krieg-russland-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, und der Nikkei 225 brach um 3,76 Prozent ein. In den USA legten der S&P 500 um 0,28 Prozent und die Nasdaq um 1,09 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
+ "markets_summary": "Die Börsen zeigten sich uneinheitlich: Der DAX verlor 1,13 Prozent auf 25.315,6 Punkte, der Euro Stoxx 50 gab 0,74 Prozent nach, der Nikkei 225 brach um 3,76 Prozent ein. In den USA legte der Nasdaq um 1,09 Prozent und der S&P 500 um 0,28 Prozent zu. Der Euro fiel gegenüber dem Dollar um 0,93 Prozent auf 1,0791, Gold gab leicht um 0,06 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
