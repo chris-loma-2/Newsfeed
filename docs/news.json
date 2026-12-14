@@ -1,48 +1,15 @@
 {
- "updated": "2026-12-14T09:37:53+00:00",
- "ai": true,
+ "updated": "2026-12-14T12:31:01+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "G20-Gipfel in Florida: Europäer wollen Druck auf Russland wegen Ukraine",
-   "summary": "Trump empfängt die G20 auf seinem Golfresort bei Miami. Merz bittet Xi um Einfluss auf Moskau, Großbritanniens Premier Burnham will einen Waffenstillstand fordern. Selenskyj ist nicht eingeladen.",
-   "sources": [
-    "ZDFheute",
-    "Deutsche Welle",
-    "France 24",
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/g20-gipfel-merz-xi-ukraine-russland-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-us-präsident-donald-trump-lädt-zu-g20-treffen/a-80214881?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-trump-calls-for-respect-for-putin-as-uk-vows-to-confront-russian-leader-at-g20"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-    }
-   ]
-  },
-  {
-   "title": "Erdbeben in Nordwestchina: Mehr als 60 Tote in der Provinz Gansu",
-   "summary": "Ein Beben der Stärke 5,4 erschütterte den Kreis Huining in Gansu. Mindestens 61 Menschen starben, etwa 90 wurden verletzt, viele sind verschüttet. Frost und Schnee erschweren die Rettung.",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
    "sources": [
     "BBC World",
     "The Guardian",
     "NPR",
-    "Tagesschau",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -59,96 +26,104 @@
      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/china-erdbeben-tote-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/china-earthquake-kills-at-least-61-why-gansu-region-is-so-vulnerable?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
+     "url": "https://www.france24.com/en/video/20261214-earthquake-kills-at-least-62-injures-129-in-china-s-freezing-northwest"
     }
    ]
   },
   {
-   "title": "Israel: Neuer Premier Eisenkot kündigt Untersuchung zum 7. Oktober an",
-   "summary": "Die Regierung unter Gadi Eisenkot beschließt eine staatliche Untersuchungskommission zum 7. Oktober. Eisenkot will die Hamas binnen 18 Monaten zerstören oder entwaffnen. In Tel Aviv gab es Proteste mit Festnahmen.",
+   "title": "Meta resolves outage after Instagram, Facebook and WhatsApp go down",
+   "summary": "A Meta spokesperson says it resolved the issues \"as quickly as possible\" and apologised to users.",
    "sources": [
-    "France 24",
-    "Deutsche Welle",
-    "NPR",
-    "BBC World"
+    "BBC World",
+    "The Guardian",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261214-israel-eisenkot-probe-inquirysecurity-failures-october-7-attacks-hamas-hostages"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
-    },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqn7046m1k77o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Großbritannien wirft Russland Cyberangriff auf den Energiesektor vor",
-   "summary": "Premier Burnham beschuldigt Russland eines Cyberangriffs auf den britischen Energiesektor im Juni. Laut Guardian ist es der erste bekannte Angriff dieser Art, London kündigt eine robuste Antwort an.",
-   "sources": [
-    "France 24",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261214-uk-accuses-russia-of-june-cyberattack-on-british-energy-sector"
+     "url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+     "url": "https://www.theguardian.com/technology/2026/dec/14/meta-down-instagram-facebook-whatsapp-outage-reported-us-australia"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261214-thousands-of-users-report-disruptions-to-instagram-whatsapp-and-other-meta-platforms"
     }
    ]
   },
   {
-   "title": "Explosion in serbischer Waffenfabrik Barič: Zahl der Todesopfer steigt",
-   "summary": "Nach der Explosion in Barič werden 13 bis 14 Tote gemeldet, mehr als 1.700 Menschen wurden verletzt. Die Ursache ist unklar, Sabotage ist nicht ausgeschlossen. Serbien hält drei Tage Staatstrauer.",
+   "title": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+   "summary": "It is the first time Israel will investigate the authorities' failures which enabled the deadly Hamas-led attack.",
    "sources": [
-    "Deutsche Welle",
     "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/explosionsunglück-in-serbien-weitere-leichen-geborgen/a-80212104?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Somalia's national airline takes off again after 35 years on the ground",
+   "summary": "Its return is part of wider efforts to rebuild Somalia's transport infrastructure and reconnect the country with the world.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"
+    }
+   ]
+  },
+  {
+   "title": "UK accuses Russia of launching major cyber-attack on energy sector",
+   "summary": "PM promises ‘robust response’ to first known attack of its kind against Britain by hacking group linked to FSB How ‘FSB Centre 16’ has escalated Russian cyber-attacks against UK Russia launched a major cyber-attack on…",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/14/uk-accuses-russia-of-launching-major-cyber-attack-on-energy-sector"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigen sich überwiegend im Plus: Der DAX legt um 0,54 Prozent auf 25.452 Punkte zu, der Euro Stoxx 50 um 0,47 Prozent. In den USA gewinnt der S&P 500 0,28 Prozent, der Nasdaq 1,09 Prozent, der Nikkei steigt um 1,94 Prozent. Gold gibt um 0,8 Prozent auf 3.714 US-Dollar nach, der Euro notiert mit 1,0767 Dollar kaum verändert (+0,05 Prozent).",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
-   "value": 25452.1,
-   "change_pct": 0.54
+   "value": 25371.18,
+   "change_pct": 0.22
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6103.75,
-   "change_pct": 0.47
+   "value": 6085.5,
+   "change_pct": 0.17
   },
   {
    "name": "S&P 500",
@@ -167,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3713.9,
-   "change_pct": -0.8
+   "value": 3720.4,
+   "change_pct": -0.62
   },
   {
    "name": "EUR/USD",
-   "value": 1.0767,
-   "change_pct": 0.05
+   "value": 1.076,
+   "change_pct": -0.02
   }
  ]
 }
