@@ -1,46 +1,84 @@
 {
- "updated": "2026-12-13T21:54:58+00:00",
+ "updated": "2026-12-14T06:59:14+00:00",
  "ai": false,
  "items": [
   {
-   "title": "Rebranding Israel: The myth of ‘moderate’ Eisenkot",
-   "summary": "Incoming Prime Minister Gadi Eisenkot is being cast as Israel's redemption.",
-   "sources": [
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/the-listening-post/2026/12/13/rebranding-israel-the-myth-of-moderate-eisenkot?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261213-israel-s-eisenkot-expected-to-meet-trump-in-florida-later-this-month"
-    }
-   ]
-  },
-  {
-   "title": "Serbia explosion death toll rises to 14 as thousands still displaced",
-   "summary": "The cause of the blast in Barič, which injured more than 1,700 people, remains unclear and officials have warned against speculation.",
+   "title": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
+   "summary": "Dozens are believed to be trapped as the quake in Gansu collapsed buildings and homes.",
    "sources": [
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "NPR",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn5dd5w29o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/13/serbia-aftermath-deadly-blast-explosive-factory-prva-iskra-baric-belgrade-latest-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261214-39-dead-powerful-earthquake-north-western-china"
     }
    ]
   },
   {
-   "title": "French right-wing presidential candidate draws 15,000 people in first rally",
-   "summary": "Polls have shown David Lisnard rising in popularity as he promotes himself as 'the best antidote to the extemes'.",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/paul-martin-former-canadia-pm-father-of-g20-dies-aged-88"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/former-canadian-prime-minister-and-g20-pioneer-paul-martin-dies-at-88?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Bondi anniversary latest updates: Minns tells service antisemitism ‘can never be tolerated’; NSW governor presents Great Synagogue with book of condolences",
+   "summary": "Events are being held in Sydney to commemorate the people who were killed in last year’s massacre. Follow updates Governor general says surf lifesavers showed ‘what courage looks like’ The governor general, Sam Mostyn …",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/tributes-at-sydneys-bondi-beach-on-anniversary-of-hanukkah-massacre?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Iran war live: IRGC claims Kuwait attack; Trump says US may go on offensive",
+   "summary": "IRGC claims attack on Kuwait airbase, says it targeted a US drone centre supporting 'oil smuggling' in Hormuz Strait.",
    "sources": [
     "Al Jazeera",
     "France 24"
@@ -48,47 +86,29 @@
    "links": [
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/french-right-wing-presidential-candidate-draws-15000-people-in-first-rally?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/iran-war-live-araghchi-urges-talks-houthis-fire-four-missiles-at-marib?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/david-lisnard-slams-political-violence-and-calls-for-spirit-of-independence"
+     "url": "https://www.france24.com/en/middle-east/20261214-live-iran-has-targeted-us-drone-communication-centre-in-kuwait-guards-say"
     }
    ]
   },
   {
-   "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-   "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent administration actions",
+   "title": "G20 Miami summit: Who’s attending, who’s not and what’s on the agenda?",
+   "summary": "Trump hosts world leaders amid controversy over excluded countries and international institutions.",
    "sources": [
-    "NPR",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo"
-    },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/13/us-judge-blocks-trumps-plans-to-redevelop-east-potomac-golf-course?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Serbien verstärkt Sicherheitsvorkehrungen an Militäreinrichtungen",
-   "summary": "Schock und Trauer nach der Explosion in einer Sprengstofffabrik in Serbien. Inzwischen wurden die Sicherheitsvorkehrungen für militärische und industrielle Einrichtungen erhöht. Die Ursache für das Unglück ist aber…",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sicherheitsvorkehrungen-sprengstofffabrik-explosionen-100.html"
+     "url": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-to-host-g20-in-florida-on-monday"
     }
    ]
   }
@@ -117,18 +137,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 57564.61,
-   "change_pct": -3.76
+   "value": 58683.56,
+   "change_pct": 1.94
   },
   {
    "name": "Gold (USD)",
-   "value": 3743.7,
-   "change_pct": -0.06
+   "value": 3730.7,
+   "change_pct": -0.35
   },
   {
    "name": "EUR/USD",
-   "value": 1.0791,
-   "change_pct": -0.93
+   "value": 1.0785,
+   "change_pct": 0.21
   }
  ]
 }
