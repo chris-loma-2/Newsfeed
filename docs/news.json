@@ -1,81 +1,98 @@
 {
- "updated": "2026-12-14T20:11:16+00:00",
+ "updated": "2026-12-14T21:52:57+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Putin per Video, Forderungen nach Ende des Ukraine-Kriegs",
-   "summary": "Trump empfängt die G20 in seinem Golfresort in Florida. Putin ist nur per Video zugeschaltet und weist Vorwürfe zurück; Macron fordert ein Ende des Krieges. Der saudische Kronprinz fehlt.",
+   "title": "G20-Gipfel in Miami: Putin per Video, Ukraine-Krieg dominiert die Gespräche",
+   "summary": "Beim G20-Gipfel auf Trumps Golfanlage bestritt Putin per Video eine Invasion der Ukraine und kritisierte Sanktionen. Merz und andere Staats-Chefs forderten ein Ende des Krieges.",
    "sources": [
-    "NPR",
     "BBC World",
+    "Al Jazeera",
     "France 24",
+    "ZDFheute",
+    "The Guardian",
     "Tagesschau",
-    "Deutsche Welle",
-    "Al Jazeera"
+    "NPR"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+     "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-miami-auftakt-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-us-präsident-donald-trump-lädt-zu-g20-treffen/a-80214881?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/trump-at-g20-touts-record-of-settling-wars-wants-to-get-iran?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Erdbeben in Nordwestchina: Mindestens 61 Tote",
-   "summary": "Ein Beben der Stärke 5,8 erschütterte die Provinz Gansu und traf vor allem ländliche Gebiete. Mindestens 61 Menschen starben, über 120 wurden verletzt. Xi Jinping fordert umfassende Rettungsbemühungen.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "France 24",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/beben-in-china-trifft-vor-allem-ländliche-gebiete/a-80218290?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701190.html"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
     }
    ]
   },
   {
-   "title": "Israels neue Regierung beschließt Untersuchung des Hamas-Überfalls vom 7. Oktober",
-   "summary": "Die Regierung von Ministerpräsident Eisenkot setzt eine Untersuchungskommission zum Angriff vom 7. Oktober 2023 ein. Erstmals sollen Versäumnisse der Behörden untersucht werden, was die frühere Netanjahu-Regierung ablehnte.",
+   "title": "EU beschließt 22. Sanktionspaket gegen Russland",
+   "summary": "Die EU-Außenminister haben das 22. Sanktionspaket gegen Russland beschlossen. Bei einem Einreiseverbot für russische Touristen ist die EU uneinig, Italien lehnt ein Komplettverbot ab.",
+   "sources": [
+    "Tagesschau",
+    "The Guardian",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701196.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Russland bestätigt Waffenruhen zu Weihnachten und Neujahr in der Ukraine",
+   "summary": "Russland hat Waffenruhen im Dezember und Januar bestätigt. Sie würden der Ukraine insgesamt sechs Tage Pause bringen, sofern sie eingehalten werden.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+    }
+   ]
+  },
+  {
+   "title": "Israels neue Regierung genehmigt Untersuchung zum Hamas-Angriff vom 7. Oktober",
+   "summary": "Das Kabinett unter Ministerpräsident Gadi Eisenkot setzt eine staatliche Untersuchungskommission zu den Versäumnissen vor dem Angriff von 2023 ein. EU-Chefdiplomatin Kallas reist zu Gesprächen nach Israel.",
    "sources": [
     "NPR",
-    "BBC World",
     "The Guardian",
-    "Tagesschau",
+    "BBC World",
     "Al Jazeera"
    ],
    "links": [
@@ -84,71 +101,39 @@
      "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/untersuchungskommission-israel-ueberfall-hamas-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Serbien: Nach Explosionen in Sprengstofffabrik bleiben Ursachen unklar",
-   "summary": "Bei den Explosionen in der Fabrik Prva Iskra starben mindestens 14 Menschen. Die Hilfsbereitschaft ist groß, die Ermittlungen zur Ursache dauern an.",
-   "sources": [
-    "The Guardian",
-    "Tagesschau",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/14/serbia-explosives-factory-baric-blasts-residents-return"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hilfsbereitschaft-100.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm702ly4n49eo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "EU beschließt 22. Russland-Sanktionspaket und neue Iran-Sanktionen",
-   "summary": "Die EU-Außenminister billigen das 22. Sanktionspaket gegen Russland. Zudem verhängt Brüssel Sanktionen gegen eine Cyber-Einheit der iranischen Revolutionsgarden. Über ein Tourismusverbot für Russen ist die EU uneins.",
+   "title": "Erdbeben im Nordwesten Chinas tötet mindestens 62 Menschen",
+   "summary": "Ein Beben der Stärke 5,8 mit Epizentrum im Bezirk Huining traf vor allem ländliche Gebiete. Mehr als 120 Menschen wurden verletzt, die Suche der Retter ist weitgehend abgeschlossen.",
    "sources": [
-    "Tagesschau",
-    "Al Jazeera",
-    "The Guardian"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701196.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/eu-imposes-new-sanctions-on-iran-citing-supermarket-hacks?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/beben-in-china-trifft-vor-allem-ländliche-gebiete/a-80218290?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit 25.358 Punkten 0,17 Prozent höher, der Euro Stoxx 50 blieb unverändert. In den USA gaben der S&P 500 (-0,67 Prozent) und der Nasdaq (-0,60 Prozent) nach, während der Nikkei 225 um 1,94 Prozent zulegte. Gold verlor 1,49 Prozent auf 3.687,80 US-Dollar, der Euro notierte mit 1,0748 US-Dollar 0,13 Prozent schwächer.",
+ "markets_summary": "Der DAX schloss mit +0,17 Prozent bei 25.358 Punkten, der Euro Stoxx 50 blieb unverändert. In den USA gaben der S&P 500 (-1,15 Prozent) und der Nasdaq (-1,18 Prozent) deutlich nach, während der Nikkei 225 um 1,94 Prozent zulegte. Gold verlor 1,62 Prozent auf 3.683 US-Dollar, der Euro notierte mit 1,0745 US-Dollar leicht schwächer (-0,16 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -162,13 +147,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7018.51,
-   "change_pct": -0.67
+   "value": 6984.58,
+   "change_pct": -1.15
   },
   {
    "name": "Nasdaq",
-   "value": 23446.74,
-   "change_pct": -0.6
+   "value": 23308.75,
+   "change_pct": -1.18
   },
   {
    "name": "Nikkei 225",
@@ -177,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3687.8,
-   "change_pct": -1.49
+   "value": 3683.0,
+   "change_pct": -1.62
   },
   {
    "name": "EUR/USD",
-   "value": 1.0748,
-   "change_pct": -0.13
+   "value": 1.0745,
+   "change_pct": -0.16
   }
  ]
 }
