@@ -1,50 +1,83 @@
 {
- "updated": "2026-12-14T14:48:17+00:00",
+ "updated": "2026-12-14T16:29:35+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Trumps Golfresort in Florida: Streit um Russland, Südafrika und China",
-   "summary": "Trump empfängt die G20 in Florida. Südafrika wurde ausgeladen, Putin ist nur per Video dabei, der saudische Kronprinz fehlt. Themen sind Handelsstreit, KI und Ukraine.",
+   "title": "G20-Gipfel in Florida: Streit um Russlands Teilnahme und Handel mit China",
+   "summary": "Trump empfängt die G20 in Miami. Putin ist nur per Video zugeschaltet, Südafrika wurde ausgeladen, der Saudi-Kronprinz fehlt. Themen sind Krieg, Handel und Künstliche Intelligenz.",
    "sources": [
+    "France 24",
     "NPR",
     "Tagesschau",
-    "BBC World",
     "Deutsche Welle",
-    "Al Jazeera"
+    "BBC World"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261214-live-trump-hosts-g20-in-miami-putin-to-address-summit-remotely"
+    },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1700888.html"
+     "url": "https://www.tagesschau.de/video/video-1700914.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-us-präsident-donald-trump-lädt-zu-g20-treffen/a-80214881?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/g20-wie-viel-kann-der-gipfel-bewirken/a-80200878?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/14/live-trump-hosts-world-leaders-near-miami-for-g20-summit?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Erdbeben in Gansu, China: Mindestens 61 Tote bei Frost",
-   "summary": "Ein Beben der Stärke 5,8 traf den Nordwesten Chinas. Mindestens 61 Menschen starben, über 120 wurden verletzt. Zahlreiche Menschen werden vermisst, Retter kämpfen gegen Frost und Trümmer.",
+   "title": "Russland kündigt drei Feuerpausen im Ukraine-Krieg an",
+   "summary": "Moskau will über Weihnachten und Neujahr drei Feuerpausen einhalten, insgesamt sechs Tage. Die Friedensbemühungen bleiben laut Al Jazeera ins Stocken geraten.",
    "sources": [
+    "France 24",
+    "BBC World",
+    "Al Jazeera",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-feuerpause-feiertage-ukraine-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Erdbeben in Nordwestchina fordert mindestens 61 Tote",
+   "summary": "Ein Beben der Stärke 5,8 erschütterte die Provinz Gansu und traf vor allem ländliche Gebiete. Rettungskräfte suchen bei Frost nach Verschütteten, Xi Jinping forderte umfassende Hilfe.",
+   "sources": [
+    "France 24",
     "BBC World",
     "Deutsche Welle",
     "NPR",
     "Tagesschau"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss"
@@ -64,23 +97,22 @@
    ]
   },
   {
-   "title": "Israels neue Regierung beschließt staatliche Untersuchung zum 7. Oktober",
-   "summary": "Das Kabinett unter Ministerpräsident Gadi Eisenkot hat erstmals eine staatliche Untersuchungskommission zum Hamas-Angriff vom 7. Oktober 2023 gebilligt. Sie soll das Versagen der Behörden aufarbeiten.",
+   "title": "Israels neue Regierung beschließt Untersuchung des 7. Oktober 2023",
+   "summary": "Ministerpräsident Gadi Eisenkot hat eine staatliche Untersuchungskommission zum Hamas-Angriff eingesetzt. Erstmals werden damit Versäumnisse der Behörden untersucht, auch Netanjahus Führung gerät in den Fokus.",
    "sources": [
-    "BBC World",
     "The Guardian",
+    "BBC World",
     "NPR",
-    "Al Jazeera",
-    "Deutsche Welle"
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
@@ -88,77 +120,55 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/israeli-cabinet-approves-state-inquiry-into-october-7-attack-failures?traffic_source=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/gadi-eisenkot-will-verantwortung-für-7-oktober-untersuchen-lassen/a-80212658?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/israels-new-prime-minister-announces-october-7-investigation?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Explosion in Kohlemine in Westbengalen: Rund 50 Arbeiter vermisst",
-   "summary": "Nach einer heftigen Explosion in einer indischen Kohlemine sind mindestens zwei Menschen tot. Mehr als 50 Arbeiter werden unter Tage vermisst, die Rettungsarbeiten laufen.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nach-grubenunglück-in-indien-noch-etwa-50-arbeiter-vermisst/a-80218414?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c32l5875vrpqo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/indias-latest-coal-tragedy-why-do-its-miners-keep-getting-trapped?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Großbritannien macht Russland für Cyberangriff verantwortlich, Warnung vor Hybridkrieg",
-   "summary": "Premier Burnham beschuldigt den russischen Geheimdienst des Cyberangriffs auf den britischen Energiesektor. Der Chef der Streitkräfte erwartet verstärkte hybride Angriffe Russlands auf Europa.",
+   "title": "EU beschließt 22. Sanktionspaket gegen Russland, Streit um Sportverbote",
+   "summary": "Das Paket enthält Sanktionen gegen Sportler und untersagt russischen Teams den Start in Europa, was laut IOC gegen dessen Regeln verstößt. Bei einem Tourismusverbot ist die EU uneins.",
    "sources": [
     "Tagesschau",
-    "BBC World"
+    "Deutsche Welle",
+    "The Guardian"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/grossbritannien-cyberangriff-russland-100.html"
+     "url": "https://www.tagesschau.de/video/video-1701006.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6zxvz1k5rneo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich überwiegend fester: Der DAX legte um 0,27 Prozent auf 25.384 Punkte zu, der Euro Stoxx 50 um 0,2 Prozent. In den USA gewannen der S&P 500 0,8 Prozent und der Nasdaq 1,3 Prozent, der Nikkei 225 stieg um 1,94 Prozent. Gold gab um 0,97 Prozent nach, der Euro notierte mit 1,0756 US-Dollar leicht schwächer (-0,06 Prozent).",
+ "markets_summary": "Die Börsen legten überwiegend zu: Der DAX stieg um 0,57 Prozent auf 25.458,84 Punkte, der Euro Stoxx 50 um 0,38 Prozent. In den USA gewannen der S&P 500 0,28 Prozent und der Nasdaq 0,62 Prozent, der Nikkei 225 sprang um 1,94 Prozent. Gold verlor 1,23 Prozent auf 3.697,70 US-Dollar, der Euro gab leicht um 0,09 Prozent auf 1,0752 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25384.46,
-   "change_pct": 0.27
+   "value": 25458.84,
+   "change_pct": 0.57
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6087.59,
-   "change_pct": 0.2
+   "value": 6098.78,
+   "change_pct": 0.38
   },
   {
    "name": "S&P 500",
-   "value": 7122.38,
-   "change_pct": 0.8
+   "value": 7086.0,
+   "change_pct": 0.28
   },
   {
    "name": "Nasdaq",
-   "value": 23893.96,
-   "change_pct": 1.3
+   "value": 23733.71,
+   "change_pct": 0.62
   },
   {
    "name": "Nikkei 225",
@@ -167,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3707.3,
-   "change_pct": -0.97
+   "value": 3697.7,
+   "change_pct": -1.23
   },
   {
    "name": "EUR/USD",
-   "value": 1.0756,
-   "change_pct": -0.06
+   "value": 1.0752,
+   "change_pct": -0.09
   }
  ]
 }
