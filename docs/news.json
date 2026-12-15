@@ -1,134 +1,129 @@
 {
- "updated": "2026-12-15T06:30:39+00:00",
- "ai": true,
+ "updated": "2026-12-15T08:55:54+00:00",
+ "ai": false,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz attackiert Lawrow",
-   "summary": "Beim G20-Gipfel in Miami forderten europäische Staats- und Regierungschefs ein Ende des Ukraine-Kriegs. Kanzler Merz griff Außenminister Lawrow scharf an, Putin bestritt in seiner Rede eine Invasion.",
+   "title": "Judge throws out classified leak case against former FBI boss James Comey",
+   "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
    "sources": [
-    "France 24",
-    "Tagesschau",
-    "ZDFheute",
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "USA schließen Handelsabkommen mit Indien und Vietnam",
-   "summary": "Am Rande des G20-Gipfels unterzeichneten die USA Handelsabkommen mit Indien und Vietnam. Laut Trump senken sie Zölle auf US-Exporte und stärken Landwirtschaft, Rüstung und Luftfahrt.",
-   "sources": [
-    "Tagesschau",
     "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Venezuelas Übergangspräsidentin begnadigt mehr als 1.000 Menschen",
-   "summary": "Übergangspräsidentin Rodríguez hat nach Berichten mehr als 1.000 Menschen begnadigt, darunter politische Gefangene und Inhaftierte. Sie sprach von der größten Amnestie.",
-   "sources": [
-    "Tagesschau",
+    "NPR",
     "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
-    }
-   ]
-  },
-  {
-   "title": "Erdbeben im Nordwesten Chinas fordert mindestens 61 Todesopfer",
-   "summary": "Das Beben der Stärke 5,8 mit Epizentrum im Bezirk Huining traf vor allem ländliche Gebiete. Mindestens 61 bis 62 Menschen starben, mehr als 120 wurden verletzt; die Suche ist weitgehend abgeschlossen.",
-   "sources": [
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/beben-in-china-trifft-vor-allem-ländliche-gebiete/a-80218290?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalts AfD-geführte Regierung will aus dem MDR aussteigen",
-   "summary": "Die neue Regierung unter Ministerpräsident Siegmund will aus dem öffentlich-rechtlichen MDR austreten. Siegmund gab zudem seine erste Regierungserklärung ab.",
+   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
+   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
    "sources": [
+    "BBC World",
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+    }
+   ]
+  },
+  {
+   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+   "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
+   "sources": [
+    "BBC World",
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94"
+    }
+   ]
+  },
+  {
+   "title": "Scores killed as earthquake strikes mountainous Chinese region",
+   "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
+   "sources": [
+    "BBC World",
     "The Guardian",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
+    }
+   ]
+  },
+  {
+   "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
+   "summary": "Der neue AfD-Ministerpräsident Siegmund hält am Vormittag im Landtag seine erste Regierungserklärung. Außerdem befasst sich das Landesparlament mit der Haushaltssperre, den Medienstaatsverträgen und der Kinderbetreuung.",
+   "sources": [
     "Tagesschau",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701322.html"
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushaltsperre,live-ticker-landtagssitzung-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/berlin-sachsen-anhalt-eralp-siegmund-haushalt-finanzen-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit plus 0,17 Prozent bei 25.358 Punkten, der Euro Stoxx 50 blieb unverändert. In den USA gaben der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent nach, der Nikkei 225 verlor 0,7 Prozent. Gold legte um 0,7 Prozent auf 3.715 US-Dollar zu, der Euro fiel um 0,48 Prozent auf 1,0733 US-Dollar.",
+ "markets_summary": null,
  "markets": [
   {
    "name": "DAX",
-   "value": 25358.32,
-   "change_pct": 0.17
+   "value": 25333.99,
+   "change_pct": -0.1
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6075.15,
-   "change_pct": -0.0
+   "value": 6061.09,
+   "change_pct": -0.23
   },
   {
    "name": "S&P 500",
@@ -142,18 +137,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 58273.08,
-   "change_pct": -0.7
+   "value": 58198.21,
+   "change_pct": -0.83
   },
   {
    "name": "Gold (USD)",
-   "value": 3715.4,
-   "change_pct": 0.7
+   "value": 3723.7,
+   "change_pct": 0.92
   },
   {
    "name": "EUR/USD",
-   "value": 1.0733,
-   "change_pct": -0.48
+   "value": 1.0745,
+   "change_pct": -0.37
   }
  ]
 }
