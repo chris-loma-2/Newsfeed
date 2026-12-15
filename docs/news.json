@@ -1,45 +1,46 @@
 {
- "updated": "2026-12-15T20:12:23+00:00",
+ "updated": "2026-12-15T22:00:11+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Merz kritisiert Russland scharf, Putin spricht per Video",
-   "summary": "Beim G20-Gipfel gab es scharfe Kritik europäischer Staats- und Regierungschefs an Putin und dem Krieg gegen die Ukraine. Putin erklärte per Videoansprache, Russland sei offen für Frieden; Trump lobte Merz' Rede.",
+   "title": "G20-Gipfel in Miami: Merz kritisiert Putin, Abschlusserklärung ohne Ukraine",
+   "summary": "Beim G20-Gipfel griff Kanzler Merz Putin scharf an. Die Abschlusserklärung erwähnt weder den Ukraine-Krieg noch den Klimawandel. Putin sprach per Video und zeigte sich friedensbereit.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "NPR",
     "ZDFheute",
-    "The Guardian"
+    "Deutsche Welle",
+    "The Guardian",
+    "Al Jazeera",
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine tauschen größte Zahl an Kriegsgefangenen seit Kriegsbeginn aus",
-   "summary": "Im ersten Teil des Austauschs wurden am Dienstag je 500 Kriegsgefangene übergeben. Der Austausch war bei Gesprächen in Abu Dhabi vereinbart worden, weitere Übergaben werden in den kommenden Tagen erwartet.",
+   "title": "Russland und Ukraine tauschen rund 1.000 Gefangene aus",
+   "summary": "In Belarus fand der bislang größte Gefangenenaustausch des Krieges statt, vermittelt von USA und Emiraten. Je 500 Gefangene kamen zunächst frei, weitere sollen folgen.",
    "sources": [
     "France 24",
+    "Al Jazeera",
     "BBC World"
    ],
    "links": [
@@ -48,47 +49,51 @@
      "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "AfD-Ministerpräsident Siegmund kündigt in Sachsen-Anhalt 'Remigrationsbüro' an",
-   "summary": "In seiner ersten Regierungserklärung kündigte Ulrich Siegmund ein Büro für 'Remigration' und eine Arbeitspflicht für Asylbewerber an. Zugleich warb er um Zusammenarbeit mit der Opposition.",
+   "title": "AfD-Ministerpräsident Siegmund kündigt in Sachsen-Anhalt „Remigrations“-Büro an",
+   "summary": "In seiner ersten Regierungserklärung plant Siegmund ein Büro für „Remigration“ und eine Arbeitspflicht für Asylbewerber. Die Rede stößt auf breite Kritik, auch wegen fehlender Konkretheit.",
    "sources": [
-    "Deutsche Welle",
+    "Tagesschau",
     "BBC World",
-    "France 24",
     "The Guardian",
-    "ZDFheute"
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Expertenkommission schlägt grundlegende Änderungen im Gesundheitssystem vor",
-   "summary": "Die Expertenkommission der Bundesregierung legte einen Bericht zur Stabilisierung der gesetzlichen Krankenkassen vor. Sie schlägt grundlegende Änderungen am Gesundheitssystem vor.",
+   "title": "Expertenkommission legt Vorschläge zur Reform der gesetzlichen Krankenkassen vor",
+   "summary": "Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Änderungen im Gesundheitssystem vor, um die Krankenkassen zu stabilisieren.",
    "sources": [
     "Tagesschau"
    ],
@@ -100,30 +105,30 @@
    ]
   },
   {
-   "title": "Europa beschließt eigenständiges Raumfahrtprogramm für bemannte Flüge ohne NASA",
-   "summary": "Die europäischen Minister stimmten beim ESA-Treffen in Rom für Pläne eines eigenen Raumfahrtprogramms ohne NASA und SpaceX. Ein erster Schritt von 260 Mio. Euro startet ein auf rund zehn Jahre angelegtes Projekt mit etwa 10 Mrd. Euro Kosten.",
+   "title": "Venezuela begnadigt über 1.000 politische Gefangene",
+   "summary": "Die Übergangspräsidentin Delcy Rodríguez kündigte die Begnadigung von rund 1.200 Menschen an. Nach dem Dekret kamen laut einer Menschenrechtsorganisation bereits mehr als 141 politische Häftlinge frei.",
    "sources": [
     "The Guardian",
     "BBC World",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
+     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent auf 6.008,30 Punkte. In den USA fiel der S&P 500 um 0,63 Prozent, der Nasdaq gab um 0,08 Prozent nach; der Nikkei 225 schloss 0,83 Prozent im Minus. Gold stieg um 1,42 Prozent auf 3.741,90 US-Dollar, der Euro notierte mit 1,0774 US-Dollar um 0,1 Prozent schwächer.",
+ "markets_summary": "Die Börsen gaben am Dienstag überwiegend nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent, der S&P 500 um 1,3 Prozent und der Nasdaq um 0,87 Prozent. Auch der Nikkei 225 lag 0,83 Prozent im Minus. Gold legte um 1,01 Prozent auf 3.727 US-Dollar zu, der Euro gab zum Dollar um 0,17 Prozent auf 1,0767 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -137,13 +142,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 6940.51,
-   "change_pct": -0.63
+   "value": 6893.46,
+   "change_pct": -1.3
   },
   {
    "name": "Nasdaq",
-   "value": 23289.37,
-   "change_pct": -0.08
+   "value": 23106.43,
+   "change_pct": -0.87
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3741.9,
-   "change_pct": 1.42
+   "value": 3727.0,
+   "change_pct": 1.01
   },
   {
    "name": "EUR/USD",
-   "value": 1.0774,
-   "change_pct": -0.1
+   "value": 1.0767,
+   "change_pct": -0.17
   }
  ]
 }
