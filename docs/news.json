@@ -1,91 +1,102 @@
 {
- "updated": "2026-12-15T12:20:51+00:00",
+ "updated": "2026-12-15T14:45:05+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz mit klarer Rede",
-   "summary": "Beim G20-Gipfel kritisierten europäische Staats- und Regierungschefs Putin nach dessen Videoansprache scharf. Merz forderte ein Ende des Krieges und bot Dialog an; Trump lobte die Rede, sagte aber, es gehöre zu einem Ende des Krieges 'zwei dazu'.",
+   "title": "G20-Gipfel in Miami: Scharfe Kritik an Russland, Merz sticht mit Rede hervor",
+   "summary": "Beim G20-Gipfel gab es viel Kritik am russischen Angriffskrieg. Kanzler Merz kritisierte Putin deutlich und bot zugleich Dialog an; Trump lobte die Rede, mahnte aber, es brauche \"zwei zum Tango\".",
    "sources": [
+    "Tagesschau",
     "Deutsche Welle",
-    "France 24",
-    "NPR",
+    "ZDFheute",
     "BBC World",
-    "ZDFheute"
+    "NPR"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1701530.html"
+    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund hält erste Regierungserklärung",
-   "summary": "Siegmund kündigte unter anderem eine Remigrationsstelle, ein Gender-Verbot und Sparmaßnahmen an. Zudem will die neue Landesregierung aus dem MDR aussteigen und keine Steuergelder mehr an parteinahe Stiftungen zahlen.",
+   "title": "Russland und Ukraine starten größten Gefangenenaustausch seit Kriegsbeginn",
+   "summary": "Beide Seiten tauschen auf US-Vermittlung hin über zwei Tage Kriegsgefangene aus, laut Berichten mehrere tausend. Es ist das bisher einzige konkrete Ergebnis der Gespräche in Abu Dhabi.",
    "sources": [
-    "Tagesschau",
+    "ZDFheute",
     "The Guardian",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Trump und Xi treffen sich zum vierten Mal in diesem Jahr",
-   "summary": "Am Rande des G20-Gipfels treffen sich Trump und Xi erneut. Regelmäßige Treffen halten den Handelskonflikt in Schach, die zugrunde liegenden Streitpunkte sind laut Analysten aber nicht gelöst. Auch KI-Risiken stehen auf der Agenda.",
-   "sources": [
     "BBC World",
-    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner"
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
     }
    ]
   },
   {
-   "title": "Venezuela begnadigt über 1.000 Menschen in großer Amnestie",
-   "summary": "Die Interimspräsidentin Delcy Rodriguez begnadigte rund 1.200 Menschen, darunter viele wegen politischer Proteste Inhaftierte. Laut einer Menschenrechtsgruppe kamen binnen Stunden über 141 politische Gefangene frei.",
+   "title": "AfD-Politiker Siegmund hält erste Regierungserklärung als Ministerpräsident",
+   "summary": "Der neue Ministerpräsident von Sachsen-Anhalt kündigte unter anderem ein Remigrationsbüro und eine Arbeitspflicht für Asylbewerber an. Intendanten warnen vor Folgen einer Kündigung der Medienstaatsverträge.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1701528.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "title": "Venezuela begnadigt rund 1.200 Menschen, darunter politische Gefangene",
+   "summary": "Die Interimspräsidentin Delcy Rodríguez verkündete eine große Amnestie. Laut einer Menschenrechtsgruppe kamen binnen Stunden mehr als 141 politische Gefangene frei.",
    "sources": [
     "France 24",
+    "The Guardian",
     "BBC World",
     "Deutsche Welle"
    ],
@@ -93,6 +104,10 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
     },
     {
      "source": "BBC World",
@@ -105,45 +120,45 @@
    ]
   },
   {
-   "title": "Über 50 Bergleute nach Explosion in indischer Kohlemine eingeschlossen",
-   "summary": "Nach einer Explosion in einer Kohlemine im Bundesstaat Westbengalen sind seit Sonntagabend mehr als 50 Bergleute unter Tage eingeschlossen. Die Rettungskräfte kämpfen mit Trümmern und giftigen Gasen.",
+   "title": "Räumung des linksautonomen Hauses Rigaer Straße 94 in Berlin",
+   "summary": "Seit dem frühen Morgen läuft ein Polizeieinsatz, bei dem mehrere Wohnungen geräumt werden, betroffen sind neun Bewohner. Es gab Festnahmen und Verletzte.",
    "sources": [
-    "Al Jazeera",
-    "BBC World"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-rigaer-strasse-raeumung-video-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben am Dienstag deutlich nach: Der DAX verlor 0,64 Prozent auf 25.195 Punkte, der Euro Stoxx 50 0,73 Prozent. In den USA fielen der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent, der Nikkei gab 0,83 Prozent nach. Gold legte um 0,83 Prozent auf 3.720 US-Dollar zu, der Euro verlor 0,5 Prozent auf 1,0731 US-Dollar.",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,83 Prozent auf 25.148 Punkte, der Euro Stoxx 50 0,95 Prozent auf 6.018 Punkte, der Nikkei 225 sank um 0,83 Prozent. In den USA legten der S&P 500 um 0,42 Prozent und der Nasdaq um 0,97 Prozent zu. Gold stieg um 0,47 Prozent auf 3.707 US-Dollar, der Euro gab zum Dollar um 0,29 Prozent auf 1,0754 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25195.47,
-   "change_pct": -0.64
+   "value": 25148.09,
+   "change_pct": -0.83
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6030.82,
-   "change_pct": -0.73
+   "value": 6017.54,
+   "change_pct": -0.95
   },
   {
    "name": "S&P 500",
-   "value": 6984.58,
-   "change_pct": -1.15
+   "value": 7013.95,
+   "change_pct": 0.42
   },
   {
    "name": "Nasdaq",
-   "value": 23308.75,
-   "change_pct": -1.18
+   "value": 23535.38,
+   "change_pct": 0.97
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +167,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3720.3,
-   "change_pct": 0.83
+   "value": 3707.1,
+   "change_pct": 0.47
   },
   {
    "name": "EUR/USD",
-   "value": 1.0731,
-   "change_pct": -0.5
+   "value": 1.0754,
+   "change_pct": -0.29
   }
  ]
 }
