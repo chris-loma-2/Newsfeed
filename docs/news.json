@@ -1,14 +1,47 @@
 {
- "updated": "2026-12-15T16:29:12+00:00",
+ "updated": "2026-12-15T18:12:15+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Größter Gefangenenaustausch seit Kriegsbeginn zwischen Russland und der Ukraine",
-   "summary": "Russland und die Ukraine tauschen über zwei Tage mehr als 3.000 Kriegsgefangene aus, der erste Teil lief in Belarus. Der Austausch war bei Gesprächen in Abu Dhabi vereinbart worden.",
+   "title": "AfD-Regierungschef Siegmund kündigt in Sachsen-Anhalt Remigrationsbüro an",
+   "summary": "Ulrich Siegmund will in seiner ersten Regierungserklärung ein Büro für \"Remigration\" einrichten und Asylbewerber zu Arbeit verpflichten. Zugleich wirbt er um Zusammenarbeit mit der Opposition.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "France 24",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Größter Gefangenenaustausch seit Kriegsbeginn zwischen Russland und Ukraine",
+   "summary": "Russland und die Ukraine tauschen je 500 Kriegsgefangene in einer ersten Runde, insgesamt sollen es mehr als 3.000 werden. Vermittelt wurde der Austausch von den USA und den Emiraten.",
    "sources": [
     "Tagesschau",
     "BBC World",
-    "The Guardian",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -21,8 +54,8 @@
      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -31,82 +64,41 @@
    ]
   },
   {
-   "title": "G20-Gipfel in Miami: Kritik an Putin, Trump fordert Treffen mit Selenskyj",
-   "summary": "Putin sprach per Videoansprache und erklärte sich friedensbereit, europäische Staats- und Regierungschefs kritisierten ihn scharf. Trump sagte, zum Frieden gehörten zwei, und regte ein Treffen von Putin und Selenskyj an.",
+   "title": "G20-Gipfel in Miami: Kritik an Putin, Lob von Trump für Merz",
+   "summary": "Kanzler Merz kritisiert Putin scharf, der sich per Videobotschaft friedensbereit zeigt. Trump lobt Merz' Rede und trifft Chinas Staatschef Xi. Südafrikas Präsident Ramaphosa wurde ausgeladen.",
    "sources": [
+    "Tagesschau",
     "Deutsche Welle",
+    "ZDFheute",
     "NPR",
-    "BBC World",
-    "France 24",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/g20-gipfel-170.html"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
     }
    ]
   },
   {
-   "title": "AfD-Ministerpräsident Siegmund hält erste Regierungserklärung in Sachsen-Anhalt",
-   "summary": "Ulrich Siegmund kündigte ein Büro für \"Remigration\" und eine Arbeitspflicht für Asylbewerber an. Zugleich warb er um Zusammenarbeit mit der Opposition; Intendanten warnten vor Folgen einer Kündigung der Medienstaatsverträge.",
-   "sources": [
-    "Deutsche Welle",
-    "The Guardian",
-    "France 24",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Finanzkommission warnt vor 81-Milliarden-Euro-Lücke im Gesundheitswesen",
-   "summary": "Die Finanzkommission Gesundheit hat ihren zweiten Bericht vorgelegt und warnt vor einer erneut gravierenden Finanzlücke bei den Krankenkassen. Eine Expertenkommission empfiehlt Reformen für ein schlankeres System.",
-   "sources": [
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Venezuela begnadigt über 1.000 politische Gefangene",
-   "summary": "Interimspräsidentin Delcy Rodríguez kündigte eine Begnadigung für rund 1.200 Menschen an. Laut einer Menschenrechtsgruppe kamen binnen Stunden mehr als 141 politische Gefangene frei.",
+   "title": "Venezuela begnadigt mehr als 1.000 politische Gefangene",
+   "summary": "Interimspräsidentin Delcy Rodríguez kündigt eine Begnadigung für rund 1.200 Menschen an. Nach Angaben einer Menschenrechtsgruppe kamen bereits mehr als 141 politische Gefangene frei.",
    "sources": [
     "The Guardian",
     "BBC World",
@@ -126,29 +118,57 @@
      "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
     }
    ]
+  },
+  {
+   "title": "UN kritisiert Anti-Banden-Einsatz in Haiti mit fast 300 Toten",
+   "summary": "Bei einem gemeinsamen Einsatz haitianischer Polizei und salvadorianischer Soldaten in Carrefour starben fast 300 Menschen. Das UN-Menschenrechtsbüro fordert eine Untersuchung des Vorgehens.",
+   "sources": [
+    "The Guardian",
+    "BBC World",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention"
+    }
+   ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.142 Punkte, der Euro Stoxx 50 fiel um 0,99 Prozent. In den USA gab der S&P 500 um 0,27 Prozent nach, während der Nasdaq 0,39 Prozent zulegte; der Nikkei schloss 0,83 Prozent im Minus. Gold stieg um 0,88 Prozent auf 3.722 US-Dollar, der Euro notierte mit 1,0756 US-Dollar 0,27 Prozent schwächer.",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent auf 6.008,30 Punkte. In den USA fiel der S&P 500 um 0,45 Prozent, der Nasdaq legte um 0,2 Prozent zu, in Japan gab der Nikkei 225 um 0,83 Prozent nach. Gold stieg um 1,56 Prozent auf 3.747,30 US-Dollar, der Euro notierte mit 1,0781 US-Dollar nahezu unverändert (-0,04 Prozent).",
  "markets": [
   {
    "name": "DAX",
-   "value": 25142.38,
+   "value": 25141.77,
    "change_pct": -0.85
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6014.77,
-   "change_pct": -0.99
+   "value": 6008.3,
+   "change_pct": -1.1
   },
   {
    "name": "S&P 500",
-   "value": 6965.79,
-   "change_pct": -0.27
+   "value": 6953.03,
+   "change_pct": -0.45
   },
   {
    "name": "Nasdaq",
-   "value": 23400.29,
-   "change_pct": 0.39
+   "value": 23355.24,
+   "change_pct": 0.2
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3722.0,
-   "change_pct": 0.88
+   "value": 3747.3,
+   "change_pct": 1.56
   },
   {
    "name": "EUR/USD",
-   "value": 1.0756,
-   "change_pct": -0.27
+   "value": 1.0781,
+   "change_pct": -0.04
   }
  ]
 }
