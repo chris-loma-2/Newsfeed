@@ -1,61 +1,28 @@
 {
- "updated": "2026-12-15T14:45:05+00:00",
+ "updated": "2026-12-15T16:29:12+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Scharfe Kritik an Russland, Merz sticht mit Rede hervor",
-   "summary": "Beim G20-Gipfel gab es viel Kritik am russischen Angriffskrieg. Kanzler Merz kritisierte Putin deutlich und bot zugleich Dialog an; Trump lobte die Rede, mahnte aber, es brauche \"zwei zum Tango\".",
+   "title": "Größter Gefangenenaustausch seit Kriegsbeginn zwischen Russland und der Ukraine",
+   "summary": "Russland und die Ukraine tauschen über zwei Tage mehr als 3.000 Kriegsgefangene aus, der erste Teil lief in Belarus. Der Austausch war bei Gesprächen in Abu Dhabi vereinbart worden.",
    "sources": [
     "Tagesschau",
-    "Deutsche Welle",
-    "ZDFheute",
     "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701530.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
-    }
-   ]
-  },
-  {
-   "title": "Russland und Ukraine starten größten Gefangenenaustausch seit Kriegsbeginn",
-   "summary": "Beide Seiten tauschen auf US-Vermittlung hin über zwei Tage Kriegsgefangene aus, laut Berichten mehrere tausend. Es ist das bisher einzige konkrete Ergebnis der Gespräche in Abu Dhabi.",
-   "sources": [
-    "ZDFheute",
     "The Guardian",
-    "BBC World",
     "France 24"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-ukraine-krieg-gefangenenaustausch-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/russia-ukraine-prisoner-exchange"
     },
     {
      "source": "France 24",
@@ -64,47 +31,88 @@
    ]
   },
   {
-   "title": "AfD-Politiker Siegmund hält erste Regierungserklärung als Ministerpräsident",
-   "summary": "Der neue Ministerpräsident von Sachsen-Anhalt kündigte unter anderem ein Remigrationsbüro und eine Arbeitspflicht für Asylbewerber an. Intendanten warnen vor Folgen einer Kündigung der Medienstaatsverträge.",
+   "title": "G20-Gipfel in Miami: Kritik an Putin, Trump fordert Treffen mit Selenskyj",
+   "summary": "Putin sprach per Videoansprache und erklärte sich friedensbereit, europäische Staats- und Regierungschefs kritisierten ihn scharf. Trump sagte, zum Frieden gehörten zwei, und regte ein Treffen von Putin und Selenskyj an.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
+    "Deutsche Welle",
+    "NPR",
+    "BBC World",
     "France 24",
-    "The Guardian"
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1701528.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
+     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
+    }
+   ]
+  },
+  {
+   "title": "AfD-Ministerpräsident Siegmund hält erste Regierungserklärung in Sachsen-Anhalt",
+   "summary": "Ulrich Siegmund kündigte ein Büro für \"Remigration\" und eine Arbeitspflicht für Asylbewerber an. Zugleich warb er um Zusammenarbeit mit der Opposition; Intendanten warnten vor Folgen einer Kündigung der Medienstaatsverträge.",
+   "sources": [
+    "Deutsche Welle",
+    "The Guardian",
+    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
     }
    ]
   },
   {
-   "title": "Venezuela begnadigt rund 1.200 Menschen, darunter politische Gefangene",
-   "summary": "Die Interimspräsidentin Delcy Rodríguez verkündete eine große Amnestie. Laut einer Menschenrechtsgruppe kamen binnen Stunden mehr als 141 politische Gefangene frei.",
+   "title": "Finanzkommission warnt vor 81-Milliarden-Euro-Lücke im Gesundheitswesen",
+   "summary": "Die Finanzkommission Gesundheit hat ihren zweiten Bericht vorgelegt und warnt vor einer erneut gravierenden Finanzlücke bei den Krankenkassen. Eine Expertenkommission empfiehlt Reformen für ein schlankeres System.",
    "sources": [
-    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/krankenversicherung-luecke-finanzkommission-gesundheit-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Venezuela begnadigt über 1.000 politische Gefangene",
+   "summary": "Interimspräsidentin Delcy Rodríguez kündigte eine Begnadigung für rund 1.200 Menschen an. Laut einer Menschenrechtsgruppe kamen binnen Stunden mehr als 141 politische Gefangene frei.",
+   "sources": [
     "The Guardian",
     "BBC World",
     "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
-    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
@@ -118,47 +126,29 @@
      "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
     }
    ]
-  },
-  {
-   "title": "Räumung des linksautonomen Hauses Rigaer Straße 94 in Berlin",
-   "summary": "Seit dem frühen Morgen läuft ein Polizeieinsatz, bei dem mehrere Wohnungen geräumt werden, betroffen sind neun Bewohner. Es gab Festnahmen und Verletzte.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-rigaer-strasse-94-raeumung-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-rigaer-strasse-raeumung-video-100.html"
-    }
-   ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,83 Prozent auf 25.148 Punkte, der Euro Stoxx 50 0,95 Prozent auf 6.018 Punkte, der Nikkei 225 sank um 0,83 Prozent. In den USA legten der S&P 500 um 0,42 Prozent und der Nasdaq um 0,97 Prozent zu. Gold stieg um 0,47 Prozent auf 3.707 US-Dollar, der Euro gab zum Dollar um 0,29 Prozent auf 1,0754 nach.",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.142 Punkte, der Euro Stoxx 50 fiel um 0,99 Prozent. In den USA gab der S&P 500 um 0,27 Prozent nach, während der Nasdaq 0,39 Prozent zulegte; der Nikkei schloss 0,83 Prozent im Minus. Gold stieg um 0,88 Prozent auf 3.722 US-Dollar, der Euro notierte mit 1,0756 US-Dollar 0,27 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25148.09,
-   "change_pct": -0.83
+   "value": 25142.38,
+   "change_pct": -0.85
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6017.54,
-   "change_pct": -0.95
+   "value": 6014.77,
+   "change_pct": -0.99
   },
   {
    "name": "S&P 500",
-   "value": 7013.95,
-   "change_pct": 0.42
+   "value": 6965.79,
+   "change_pct": -0.27
   },
   {
    "name": "Nasdaq",
-   "value": 23535.38,
-   "change_pct": 0.97
+   "value": 23400.29,
+   "change_pct": 0.39
   },
   {
    "name": "Nikkei 225",
@@ -167,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3707.1,
-   "change_pct": 0.47
+   "value": 3722.0,
+   "change_pct": 0.88
   },
   {
    "name": "EUR/USD",
-   "value": 1.0754,
-   "change_pct": -0.29
+   "value": 1.0756,
+   "change_pct": -0.27
   }
  ]
 }
