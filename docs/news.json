@@ -1,77 +1,16 @@
 {
- "updated": "2026-12-15T18:12:15+00:00",
+ "updated": "2026-12-15T20:12:23+00:00",
  "ai": true,
  "items": [
   {
-   "title": "AfD-Regierungschef Siegmund kündigt in Sachsen-Anhalt Remigrationsbüro an",
-   "summary": "Ulrich Siegmund will in seiner ersten Regierungserklärung ein Büro für \"Remigration\" einrichten und Asylbewerber zu Arbeit verpflichten. Zugleich wirbt er um Zusammenarbeit mit der Opposition.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "France 24",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/afd-state-leader-office-mass-deportations"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Größter Gefangenenaustausch seit Kriegsbeginn zwischen Russland und Ukraine",
-   "summary": "Russland und die Ukraine tauschen je 500 Kriegsgefangene in einer ersten Runde, insgesamt sollen es mehr als 3.000 werden. Vermittelt wurde der Austausch von den USA und den Emiraten.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-128.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
-    }
-   ]
-  },
-  {
-   "title": "G20-Gipfel in Miami: Kritik an Putin, Lob von Trump für Merz",
-   "summary": "Kanzler Merz kritisiert Putin scharf, der sich per Videobotschaft friedensbereit zeigt. Trump lobt Merz' Rede und trifft Chinas Staatschef Xi. Südafrikas Präsident Ramaphosa wurde ausgeladen.",
+   "title": "G20-Gipfel in Miami: Merz kritisiert Russland scharf, Putin spricht per Video",
+   "summary": "Beim G20-Gipfel gab es scharfe Kritik europäischer Staats- und Regierungschefs an Putin und dem Krieg gegen die Ukraine. Putin erklärte per Videoansprache, Russland sei offen für Frieden; Trump lobte Merz' Rede.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle",
-    "ZDFheute",
     "NPR",
-    "France 24"
+    "ZDFheute",
+    "The Guardian"
    ],
    "links": [
     {
@@ -83,72 +22,108 @@
      "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-live-g20-summit-enters-final-day-with-ai-and-trump-xi-talks-in-focus"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-trump-staerkste-rede-merz-video-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
     }
    ]
   },
   {
-   "title": "Venezuela begnadigt mehr als 1.000 politische Gefangene",
-   "summary": "Interimspräsidentin Delcy Rodríguez kündigt eine Begnadigung für rund 1.200 Menschen an. Nach Angaben einer Menschenrechtsgruppe kamen bereits mehr als 141 politische Gefangene frei.",
+   "title": "Russland und Ukraine tauschen größte Zahl an Kriegsgefangenen seit Kriegsbeginn aus",
+   "summary": "Im ersten Teil des Austauschs wurden am Dienstag je 500 Kriegsgefangene übergeben. Der Austausch war bei Gesprächen in Abu Dhabi vereinbart worden, weitere Übergaben werden in den kommenden Tagen erwartet.",
    "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle"
+    "France 24",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
-    },
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "AfD-Ministerpräsident Siegmund kündigt in Sachsen-Anhalt 'Remigrationsbüro' an",
+   "summary": "In seiner ersten Regierungserklärung kündigte Ulrich Siegmund ein Büro für 'Remigration' und eine Arbeitspflicht für Asylbewerber an. Zugleich warb er um Zusammenarbeit mit der Opposition.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "France 24",
+    "The Guardian",
+    "ZDFheute"
+   ],
+   "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
     }
    ]
   },
   {
-   "title": "UN kritisiert Anti-Banden-Einsatz in Haiti mit fast 300 Toten",
-   "summary": "Bei einem gemeinsamen Einsatz haitianischer Polizei und salvadorianischer Soldaten in Carrefour starben fast 300 Menschen. Das UN-Menschenrechtsbüro fordert eine Untersuchung des Vorgehens.",
+   "title": "Expertenkommission schlägt grundlegende Änderungen im Gesundheitssystem vor",
+   "summary": "Die Expertenkommission der Bundesregierung legte einen Bericht zur Stabilisierung der gesetzlichen Krankenkassen vor. Sie schlägt grundlegende Änderungen am Gesundheitssystem vor.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701806.html"
+    }
+   ]
+  },
+  {
+   "title": "Europa beschließt eigenständiges Raumfahrtprogramm für bemannte Flüge ohne NASA",
+   "summary": "Die europäischen Minister stimmten beim ESA-Treffen in Rom für Pläne eines eigenen Raumfahrtprogramms ohne NASA und SpaceX. Ein erster Schritt von 260 Mio. Euro startet ein auf rund zehn Jahre angelegtes Projekt mit etwa 10 Mrd. Euro Kosten.",
    "sources": [
     "The Guardian",
     "BBC World",
-    "Al Jazeera",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/security-operation-against-haitian-gangs-kills-hundreds-carrefour"
+     "url": "https://www.theguardian.com/science/2026/dec/15/europe-space-flight-independent-power-esa"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cv0l3dzx1y0go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/un-rights-chief-decries-death-toll-of-nearly-300-in-haiti-anti-gang-drive?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-haiti-population-still-hostage-gangs-armed-intervention"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/esa-raumfahrt-europa-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent auf 6.008,30 Punkte. In den USA fiel der S&P 500 um 0,45 Prozent, der Nasdaq legte um 0,2 Prozent zu, in Japan gab der Nikkei 225 um 0,83 Prozent nach. Gold stieg um 1,56 Prozent auf 3.747,30 US-Dollar, der Euro notierte mit 1,0781 US-Dollar nahezu unverändert (-0,04 Prozent).",
+ "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent auf 6.008,30 Punkte. In den USA fiel der S&P 500 um 0,63 Prozent, der Nasdaq gab um 0,08 Prozent nach; der Nikkei 225 schloss 0,83 Prozent im Minus. Gold stieg um 1,42 Prozent auf 3.741,90 US-Dollar, der Euro notierte mit 1,0774 US-Dollar um 0,1 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
@@ -162,13 +137,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 6953.03,
-   "change_pct": -0.45
+   "value": 6940.51,
+   "change_pct": -0.63
   },
   {
    "name": "Nasdaq",
-   "value": 23355.24,
-   "change_pct": 0.2
+   "value": 23289.37,
+   "change_pct": -0.08
   },
   {
    "name": "Nikkei 225",
@@ -177,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3747.3,
-   "change_pct": 1.56
+   "value": 3741.9,
+   "change_pct": 1.42
   },
   {
    "name": "EUR/USD",
-   "value": 1.0781,
-   "change_pct": -0.04
+   "value": 1.0774,
+   "change_pct": -0.1
   }
  ]
 }
