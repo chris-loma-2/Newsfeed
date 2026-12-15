@@ -1,20 +1,113 @@
 {
- "updated": "2026-12-15T08:55:54+00:00",
- "ai": false,
+ "updated": "2026-12-15T10:36:50+00:00",
+ "ai": true,
  "items": [
   {
-   "title": "Judge throws out classified leak case against former FBI boss James Comey",
-   "summary": "The criminal case was the third filed by the Department of Justice against Comey, a prominent critic of Trump. The president says it will be refiled.",
+   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz attackiert Lawrow",
+   "summary": "Beim G20-Gipfel kritisierten europäische Staats- und Regierungschefs Putin nach dessen Videoansprache scharf. Merz bot zugleich Dialog an; Trump lobte die Rede und sagte, es brauche zwei zum Tango.",
+   "sources": [
+    "Deutsche Welle",
+    "France 24",
+    "NPR",
+    "BBC World",
+    "ZDFheute",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/g20-merz-verbindet-klartext-mit-dialog-angebot-an-russland/a-80226757?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund hält erste Regierungserklärung",
+   "summary": "Siegmund kündigt Mittelkürzungen für „linke“ NGOs an und will den Austritt aus dem MDR einleiten. Die AfD hofft, dass dies bundesweit Nachahmer findet.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+    }
+   ]
+  },
+  {
+   "title": "USA schließen Handelsabkommen mit Indien und Vietnam, Trump trifft Xi",
+   "summary": "Am Rande des G20-Gipfels unterzeichneten die USA Abkommen mit Indien (laut Al Jazeera rund 500 Mrd. Dollar) und Vietnam. Am letzten Gipfeltag steht ein Treffen von Trump und Xi sowie das Thema KI-Regulierung an.",
    "sources": [
     "BBC World",
-    "NPR",
+    "Al Jazeera",
     "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
     },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-g20-leaders-to-tackle-ai-risks-ahead-of-trump-xi-dinner"
+    }
+   ]
+  },
+  {
+   "title": "Russland und Ukraine planen größten Gefangenenaustausch des Krieges",
+   "summary": "Laut Medienbericht tauschen beide Seiten in Belarus mehr als 3.000 Kriegsgefangene aus. Es wäre der bislang größte Austausch.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"
+    }
+   ]
+  },
+  {
+   "title": "Richter weist Anklage gegen Ex-FBI-Chef Comey wegen Geheimnisverrats ab",
+   "summary": "Ein US-Bundesrichter stellte das Verfahren wegen angeblicher Weitergabe geheimer Informationen ein. Es war bereits der dritte Fall des Justizministeriums gegen den Trump-Kritiker.",
+   "sources": [
+    "NPR",
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
@@ -22,108 +115,25 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
-    }
-   ]
-  },
-  {
-   "title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-   "summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miam.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "France 24"
-   ],
-   "links": [
+    },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
-    }
-   ]
-  },
-  {
-   "title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-   "summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-brazilian-indigenous-leader-raoni-amazon-rainforest-defender-dies-at-94"
-    }
-   ]
-  },
-  {
-   "title": "Scores killed as earthquake strikes mountainous Chinese region",
-   "summary": "Rescue teams have been working in snowy conditions after a magnitude 5.8 earthquake struck Gansu province in China's north-west.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/14/china-earthquake-kills-gansu-rescuers-race-to-find-survivors-in-sub-zero-temperatures"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261214-earthquake-in-northwestern-china-kills-scores"
-    }
-   ]
-  },
-  {
-   "title": "Liveblog zu Sachsen-Anhalt: Siegmund hält erste Regierungserklärung",
-   "summary": "Der neue AfD-Ministerpräsident Siegmund hält am Vormittag im Landtag seine erste Regierungserklärung. Außerdem befasst sich das Landesparlament mit der Haushaltssperre, den Medienstaatsverträgen und der Kinderbetreuung.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushaltsperre,live-ticker-landtagssitzung-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
+     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": null,
+ "markets_summary": "Die Börsen gaben am Tag überwiegend nach: Der DAX verlor 0,47 Prozent auf 25.238,66 Punkte, der Euro Stoxx 50 0,6 Prozent. In den USA fielen der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent, der Nikkei 225 gab 0,83 Prozent nach. Gold legte um 1,04 Prozent auf 3.727,9 US-Dollar zu, der Euro schwächte sich um 0,37 Prozent auf 1,0745 US-Dollar ab.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25333.99,
-   "change_pct": -0.1
+   "value": 25238.66,
+   "change_pct": -0.47
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6061.09,
-   "change_pct": -0.23
+   "value": 6038.72,
+   "change_pct": -0.6
   },
   {
    "name": "S&P 500",
@@ -142,8 +152,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3723.7,
-   "change_pct": 0.92
+   "value": 3727.9,
+   "change_pct": 1.04
   },
   {
    "name": "EUR/USD",
