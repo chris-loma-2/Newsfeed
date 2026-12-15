@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-15T10:36:50+00:00",
+ "updated": "2026-12-15T12:20:51+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz attackiert Lawrow",
-   "summary": "Beim G20-Gipfel kritisierten europäische Staats- und Regierungschefs Putin nach dessen Videoansprache scharf. Merz bot zugleich Dialog an; Trump lobte die Rede und sagte, es brauche zwei zum Tango.",
+   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz mit klarer Rede",
+   "summary": "Beim G20-Gipfel kritisierten europäische Staats- und Regierungschefs Putin nach dessen Videoansprache scharf. Merz forderte ein Ende des Krieges und bot Dialog an; Trump lobte die Rede, sagte aber, es gehöre zu einem Ende des Krieges 'zwei dazu'.",
    "sources": [
     "Deutsche Welle",
     "France 24",
     "NPR",
     "BBC World",
-    "ZDFheute",
-    "Al Jazeera"
+    "ZDFheute"
    ],
    "links": [
     {
@@ -33,39 +32,35 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
     }
    ]
   },
   {
    "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund hält erste Regierungserklärung",
-   "summary": "Siegmund kündigt Mittelkürzungen für „linke“ NGOs an und will den Austritt aus dem MDR einleiten. Die AfD hofft, dass dies bundesweit Nachahmer findet.",
+   "summary": "Siegmund kündigte unter anderem eine Remigrationsstelle, ein Gender-Verbot und Sparmaßnahmen an. Zudem will die neue Landesregierung aus dem MDR aussteigen und keine Steuergelder mehr an parteinahe Stiftungen zahlen.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "The Guardian"
+    "The Guardian",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/afd-siegmund-regierungserklaerung-haushalt-debatte,live-ticker-landtagssitzung-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/ulrich-siegmund-afd-sachsen-anhalt-regierungserklaerung-liveticker-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-regierungserklaerung-afd-magdeburg-100.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-o-ton-siegmund-landtag-video-100.html"
     }
    ]
   },
   {
-   "title": "USA schließen Handelsabkommen mit Indien und Vietnam, Trump trifft Xi",
-   "summary": "Am Rande des G20-Gipfels unterzeichneten die USA Abkommen mit Indien (laut Al Jazeera rund 500 Mrd. Dollar) und Vietnam. Am letzten Gipfeltag steht ein Treffen von Trump und Xi sowie das Thema KI-Regulierung an.",
+   "title": "Trump und Xi treffen sich zum vierten Mal in diesem Jahr",
+   "summary": "Am Rande des G20-Gipfels treffen sich Trump und Xi erneut. Regelmäßige Treffen halten den Handelskonflikt in Schach, die zugrunde liegenden Streitpunkte sind laut Analysten aber nicht gelöst. Auch KI-Risiken stehen auf der Agenda.",
    "sources": [
     "BBC World",
     "Al Jazeera",
@@ -74,11 +69,11 @@
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/15/trump-and-xi-set-to-meet-for-fourth-time-this-year-is-a-deal-any-closer?traffic_source=rss"
     },
     {
      "source": "France 24",
@@ -87,53 +82,58 @@
    ]
   },
   {
-   "title": "Russland und Ukraine planen größten Gefangenenaustausch des Krieges",
-   "summary": "Laut Medienbericht tauschen beide Seiten in Belarus mehr als 3.000 Kriegsgefangene aus. Es wäre der bislang größte Austausch.",
+   "title": "Venezuela begnadigt über 1.000 Menschen in großer Amnestie",
+   "summary": "Die Interimspräsidentin Delcy Rodriguez begnadigte rund 1.200 Menschen, darunter viele wegen politischer Proteste Inhaftierte. Laut einer Menschenrechtsgruppe kamen binnen Stunden über 141 politische Gefangene frei.",
    "sources": [
-    "Tagesschau"
+    "France 24",
+    "BBC World",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/gefangenenaustausch-ukraine-russland-110.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Richter weist Anklage gegen Ex-FBI-Chef Comey wegen Geheimnisverrats ab",
-   "summary": "Ein US-Bundesrichter stellte das Verfahren wegen angeblicher Weitergabe geheimer Informationen ein. Es war bereits der dritte Fall des Justizministeriums gegen den Trump-Kritiker.",
+   "title": "Über 50 Bergleute nach Explosion in indischer Kohlemine eingeschlossen",
+   "summary": "Nach einer Explosion in einer Kohlemine im Bundesstaat Westbengalen sind seit Sonntagabend mehr als 50 Bergleute unter Tage eingeschlossen. Die Rettungskräfte kämpfen mit Trümmern und giftigen Gasen.",
    "sources": [
-    "NPR",
-    "France 24",
+    "Al Jazeera",
     "BBC World"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079609/judge-dismisses-case-james-comey"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c893rvrl5n29o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben am Tag überwiegend nach: Der DAX verlor 0,47 Prozent auf 25.238,66 Punkte, der Euro Stoxx 50 0,6 Prozent. In den USA fielen der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent, der Nikkei 225 gab 0,83 Prozent nach. Gold legte um 1,04 Prozent auf 3.727,9 US-Dollar zu, der Euro schwächte sich um 0,37 Prozent auf 1,0745 US-Dollar ab.",
+ "markets_summary": "Die Börsen gaben am Dienstag deutlich nach: Der DAX verlor 0,64 Prozent auf 25.195 Punkte, der Euro Stoxx 50 0,73 Prozent. In den USA fielen der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent, der Nikkei gab 0,83 Prozent nach. Gold legte um 0,83 Prozent auf 3.720 US-Dollar zu, der Euro verlor 0,5 Prozent auf 1,0731 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25238.66,
-   "change_pct": -0.47
+   "value": 25195.47,
+   "change_pct": -0.64
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6038.72,
-   "change_pct": -0.6
+   "value": 6030.82,
+   "change_pct": -0.73
   },
   {
    "name": "S&P 500",
@@ -152,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3727.9,
-   "change_pct": 1.04
+   "value": 3720.3,
+   "change_pct": 0.83
   },
   {
    "name": "EUR/USD",
-   "value": 1.0745,
-   "change_pct": -0.37
+   "value": 1.0731,
+   "change_pct": -0.5
   }
  ]
 }
