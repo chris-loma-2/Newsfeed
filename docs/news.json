@@ -1,139 +1,124 @@
 {
- "updated": "2026-12-14T21:52:57+00:00",
+ "updated": "2026-12-15T06:30:39+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Putin per Video, Ukraine-Krieg dominiert die Gespräche",
-   "summary": "Beim G20-Gipfel auf Trumps Golfanlage bestritt Putin per Video eine Invasion der Ukraine und kritisierte Sanktionen. Merz und andere Staats-Chefs forderten ein Ende des Krieges.",
+   "title": "G20-Gipfel in Miami: Europäer konfrontieren Putin, Merz attackiert Lawrow",
+   "summary": "Beim G20-Gipfel in Miami forderten europäische Staats- und Regierungschefs ein Ende des Ukraine-Kriegs. Kanzler Merz griff Außenminister Lawrow scharf an, Putin bestritt in seiner Rede eine Invasion.",
    "sources": [
-    "BBC World",
-    "Al Jazeera",
     "France 24",
-    "ZDFheute",
-    "The Guardian",
     "Tagesschau",
-    "NPR"
+    "ZDFheute",
+    "Al Jazeera",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/russia-ukraine-war-dominates-discussions-at-g20-summit?traffic_source=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/putin-denies-russian-invasion-of-ukraine-in-speech-to-g20"
+     "url": "https://www.france24.com/en/americas/20261215-european-leaders-confront-putin-over-ukraine-war-at-g20-summit"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-merz-attackiert-lawrow-100.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/politik-merz-lawrow-g20-gipfel-video-100.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/15/g20-summit-opens-with-leaders-divided-on-ukraine-war-international-trade?traffic_source=rss"
     },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701190.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
-    }
-   ]
-  },
-  {
-   "title": "EU beschließt 22. Sanktionspaket gegen Russland",
-   "summary": "Die EU-Außenminister haben das 22. Sanktionspaket gegen Russland beschlossen. Bei einem Einreiseverbot für russische Touristen ist die EU uneinig, Italien lehnt ein Komplettverbot ab.",
-   "sources": [
-    "Tagesschau",
-    "The Guardian",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701196.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/14/eu-russia-sanctions-ukraine-g20-spain-sanchez-belgium-serbia-explosion-latest-news-updates"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eu-sanktionen-gefährden-münchens-olympiabewerbung/a-80218284?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Russland bestätigt Waffenruhen zu Weihnachten und Neujahr in der Ukraine",
-   "summary": "Russland hat Waffenruhen im Dezember und Januar bestätigt. Sie würden der Ukraine insgesamt sechs Tage Pause bringen, sofern sie eingehalten werden.",
-   "sources": [
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/15/it-needs-to-end-now-albanese-joins-chorus-of-g20-leaders-demanding-putin-stop-ukraine-war"
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Israels neue Regierung genehmigt Untersuchung zum Hamas-Angriff vom 7. Oktober",
-   "summary": "Das Kabinett unter Ministerpräsident Gadi Eisenkot setzt eine staatliche Untersuchungskommission zu den Versäumnissen vor dem Angriff von 2023 ein. EU-Chefdiplomatin Kallas reist zu Gesprächen nach Israel.",
+   "title": "USA schließen Handelsabkommen mit Indien und Vietnam",
+   "summary": "Am Rande des G20-Gipfels unterzeichneten die USA Handelsabkommen mit Indien und Vietnam. Laut Trump senken sie Zölle auf US-Exporte und stärken Landwirtschaft, Rüstung und Luftfahrt.",
    "sources": [
-    "NPR",
-    "The Guardian",
+    "Tagesschau",
     "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6078064/israels-new-govt-oct-7-inquiry"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/14/israel-new-government-approves-inquiry-into-7-october-2023-attacks"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm62pex2d7q0o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/14/eus-kallas-headed-to-israel-for-talks-with-new-govt-on-potential-reset?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/india-and-us-sign-500bn-trade-deal?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Erdbeben im Nordwesten Chinas tötet mindestens 62 Menschen",
-   "summary": "Ein Beben der Stärke 5,8 mit Epizentrum im Bezirk Huining traf vor allem ländliche Gebiete. Mehr als 120 Menschen wurden verletzt, die Suche der Retter ist weitgehend abgeschlossen.",
+   "title": "Venezuelas Übergangspräsidentin begnadigt mehr als 1.000 Menschen",
+   "summary": "Übergangspräsidentin Rodríguez hat nach Berichten mehr als 1.000 Menschen begnadigt, darunter politische Gefangene und Inhaftierte. Sie sprach von der größten Amnestie.",
    "sources": [
-    "NPR",
-    "Deutsche Welle"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/venezuela-rodriguez-begnadigt-mehr-als-tausend-menschen-100.html"
     },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"
+    }
+   ]
+  },
+  {
+   "title": "Erdbeben im Nordwesten Chinas fordert mindestens 61 Todesopfer",
+   "summary": "Das Beben der Stärke 5,8 mit Epizentrum im Bezirk Huining traf vor allem ländliche Gebiete. Mindestens 61 bis 62 Menschen starben, mehr als 120 wurden verletzt; die Suche ist weitgehend abgeschlossen.",
+   "sources": [
+    "Deutsche Welle",
+    "NPR"
+   ],
+   "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/beben-in-china-trifft-vor-allem-ländliche-gebiete/a-80218290?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china"
+    }
+   ]
+  },
+  {
+   "title": "Sachsen-Anhalts AfD-geführte Regierung will aus dem MDR aussteigen",
+   "summary": "Die neue Regierung unter Ministerpräsident Siegmund will aus dem öffentlich-rechtlichen MDR austreten. Siegmund gab zudem seine erste Regierungserklärung ab.",
+   "sources": [
+    "The Guardian",
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/15/saxony-anhalts-far-right-government-moves-to-exit-german-public-broadcaster"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1701322.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/berlin-sachsen-anhalt-eralp-siegmund-haushalt-finanzen-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX schloss mit +0,17 Prozent bei 25.358 Punkten, der Euro Stoxx 50 blieb unverändert. In den USA gaben der S&P 500 (-1,15 Prozent) und der Nasdaq (-1,18 Prozent) deutlich nach, während der Nikkei 225 um 1,94 Prozent zulegte. Gold verlor 1,62 Prozent auf 3.683 US-Dollar, der Euro notierte mit 1,0745 US-Dollar leicht schwächer (-0,16 Prozent).",
+ "markets_summary": "Der DAX schloss mit plus 0,17 Prozent bei 25.358 Punkten, der Euro Stoxx 50 blieb unverändert. In den USA gaben der S&P 500 um 1,15 Prozent und der Nasdaq um 1,18 Prozent nach, der Nikkei 225 verlor 0,7 Prozent. Gold legte um 0,7 Prozent auf 3.715 US-Dollar zu, der Euro fiel um 0,48 Prozent auf 1,0733 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -157,18 +142,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 58683.56,
-   "change_pct": 1.94
+   "value": 58273.08,
+   "change_pct": -0.7
   },
   {
    "name": "Gold (USD)",
-   "value": 3683.0,
-   "change_pct": -1.62
+   "value": 3715.4,
+   "change_pct": 0.7
   },
   {
    "name": "EUR/USD",
-   "value": 1.0745,
-   "change_pct": -0.16
+   "value": 1.0733,
+   "change_pct": -0.48
   }
  ]
 }
