@@ -1,14 +1,33 @@
 {
- "updated": "2026-12-16T13:47:01+00:00",
+ "updated": "2026-12-16T15:33:02+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel endet mit Streit über Ukraine-Politik zwischen Trump und Verbündeten",
-   "summary": "Beim G20-Gipfel in Florida dominierte der Ukraine-Krieg die Beratungen. Trump sagte, Putin wolle einen Deal, Selenskyj nicht; Macron widersprach. Die Abschlusserklärung erwähnt die Ukraine nicht.",
+   "title": "Sachsen-Anhalt: Landtag stimmt für Kündigung der Medienstaatsverträge",
+   "summary": "Der Landtag in Sachsen-Anhalt hat mit den Stimmen von AfD und BSW den Weg zur Kündigung der Medienstaatsverträge frei gemacht. Die Entscheidung betrifft auch die Zukunft des MDR.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/eilmeldung/eilmeldung-afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: G20 von Streit zwischen Trump und Selenskyj geprägt",
+   "summary": "Trump sagte zum Ende des G20-Gipfels, Putin wolle einen Deal, Selenskyj nicht. Macron widersprach: Wenn ein Land Frieden wolle, sei es die Ukraine. Eine Erwähnung in der Abschlusserklärung fehlt.",
    "sources": [
     "BBC World",
-    "Deutsche Welle",
+    "France 24",
     "The Guardian",
+    "Deutsche Welle",
     "ZDFheute"
    ],
    "links": [
@@ -17,12 +36,16 @@
      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
@@ -31,36 +54,34 @@
    ]
   },
   {
-   "title": "Russland und Ukraine tauschen im größten Gefangenenaustausch des Krieges Gefangene",
-   "summary": "Beide Seiten tauschten am Dienstag je 500 Gefangene aus, der Austausch läuft am Mittwoch weiter. Zugleich griff Russland Kiew mit Raketen an, mindestens 7 Menschen starben.",
+   "title": "Größter Gefangenenaustausch zwischen Russland und der Ukraine",
+   "summary": "Russland und die Ukraine haben in Belarus über 2.000 Kriegsgefangene ausgetauscht, den größten Austausch seit Kriegsbeginn. Die US-Gesandten Kushner und Witkoff waren dabei.",
    "sources": [
     "BBC World",
     "NPR",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-russian-strikes-kyiv-as-zelensky-seeks-air-defence-deal-in-paris"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
     }
    ]
   },
   {
    "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "summary": "Die EU und Indien unterzeichnen das Abkommen für die größte Freihandelszone der Welt. Deutsche Firmen erhoffen sich Vorteile, in Indien gibt es teils Sorgen und Kritik von Geschäftsleuten.",
+   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Firmen erhoffen sich Vorteile, in Indien gibt es dagegen Ängste und Kritik von Geschäftsleuten.",
    "sources": [
     "Tagesschau",
-    "France 24",
-    "Deutsche Welle",
-    "Al Jazeera"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -68,82 +89,51 @@
      "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-india-s-modi-set-to-sign-massive-eu-trade-deal"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/how-eu-india-trade-deal-will-make-chocolate-and-diamonds-cheaper?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "AfD-geführtes Sachsen-Anhalt: Landtag stimmt über Kündigung der Medienstaatsverträge ab",
-   "summary": "Die neue AfD-Landesregierung unter Ministerpräsident Siegmund will den öffentlich-rechtlichen Rundfunk stark verändern. Der Landtag entscheidet heute; eine Haushaltssperre bedroht zudem Frauenhäuser.",
+   "title": "Anklage gegen Beamten wegen Tötung von Alex Pretti in den USA",
+   "summary": "Erstmals wird ein Bundesbeamter für die Tötung von Alex Pretti strafrechtlich angeklagt. Dem Beamten der Einwanderungsbehörde bzw. Grenzpolizei wird Mord vorgeworfen, es droht jahrzehntelange Haft.",
    "sources": [
-    "ZDFheute",
     "Deutsche Welle",
-    "Tagesschau"
+    "NPR"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
-    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.mdr.de/nachrichten/sachsen-anhalt/landtagswahl/rundfunkstaatsvertrag-kuendigung-kulturfoerderung-mittwoch,live-ticker-landtagssitzung-100.html"
-    }
-   ]
-  },
-  {
-   "title": "SPD-Spitze: Schwesig und Heil deuten sich als neue Doppelspitze an",
-   "summary": "Manuela Schwesig ist als Kandidatin für den SPD-Vorsitz gesetzt. Nach Informationen der ARD und des ZDF zeichnet sich Hubertus Heil als zweiter Vorsitzender ab.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-kandidatur-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben am Mittwoch durchweg nach: Der DAX verlor 0,7 Prozent auf 24.966,84 Punkte, der Euro Stoxx 50 0,57 Prozent, der S&P 500 1,3 Prozent und der Nasdaq 0,87 Prozent. Gold fiel um 2,36 Prozent auf 3.649,80 US-Dollar, der Nikkei gab 0,28 Prozent nach, und der Euro schwächte sich um 0,29 Prozent auf 1,0712 US-Dollar ab. Gründe für die Bewegungen nennen die Meldungen nicht.",
+ "markets_summary": "Der DAX gab um 1,13 Prozent auf 24.857 Punkte nach, der Euro Stoxx 50 verlor 0,8 Prozent. In den USA legten der S&P 500 (+0,32 Prozent) und der Nasdaq (+0,55 Prozent) zu, der Nikkei 225 gab um 0,28 Prozent nach. Gold fiel um 2,35 Prozent auf 3.650 US-Dollar, der Euro notierte mit 1,0695 US-Dollar um 0,45 Prozent schwächer.",
  "markets": [
   {
    "name": "DAX",
-   "value": 24966.84,
-   "change_pct": -0.7
+   "value": 24857.32,
+   "change_pct": -1.13
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 5973.79,
-   "change_pct": -0.57
+   "value": 5959.99,
+   "change_pct": -0.8
   },
   {
    "name": "S&P 500",
-   "value": 6893.46,
-   "change_pct": -1.3
+   "value": 6915.32,
+   "change_pct": 0.32
   },
   {
    "name": "Nasdaq",
-   "value": 23106.43,
-   "change_pct": -0.87
+   "value": 23233.22,
+   "change_pct": 0.55
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3649.8,
-   "change_pct": -2.36
+   "value": 3650.4,
+   "change_pct": -2.35
   },
   {
    "name": "EUR/USD",
-   "value": 1.0712,
-   "change_pct": -0.29
+   "value": 1.0695,
+   "change_pct": -0.45
   }
  ]
 }
