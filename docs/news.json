@@ -1,56 +1,79 @@
 {
- "updated": "2026-12-15T22:00:11+00:00",
+ "updated": "2026-12-16T05:33:23+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami: Merz kritisiert Putin, Abschlusserklärung ohne Ukraine",
-   "summary": "Beim G20-Gipfel griff Kanzler Merz Putin scharf an. Die Abschlusserklärung erwähnt weder den Ukraine-Krieg noch den Klimawandel. Putin sprach per Video und zeigte sich friedensbereit.",
+   "title": "G20-Gipfel in Miami endet ohne Aussage zu Ukraine und Klima",
+   "summary": "Trump zeigt sich zum Abschluss zufrieden und sagt, Putin wolle einen Deal, Selenskyj nicht. Die Abschlusserklärung erwähnt weder den Ukraine-Krieg noch den Klimawandel; Merz und andere kritisieren Putin.",
    "sources": [
+    "BBC World",
     "ZDFheute",
-    "Deutsche Welle",
     "The Guardian",
-    "Al Jazeera",
-    "NPR"
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1702036.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine tauschen rund 1.000 Gefangene aus",
-   "summary": "In Belarus fand der bislang größte Gefangenenaustausch des Krieges statt, vermittelt von USA und Emiraten. Je 500 Gefangene kamen zunächst frei, weitere sollen folgen.",
+   "title": "Selenskyj bietet Rücktritt für ein Kriegsende an",
+   "summary": "Der ukrainische Präsident erklärt gegenüber Reuters, er sei zum Rückzug bereit, falls Russland den Krieg beendet. Trump zweifelt an Selenskyj und fordert Neuwahlen.",
    "sources": [
+    "Tagesschau",
     "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/selenskyj-rueckzug-kriegsende-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261215-zelensky-says-he-is-ready-to-step-down-if-russia-ends-the-war"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-trump-einigung-putin-selenskyj-ruecktritt-neuwahl-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Russische Raketenangriffe auf Kiew trotz Gefangenenaustauschs",
+   "summary": "Bei russischen Angriffen auf Kiew starben mindestens sieben, nach anderen Angaben zwölf Menschen. Zugleich begann der bislang größte Gefangenenaustausch mit rund 1.000 Personen.",
+   "sources": [
+    "Tagesschau",
     "Al Jazeera",
     "BBC World"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-russia-and-ukraine-begin-largest-prisoner-swap-of-war-russian-state-media-says"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/15/russia-and-ukraine-free-1000-prisoners-of-war?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/deadly-russian-air-strikes-hit-kyiv-amid-prisoner-exchange?traffic_source=rss"
     },
     {
      "source": "BBC World",
@@ -59,76 +82,53 @@
    ]
   },
   {
-   "title": "AfD-Ministerpräsident Siegmund kündigt in Sachsen-Anhalt „Remigrations“-Büro an",
-   "summary": "In seiner ersten Regierungserklärung plant Siegmund ein Büro für „Remigration“ und eine Arbeitspflicht für Asylbewerber. Die Rede stößt auf breite Kritik, auch wegen fehlender Konkretheit.",
+   "title": "Sachsen-Anhalt: Erste Regierungserklärung von AfD-Ministerpräsident Siegmund",
+   "summary": "Ulrich Siegmund wirbt um Zusammenarbeit mit der Opposition und kündigt unter anderem ein Büro für \"Remigration\" an. Die AfD beantragt zudem die Kündigung der Medienstaatsverträge; der Landtag stimmt darüber ab.",
    "sources": [
-    "Tagesschau",
+    "Deutsche Welle",
     "BBC World",
-    "The Guardian",
-    "France 24",
-    "Deutsche Welle"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-afd-regierungserklaerung-landtag-kritik-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/15/europe-live-afd-germany-eu-european-union-ukraine-russia-netherlands-latest-news-updates"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
     },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-germany-s-first-far-right-premier-since-nazi-era-to-set-up-remigration-office"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Expertenkommission legt Vorschläge zur Reform der gesetzlichen Krankenkassen vor",
-   "summary": "Eine von der Bundesregierung eingesetzte Kommission schlägt grundlegende Änderungen im Gesundheitssystem vor, um die Krankenkassen zu stabilisieren.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1701806.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
     }
    ]
   },
   {
-   "title": "Venezuela begnadigt über 1.000 politische Gefangene",
-   "summary": "Die Übergangspräsidentin Delcy Rodríguez kündigte die Begnadigung von rund 1.200 Menschen an. Nach dem Dekret kamen laut einer Menschenrechtsorganisation bereits mehr als 141 politische Häftlinge frei.",
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Indiens Premier Modi unterzeichnet in Brüssel das Abkommen, über das seit 2007 verhandelt wurde. In Indien gibt es Bedenken, Geschäftsleute äußern Kritik.",
    "sources": [
-    "The Guardian",
-    "BBC World",
+    "Al Jazeera",
     "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/16/modi-in-brussels-whats-on-the-agenda-as-eu-india-set-to-sign-trade-deal?traffic_source=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/venezuela-verkündet-größte-amnestie-aktion-der-geschichte/a-80229040?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben am Dienstag überwiegend nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent, der S&P 500 um 1,3 Prozent und der Nasdaq um 0,87 Prozent. Auch der Nikkei 225 lag 0,83 Prozent im Minus. Gold legte um 1,01 Prozent auf 3.727 US-Dollar zu, der Euro gab zum Dollar um 0,17 Prozent auf 1,0767 nach.",
+ "markets_summary": "Die Börsen gaben am Tag überwiegend nach: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 sank um 1,1 Prozent auf 6.008,30 Punkte. In den USA fiel der S&P 500 um 1,3 Prozent auf 6.893,46 und der Nasdaq um 0,87 Prozent auf 23.106,43 Punkte, der Nikkei 225 gab 0,54 Prozent nach. Gold büßte 0,71 Prozent auf 3.711,60 US-Dollar ein, der Euro blieb mit 1,0741 US-Dollar nahezu unverändert (-0,02 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -152,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 58198.21,
-   "change_pct": -0.83
+   "value": 58368.46,
+   "change_pct": -0.54
   },
   {
    "name": "Gold (USD)",
-   "value": 3727.0,
-   "change_pct": 1.01
+   "value": 3711.6,
+   "change_pct": -0.71
   },
   {
    "name": "EUR/USD",
-   "value": 1.0767,
-   "change_pct": -0.17
+   "value": 1.0741,
+   "change_pct": -0.02
   }
  ]
 }
