@@ -1,47 +1,49 @@
 {
- "updated": "2026-12-16T15:33:02+00:00",
+ "updated": "2026-12-16T17:27:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt: Landtag stimmt für Kündigung der Medienstaatsverträge",
-   "summary": "Der Landtag in Sachsen-Anhalt hat mit den Stimmen von AfD und BSW den Weg zur Kündigung der Medienstaatsverträge frei gemacht. Die Entscheidung betrifft auch die Zukunft des MDR.",
+   "title": "Sachsen-Anhalt: Landtag leitet Kündigung der Medienstaatsverträge ein",
+   "summary": "AfD und BSW haben im Landtag von Sachsen-Anhalt einen ersten Antrag zur Kündigung der Medienstaatsverträge durchgebracht (43 von 82 anwesenden Abgeordneten). Ministerpräsident Ulrich Siegmund (AfD) führt das Land.",
    "sources": [
     "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/eilmeldung-afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-sachsen-anhalt-medienstaatsvertraege-kuendigung-100.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/sachsen-anhalt-afd-will-abschieben-und-kündigt-medienstaatsvertrag/a-80236100?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: G20 von Streit zwischen Trump und Selenskyj geprägt",
-   "summary": "Trump sagte zum Ende des G20-Gipfels, Putin wolle einen Deal, Selenskyj nicht. Macron widersprach: Wenn ein Land Frieden wolle, sei es die Ukraine. Eine Erwähnung in der Abschlusserklärung fehlt.",
+   "title": "G20-Gipfel endet ohne Aussagen zu Klima und Ukraine, Trump vertieft Streit mit Selenskyj",
+   "summary": "Die Abschlusserklärung enthält nichts zu Klimaschutz und Ukraine-Krieg, obwohl der Krieg die Beratungen bestimmte. Trump sagte, Putin wolle einen Deal, Selenskyj nicht; Macron widersprach.",
    "sources": [
+    "Tagesschau",
     "BBC World",
-    "France 24",
-    "The Guardian",
     "Deutsche Welle",
-    "ZDFheute"
+    "ZDFheute",
+    "The Guardian",
+    "France 24"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1702442.html"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-trump-says-he-believes-zelensky-doesn-t-want-deal-as-ukraine-war-overshadows-g20"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
     },
     {
      "source": "Deutsche Welle",
@@ -50,35 +52,20 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/merz-g20-russland-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Größter Gefangenenaustausch zwischen Russland und der Ukraine",
-   "summary": "Russland und die Ukraine haben in Belarus über 2.000 Kriegsgefangene ausgetauscht, den größten Austausch seit Kriegsbeginn. Die US-Gesandten Kushner und Witkoff waren dabei.",
-   "sources": [
-    "BBC World",
-    "NPR",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-130.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump"
     }
    ]
   },
   {
    "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Firmen erhoffen sich Vorteile, in Indien gibt es dagegen Ängste und Kritik von Geschäftsleuten.",
+   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich Vorteile, in Indien gibt es dagegen Sorgen und Kritik von Geschäftsleuten.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle"
@@ -95,45 +82,68 @@
    ]
   },
   {
-   "title": "Anklage gegen Beamten wegen Tötung von Alex Pretti in den USA",
-   "summary": "Erstmals wird ein Bundesbeamter für die Tötung von Alex Pretti strafrechtlich angeklagt. Dem Beamten der Einwanderungsbehörde bzw. Grenzpolizei wird Mord vorgeworfen, es droht jahrzehntelange Haft.",
+   "title": "Israelischer Beschuss tötet zwei UN-Friedenssoldaten in Südsyrien",
+   "summary": "Zwei nepalesische UN-Soldaten starben, als eine israelische Artilleriegranate eine UN-Einrichtung traf. Das israelische Militär spricht von einem Versehen; die UN untersuchen den Vorfall.",
    "sources": [
-    "Deutsche Welle",
-    "NPR"
+    "BBC World",
+    "The Guardian",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080240/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Größter Gefangenenaustausch zwischen Ukraine und Russland",
+   "summary": "In Belarus wurden zwischen Dienstag und Mittwoch über 2.000 Kriegsgefangene ausgetauscht, der größte Austausch seit Kriegsbeginn. Die US-Gesandten Kushner und Witkoff waren dabei.",
+   "sources": [
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab um 1,13 Prozent auf 24.857 Punkte nach, der Euro Stoxx 50 verlor 0,8 Prozent. In den USA legten der S&P 500 (+0,32 Prozent) und der Nasdaq (+0,55 Prozent) zu, der Nikkei 225 gab um 0,28 Prozent nach. Gold fiel um 2,35 Prozent auf 3.650 US-Dollar, der Euro notierte mit 1,0695 US-Dollar um 0,45 Prozent schwächer.",
+ "markets_summary": "Der DAX schloss mit einem Minus von 1,27 Prozent bei 24.823 Punkten, der Euro Stoxx 50 verlor 0,99 Prozent. In den USA legten der S&P 500 (+0,6 Prozent) und der Nasdaq (+0,61 Prozent) zu, der Nikkei gab um 0,28 Prozent nach. Gold fiel um 2,51 Prozent auf 3.644 US-Dollar, der Euro verlor 0,63 Prozent auf 1,0676 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 24857.32,
-   "change_pct": -1.13
+   "value": 24823.37,
+   "change_pct": -1.27
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 5959.99,
-   "change_pct": -0.8
+   "value": 5948.72,
+   "change_pct": -0.99
   },
   {
    "name": "S&P 500",
-   "value": 6915.32,
-   "change_pct": 0.32
+   "value": 6934.89,
+   "change_pct": 0.6
   },
   {
    "name": "Nasdaq",
-   "value": 23233.22,
-   "change_pct": 0.55
+   "value": 23248.37,
+   "change_pct": 0.61
   },
   {
    "name": "Nikkei 225",
@@ -142,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3650.4,
-   "change_pct": -2.35
+   "value": 3644.4,
+   "change_pct": -2.51
   },
   {
    "name": "EUR/USD",
-   "value": 1.0695,
-   "change_pct": -0.45
+   "value": 1.0676,
+   "change_pct": -0.63
   }
  ]
 }
