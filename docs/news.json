@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-16T07:49:37+00:00",
+ "updated": "2026-12-16T09:43:04+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami endet ohne Klima- und Ukraine-Bezug in der Erklärung",
-   "summary": "Der Gipfel in Miami endete mit einer Abschlusserklärung, die weder Klimawandel noch den Ukraine-Krieg erwähnt. Trump sagte, Putin wolle eine Einigung, Selenskyj nicht; es zeigten sich Differenzen mit Verbündeten.",
+   "title": "G20-Gipfel in Miami endet ohne Aussagen zu Ukraine und Klima",
+   "summary": "Die Abschlusserklärung erwähnt weder den Klimawandel noch den Ukraine-Krieg. Trump sagt, Putin wolle eine Einigung, Selenskyj nicht; Merz und Verbündete widersprechen teils offen.",
    "sources": [
     "ZDFheute",
     "BBC World",
-    "Tagesschau",
     "The Guardian",
-    "Deutsche Welle"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -22,28 +21,38 @@
      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-merz-kritisiert-putin-bei-g20-gipfel/a-80226272?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html"
     }
    ]
   },
   {
-   "title": "Russischer Raketenangriff auf Kiew tötet mindestens sieben Menschen",
-   "summary": "Bei neuen russischen Raketenangriffen auf Kiew starben mindestens sieben Menschen, zehn wurden verletzt. Trump legt Selenskyj Neuwahlen nahe; dieser sagt, er würde bei einem Kriegsende zurücktreten.",
+   "title": "Russland und Ukraine tauschen in größtem Gefangenenaustausch des Krieges Gefangene",
+   "summary": "Am Dienstag wurden je 500 Gefangene ausgetauscht, insgesamt sollen es über zwei Tage mehr als 3.000 werden. Zugleich greift Russland Kiew an; mindestens sieben Menschen starben.",
    "sources": [
+    "NPR",
+    "BBC World",
+    "Al Jazeera",
     "Tagesschau",
-    "France 24",
-    "ZDFheute"
+    "France 24"
    ],
    "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
@@ -51,84 +60,90 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/ukraine-trump-einigung-putin-selenskyj-ruecktritt-neuwahl-100.html"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine beginnen größten Gefangenenaustausch des Krieges",
-   "summary": "Erste Etappe in Belarus: Je 500 Kriegsgefangene wurden ausgetauscht, insgesamt sollen es rund 1.000 sein, weitere folgen in den nächsten Tagen. Vereinbart wurde dies bei Gesprächen in Abu Dhabi.",
+   "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund kündigt Politikwechsel an",
+   "summary": "In seiner ersten Regierungserklärung wirbt Ulrich Siegmund um Zusammenarbeit und kündigt ein Büro für \"Remigration\" an. Der Landtag berät über die Kündigung der Medienstaatsverträge.",
    "sources": [
     "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-    }
-   ]
-  },
-  {
-   "title": "AfD-Ministerpräsident Siegmund hält erste Regierungserklärung in Sachsen-Anhalt",
-   "summary": "Ulrich Siegmund wirbt um Zusammenarbeit mit der Opposition und kündigt laut BBC ein Büro für „Remigration“ an. Die AfD-Fraktion beantragt zudem, sieben Medienstaatsverträge zu kündigen.",
-   "sources": [
     "Deutsche Welle",
-    "BBC World",
-    "Tagesschau"
+    "ZDFheute"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-medienrechtliche-staatsvertraege-kuendigung-landtag-faq-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
     }
    ]
   },
   {
-   "title": "Cyberangriffswelle in Australien und Neuseeland",
-   "summary": "Australien untersucht eine Serie von Datenlecks, Woolworths bietet laut eigener Mitteilung bis 2027 keinen Online-Einkauf an. Neuseeland rät erstmals zu Vorräten; Albanese beruft ein virtuelles Treffen ein.",
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Premier Modi unterzeichnet am Mittwoch das Abkommen mit der EU. In Indien gibt es Sorgen, Geschäftsleute äußern Kritik.",
    "sources": [
-    "The Guardian",
-    "Al Jazeera"
+    "Deutsche Welle",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1702048.html"
+    }
+   ]
+  },
+  {
+   "title": "Nvidia-Chef Huang soll vor US-Ausschuss weitere Affären eingeräumt haben",
+   "summary": "Laut US-Medien räumte Jensen Huang bei einer nichtöffentlichen Anhörung des Kongresses weitere Affären ein, darunter mit ausländischen Staatsangehörigen. Parallel geht es um Chip-Schmuggel nach China.",
+   "sources": [
+    "France 24",
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/jensen-huang-nvidia-affaere-anhoerung-us-kongress-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen schlossen auf breiter Front im Minus: Der DAX verlor 0,85 Prozent auf 25.141,77 Punkte, der Euro Stoxx 50 gab 1,1 Prozent nach. In den USA fiel der S&P 500 um 1,3 Prozent und der Nasdaq um 0,87 Prozent, der Nikkei 225 verlor 1,11 Prozent. Gold gab um 0,94 Prozent auf 3.703 US-Dollar nach, der Euro blieb gegenüber dem Dollar bei 1,0743 unverändert.",
+ "markets_summary": "Die Börsen gaben am Tag deutlich nach: Der DAX verlor 1,38 Prozent auf 25.007,8 Punkte, der Euro Stoxx 50 fiel um 1,53 Prozent. In den USA gaben der S&P 500 um 1,30 Prozent und die Nasdaq um 0,87 Prozent nach, der Nikkei 225 büßte 1,11 Prozent ein. Gold verlor 1,55 Prozent auf 3.680,2 US-Dollar, der Euro notiert mit 1,0724 Dollar um 0,18 Prozent schwächer; Gründe nennen die Meldungen nicht.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25141.77,
-   "change_pct": -0.85
+   "value": 25007.8,
+   "change_pct": -1.38
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6008.3,
-   "change_pct": -1.1
+   "value": 5982.2,
+   "change_pct": -1.53
   },
   {
    "name": "S&P 500",
@@ -147,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3703.0,
-   "change_pct": -0.94
+   "value": 3680.2,
+   "change_pct": -1.55
   },
   {
    "name": "EUR/USD",
-   "value": 1.0743,
-   "change_pct": -0.0
+   "value": 1.0724,
+   "change_pct": -0.18
   }
  ]
 }
