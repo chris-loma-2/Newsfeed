@@ -1,81 +1,72 @@
 {
- "updated": "2026-12-16T09:43:04+00:00",
+ "updated": "2026-12-16T11:37:13+00:00",
  "ai": true,
  "items": [
   {
-   "title": "G20-Gipfel in Miami endet ohne Aussagen zu Ukraine und Klima",
-   "summary": "Die Abschlusserklärung erwähnt weder den Klimawandel noch den Ukraine-Krieg. Trump sagt, Putin wolle eine Einigung, Selenskyj nicht; Merz und Verbündete widersprechen teils offen.",
+   "title": "G20-Gipfel in Florida: Trump sieht Putin, aber nicht Selenskyj zu einem Deal bereit",
+   "summary": "Zum Ende des G20-Gipfels sagt Trump, Putin wolle eine Einigung, Selenskyj nicht, und fordert Neuwahlen. Der Gipfel zeigte Differenzen zwischen den USA und ihren Verbündeten; Selenskyj reist zu Macron nach Paris.",
    "sources": [
-    "ZDFheute",
     "BBC World",
-    "The Guardian",
-    "Tagesschau"
+    "ZDFheute",
+    "France 24",
+    "The Guardian"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/klima-g20-miami-erklaerung-klimawandel-100.html"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/ukraine-trump-einigung-putin-selenskyj-ruecktritt-neuwahl-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/g20-gipfel-bilanz-102.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261216-ukraine-war-absent-from-declaration-as-g20-talks-wrap-up"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine tauschen in größtem Gefangenenaustausch des Krieges Gefangene",
-   "summary": "Am Dienstag wurden je 500 Gefangene ausgetauscht, insgesamt sollen es über zwei Tage mehr als 3.000 werden. Zugleich greift Russland Kiew an; mindestens sieben Menschen starben.",
+   "title": "Russland und Ukraine beginnen größten Gefangenenaustausch des Krieges",
+   "summary": "In Belarus tauschten beide Seiten am Dienstag je 500 Gefangene aus, insgesamt sollen über zwei Tage mehr als 3.000 folgen. Gleichzeitig töteten russische Angriffe auf Kyjiw mindestens sieben Menschen.",
    "sources": [
-    "NPR",
     "BBC World",
+    "NPR",
     "Al Jazeera",
-    "Tagesschau",
     "France 24"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6080847/russia-ukraine-prisoner-swap"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/16/russia-hits-ukraine-with-deadly-attacks-as-biggest-prisoner-swap-under-way?traffic_source=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-kiew-angriffe-118.html"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261215-live-russian-missile-attack-kills-7-in-ukraine-as-trump-encourages-zelensky-to-step-down"
+     "url": "https://www.france24.com/en/video/20261216-russian-strikes-on-kyiv-kill-seven-largest-prisoner-exchange-of-war-underway"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund kündigt Politikwechsel an",
-   "summary": "In seiner ersten Regierungserklärung wirbt Ulrich Siegmund um Zusammenarbeit und kündigt ein Büro für \"Remigration\" an. Der Landtag berät über die Kündigung der Medienstaatsverträge.",
+   "title": "Sachsen-Anhalt: AfD-Ministerpräsident Siegmund regiert, Landtag stimmt über Medienverträge ab",
+   "summary": "Ulrich Siegmund führt als erster AfD-Politiker ein Bundesland und wirbt in seiner Regierungserklärung um Zusammenarbeit. Der Landtag entscheidet über die Kündigung der Medienstaatsverträge; die Haushaltssperre bedroht Frauenhäuser.",
    "sources": [
-    "BBC World",
     "Deutsche Welle",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/afd-regierungschef-siegmund-lassen-sie-es-uns-gemeinsam-machen/a-80230123?maca=de-rss-de-all-1119-rdf"
@@ -83,67 +74,71 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/sachsen-anhalt-landtag-afd-abstimmung-medien-staatsvertraege-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/slowakei-rundfunk-100.html"
     }
    ]
   },
   {
-   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "summary": "Premier Modi unterzeichnet am Mittwoch das Abkommen mit der EU. In Indien gibt es Sorgen, Geschäftsleute äußern Kritik.",
+   "title": "SPD-Spitze: Schwesig und wohl Heil bilden die neue Doppelspitze",
+   "summary": "Manuela Schwesig will die SPD gemeinsam mit Hubertus Heil führen. Laut ZDFheute läuft es für die Doppelspitze auf Heil hinaus.",
    "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/schwesig-heil-spd-spitze-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/spd-vorsitz-schwesig-heil-kandidatur-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Trump lehnt globale KI-Regeln ab, Nvidia-Chef Huang räumt weitere Affären ein",
+   "summary": "Trump verwirft internationale KI-Regulierung und setzt auf einen US-chinesischen Ansatz; Milei stützt ihn. Zudem soll Nvidia-Chef Huang vor einem Kongressausschuss weitere Affären eingeräumt haben.",
+   "sources": [
+    "France 24",
+    "Al Jazeera",
     "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261216-trump-totally-rejects-global-ai-rules-favours-us-china-approach"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1702048.html"
-    }
-   ]
-  },
-  {
-   "title": "Nvidia-Chef Huang soll vor US-Ausschuss weitere Affären eingeräumt haben",
-   "summary": "Laut US-Medien räumte Jensen Huang bei einer nichtöffentlichen Anhörung des Kongresses weitere Affären ein, darunter mit ausländischen Staatsangehörigen. Parallel geht es um Chip-Schmuggel nach China.",
-   "sources": [
-    "France 24",
-    "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/argentinas-milei-rejects-ai-regulation-at-g20-backs-trumps-stance?traffic_source=rss"
+    },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261216-nvidia-ceo-jensen-huang-acknowledges-more-affairs-nyt"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-trump-empfängt-xi-jinping-zum-abendessen/a-80235613?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-huang-weitere-affaeren-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/unternehmen/jensen-huang-nvidia-affaere-anhoerung-us-kongress-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/können-die-usa-den-schmuggel-von-nvidia-chips-nach-china-verhindern/a-80223404?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen gaben am Tag deutlich nach: Der DAX verlor 1,38 Prozent auf 25.007,8 Punkte, der Euro Stoxx 50 fiel um 1,53 Prozent. In den USA gaben der S&P 500 um 1,30 Prozent und die Nasdaq um 0,87 Prozent nach, der Nikkei 225 büßte 1,11 Prozent ein. Gold verlor 1,55 Prozent auf 3.680,2 US-Dollar, der Euro notiert mit 1,0724 Dollar um 0,18 Prozent schwächer; Gründe nennen die Meldungen nicht.",
+ "markets_summary": "Die Börsen gaben auf breiter Front nach: Der DAX verlor 1,46 Prozent auf 24.987 Punkte, der Euro Stoxx 50 1,77 Prozent auf 5.968 Punkte. In den USA fiel der S&P 500 um 1,3 Prozent, der Nasdaq um 0,87 Prozent, der Nikkei 225 gab 1,11 Prozent nach. Gold sank um 1,65 Prozent auf 3.677 US-Dollar, der Euro notierte mit 1,0707 Dollar 0,34 Prozent schwächer; Gründe nennen die Meldungen nicht.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25007.8,
-   "change_pct": -1.38
+   "value": 24987.39,
+   "change_pct": -1.46
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 5982.2,
-   "change_pct": -1.53
+   "value": 5967.66,
+   "change_pct": -1.77
   },
   {
    "name": "S&P 500",
@@ -162,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3680.2,
-   "change_pct": -1.55
+   "value": 3676.6,
+   "change_pct": -1.65
   },
   {
    "name": "EUR/USD",
-   "value": 1.0724,
-   "change_pct": -0.18
+   "value": 1.0707,
+   "change_pct": -0.34
   }
  ]
 }
