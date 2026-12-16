@@ -1,10 +1,97 @@
 {
- "updated": "2026-12-16T17:27:00+00:00",
+ "updated": "2026-12-16T19:30:38+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Sachsen-Anhalt: Landtag leitet Kündigung der Medienstaatsverträge ein",
-   "summary": "AfD und BSW haben im Landtag von Sachsen-Anhalt einen ersten Antrag zur Kündigung der Medienstaatsverträge durchgebracht (43 von 82 anwesenden Abgeordneten). Ministerpräsident Ulrich Siegmund (AfD) führt das Land.",
+   "title": "Anklage wegen Tötung von Alex Pretti: Einwanderungsbeamter angeklagt",
+   "summary": "Ein Beamter der US-Einwanderungsbehörde ist wegen der Tötung des 37-jährigen Alex Pretti wegen Mordes angeklagt. Es ist das erste Mal, dass ein Bundesagent dafür strafrechtlich belangt wird; Minnesota hat einen landesweiten Haftbefehl erwirkt.",
+   "sources": [
+    "BBC World",
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/16/g-s1-159548/up-first-newsletter-jesus-ochoa-alex-pretti-g20-russia-ukraine-howard-lutnick"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ice-beamter-wegen-tötung-von-alex-pretti-angeklagt/a-80241200?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "G20-Gipfel endet ohne Aussagen zu Klima und Ukraine; Trump und Selenskyj im Zerwürfnis",
+   "summary": "Die G20-Abschlusserklärung verzichtet auf Aussagen zu Klimaschutz und Ukraine-Krieg, der die Beratungen dennoch prägte. Trump vertiefte sein Zerwürfnis mit Selenskyj, Macron verteidigte die Ukraine.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1702442.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+    }
+   ]
+  },
+  {
+   "title": "Größter Gefangenenaustausch zwischen Ukraine und Russland",
+   "summary": "Über 2.000 Kriegsgefangene wurden in Belarus ausgetauscht, der größte Austausch seit Kriegsbeginn. US-Gesandte Kushner und Witkoff waren anwesend. Die Ukraine verschärft zudem ihre Mobilmachung.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-wie-kyjiw-die-mobilmachung-ankurbeln-will/a-80230525?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-selenskyj-angebot-ruecktritt-100.html"
+    }
+   ]
+  },
+  {
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Nach jahrelangen Verhandlungen und der Einigung im Januar haben die EU und Indien das Handelsabkommen unterzeichnet. In Indien gibt es jedoch Ängste und Kritik von Geschäftsleuten.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1702416.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Sachsen-Anhalt: Landtag stellt Weichen für Kündigung der Medienstaatsverträge",
+   "summary": "AfD und BSW stimmten im Landtag mit 43 von 82 anwesenden Abgeordneten für einen ersten Antrag zur Kündigung der Medienstaatsverträge. Wagenknecht nennt das Vorgehen \"Sachpolitik\", aus der CDU kommt Kritik.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -24,106 +111,9 @@
      "url": "https://www.dw.com/de/sachsen-anhalt-afd-will-abschieben-und-kündigt-medienstaatsvertrag/a-80236100?maca=de-rss-de-all-1119-rdf"
     }
    ]
-  },
-  {
-   "title": "G20-Gipfel endet ohne Aussagen zu Klima und Ukraine, Trump vertieft Streit mit Selenskyj",
-   "summary": "Die Abschlusserklärung enthält nichts zu Klimaschutz und Ukraine-Krieg, obwohl der Krieg die Beratungen bestimmte. Trump sagte, Putin wolle einen Deal, Selenskyj nicht; Macron widersprach.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "Deutsche Welle",
-    "ZDFheute",
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1702442.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/merz-g20-russland-video-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261216-if-there-is-a-country-that-wants-peace-it-is-ukraine-macron-says-in-response-to-trump"
-    }
-   ]
-  },
-  {
-   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich Vorteile, in Indien gibt es dagegen Sorgen und Kritik von Geschäftsleuten.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/freihandel-zwischen-eu-und-indien-nicht-alle-sind-zufrieden/a-80231712?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Israelischer Beschuss tötet zwei UN-Friedenssoldaten in Südsyrien",
-   "summary": "Zwei nepalesische UN-Soldaten starben, als eine israelische Artilleriegranate eine UN-Einrichtung traf. Das israelische Militär spricht von einem Versehen; die UN untersuchen den Vorfall.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Größter Gefangenenaustausch zwischen Ukraine und Russland",
-   "summary": "In Belarus wurden zwischen Dienstag und Mittwoch über 2.000 Kriegsgefangene ausgetauscht, der größte Austausch seit Kriegsbeginn. Die US-Gesandten Kushner und Witkoff waren dabei.",
-   "sources": [
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
   }
  ],
- "markets_summary": "Der DAX schloss mit einem Minus von 1,27 Prozent bei 24.823 Punkten, der Euro Stoxx 50 verlor 0,99 Prozent. In den USA legten der S&P 500 (+0,6 Prozent) und der Nasdaq (+0,61 Prozent) zu, der Nikkei gab um 0,28 Prozent nach. Gold fiel um 2,51 Prozent auf 3.644 US-Dollar, der Euro verlor 0,63 Prozent auf 1,0676 US-Dollar.",
+ "markets_summary": "Der DAX gab um 1,27 Prozent auf 24.823 Punkte nach, der Euro Stoxx 50 verlor 0,99 Prozent. An der Wall Street legten dagegen der S&P 500 (+1,27 Prozent) und der Nasdaq (+1,62 Prozent) zu, der Nikkei 225 gab 0,28 Prozent nach. Gold fiel um 2,12 Prozent auf 3.658,80 US-Dollar, der Euro verlor 0,7 Prozent auf 1,0668 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -137,13 +127,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 6934.89,
-   "change_pct": 0.6
+   "value": 6981.32,
+   "change_pct": 1.27
   },
   {
    "name": "Nasdaq",
-   "value": 23248.37,
-   "change_pct": 0.61
+   "value": 23480.04,
+   "change_pct": 1.62
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3644.4,
-   "change_pct": -2.51
+   "value": 3658.8,
+   "change_pct": -2.12
   },
   {
    "name": "EUR/USD",
-   "value": 1.0676,
-   "change_pct": -0.63
+   "value": 1.0668,
+   "change_pct": -0.7
   }
  ]
 }
