@@ -1,80 +1,61 @@
 {
- "updated": "2026-12-16T21:29:58+00:00",
+ "updated": "2026-12-17T05:35:41+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine und Russland tauschen über 2.000 Kriegsgefangene aus",
-   "summary": "Der größte Gefangenenaustausch seit Kriegsbeginn fand am Dienstag und Mittwoch in Belarus statt, die US-Gesandten Kushner und Witkoff waren dabei. Weitere Hunderte Gefangene wurden ausgetauscht.",
+   "title": "Trump legt Veto gegen Gesetz zur Veröffentlichung weiterer Epstein-Akten ein",
+   "summary": "US-Präsident Trump hat kurz vor Fristablauf ein Gesetz gestoppt, das seine Regierung zur Freigabe weiterer Epstein-Akten verpflichtet hätte. Der Kongress könnte das Veto möglicherweise überstimmen.",
    "sources": [
     "BBC World",
-    "Tagesschau"
+    "ZDFheute",
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702612.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Heil und Schwesig kandidieren gemeinsam für den SPD-Vorsitz",
-   "summary": "Das SPD-Präsidium stellte Hubertus Heil und Manuela Schwesig als Kandidatenteam für die Parteispitze vor. Kommentare fragen, ob das Duo die Partei stabilisieren kann.",
+   "title": "EU-Gipfel: Beitrittsgespräche mit der Ukraine sollen vorangehen, neuer EZB-Chef ernannt",
+   "summary": "Die EU-Staats- und Regierungschefs wollen den Beitrittsprozess der Ukraine voranbringen, auch bei den verbleibenden Themenblöcken. Zudem ernannten sie Pablo Hernández de Cos zum nächsten EZB-Präsidenten.",
    "sources": [
-    "ZDFheute",
     "Tagesschau",
-    "Deutsche Welle"
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/schwesig-heil-kandidatur-spd-vorsitz-100.html"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702608.html"
+     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/manuela-schwesig-und-hubertus-heil-kann-dieses-duo-die-spd-retten/a-80240941?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Sachsen-Anhalt: Landtag stellt Weichen für Kündigung der Medienstaatsverträge",
-   "summary": "AfD und BSW haben im Landtag den Weg zur Kündigung der Medienstaatsverträge frei gemacht. Es gibt rechtliche Grenzen, zudem droht laut Meldungen wegen einer Haushaltssperre Frauenhäusern das Aus.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/medien-staatsvertraege-sachsen-anhalt-landtag-afd-kuendigung-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702606.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/sachsen-anhalt-afd-will-abschieben-und-kündigt-medienstaatsvertrag/a-80236100?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Israelischer Beschuss tötet UN-Soldaten in Syrien",
-   "summary": "Bei israelischem Artilleriebeschuss in Südsyrien wurden nach BBC und Guardian vier nepalesische UN-Soldaten getötet. Die israelische Armee spricht von einem unbeabsichtigten Treffer, der Regierungschef ordnete eine Untersuchung an.",
+   "title": "Israelischer Beschuss tötet vier UN-Soldaten in Syrien",
+   "summary": "Bei israelischem Artilleriebeschuss in Südsyrien wurden vier nepalesische UN-Soldaten getötet. Die israelische Armee sprach von einem unbeabsichtigten Treffer, der neue Regierungschef ordnete eine Untersuchung an.",
    "sources": [
     "The Guardian",
     "BBC World",
-    "Al Jazeera",
-    "France 24",
-    "Tagesschau"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
@@ -86,44 +67,53 @@
      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
     }
    ]
   },
   {
-   "title": "G20-Gipfel endet, Trump und Selenskyj weiter im Zerwürfnis",
-   "summary": "Der Ukraine-Krieg bestimmte die Beratungen, obwohl die Abschlusserklärung ihn nicht erwähnt. Trump vertiefte laut DW das Zerwürfnis mit Selenskyj, Macron stellte sich hinter die Ukraine; Trump und Xi vereinbarten Zusammenarbeit bei Halbleitern.",
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet, das einen Markt von zwei Milliarden Menschen umfasst. Der Pakt war zwei Jahrzehnte in Verhandlung.",
    "sources": [
-    "Deutsche Welle",
-    "The Guardian",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
+    }
+   ]
+  },
+  {
+   "title": "UN-Sicherheitsrat uneins über Nachfolge von Generalsekretär Guterres",
+   "summary": "Eine Probeabstimmung im Sicherheitsrat brachte keinen Durchbruch bei der Wahl des nächsten UN-Generalsekretärs. Guterres verabschiedete sich nach zehn Jahren mit Kritik an USA und Russland.",
+   "sources": [
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/16/france-ukraine-macron-zelenskyy-russia-putin-g20-europe-latest-news"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1702610.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html"
     }
    ]
   }
  ],
- "markets_summary": "Die europäischen Börsen gaben nach: Der DAX verlor 1,27 Prozent auf 24.823 Punkte, der Euro Stoxx 50 sank um 0,99 Prozent auf 5.949 Punkte. In den USA legten der S&P 500 (+1,17 Prozent) und der Nasdaq (+1,48 Prozent) zu, während der Nikkei 225 um 0,28 Prozent nachgab. Gold fiel um 1,64 Prozent auf 3.677 US-Dollar, der Euro gab zum Dollar um 0,67 Prozent auf 1,0671 nach.",
+ "markets_summary": "Der DAX gab um 1,27 Prozent auf 24.823 Punkte nach, der Euro Stoxx 50 verlor 0,99 Prozent auf 5.949 Punkte. Dagegen legten der S&P 500 um 1,17 Prozent und der Nasdaq um 1,48 Prozent zu, der Nikkei 225 stieg um 2,71 Prozent. Gold gewann 1,74 Prozent auf 3.702 US-Dollar, der Euro fiel gegenüber dem Dollar um 0,74 Prozent auf 1,068.",
  "markets": [
   {
    "name": "DAX",
@@ -147,18 +137,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 58033.11,
-   "change_pct": -0.28
+   "value": 59607.37,
+   "change_pct": 2.71
   },
   {
    "name": "Gold (USD)",
-   "value": 3676.8,
-   "change_pct": -1.64
+   "value": 3702.0,
+   "change_pct": 1.74
   },
   {
    "name": "EUR/USD",
-   "value": 1.0671,
-   "change_pct": -0.67
+   "value": 1.068,
+   "change_pct": -0.74
   }
  ]
 }
