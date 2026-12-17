@@ -1,43 +1,61 @@
 {
- "updated": "2026-12-17T11:28:25+00:00",
+ "updated": "2026-12-17T13:49:46+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
-   "summary": "US-Präsident Trump hat wenige Minuten vor Fristablauf sein Veto gegen das Gesetz eingelegt, das weitere Epstein-Dokumente freigeben sollte. Der Kongress kann das Veto noch überstimmen.",
+   "title": "Trump legt Veto gegen Epstein-Gesetz ein, Kongress will überstimmen",
+   "summary": "Trump stoppte das Gesetz zur Freigabe weiterer Epstein-Akten kurz vor Fristende. Der Kongress dürfte das Veto laut BBC am Donnerstag überstimmen; es ist erst das dritte Veto seiner zweiten Amtszeit.",
    "sources": [
-    "BBC World",
-    "Tagesschau",
-    "NPR",
     "Deutsche Welle",
-    "Al Jazeera"
+    "BBC World",
+    "NPR",
+    "France 24"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline"
     }
    ]
   },
   {
-   "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-   "summary": "Das Landgericht Berlin hat Andreas Scheuer wegen uneidlicher Falschaussage im Maut-Untersuchungsausschuss zu sechs Monaten auf Bewährung verurteilt.",
+   "title": "EU verhängt 1,9 Milliarden Euro Strafe gegen TikTok",
+   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernden Designs mit 1,9 Milliarden Euro. Die Plattform widerspricht der Entscheidung und kündigt Berufung an.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "EZB erhöht Leitzins zum dritten Mal in diesem Jahr",
+   "summary": "Die Europäische Zentralbank hebt den Leitzins erneut an, um den Preisdruck zu dämpfen. Die Inflation im Euroraum liegt deutlich über drei Prozent; Banken geben höhere Zinsen zunehmend an Sparer weiter.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -45,23 +63,28 @@
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+     "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html"
     }
    ]
   },
   {
-   "title": "Philippinischer Senat verurteilt Vizepräsidentin Sara Duterte",
-   "summary": "Der Senat sprach Sara Duterte im Amtsenthebungsverfahren schuldig, unter anderem wegen unerklärten Vermögens. Damit ist ihre Kandidatur bei der Präsidentschaftswahl 2028 ausgeschlossen.",
+   "title": "Philippinen: Vizepräsidentin Sara Duterte des Amtes enthoben",
+   "summary": "Der Senat als Amtsenthebungsgericht sprach Sara Duterte wegen ungeklärten Vermögens schuldig. Sie wird von der Politik ausgeschlossen, ihre Kandidatur 2028 ist damit beendet.",
    "sources": [
+    "BBC World",
     "The Guardian",
     "NPR",
-    "Al Jazeera"
+    "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
@@ -71,74 +94,46 @@
      "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ukraine: EU öffnet Beitrittsverhandlungen weiter, Selenskyj in Brüssel",
-   "summary": "Die EU-Staats- und Regierungschefs beschlossen, das volle Spektrum der Beitrittsverhandlungen mit der Ukraine zu eröffnen. Selenskyj weist Trumps Aussage zurück, Kiew wolle keinen Frieden.",
+   "title": "Neue EU-Sanktionen gegen Russland, Ukraine-Beitrittsverhandlungen werden ausgeweitet",
+   "summary": "Die EU beschließt das 22. Sanktionspaket gegen Russland mit 115 weiteren Personen und Einrichtungen. Zudem einigten sich die EU-Staats- und Regierungschefs, die Beitrittsverhandlungen mit der Ukraine auf alle Bereiche auszuweiten.",
    "sources": [
-    "France 24",
     "The Guardian",
-    "BBC World",
-    "Deutsche Welle"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
-    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/möge-ein-wunder-geschehen-weihnachtsstimmung-in-der-ukraine/a-80242617?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Israelischer Beschuss tötet vier UN-Friedenssoldaten in Südsyrien",
-   "summary": "Vier nepalesische UN-Friedenssoldaten starben auf den Golanhöhen durch israelische Artillerie. Israels Militär spricht von einem versehentlichen Treffer eines UN-Postens.",
-   "sources": [
-    "BBC World",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
+     "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,05 Prozent auf 25.083 Punkte, der Euro Stoxx 50 um 1,25 Prozent. In den USA gewannen der S&P 500 1,17 Prozent und der Nasdaq 1,48 Prozent, der Nikkei legte um 2,99 Prozent zu. Gold stieg um 1,49 Prozent auf 3.693 US-Dollar, der Euro gab zum Dollar um 0,52 Prozent auf 1,0704 nach.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 0,97 Prozent auf 25.063,9 Punkte, der Euro Stoxx 50 um 1,17 Prozent. In den USA gewannen der S&P 500 1,17 Prozent und der Nasdaq 1,48 Prozent, der Nikkei 225 stieg um 2,99 Prozent. Gold legte um 1,7 Prozent auf 3.700,6 US-Dollar zu, der Euro gab zum Dollar um 0,42 Prozent auf 1,0714 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25083.39,
-   "change_pct": 1.05
+   "value": 25063.9,
+   "change_pct": 0.97
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6022.9,
-   "change_pct": 1.25
+   "value": 6018.53,
+   "change_pct": 1.17
   },
   {
    "name": "S&P 500",
@@ -157,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3693.0,
-   "change_pct": 1.49
+   "value": 3700.6,
+   "change_pct": 1.7
   },
   {
    "name": "EUR/USD",
-   "value": 1.0704,
-   "change_pct": -0.52
+   "value": 1.0714,
+   "change_pct": -0.42
   }
  ]
 }
