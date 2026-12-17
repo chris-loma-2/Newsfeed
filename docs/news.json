@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-17T09:38:52+00:00",
+ "updated": "2026-12-17T11:28:25+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump legt Veto gegen Gesetz zu weiteren Epstein-Akten ein",
-   "summary": "US-Präsident Trump hat wenige Minuten vor Fristablauf sein Veto gegen das Gesetz zur Freigabe weiterer Epstein-Akten eingelegt. Der Kongress könnte das Veto mit einer Abstimmung überstimmen.",
+   "title": "Trump legt Veto gegen Gesetz zur Freigabe weiterer Epstein-Akten ein",
+   "summary": "US-Präsident Trump hat wenige Minuten vor Fristablauf sein Veto gegen das Gesetz eingelegt, das weitere Epstein-Dokumente freigeben sollte. Der Kongress kann das Veto noch überstimmen.",
    "sources": [
     "BBC World",
-    "ZDFheute",
-    "NPR",
     "Tagesschau",
-    "France 24"
+    "NPR",
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -18,122 +18,127 @@
      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetoes-epstein-files-bill-what-happens-next?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Trump und Selenskyj im Streit: Ukraine sucht Rückhalt bei der EU",
-   "summary": "Selenskyj weist Trumps Aussage nach dem G20-Gipfel in Miami, die Ukraine wolle keinen Frieden, als Unsinn zurück und sieht ihn auf Russlands Seite. In Brüssel traf er EU-Spitzen und nannte Frieden seinen Wunsch für 2027.",
+   "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
+   "summary": "Das Landgericht Berlin hat Andreas Scheuer wegen uneidlicher Falschaussage im Maut-Untersuchungsausschuss zu sechs Monaten auf Bewährung verurteilt.",
    "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "France 24",
-    "The Guardian"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Philippinischer Senat verurteilt Vizepräsidentin Sara Duterte",
+   "summary": "Der Senat sprach Sara Duterte im Amtsenthebungsverfahren schuldig, unter anderem wegen unerklärten Vermögens. Damit ist ihre Kandidatur bei der Präsidentschaftswahl 2028 ausgeschlossen.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/filipino-senator-casts-decisive-vote-in-sara-duterte-impeachment?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine: EU öffnet Beitrittsverhandlungen weiter, Selenskyj in Brüssel",
+   "summary": "Die EU-Staats- und Regierungschefs beschlossen, das volle Spektrum der Beitrittsverhandlungen mit der Ukraine zu eröffnen. Selenskyj weist Trumps Aussage zurück, Kiew wolle keinen Frieden.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-eu-leaders-agree-ukraine-can-take-further-step-in-membership-bid"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-vertieft-zerwürfnis-mit-selenskyj-nach-g20-gipfel/a-80239336?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261217-live-russian-strikes-batter-zaporizhzhia-target-southeastern-ukraine"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+     "url": "https://www.dw.com/de/möge-ein-wunder-geschehen-weihnachtsstimmung-in-der-ukraine/a-80242617?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "EU und Indien unterzeichnen umfassendes Handelsabkommen",
-   "summary": "Die EU und Indien haben nach rund zwei Jahrzehnten Verhandlungen das als „Mutter aller Handelsabkommen“ bezeichnete Abkommen unterzeichnet. Es entsteht vor dem Hintergrund von Trumps Zollpolitik.",
+   "title": "Israelischer Beschuss tötet vier UN-Friedenssoldaten in Südsyrien",
+   "summary": "Vier nepalesische UN-Friedenssoldaten starben auf den Golanhöhen durch israelische Artillerie. Israels Militär spricht von einem versehentlichen Treffer eines UN-Postens.",
    "sources": [
     "BBC World",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
-    }
-   ]
-  },
-  {
-   "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage zur Pkw-Maut verurteilt",
-   "summary": "Das Landgericht Berlin hat Andreas Scheuer wegen uneidlicher Falschaussage im Maut-Untersuchungsausschuss zu sechs Monaten auf Bewährung verurteilt.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
+     "url": "https://www.france24.com/en/video/20261217-israeli-strike-kills-4-nepalese-peacekeepers-at-un-facility-in-syria"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/eilmeldung/scheuer-falschaussage-pkw-maut-untersuchungsausschuss-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Google zahlt eine Milliarde Dollar wegen KI-Funktionen in Schul-Suchmaschinen",
-   "summary": "Google zahlt in einem Vergleich zum Kinderdatenschutz eine Milliarde Dollar. Schulen können die KI-Funktionen in der Suchmaschine künftig abschalten.",
-   "sources": [
-    "France 24",
-    "NPR",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/strike-on-un-peacekeepers-why-are-israeli-troops-in-syria?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,02 Prozent auf 25.075,73 Punkte, der Euro Stoxx 50 um 1,12 Prozent. An der Wall Street gewannen der S&P 500 1,17 Prozent und der Nasdaq 1,48 Prozent; in Asien führte der Nikkei 225 mit plus 2,99 Prozent, wobei Meldungen neue Zuversicht in den KI-Boom nennen. Gold legte um 1,79 Prozent auf 3.703,90 US-Dollar zu, der Euro gab zum Dollar um 0,49 Prozent auf 1,0707 nach.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,05 Prozent auf 25.083 Punkte, der Euro Stoxx 50 um 1,25 Prozent. In den USA gewannen der S&P 500 1,17 Prozent und der Nasdaq 1,48 Prozent, der Nikkei legte um 2,99 Prozent zu. Gold stieg um 1,49 Prozent auf 3.693 US-Dollar, der Euro gab zum Dollar um 0,52 Prozent auf 1,0704 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25075.73,
-   "change_pct": 1.02
+   "value": 25083.39,
+   "change_pct": 1.05
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6015.24,
-   "change_pct": 1.12
+   "value": 6022.9,
+   "change_pct": 1.25
   },
   {
    "name": "S&P 500",
@@ -152,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3703.9,
-   "change_pct": 1.79
+   "value": 3693.0,
+   "change_pct": 1.49
   },
   {
    "name": "EUR/USD",
-   "value": 1.0707,
-   "change_pct": -0.49
+   "value": 1.0704,
+   "change_pct": -0.52
   }
  ]
 }
