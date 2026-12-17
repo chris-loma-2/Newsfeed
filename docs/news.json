@@ -1,24 +1,22 @@
 {
- "updated": "2026-12-17T05:35:41+00:00",
+ "updated": "2026-12-17T07:50:14+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump legt Veto gegen Gesetz zur Veröffentlichung weiterer Epstein-Akten ein",
-   "summary": "US-Präsident Trump hat kurz vor Fristablauf ein Gesetz gestoppt, das seine Regierung zur Freigabe weiterer Epstein-Akten verpflichtet hätte. Der Kongress könnte das Veto möglicherweise überstimmen.",
+   "title": "Trump legt Veto gegen weitere Freigabe von Epstein-Akten ein",
+   "summary": "US-Präsident Trump hat kurz vor Fristablauf sein Veto gegen das zweite Epstein-Transparenzgesetz eingelegt. Der Kongress könnte das Veto noch überstimmen und das Gesetz damit in Kraft setzen.",
    "sources": [
     "BBC World",
-    "ZDFheute",
     "NPR",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24",
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html"
     },
     {
      "source": "NPR",
@@ -27,35 +25,63 @@
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/17/trump-vetos-epstein-bill?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "EU-Gipfel: Beitrittsgespräche mit der Ukraine sollen vorangehen, neuer EZB-Chef ernannt",
-   "summary": "Die EU-Staats- und Regierungschefs wollen den Beitrittsprozess der Ukraine voranbringen, auch bei den verbleibenden Themenblöcken. Zudem ernannten sie Pablo Hernández de Cos zum nächsten EZB-Präsidenten.",
-   "sources": [
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261217-trump-vetoes-epstein-files-bill-minutes-before-deadline"
+    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eu-ukraine-beitritt-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-gesetz-veto-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/gipfel-eu-beitrittsverhandlung-ukraine-krieg-russland-100.html"
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-veto-aufarbeitung-100.html"
     }
    ]
   },
   {
-   "title": "Israelischer Beschuss tötet vier UN-Soldaten in Syrien",
-   "summary": "Bei israelischem Artilleriebeschuss in Südsyrien wurden vier nepalesische UN-Soldaten getötet. Die israelische Armee sprach von einem unbeabsichtigten Treffer, der neue Regierungschef ordnete eine Untersuchung an.",
+   "title": "Cyberangriffe in Australien führen zu Versorgungsengpässen",
+   "summary": "Nach einer Serie von Datenlecks und Cyberangriffen auf Firmen wie Woolworths sind die Lieferketten angespannt. Die Regierung ruft zu Besonnenheit auf, Woolworths verliert über 7 Milliarden Dollar an Börsenwert.",
+   "sources": [
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"
+    }
+   ]
+  },
+  {
+   "title": "Google zahlt eine Milliarde Dollar wegen KI-Funktionen für Schulen",
+   "summary": "Google einigt sich mit der US-Handelsbehörde FTC auf einen Vergleich über eine Milliarde Dollar. Schulen sollen die KI-Funktionen in der Suchmaschine künftig abschalten können.",
+   "sources": [
+    "NPR",
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/google-milliardenstrafe-ki-schulcomputer-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Israel tötet vier UN-Blauhelme in Südsyrien",
+   "summary": "Bei einem israelischen Artilleriebeschuss in den Golanhöhen sind vier nepalesische UN-Soldaten ums Leben gekommen. Das israelische Militär spricht von einem Versehen, der Ministerpräsident ordnete eine Untersuchung an.",
    "sources": [
     "The Guardian",
-    "BBC World",
-    "Tagesschau",
-    "France 24"
+    "BBC World"
    ],
    "links": [
     {
@@ -65,55 +91,29 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/syrien-israel-tote-un-blauhelme-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261216-israeli-says-military-inadvertently-hit-un-post-in-syria-killing-two-peacekeepers"
     }
    ]
   },
   {
-   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
-   "summary": "Die EU und Indien haben ein Freihandelsabkommen unterzeichnet, das einen Markt von zwei Milliarden Menschen umfasst. Der Pakt war zwei Jahrzehnte in Verhandlung.",
+   "title": "EU und Indien unterzeichnen umfassendes Handelsabkommen",
+   "summary": "Die EU und Indien haben nach rund zwei Jahrzehnten Verhandlungen ein Handelsabkommen unterzeichnet, das sie als „Mutter aller Handelsabkommen“ bezeichnen. Indien und die USA verkündeten zudem eine vorläufige Handelsvereinbarung.",
    "sources": [
-    "Al Jazeera",
-    "France 24"
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/india-and-eu-sign-trade-deal-covering-2-billion-people?traffic_source=rss"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/eu-india-sign-mother-of-all-trade-deals"
-    }
-   ]
-  },
-  {
-   "title": "UN-Sicherheitsrat uneins über Nachfolge von Generalsekretär Guterres",
-   "summary": "Eine Probeabstimmung im Sicherheitsrat brachte keinen Durchbruch bei der Wahl des nächsten UN-Generalsekretärs. Guterres verabschiedete sich nach zehn Jahren mit Kritik an USA und Russland.",
-   "sources": [
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/un-generalsekretaer-122.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/indien-und-usa-streben-handelsgleichgewicht-an/a-80244025?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX gab um 1,27 Prozent auf 24.823 Punkte nach, der Euro Stoxx 50 verlor 0,99 Prozent auf 5.949 Punkte. Dagegen legten der S&P 500 um 1,17 Prozent und der Nasdaq um 1,48 Prozent zu, der Nikkei 225 stieg um 2,71 Prozent. Gold gewann 1,74 Prozent auf 3.702 US-Dollar, der Euro fiel gegenüber dem Dollar um 0,74 Prozent auf 1,068.",
+ "markets_summary": "Der DAX gab um 1,27 Prozent auf 24.823 Punkte nach, der Euro Stoxx 50 verlor 0,99 Prozent auf 5.949 Punkte. In den USA legten der S&P 500 um 1,17 Prozent und der Nasdaq um 1,48 Prozent zu, der Nikkei 225 stieg um 2,99 Prozent; Asiens Börsen folgten laut Al Jazeera dem erneuten Vertrauen in den KI-Boom. Gold gewann 1,82 Prozent auf 3.705 US-Dollar, der Euro fiel gegenüber dem Dollar um 0,68 Prozent auf 1,0686.",
  "markets": [
   {
    "name": "DAX",
@@ -137,18 +137,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59607.37,
-   "change_pct": 2.71
+   "value": 59765.96,
+   "change_pct": 2.99
   },
   {
    "name": "Gold (USD)",
-   "value": 3702.0,
-   "change_pct": 1.74
+   "value": 3705.1,
+   "change_pct": 1.82
   },
   {
    "name": "EUR/USD",
-   "value": 1.068,
-   "change_pct": -0.74
+   "value": 1.0686,
+   "change_pct": -0.68
   }
  ]
 }
