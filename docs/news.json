@@ -1,16 +1,18 @@
 {
- "updated": "2026-12-17T19:35:55+00:00",
+ "updated": "2026-12-17T21:29:07+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress überstimmt Trumps Veto gegen zweites Epstein-Gesetz",
-   "summary": "Nach dem Repräsentantenhaus hat auch der US-Senat Trumps Veto überstimmt, mit Zweidrittelmehrheit. Damit wird das Gesetz zur weiteren Aufarbeitung der Epstein-Akten wirksam.",
+   "title": "US-Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Nach dem Repräsentantenhaus hat auch der Senat Trumps Veto gegen das Gesetz zur weiteren Aufarbeitung des Epstein-Falls mit Zweidrittelmehrheit überstimmt. Damit wird es Gesetz.",
    "sources": [
     "NPR",
     "Tagesschau",
     "ZDFheute",
+    "Deutsche Welle",
+    "Al Jazeera",
     "France 24",
-    "Deutsche Welle"
+    "BBC World"
    ],
    "links": [
     {
@@ -26,18 +28,57 @@
      "url": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/17/congress-overrides-trumps-epstein-files-veto-what-happens-next?traffic_source=rss"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "EU verhängt 1,9 Milliarden Euro Strafe gegen Tiktok",
-   "summary": "Die EU-Kommission verlangt von Tiktok, suchtfördernde Elemente abzustellen. Das Unternehmen widerspricht der Entscheidung und kündigt Berufung an.",
+   "title": "Scheuer wegen Falschaussage zur Pkw-Maut verurteilt",
+   "summary": "Der frühere Verkehrsminister Andreas Scheuer (CSU) wurde wegen Falschaussage im Zusammenhang mit der gescheiterten Pkw-Maut zu sechs Monaten Haft auf Bewährung verurteilt.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703266.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ex-minister-wegen-lüge-in-maut-untersuchung-zu-haftstraße-verurteilt/a-80253233?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "SPD-Doppelspitze: Schwesig und Heil sollen antreten",
+   "summary": "Der Vorschlag für die neue SPD-Spitze steht: Manuela Schwesig und Hubertus Heil wollen gemeinsam antreten. Diskutiert wird, was das für die Koalition bedeutet.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703268.html"
+    }
+   ]
+  },
+  {
+   "title": "EU verhängt 1,9 Milliarden Euro Strafe gegen TikTok",
+   "summary": "Die EU-Kommission fordert von TikTok, suchtfördernde Elemente zu entfernen. TikTok widerspricht der Entscheidung und kündigt Berufung an.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -55,7 +96,7 @@
   },
   {
    "title": "Philippinen: Vizepräsidentin Sara Duterte des Amtes enthoben",
-   "summary": "Der Senat sprach Duterte wegen ungeklärten Vermögens schuldig und enthob sie des Amtes. Sie darf nicht mehr in der Politik tätig sein, ihre Kandidatur 2028 ist damit beendet.",
+   "summary": "Der Senat sprach Sara Duterte als Impeachment-Gericht wegen ungeklärten Vermögens schuldig. Sie wird des Amtes enthoben, ihre Kandidatur 2028 ist damit beendet.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -80,45 +121,9 @@
      "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf"
     }
    ]
-  },
-  {
-   "title": "EU beschließt 22. Sanktionspaket gegen Russland",
-   "summary": "Das Paket sanktioniert 115 weitere Personen und Organisationen und enthält ein Verbot russischer Sportler bei Wettbewerben auf EU-Boden. Selenskyj war zu Besuch in Brüssel.",
-   "sources": [
-    "The Guardian",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage verurteilt",
-   "summary": "Andreas Scheuer (CSU) wurde wegen einer Falschaussage im Zusammenhang mit der Maut-Untersuchung zu sechs Monaten Haft auf Bewährung verurteilt.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703266.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ex-minister-wegen-lüge-in-maut-untersuchung-zu-haftstraße-verurteilt/a-80253233?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 um 1,72 Prozent. In den USA gewann der S&P 500 2,79 Prozent, der Nasdaq 3,77 Prozent, der Nikkei in Japan 2,99 Prozent. Gold verteuerte sich um 2,52 Prozent auf 3.730,50 US-Dollar, der Euro gab zum Dollar um 0,34 Prozent auf 1,0723 nach.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 um 1,72 Prozent. In den USA gewannen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 legte um 2,99 Prozent zu. Gold stieg um 2,23 Prozent auf 3.720,10 US-Dollar, der Euro gab zum Dollar um 0,29 Prozent auf 1,0728 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -132,13 +137,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7168.65,
-   "change_pct": 2.79
+   "value": 7196.6,
+   "change_pct": 3.19
   },
   {
    "name": "Nasdaq",
-   "value": 24332.65,
-   "change_pct": 3.77
+   "value": 24420.18,
+   "change_pct": 4.14
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3730.5,
-   "change_pct": 2.52
+   "value": 3720.1,
+   "change_pct": 2.23
   },
   {
    "name": "EUR/USD",
-   "value": 1.0723,
-   "change_pct": -0.34
+   "value": 1.0728,
+   "change_pct": -0.29
   }
  ]
 }
