@@ -1,17 +1,54 @@
 {
- "updated": "2026-12-17T15:31:46+00:00",
+ "updated": "2026-12-17T17:26:37+00:00",
  "ai": true,
  "items": [
   {
-   "title": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
-   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernder Funktionen. Der Konzern lehnt die Entscheidung ab und kündigt Widerspruch an. Ohne Aktionsplan bis Mai drohen weitere Folgen.",
+   "title": "Repräsentantenhaus überstimmt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Das US-Repräsentantenhaus hat Trumps Veto gegen das Gesetz zur Freigabe weiterer Epstein-Akten überstimmt. Nun muss der Senat entscheiden; Trump kündigte an, erneut sein Veto einzulegen.",
    "sources": [
+    "Tagesschau",
+    "Deutsche Welle",
     "BBC World",
     "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/epstein-trump-repraesentantenhaus-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/aje-onl-nf_democrats-vow-to-override-trumps-epstein-bill-veto-171226?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again"
+    }
+   ]
+  },
+  {
+   "title": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
+   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernder Funktionen mit 1,9 Milliarden Euro und verlangt Änderungen bis Mai. TikTok widerspricht der Entscheidung und kündigt Berufung an.",
+   "sources": [
     "Deutsche Welle",
+    "BBC World",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
@@ -21,134 +58,97 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/17/eu-fines-tiktok-2-billion-over-harmful-impact-on-users?traffic_source=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1703052.html"
+     "url": "https://www.tagesschau.de/video/video-1703080.html"
     }
    ]
   },
   {
    "title": "EZB erhöht Leitzins zum dritten Mal in diesem Jahr",
-   "summary": "Die Europäische Zentralbank hebt die Zinsen erneut an, um den Preisdruck zu dämpfen, und erwartet im Euroraum eine höhere Inflation. Banken reichen höhere Zinsen zunehmend an Sparer weiter.",
+   "summary": "Die Europäische Zentralbank hebt den Leitzins erneut an und erwartet im Euroraum eine höhere Inflation. Banken geben die höheren Zinsen zunehmend an Sparer weiter, Tages- und Festgeldzinsen sind so hoch wie lange nicht.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/wirtschaft/finanzen/ezb-sitzung-leitzins-102.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/ezb-leitzins-anhebung-100.html"
     }
    ]
   },
   {
-   "title": "Trump legt Veto gegen Epstein-Transparenzgesetz ein, Kongress prüft Überstimmung",
-   "summary": "Trump stoppte kurz vor Fristende ein Gesetz zur Freigabe weiterer Epstein-Akten. Es ist erst sein drittes Veto in der zweiten Amtszeit; der Kongress berät über eine Überstimmung.",
+   "title": "Nvidia-Chip-Skandal: Lutnick kündigt baldige Anklage gegen Alice Huang an",
+   "summary": "Handelsminister Lutnick sagte vor dem Senat, die Anklage gegen Alice Huang werde \"sehr bald\" erfolgen. Es geht um Nvidia-KI-Chips im Wert von Milliarden Dollar, die nach China geschmuggelt worden sein sollen.",
    "sources": [
-    "NPR",
-    "France 24",
     "Al Jazeera",
-    "Deutsche Welle"
+    "France 24",
+    "NPR"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/17/lutnick-says-indictment-of-alice-huang-very-soon-amid-nvidia-chip-scandal?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261217-trump-vetoes-epstein-files-transparency-bill-minutes-before-deadline"
+     "url": "https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/17/live-trump-vows-repeated-vetoes-against-epstein-files-transparency-bills?traffic_source=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-legt-veto-gegen-epstein-gesetz-ein/a-80247769?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
     }
    ]
   },
   {
-   "title": "Ex-Verkehrsminister Scheuer wegen Falschaussage zu Bewährungsstrafe verurteilt",
-   "summary": "Das Landgericht Berlin verurteilte Andreas Scheuer wegen uneidlicher Falschaussage im Maut-Untersuchungsausschuss zu sechs Monaten Haft auf Bewährung.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/andreas-scheuer-maut-falschaussage-urteil-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1703046.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ex-minister-wegen-lüge-in-maut-untersuchung-zu-haftstraße-verurteilt/a-80253233?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Selenskyj weist Trumps Kritik zurück, EU beschließt 22. Sanktionspaket gegen Russland",
-   "summary": "Selenskyj nennt Trumps Aussage, Kiew wolle keinen Frieden, Unsinn und wirft ihm vor, Russlands Seite einzunehmen. Die EU verabschiedete in Brüssel ein neues Sanktionspaket mit 115 weiteren Listungen.",
+   "title": "Philippinen: Senat enthebt Vizepräsidentin Sara Duterte des Amtes",
+   "summary": "Der Senat hat Sara Duterte im Amtsenthebungsverfahren wegen unerklärten Vermögens verurteilt. Sie darf nicht mehr politisch tätig sein, ihre Kandidatur 2028 ist damit beendet.",
    "sources": [
     "BBC World",
-    "France 24",
     "The Guardian",
-    "Al Jazeera"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261217-zelensky-gets-eu-show-of-support-after-trump-broadside"
+     "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/17/ukraine-zelenskyy-brussels-europe-russia-eu-serbia-latest-news-updates"
+     "url": "https://www.theguardian.com/world/2026/dec/17/philippines-senate-convicts-sara-duterte-ends-her-2028-presidential-bid"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/17/russian-strikes-kill-8-in-ukraine-as-eu-responds-with-new-sanctions?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX gewann 1,28 Prozent auf 25.139,93 Punkte, der Euro Stoxx 50 stieg um 1,62 Prozent. In den USA zogen der S&P 500 (+2,19 Prozent) und der Nasdaq (+2,89 Prozent) an, der Nikkei 225 legte um 2,99 Prozent zu. Gold stieg um 1,39 Prozent auf 3.689,50 US-Dollar, der Euro gab zum Dollar um 0,52 Prozent auf 1,0704 nach.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 um 1,72 Prozent auf 6.051,28 Punkte. In den USA gewann der S&P 500 2,68 Prozent und der Nasdaq 3,55 Prozent, der Nikkei 225 legte um 2,99 Prozent zu. Gold stieg um 1,86 Prozent auf 3.706,40 US-Dollar, der Euro gab zum Dollar um 0,42 Prozent auf 1,0714 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25139.93,
-   "change_pct": 1.28
+   "value": 25175.51,
+   "change_pct": 1.42
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6045.17,
-   "change_pct": 1.62
+   "value": 6051.28,
+   "change_pct": 1.72
   },
   {
    "name": "S&P 500",
-   "value": 7126.63,
-   "change_pct": 2.19
+   "value": 7160.74,
+   "change_pct": 2.68
   },
   {
    "name": "Nasdaq",
-   "value": 24126.83,
-   "change_pct": 2.89
+   "value": 24280.02,
+   "change_pct": 3.55
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3689.5,
-   "change_pct": 1.39
+   "value": 3706.4,
+   "change_pct": 1.86
   },
   {
    "name": "EUR/USD",
-   "value": 1.0704,
-   "change_pct": -0.52
+   "value": 1.0714,
+   "change_pct": -0.42
   }
  ]
 }
