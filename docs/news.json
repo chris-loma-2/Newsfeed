@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-18T05:32:57+00:00",
+ "updated": "2026-12-18T07:53:18+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress überstimmt Trumps Veto gegen zweites Epstein-Gesetz",
-   "summary": "Repräsentantenhaus und Senat haben Trumps Veto mit überwältigender Mehrheit überstimmt, auch Republikaner stimmten dagegen. Das Gesetz zur Freigabe weiterer Epstein-Akten ist damit in Kraft.",
+   "title": "US-Kongress überstimmt Trumps Veto gegen zweites Epstein-Transparenzgesetz",
+   "summary": "Repräsentantenhaus und Senat haben Trumps Veto mit Zweidrittelmehrheit überstimmt, das Gesetz ist damit in Kraft. Trump erklärt, er habe \"nichts zu verbergen\".",
    "sources": [
     "NPR",
-    "BBC World",
-    "Tagesschau",
     "Deutsche Welle",
-    "France 24",
-    "Al Jazeera"
+    "Tagesschau",
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
@@ -19,58 +18,44 @@
      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/18/republicans-defy-trump-and-override-veto-to-release-epstein-files?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Nvidia-Skandal: Handelsminister Lutnick im US-Senat unter Druck",
-   "summary": "Lutnick wies in einer Senatsanhörung die Verantwortung dafür zurück, dass Nvidia-KI-Chips nach China gelangten. Er sprach von „Fake News“, auch Republikaner kritisierten ihn scharf.",
+   "title": "Bundesrat berät über Prüfung eines AfD-Verbotsverfahrens",
+   "summary": "Zehn Bundesländer wollen eine Bund-Länder-Arbeitsgruppe einsetzen, die die rechtlichen Voraussetzungen und Erfolgsaussichten eines AfD-Verbotsverfahrens prüft. Der Vorstoß ist umstritten.",
    "sources": [
-    "BBC World",
-    "NPR",
-    "France 24",
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/nvidia-lutnick-kongress-102.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
     }
    ]
   },
   {
    "title": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
-   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernden Designs und verlangt Änderungen, etwa den Verzicht auf endloses Scrollen. Bis Mai muss ein Aktionsplan vorliegen.",
+   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernder Designelemente und fordert Änderungen wie das Entfernen des endlosen Scrollens. Bis Mai muss ein Aktionsplan vorliegen.",
    "sources": [
     "NPR",
     "Deutsche Welle"
@@ -87,48 +72,43 @@
    ]
   },
   {
-   "title": "Bundestag stärkt Reserve, Bundesrat berät über AfD-Prüfverfahren",
-   "summary": "Der Bundestag beschloss, dass Reservisten künftig zu Wehrübungen verpflichtet werden können. Der Bundesrat berät über eine Initiative von zehn Ländern zur Prüfung eines AfD-Verbots.",
+   "title": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
+   "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden. Der Bundestag verabschiedete dazu ein Gesetz zur Stärkung der Reserve.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: Selenskyj wirft Trump Parteinahme für Russland vor",
-   "summary": "Selenskyj warf Trump nach einem Treffen mit EU-Spitzen vor, Russlands Seite einzunehmen, und hofft auf ein Kriegsende im nächsten Jahr. Militärhistoriker sehen im Donbass einen Stillstand.",
+   "title": "Philippinen: Vizepräsidentin Sara Duterte des Amtes enthoben",
+   "summary": "Der Senat befand Duterte als Impeachment-Gericht der unerklärlichen Bereicherung für schuldig. Damit darf sie 2028 nicht für das Präsidentenamt kandidieren; sie akzeptiert das Urteil.",
    "sources": [
-    "France 24",
-    "ZDFheute",
-    "Deutsche Welle"
+    "NPR",
+    "Deutsche Welle",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261218-zelensky-accuses-trump-of-taking-russia-side-after-meeting-eu-chiefs"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/donbass-neitzel-ukraine-krieg-russland-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/möge-ein-wunder-geschehen-weihnachtsstimmung-in-der-ukraine/a-80242617?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 um 1,72 Prozent auf 6.051,28 Punkte. In den USA gewannen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 legte um 1,32 Prozent zu. Gold gab um 1,0 Prozent auf 3.697,20 US-Dollar nach, der Euro stieg um 0,59 Prozent auf 1,0735 US-Dollar.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX gewann 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 stieg um 1,72 Prozent. An der Wall Street zogen der S&P 500 mit 3,19 Prozent und der Nasdaq mit 4,14 Prozent kräftig an, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,31 Prozent auf 3.685,70 US-Dollar nach, der Euro stieg um 0,44 Prozent auf 1,0719 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -152,18 +132,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60553.93,
-   "change_pct": 1.32
+   "value": 60482.35,
+   "change_pct": 1.2
   },
   {
    "name": "Gold (USD)",
-   "value": 3697.2,
-   "change_pct": -1.0
+   "value": 3685.7,
+   "change_pct": -1.31
   },
   {
    "name": "EUR/USD",
-   "value": 1.0735,
-   "change_pct": 0.59
+   "value": 1.0719,
+   "change_pct": 0.44
   }
  ]
 }
