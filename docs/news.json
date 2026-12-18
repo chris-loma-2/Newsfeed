@@ -1,56 +1,43 @@
 {
- "updated": "2026-12-18T13:43:59+00:00",
+ "updated": "2026-12-18T15:30:19+00:00",
  "ai": true,
  "items": [
   {
    "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Zwölf der 16 Länder stimmten für eine Bund-Länder-Arbeitsgruppe, die prüfen soll, ob die Voraussetzungen für ein AfD-Verbotsverfahren vorliegen und wie ein solches ablaufen würde.",
+   "summary": "Zwölf von 16 Landesregierungen stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe. Sie soll prüfen, ob die Voraussetzungen für ein Verbot der in Teilen rechtsextremen AfD gegeben sind.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
-    "BBC World"
+    "Deutsche Welle",
+    "Tagesschau",
+    "BBC World",
+    "The Guardian"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
-    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1703638.html"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
-   "summary": "Nach dem Repräsentantenhaus hob auch der Senat Trumps Veto auf. Trump sagt, er habe \"nichts zu verbergen\"; Beobachter sehen den Rückhalt der Republikaner im Kongress bröckeln.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
     }
    ]
   },
   {
    "title": "Ukraine greift erneut die Krim-Brücke an",
-   "summary": "Der von Moskau eingesetzte Gouverneur Aksjonow meldet einen neuen ukrainischen Angriff auf die Brücke. Der Zugverkehr wurde zeitweise eingestellt, das Ausmaß der Schäden ist unklar.",
+   "summary": "Der russische Gouverneur Aksjonow meldet einen neuen Angriff auf die Krim-Brücke. Der Zugverkehr wurde zeitweise eingestellt, das Ausmaß der Schäden ist unklar.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
@@ -77,28 +64,29 @@
    ]
   },
   {
-   "title": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
-   "summary": "Internetanbieter müssen IP-Adressen ihrer Kunden künftig drei Monate lang speichern. Der Beschluss beendet einen jahrelangen politischen Streit um die Vorratsdatenspeicherung.",
+   "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
+   "summary": "Internetanbieter müssen künftig alle IP-Adressen drei Monate lang speichern. Zuvor wurde lange zwischen Ermittlerinteressen und Datenschutz gerungen.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1703640.html"
     }
    ]
   },
   {
-   "title": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-   "summary": "Ein Flüchtlingsboot ging kurz vor der Küste der italienischen Insel unter. Unter den Toten sind acht Frauen und sechs Kinder; 32 Menschen wurden gerettet, mehrere werden vermisst.",
+   "title": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa",
+   "summary": "Ein Flüchtlingsboot mit 49 Menschen an Bord, das aus Libyen aufgebrochen war, ist vor Lampedusa an Felsen gescheitert. Überwiegend Frauen und Kinder starben, 32 Menschen wurden gerettet.",
    "sources": [
     "Tagesschau",
+    "Al Jazeera",
     "BBC World"
    ],
    "links": [
@@ -107,33 +95,55 @@
      "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
     }
    ]
+  },
+  {
+   "title": "Untersuchung zum Anschlag am Bondi Beach: Juden in Australien weiter gefährdet",
+   "summary": "Eine Untersuchungskommission zum Angriff auf ein jüdisches Fest, bei dem zwei Täter 15 Menschen töteten, sieht Juden in Australien weiter in Gefahr. Zusätzliche Terrorabwehr hätte die Tat nicht verhindert.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    }
+   ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 0,52 Prozent auf 25.306,62 Punkte, der Euro Stoxx 50 um 0,45 Prozent. In den USA gewannen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold fiel um 1,97 Prozent auf 3.661,20 US-Dollar, der Euro gewann 0,3 Prozent auf 1,0704 US-Dollar.",
+ "markets_summary": "Die Aktienmärkte legten zu: Der DAX gewann 0,94 Prozent auf 25.411,74 Punkte, der Euro Stoxx 50 stieg um 0,88 Prozent. In den USA gingen der S&P 500 (+0,82 Prozent) und der Nasdaq (+0,79 Prozent) höher, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 2,14 Prozent auf 3.654,60 US-Dollar, der Euro blieb mit +0,05 Prozent bei 1,0677 US-Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25306.62,
-   "change_pct": 0.52
+   "value": 25411.74,
+   "change_pct": 0.94
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6078.39,
-   "change_pct": 0.45
+   "value": 6104.56,
+   "change_pct": 0.88
   },
   {
    "name": "S&P 500",
-   "value": 7196.6,
-   "change_pct": 3.19
+   "value": 7255.59,
+   "change_pct": 0.82
   },
   {
    "name": "Nasdaq",
-   "value": 24420.18,
-   "change_pct": 4.14
+   "value": 24612.96,
+   "change_pct": 0.79
   },
   {
    "name": "Nikkei 225",
@@ -142,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3661.2,
-   "change_pct": -1.97
+   "value": 3654.6,
+   "change_pct": -2.14
   },
   {
    "name": "EUR/USD",
-   "value": 1.0704,
-   "change_pct": 0.3
+   "value": 1.0677,
+   "change_pct": 0.05
   }
  ]
 }
