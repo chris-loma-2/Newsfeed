@@ -1,27 +1,63 @@
 {
- "updated": "2026-12-18T11:29:26+00:00",
+ "updated": "2026-12-18T13:43:59+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine greift erneut die Krim-Brücke an",
-   "summary": "Nach russischen Angaben hat die Ukraine die Brücke zur annektierten Krim erneut angegriffen. Der Verkehr, darunter der Zugverkehr, wurde zeitweise eingestellt. Russland meldet 341 abgefangene Drohnen.",
+   "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+   "summary": "Zwölf der 16 Länder stimmten für eine Bund-Länder-Arbeitsgruppe, die prüfen soll, ob die Voraussetzungen für ein AfD-Verbotsverfahren vorliegen und wie ein solches ablaufen würde.",
    "sources": [
-    "Al Jazeera",
     "Tagesschau",
-    "Deutsche Welle",
-    "BBC World",
-    "The Guardian",
-    "France 24"
+    "ZDFheute",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
     },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Nach dem Repräsentantenhaus hob auch der Senat Trumps Veto auf. Trump sagt, er habe \"nichts zu verbergen\"; Beobachter sehen den Rückhalt der Republikaner im Kongress bröckeln.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine greift erneut die Krim-Brücke an",
+   "summary": "Der von Moskau eingesetzte Gouverneur Aksjonow meldet einen neuen ukrainischen Angriff auf die Brücke. Der Zugverkehr wurde zeitweise eingestellt, das Ausmaß der Schäden ist unklar.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
@@ -35,115 +71,59 @@
      "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz",
-   "summary": "Nach dem Repräsentantenhaus hat auch der Senat Trumps Veto gekippt. Trump sagt, er habe nichts zu verbergen; Beobachter sehen einen seltenen Bruch republikanischer Loyalität.",
+   "title": "Bundestag beschließt dreimonatige Speicherpflicht für IP-Adressen",
+   "summary": "Internetanbieter müssen IP-Adressen ihrer Kunden künftig drei Monate lang speichern. Der Beschluss beendet einen jahrelangen politischen Streit um die Vorratsdatenspeicherung.",
    "sources": [
-    "Deutsche Welle",
     "Tagesschau",
-    "BBC World",
-    "France 24",
-    "NPR"
+    "ZDFheute"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/bundestag-ip-adressdatenspeicherung-100.html"
     },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/trump-gets-a-triple-whammy-in-congress-and-loses-a-whip-grip-on-republican-party"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief"
-    }
-   ]
-  },
-  {
-   "title": "Bundesrat setzt Arbeitsgruppe zu AfD-Verbotsverfahren ein",
-   "summary": "Der Bundesrat hat eine Bund-Länder-Arbeitsgruppe beschlossen, die den rechtlichen Umgang mit der AfD und ein mögliches Verbotsverfahren prüfen soll. Der Vorstoß der Länder ist umstritten.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html"
     }
    ]
   },
   {
-   "title": "Untersuchung zu Bondi-Anschlag: Jüdische Australier weiter gefährdet",
-   "summary": "Eine Untersuchungskommission sieht kein Versagen der Geheimdienste vor dem Anschlag, bei dem 15 Menschen starben. Sie warnt vor fortbestehender Gefahr für Juden und empfiehlt umfassende Maßnahmen gegen Antisemitismus.",
+   "title": "Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
+   "summary": "Ein Flüchtlingsboot ging kurz vor der Küste der italienischen Insel unter. Unter den Toten sind acht Frauen und sechs Kinder; 32 Menschen wurden gerettet, mehrere werden vermisst.",
    "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
-    }
-   ]
-  },
-  {
-   "title": "Bank of Japan hebt Leitzins auf 1,5 Prozent an",
-   "summary": "Die japanische Notenbank erhöhte den Leitzins zum dritten Mal in diesem Jahr auf den höchsten Stand seit 1995. Genannt werden Inflation, höhere Energiekosten und der KI-Boom.",
-   "sources": [
-    "Al Jazeera",
+    "Tagesschau",
     "BBC World"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigen sich am Freitag überwiegend im Plus: Der DAX legt um 0,6 Prozent auf 25.325,9 Punkte zu, der Euro Stoxx 50 um 0,5 Prozent. An der Wall Street gewinnen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 steigt um 1,2 Prozent. Gold gibt um 1,8 Prozent auf 3.667,5 US-Dollar nach, der Euro legt um 0,43 Prozent auf 1,0718 US-Dollar zu.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 0,52 Prozent auf 25.306,62 Punkte, der Euro Stoxx 50 um 0,45 Prozent. In den USA gewannen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold fiel um 1,97 Prozent auf 3.661,20 US-Dollar, der Euro gewann 0,3 Prozent auf 1,0704 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25325.9,
-   "change_pct": 0.6
+   "value": 25306.62,
+   "change_pct": 0.52
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6081.38,
-   "change_pct": 0.5
+   "value": 6078.39,
+   "change_pct": 0.45
   },
   {
    "name": "S&P 500",
@@ -162,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3667.5,
-   "change_pct": -1.8
+   "value": 3661.2,
+   "change_pct": -1.97
   },
   {
    "name": "EUR/USD",
-   "value": 1.0718,
-   "change_pct": 0.43
+   "value": 1.0704,
+   "change_pct": 0.3
   }
  ]
 }
