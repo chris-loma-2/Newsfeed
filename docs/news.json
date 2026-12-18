@@ -1,20 +1,21 @@
 {
- "updated": "2026-12-18T19:36:38+00:00",
+ "updated": "2026-12-18T21:25:48+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Bundesrat setzt Arbeitsgruppe zur Prüfung eines AfD-Verbots durch",
-   "summary": "Zwölf von 16 Ländern stimmten im Bundesrat für eine Arbeitsgruppe, die die Möglichkeit eines AfD-Verbotsverfahrens prüfen soll. Innenminister Dobrindt will sie offenbar nicht einberufen.",
+   "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
+   "summary": "Zwölf von 16 Ländern stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ein mögliches AfD-Verbot prüfen soll. Innenminister Dobrindt will sie offenbar nicht einberufen.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle",
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -27,23 +28,22 @@
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-thiele-arbeitsgruppe-100.html"
     }
    ]
   },
   {
    "title": "US-Kongress kippt Trumps Veto zu den Epstein-Akten",
-   "summary": "Der Kongress hat Trumps Veto gegen ein Gesetz zur Freigabe weiterer Epstein-Unterlagen überstimmt. Trump sagt, er habe \"nichts zu verbergen\".",
+   "summary": "In einer historischen Abstimmung überstimmte der Kongress das Veto des Präsidenten. Das Transparenz-Gesetz soll die Freigabe weiterer Unterlagen im Fall Epstein erzwingen.",
    "sources": [
-    "France 24",
     "Deutsche Welle",
     "NPR",
     "ZDFheute"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
@@ -54,36 +54,13 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/zdfheute-live/epstein-veto-trump-niederlage-video-100.html"
+     "url": "https://www.zdfheute.de/video/politik-trump-epstein-veto-kongress-mima-100.html"
     }
    ]
   },
   {
-   "title": "Ukraine greift erneut die Krim-Brücke an",
-   "summary": "Russland meldet einen neuen ukrainischen Angriff auf die Brücke zur Krim. Der Zugverkehr wurde vorübergehend eingestellt, das Ausmaß der Schäden ist unklar.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Ilse Aigner für das Amt der Bundespräsidentin vorgeschlagen",
-   "summary": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner als Nachfolgerin von Steinmeier vorgeschlagen. Die Linke nominiert Seda Basay-Yildiz.",
+   "title": "Ilse Aigner als Nachfolgerin Steinmeiers für das Bundespräsidentenamt nominiert",
+   "summary": "Union, SPD und Grüne schlagen Bayerns Landtagspräsidentin Ilse Aigner offiziell als Bundespräsidentin vor. Die Linke nominiert Seda Basay-Yildiz.",
    "sources": [
     "Tagesschau"
    ],
@@ -95,20 +72,38 @@
    ]
   },
   {
-   "title": "Bund steigt mit 50 Prozent beim Panzerbauer KNDS ein",
-   "summary": "Der milliardenschwere Einstieg des Bundes bei KNDS ist abgeschlossen. Deutschland und Frankreich halten künftig gleich viele Anteile.",
+   "title": "Bundestag beschließt IP-Speicherung und Reservestärkungsgesetz",
+   "summary": "Internetanbieter müssen IP-Adressen der Kundengeräte künftig drei Monate speichern. Reservisten und Arbeitgeber können den Dienst nur noch in Sonderfällen ablehnen.",
    "sources": [
     "Tagesschau"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine greift erneut Krim-Brücke an, Russland meldet Zugausfälle",
+   "summary": "Russland meldet einen neuen Angriff der Ukraine auf die Krim-Brücke. Der Zugverkehr wurde zeitweise ausgesetzt, das Ausmaß der Schäden ist unklar.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten am Berichtstag deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,32 Prozent und der Nasdaq 1,49 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,78 Prozent auf 3.668,10 US-Dollar nach, der Euro notierte mit 1,0688 US-Dollar leicht fester (+0,15 Prozent).",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. An der Wall Street gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,72 Prozent auf 3.670,30 US-Dollar nach, der Euro notierte mit 1,0668 US-Dollar nahezu unverändert (-0,03 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -122,13 +117,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7291.67,
-   "change_pct": 1.32
+   "value": 7301.33,
+   "change_pct": 1.46
   },
   {
    "name": "Nasdaq",
-   "value": 24783.67,
-   "change_pct": 1.49
+   "value": 24888.18,
+   "change_pct": 1.92
   },
   {
    "name": "Nikkei 225",
@@ -137,13 +132,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3668.1,
-   "change_pct": -1.78
+   "value": 3670.3,
+   "change_pct": -1.72
   },
   {
    "name": "EUR/USD",
-   "value": 1.0688,
-   "change_pct": 0.15
+   "value": 1.0668,
+   "change_pct": -0.03
   }
  ]
 }
