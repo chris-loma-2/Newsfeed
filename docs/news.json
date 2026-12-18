@@ -1,15 +1,14 @@
 {
- "updated": "2026-12-18T07:53:18+00:00",
+ "updated": "2026-12-18T09:38:49+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress überstimmt Trumps Veto gegen zweites Epstein-Transparenzgesetz",
-   "summary": "Repräsentantenhaus und Senat haben Trumps Veto mit Zweidrittelmehrheit überstimmt, das Gesetz ist damit in Kraft. Trump erklärt, er habe \"nichts zu verbergen\".",
+   "title": "Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Repräsentantenhaus und Senat haben Trumps Veto mit Zweidrittelmehrheit überstimmt, das Epstein-Gesetz ist damit in Kraft. Trump erklärt, er habe \"nichts zu verbergen\".",
    "sources": [
     "NPR",
-    "Deutsche Welle",
-    "Tagesschau",
     "BBC World",
+    "Deutsche Welle",
     "France 24"
    ],
    "links": [
@@ -18,16 +17,12 @@
      "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/trump-epstein-veto-102.html"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
@@ -36,26 +31,36 @@
    ]
   },
   {
-   "title": "Bundesrat berät über Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Zehn Bundesländer wollen eine Bund-Länder-Arbeitsgruppe einsetzen, die die rechtlichen Voraussetzungen und Erfolgsaussichten eines AfD-Verbotsverfahrens prüft. Der Vorstoß ist umstritten.",
+   "title": "Ukraine greift erneut Krim-Brücke an",
+   "summary": "Nach Angaben des von Moskau eingesetzten Gouverneurs Aksjonow hat die Ukraine die Brücke zur Krim erneut angegriffen. Der Verkehr wurde eingestellt, das Ausmaß der Schäden ist unklar.",
    "sources": [
     "Tagesschau",
-    "ZDFheute"
+    "Deutsche Welle",
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
     }
    ]
   },
   {
-   "title": "EU verhängt Rekordstrafe von 1,9 Milliarden Euro gegen TikTok",
-   "summary": "Die EU-Kommission bestraft TikTok wegen suchtfördernder Designelemente und fordert Änderungen wie das Entfernen des endlosen Scrollens. Bis Mai muss ein Aktionsplan vorliegen.",
+   "title": "EU verhängt Rekordstrafe gegen TikTok wegen suchtfördernden Designs",
+   "summary": "Die EU-Kommission verhängt gegen TikTok eine Rekordstrafe von 1,9 Milliarden Euro und fordert, suchtfördernde Elemente wie endloses Scrollen zu entfernen.",
    "sources": [
     "NPR",
     "Deutsche Welle"
@@ -72,53 +77,53 @@
    ]
   },
   {
-   "title": "Bundestag beschließt Stärkung der Bundeswehr-Reserve",
-   "summary": "Reservisten können künftig zu Wehrübungen verpflichtet werden. Der Bundestag verabschiedete dazu ein Gesetz zur Stärkung der Reserve.",
+   "title": "Bundesrat berät über Arbeitsgruppe zu AfD-Verbotsverfahren",
+   "summary": "Der Bundesrat befasst sich mit dem Antrag auf eine Bund-Länder-Arbeitsgruppe, die die rechtlichen Voraussetzungen eines AfD-Verbotsverfahrens prüfen soll. Der Vorstoß der Länder ist umstritten.",
    "sources": [
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/reservisten-wehruebungen-100.html"
+     "url": "https://www.tagesschau.de/video/video-1703380.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
     }
    ]
   },
   {
-   "title": "Philippinen: Vizepräsidentin Sara Duterte des Amtes enthoben",
-   "summary": "Der Senat befand Duterte als Impeachment-Gericht der unerklärlichen Bereicherung für schuldig. Damit darf sie 2028 nicht für das Präsidentenamt kandidieren; sie akzeptiert das Urteil.",
+   "title": "Bank of Japan erhöht Leitzins auf 1,5 Prozent",
+   "summary": "Die japanische Zentralbank hebt den Leitzins zum dritten Mal in diesem Jahr an, auf 1,5 Prozent. Das ist der höchste Stand seit 1995 und die meisten Erhöhungen in einem Jahr seit 1989.",
    "sources": [
-    "NPR",
-    "Deutsche Welle",
+    "Al Jazeera",
     "BBC World"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/philippinen-vizepräsidentin-duterte-des-amtes-enthoben/a-80250927?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/18/japan-hikes-interest-rates-to-highest-level-since-1995?traffic_source=rss"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6e9kkejj9gzo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c5y4jj91yrlyo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX gewann 1,42 Prozent auf 25.175,51 Punkte, der Euro Stoxx 50 stieg um 1,72 Prozent. An der Wall Street zogen der S&P 500 mit 3,19 Prozent und der Nasdaq mit 4,14 Prozent kräftig an, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,31 Prozent auf 3.685,70 US-Dollar nach, der Euro stieg um 0,44 Prozent auf 1,0719 US-Dollar.",
+ "markets_summary": "Die Börsen zeigten sich überwiegend im Plus: Der DAX legte 0,48 Prozent auf 25.295,77 Punkte zu, der Euro Stoxx 50 gewann 0,4 Prozent. In den USA stiegen der S&P 500 um 3,19 Prozent und der Nasdaq um 4,14 Prozent, der Nikkei 225 gewann 1,2 Prozent. Gold gab um 1,72 Prozent auf 3.670,40 US-Dollar nach, der Euro stieg um 0,5 Prozent auf 1,0725 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25175.51,
-   "change_pct": 1.42
+   "value": 25295.77,
+   "change_pct": 0.48
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6051.28,
-   "change_pct": 1.72
+   "value": 6075.48,
+   "change_pct": 0.4
   },
   {
    "name": "S&P 500",
@@ -137,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3685.7,
-   "change_pct": -1.31
+   "value": 3670.4,
+   "change_pct": -1.72
   },
   {
    "name": "EUR/USD",
-   "value": 1.0719,
-   "change_pct": 0.44
+   "value": 1.0725,
+   "change_pct": 0.5
   }
  ]
 }
