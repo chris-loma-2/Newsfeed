@@ -1,14 +1,43 @@
 {
- "updated": "2026-12-18T17:27:22+00:00",
+ "updated": "2026-12-18T19:36:38+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress überstimmt Trumps Veto zu den Epstein-Akten",
-   "summary": "Der Kongress hat in einer historischen Abstimmung Trumps Veto gegen ein Gesetz gekippt, das die Veröffentlichung weiterer Epstein-Unterlagen erzwingt. Trump erklärt, er habe \"nichts zu verbergen\".",
+   "title": "Bundesrat setzt Arbeitsgruppe zur Prüfung eines AfD-Verbots durch",
+   "summary": "Zwölf von 16 Ländern stimmten im Bundesrat für eine Arbeitsgruppe, die die Möglichkeit eines AfD-Verbotsverfahrens prüfen soll. Innenminister Dobrindt will sie offenbar nicht einberufen.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle",
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/afd-pruefverfahren-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+    }
+   ]
+  },
+  {
+   "title": "US-Kongress kippt Trumps Veto zu den Epstein-Akten",
+   "summary": "Der Kongress hat Trumps Veto gegen ein Gesetz zur Freigabe weiterer Epstein-Unterlagen überstimmt. Trump sagt, er habe \"nichts zu verbergen\".",
    "sources": [
     "France 24",
     "Deutsche Welle",
-    "NPR"
+    "NPR",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -22,40 +51,52 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/zdfheute-live/epstein-veto-trump-niederlage-video-100.html"
     }
    ]
   },
   {
-   "title": "Bundesrat stimmt für Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Zwölf von 16 Landesregierungen votierten im Bundesrat für eine Arbeitsgruppe, die prüfen soll, ob ein Verbot der in Teilen rechtsextremen AfD verfassungsrechtlich möglich wäre.",
+   "title": "Ukraine greift erneut die Krim-Brücke an",
+   "summary": "Russland meldet einen neuen ukrainischen Angriff auf die Brücke zur Krim. Der Zugverkehr wurde vorübergehend eingestellt, das Ausmaß der Schäden ist unklar.",
    "sources": [
-    "Deutsche Welle",
-    "Tagesschau",
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1703684.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Bund steigt mit 50 Prozent bei Panzerbauer KNDS ein",
-   "summary": "Der milliardenschwere Einstieg des Bundes beim Panzerbauer KNDS ist abgeschlossen. Deutschland und Frankreich halten künftig gleich viele Anteile.",
+   "title": "Ilse Aigner für das Amt der Bundespräsidentin vorgeschlagen",
+   "summary": "Die Spitzen von Union, SPD und Grünen haben Bayerns Landtagspräsidentin Ilse Aigner als Nachfolgerin von Steinmeier vorgeschlagen. Die Linke nominiert Seda Basay-Yildiz.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Bund steigt mit 50 Prozent beim Panzerbauer KNDS ein",
+   "summary": "Der milliardenschwere Einstieg des Bundes bei KNDS ist abgeschlossen. Deutschland und Frankreich halten künftig gleich viele Anteile.",
    "sources": [
     "Tagesschau"
    ],
@@ -65,60 +106,9 @@
      "url": "https://www.tagesschau.de/wirtschaft/verteidigung-bund-einstieg-knds-100.html"
     }
    ]
-  },
-  {
-   "title": "Ukraine greift erneut die Krim-Brücke an",
-   "summary": "Nach russischen Angaben hat die Ukraine die Brücke zur Krim erneut angegriffen. Der Zugverkehr wurde vorübergehend gestoppt, das Ausmaß der Schäden ist unklar.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Mindestens 15 Tote bei Bootsunglück vor Lampedusa",
-   "summary": "Ein Flüchtlingsboot mit 49 Menschen an Bord, das aus Libyen aufgebrochen war, ist vor Lampedusa an Felsen zerschellt. Mindestens 15 Frauen und Kinder starben, 32 wurden gerettet, einige gelten als vermisst.",
-   "sources": [
-    "Tagesschau",
-    "France 24",
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/bootsunglueck-lampdeusa-mehrere-tote-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,67 Prozent und der Nasdaq 1,68 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,86 Prozent auf 3.665,30 US-Dollar, der Euro stieg leicht um 0,14 Prozent auf 1,0687 US-Dollar.",
+ "markets_summary": "Die Börsen legten am Berichtstag deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,32 Prozent und der Nasdaq 1,49 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,78 Prozent auf 3.668,10 US-Dollar nach, der Euro notierte mit 1,0688 US-Dollar leicht fester (+0,15 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -132,13 +122,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7316.72,
-   "change_pct": 1.67
+   "value": 7291.67,
+   "change_pct": 1.32
   },
   {
    "name": "Nasdaq",
-   "value": 24830.88,
-   "change_pct": 1.68
+   "value": 24783.67,
+   "change_pct": 1.49
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3665.3,
-   "change_pct": -1.86
+   "value": 3668.1,
+   "change_pct": -1.78
   },
   {
    "name": "EUR/USD",
-   "value": 1.0687,
-   "change_pct": 0.14
+   "value": 1.0688,
+   "change_pct": 0.15
   }
  ]
 }
