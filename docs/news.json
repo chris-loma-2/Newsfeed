@@ -1,45 +1,23 @@
 {
- "updated": "2026-12-18T09:38:49+00:00",
+ "updated": "2026-12-18T11:29:26+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
-   "summary": "Repräsentantenhaus und Senat haben Trumps Veto mit Zweidrittelmehrheit überstimmt, das Epstein-Gesetz ist damit in Kraft. Trump erklärt, er habe \"nichts zu verbergen\".",
+   "title": "Ukraine greift erneut die Krim-Brücke an",
+   "summary": "Nach russischen Angaben hat die Ukraine die Brücke zur annektierten Krim erneut angegriffen. Der Verkehr, darunter der Zugverkehr, wurde zeitweise eingestellt. Russland meldet 341 abgefangene Drohnen.",
    "sources": [
-    "NPR",
-    "BBC World",
-    "Deutsche Welle",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine greift erneut Krim-Brücke an",
-   "summary": "Nach Angaben des von Moskau eingesetzten Gouverneurs Aksjonow hat die Ukraine die Brücke zur Krim erneut angegriffen. Der Verkehr wurde eingestellt, das Ausmaß der Schäden ist unklar.",
-   "sources": [
+    "Al Jazeera",
     "Tagesschau",
     "Deutsche Welle",
     "BBC World",
+    "The Guardian",
     "France 24"
    ],
    "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/18/ukraine-strikes-key-bridge-that-connects-russia-with-crimea?traffic_source=rss"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-krimbruecke-104.html"
@@ -53,50 +31,92 @@
      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261218-live-ukraine-attacks-russia-bridge-crimea-moscow-installed-official-says"
     }
    ]
   },
   {
-   "title": "EU verhängt Rekordstrafe gegen TikTok wegen suchtfördernden Designs",
-   "summary": "Die EU-Kommission verhängt gegen TikTok eine Rekordstrafe von 1,9 Milliarden Euro und fordert, suchtfördernde Elemente wie endloses Scrollen zu entfernen.",
+   "title": "Kongress überstimmt Trumps Veto beim Epstein-Gesetz",
+   "summary": "Nach dem Repräsentantenhaus hat auch der Senat Trumps Veto gekippt. Trump sagt, er habe nichts zu verbergen; Beobachter sehen einen seltenen Bruch republikanischer Loyalität.",
    "sources": [
-    "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Tagesschau",
+    "BBC World",
+    "France 24",
+    "NPR"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
-    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/eu-verhängt-milliardenstrafe-gegen-tiktok/a-80255042?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/trump-scheitert-mit-veto-gegen-epstein-gesetz/a-80247769?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-gets-a-triple-whammy-in-congress-and-loses-a-whip-grip-on-republican-party"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief"
     }
    ]
   },
   {
-   "title": "Bundesrat berät über Arbeitsgruppe zu AfD-Verbotsverfahren",
-   "summary": "Der Bundesrat befasst sich mit dem Antrag auf eine Bund-Länder-Arbeitsgruppe, die die rechtlichen Voraussetzungen eines AfD-Verbotsverfahrens prüfen soll. Der Vorstoß der Länder ist umstritten.",
+   "title": "Bundesrat setzt Arbeitsgruppe zu AfD-Verbotsverfahren ein",
+   "summary": "Der Bundesrat hat eine Bund-Länder-Arbeitsgruppe beschlossen, die den rechtlichen Umgang mit der AfD und ein mögliches Verbotsverfahren prüfen soll. Der Vorstoß der Länder ist umstritten.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1703380.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/bundesrat-afd-verbot-pruefverfahren-beschluss-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-bundesrat-bundeslaender-initiative-verbotsverfahren-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/faq-afd-verbot-bundesrat-100.html"
     }
    ]
   },
   {
-   "title": "Bank of Japan erhöht Leitzins auf 1,5 Prozent",
-   "summary": "Die japanische Zentralbank hebt den Leitzins zum dritten Mal in diesem Jahr an, auf 1,5 Prozent. Das ist der höchste Stand seit 1995 und die meisten Erhöhungen in einem Jahr seit 1989.",
+   "title": "Untersuchung zu Bondi-Anschlag: Jüdische Australier weiter gefährdet",
+   "summary": "Eine Untersuchungskommission sieht kein Versagen der Geheimdienste vor dem Anschlag, bei dem 15 Menschen starben. Sie warnt vor fortbestehender Gefahr für Juden und empfiehlt umfassende Maßnahmen gegen Antisemitismus.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/juden-in-australien-fortbestehend-in-gefahr/a-80261115?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261218-jewish-australians-still-at-risk-after-bondi-attacks-inquiry-finds"
+    }
+   ]
+  },
+  {
+   "title": "Bank of Japan hebt Leitzins auf 1,5 Prozent an",
+   "summary": "Die japanische Notenbank erhöhte den Leitzins zum dritten Mal in diesem Jahr auf den höchsten Stand seit 1995. Genannt werden Inflation, höhere Energiekosten und der KI-Boom.",
    "sources": [
     "Al Jazeera",
     "BBC World"
@@ -113,17 +133,17 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich überwiegend im Plus: Der DAX legte 0,48 Prozent auf 25.295,77 Punkte zu, der Euro Stoxx 50 gewann 0,4 Prozent. In den USA stiegen der S&P 500 um 3,19 Prozent und der Nasdaq um 4,14 Prozent, der Nikkei 225 gewann 1,2 Prozent. Gold gab um 1,72 Prozent auf 3.670,40 US-Dollar nach, der Euro stieg um 0,5 Prozent auf 1,0725 US-Dollar.",
+ "markets_summary": "Die Börsen zeigen sich am Freitag überwiegend im Plus: Der DAX legt um 0,6 Prozent auf 25.325,9 Punkte zu, der Euro Stoxx 50 um 0,5 Prozent. An der Wall Street gewinnen der S&P 500 3,19 Prozent und der Nasdaq 4,14 Prozent, der Nikkei 225 steigt um 1,2 Prozent. Gold gibt um 1,8 Prozent auf 3.667,5 US-Dollar nach, der Euro legt um 0,43 Prozent auf 1,0718 US-Dollar zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25295.77,
-   "change_pct": 0.48
+   "value": 25325.9,
+   "change_pct": 0.6
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6075.48,
-   "change_pct": 0.4
+   "value": 6081.38,
+   "change_pct": 0.5
   },
   {
    "name": "S&P 500",
@@ -142,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3670.4,
-   "change_pct": -1.72
+   "value": 3667.5,
+   "change_pct": -1.8
   },
   {
    "name": "EUR/USD",
-   "value": 1.0725,
-   "change_pct": 0.5
+   "value": 1.0718,
+   "change_pct": 0.43
   }
  ]
 }
