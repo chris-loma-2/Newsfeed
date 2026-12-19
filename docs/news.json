@@ -1,33 +1,56 @@
 {
- "updated": "2026-12-18T21:25:48+00:00",
+ "updated": "2026-12-19T05:26:43+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Bundesrat beschließt Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Zwölf von 16 Ländern stimmten im Bundesrat für eine Bund-Länder-Arbeitsgruppe, die ein mögliches AfD-Verbot prüfen soll. Innenminister Dobrindt will sie offenbar nicht einberufen.",
+   "title": "Kongress überstimmt Trumps Veto zum Epstein-Gesetz",
+   "summary": "Der US-Kongress hat Trumps Veto gegen das Gesetz zur Freigabe weiterer Epstein-Akten deutlich überstimmt. Die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
    "sources": [
-    "Tagesschau",
+    "France 24",
     "Deutsche Welle",
+    "ZDFheute",
     "BBC World",
-    "The Guardian",
-    "ZDFheute"
+    "NPR"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-pruefverfahren-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
     },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+    }
+   ]
+  },
+  {
+   "title": "Bundesrat will Prüfung eines AfD-Verbotsverfahrens",
+   "summary": "Der Bundesrat votiert für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots. Zwölf von 16 Landesregierungen stimmten dafür.",
+   "sources": [
+    "Deutsche Welle",
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/18/german-states-working-group-ban-the-afd"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html"
     },
     {
      "source": "ZDFheute",
@@ -36,57 +59,54 @@
    ]
   },
   {
-   "title": "US-Kongress kippt Trumps Veto zu den Epstein-Akten",
-   "summary": "In einer historischen Abstimmung überstimmte der Kongress das Veto des Präsidenten. Das Transparenz-Gesetz soll die Freigabe weiterer Unterlagen im Fall Epstein erzwingen.",
+   "title": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
+   "summary": "Ein Bundesgericht in New York hat Luigi Mangione für die Tötung des UnitedHealthcare-Chefs Brian Thompson zu mehr als 35 Jahren Haft verurteilt. Er entschuldigte sich vor der Strafverkündung.",
    "sources": [
-    "Deutsche Welle",
-    "NPR",
-    "ZDFheute"
+    "Tagesschau",
+    "BBC World",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/luigi-mangione-haft-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
+    }
+   ]
+  },
+  {
+   "title": "Zehn Jahre nach dem Anschlag am Breitscheidplatz",
+   "summary": "Der islamistische Anschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben, es gab Dutzende Verletzte.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-trump-epstein-veto-kongress-mima-100.html"
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ilse Aigner als Nachfolgerin Steinmeiers für das Bundespräsidentenamt nominiert",
-   "summary": "Union, SPD und Grüne schlagen Bayerns Landtagspräsidentin Ilse Aigner offiziell als Bundespräsidentin vor. Die Linke nominiert Seda Basay-Yildiz.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/aigner-kandidatur-bundespraesidentin-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Bundestag beschließt IP-Speicherung und Reservestärkungsgesetz",
-   "summary": "Internetanbieter müssen IP-Adressen der Kundengeräte künftig drei Monate speichern. Reservisten und Arbeitgeber können den Dienst nur noch in Sonderfällen ablehnen.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1703856.html"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine greift erneut Krim-Brücke an, Russland meldet Zugausfälle",
-   "summary": "Russland meldet einen neuen Angriff der Ukraine auf die Krim-Brücke. Der Zugverkehr wurde zeitweise ausgesetzt, das Ausmaß der Schäden ist unklar.",
+   "title": "Ukraine greift erneut Krim-Brücke an",
+   "summary": "Laut russischen Angaben hat die Ukraine die Brücke zur Krim erneut angegriffen. Der Zugverkehr wurde zeitweise eingestellt, das Ausmaß der Schäden ist unklar.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -103,7 +123,7 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. An der Wall Street gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,72 Prozent auf 3.670,30 US-Dollar nach, der Euro notierte mit 1,0668 US-Dollar nahezu unverändert (-0,03 Prozent).",
+ "markets_summary": "Die Börsen zeigten sich fester: Der DAX legte um 1,15 Prozent auf 25.464,88 Punkte zu, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 stieg um 1,2 Prozent. Gold gab um 1,59 Prozent auf 3.675,10 US-Dollar nach, der Euro verlor 0,57 Prozent auf 1,0669 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -132,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3670.3,
-   "change_pct": -1.72
+   "value": 3675.1,
+   "change_pct": -1.59
   },
   {
    "name": "EUR/USD",
-   "value": 1.0668,
-   "change_pct": -0.03
+   "value": 1.0669,
+   "change_pct": -0.57
   }
  ]
 }
