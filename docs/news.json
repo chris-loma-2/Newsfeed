@@ -1,47 +1,20 @@
 {
- "updated": "2026-12-19T07:41:02+00:00",
+ "updated": "2026-12-19T09:28:45+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Bundesrat will mögliches AfD-Verbotsverfahren prüfen lassen",
-   "summary": "Zwölf von 16 Landesregierungen stimmten im Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verfahrens. Hamburgs Bürgermeister Tschentscher nennt das ein starkes Signal an die Bundesregierung.",
+   "title": "US-Kongress überstimmt Trumps Veto zu den Epstein-Files",
+   "summary": "Der Kongress hat in einer historischen Abstimmung Trumps Veto gegen das Transparenzgesetz gekippt. Die Veröffentlichung weiterer Dokumente könnte sich laut Juristen verzögern, da die Regierung rechtlich dagegen vorgehen will.",
    "sources": [
     "Deutsche Welle",
-    "Tagesschau",
+    "NPR",
+    "BBC World",
     "ZDFheute"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1703910.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/faktencheck-siegmund-rede-bundesrat-100.html"
-    }
-   ]
-  },
-  {
-   "title": "US-Kongress kippt Trumps Veto zum Epstein-Gesetz",
-   "summary": "Der Kongress hat Trumps Veto gegen das Gesetz zur Freigabe weiterer Epstein-Unterlagen überstimmt. Die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
-   "sources": [
-    "Deutsche Welle",
-    "ZDFheute",
-    "NPR",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html"
     },
     {
      "source": "NPR",
@@ -50,35 +23,16 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Breitscheidplatz",
-   "summary": "Beim islamistischen Anschlag auf den Weihnachtsmarkt 2016 starben 13 Menschen, 67 wurden verletzt. Hinterbliebene fühlen sich beim Gedenken übergangen, eine Serie beleuchtet das Behördenversagen.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html"
+     "url": "https://www.zdfheute.de/video/politik-trump-epstein-veto-kongress-mima-100.html"
     }
    ]
   },
   {
-   "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
-   "summary": "Ein Bundesgericht in New York verurteilte Luigi Mangione wegen der Tötung von UnitedHealthcare-Chef Brian Thompson 2024 zu mehr als 35 Jahren Haft. Die Familie sagte unter Tränen aus, Mangione entschuldigte sich.",
+   "title": "Luigi Mangione wegen Mordes an Versicherungschef zu 35 Jahren Haft verurteilt",
+   "summary": "Ein Bundesgericht in New York hat Luigi Mangione rund zwei Jahre nach dem Mord an UnitedHealthcare-Chef Brian Thompson zu mehr als 35 Jahren Gefängnis verurteilt.",
    "sources": [
     "Tagesschau",
     "BBC World",
@@ -91,7 +45,7 @@
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
@@ -100,25 +54,56 @@
    ]
   },
   {
-   "title": "Ukraine greift erneut Krim-Brücke an, Russland meldet Zugausfälle",
-   "summary": "Laut dem russisch eingesetzten Gouverneur Aksjonow wurde die Krim-Brücke erneut angegriffen. Der Zugverkehr wurde zeitweise ausgesetzt, das Ausmaß der Schäden ist unklar.",
+   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Breitscheidplatz",
+   "summary": "Der islamistische Anschlag auf den Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben, 67 wurden verletzt; Tatwaffe war ein gestohlener Lastwagen.",
    "sources": [
-    "Deutsche Welle",
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe im Schwarzen Meer vor",
+   "summary": "Vor der Küste Rumäniens sollen laut Bukarest drei Schiffe mit Drohnen angegriffen worden sein. Zuvor gab es im Schwarzen Meer wiederholt Attacken auf Schiffe. Russland meldet zudem einen ukrainischen Schlag auf die Krim-Brücke.",
+   "sources": [
+    "Tagesschau",
     "BBC World"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     }
    ]
+  },
+  {
+   "title": "Israel startet großangelegten Militäreinsatz im Westjordanland",
+   "summary": "Israelische Truppen führen Razzien im gesamten besetzten Westjordanland durch und schränken die Bewegungsfreiheit von über zwei Millionen Menschen ein. Die Armee nennt unspezifische Sicherheitsbedrohungen.",
+   "sources": [
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
+    }
+   ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent auf 3.677,90 US-Dollar nach, der Euro schwächte sich um 0,57 Prozent auf 1,0669 US-Dollar ab.",
+ "markets_summary": "Die Börsen legten am Berichtstag deutlich zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %, der S&P 500 um 1,46 % und der Nasdaq um 1,92 %. Auch der Nikkei 225 gewann 1,2 %. Gold gab um 1,52 % nach, der Euro verlor 0,57 % gegenüber dem US-Dollar und notierte bei 1,0669.",
  "markets": [
   {
    "name": "DAX",
