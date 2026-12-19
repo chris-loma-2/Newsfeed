@@ -1,10 +1,33 @@
 {
- "updated": "2026-12-19T13:32:04+00:00",
+ "updated": "2026-12-19T15:24:41+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt: Gedenken und Sicherheitslage",
-   "summary": "Der Anschlag von 2016 forderte 13 Tote und 67 Verletzte. Hinterbliebene fühlen sich beim Gedenken übergangen. Die Berliner Polizei nahm vorsorglich einen islamistischen Gefährder fest.",
+   "title": "Rumänien und EU werfen Russland Drohnenangriffe auf Handelsschiffe vor",
+   "summary": "Vor Rumäniens Küste im Schwarzen Meer sollen drei Frachtschiffe mit Drohnen angegriffen worden sein. Rumänien macht Russland verantwortlich, EU-Ratspräsident Costa verurteilt die Angriffe.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+    }
+   ]
+  },
+  {
+   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt",
+   "summary": "Am Breitscheidplatz starben 13 Menschen, 67 wurden verletzt. Hinterbliebene fühlen sich beim Gedenken teils übergangen. Zugleich nahm die Berliner Polizei einen islamistischen Gefährder vorsorglich fest.",
    "sources": [
     "Deutsche Welle",
     "ZDFheute",
@@ -17,42 +40,20 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html"
+     "url": "https://www.zdfheute.de/video/jahrestag-terroranschlag-berlin-weihnachtsmarkt-video-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1704062.html"
+     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html"
     }
    ]
   },
   {
-   "title": "USA genehmigen Waffenverkäufe an Israel, Trump droht Südkorea mit Truppenabzug",
-   "summary": "Washington treibt Waffenverkäufe an Israel im Wert von rund 7 Milliarden Dollar voran; eine Senatorin sieht das Parlament übergangen. Trump droht Südkorea mit Truppenabzug, falls das Handelsdefizit nicht sinkt.",
+   "title": "US-Kongress kippt Trumps Veto zu Epstein-Akten, Streit geht juristisch weiter",
+   "summary": "Der Kongress hat Trumps Veto gegen das Transparenzgesetz überstimmt. Oklahoma klagt, die Regierung droht mit einem Rechtsstreit, was die Veröffentlichung neuer Akten laut Experten verzögern könnte.",
    "sources": [
     "Deutsche Welle",
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-    }
-   ]
-  },
-  {
-   "title": "Kongress kippt Trumps Veto zu den Epstein-Files",
-   "summary": "Der US-Kongress hat Trumps Veto gegen das Transparenz-Gesetz überstimmt. Die Regierung droht laut Rechtsexperten mit einem Rechtsstreit, was neue Enthüllungen verzögern könnte.",
-   "sources": [
-    "Deutsche Welle",
+    "Tagesschau",
     "BBC World",
     "NPR"
    ],
@@ -60,6 +61,10 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
     },
     {
      "source": "BBC World",
@@ -72,53 +77,38 @@
    ]
   },
   {
-   "title": "Ukraine-Krieg: Angriffe auf Krim-Brücke und Handelsschiffe im Schwarzen Meer",
-   "summary": "Russland meldet einen ukrainischen Angriff auf die Brücke zur Krim; der Zugverkehr wurde zeitweise ausgesetzt. Rumänien wirft Russland Drohnenangriffe auf drei Handelsschiffe vor Rumäniens Küste vor.",
+   "title": "Trump droht Südkorea mit Abzug von US-Truppen",
+   "summary": "Bei einem Treffen mit Präsident Lee Jae Myung in Mar-a-Lago sagte Trump, die US-Truppen würden abgezogen, sofern das Handelsdefizit nicht sinke. Ein Treffen mit Kim Jong-un plant er für nächstes Jahr.",
    "sources": [
-    "BBC World",
-    "Tagesschau",
-    "Al Jazeera",
-    "The Guardian"
+    "The Guardian",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
+     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Japan beschließt deutlich höhere Verteidigungsausgaben",
-   "summary": "Japan hat seine Sicherheitsstrategie überarbeitet und wegen eines „starken Krisengefühls“ höhere Verteidigungsausgaben gebilligt. China wird als größte strategische Herausforderung genannt; Peking warnt vor Gefahr für den Frieden.",
+   "title": "Israels Premier Eisenkot: Kein Abzug aus Gaza in absehbarer Zeit",
+   "summary": "Hamas wirft Israels neuem Ministerpräsidenten Eisenkot vor, die Waffenruhe zu missachten. In Gaza verschärfen Überschwemmungen die humanitäre Lage der Vertriebenen.",
    "sources": [
-    "BBC World",
     "France 24"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
+     "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX gewann 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls 1,15 Prozent. Der S&P 500 stieg um 1,46 Prozent, die Technologiebörse Nasdaq um 1,92 Prozent, der Nikkei 225 um 1,2 Prozent. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab 0,57 Prozent auf 1,0669 US-Dollar nach.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,2 % zu. Gold gab um 1,52 % nach, der Euro verlor 0,57 % zum Dollar und notiert bei 1,0669.",
  "markets": [
   {
    "name": "DAX",
