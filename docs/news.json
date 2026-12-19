@@ -1,43 +1,10 @@
 {
- "updated": "2026-12-19T05:26:43+00:00",
+ "updated": "2026-12-19T07:41:02+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Kongress überstimmt Trumps Veto zum Epstein-Gesetz",
-   "summary": "Der US-Kongress hat Trumps Veto gegen das Gesetz zur Freigabe weiterer Epstein-Akten deutlich überstimmt. Die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
-   "sources": [
-    "France 24",
-    "Deutsche Welle",
-    "ZDFheute",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
-    }
-   ]
-  },
-  {
-   "title": "Bundesrat will Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Der Bundesrat votiert für eine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots. Zwölf von 16 Landesregierungen stimmten dafür.",
+   "title": "Bundesrat will mögliches AfD-Verbotsverfahren prüfen lassen",
+   "summary": "Zwölf von 16 Landesregierungen stimmten im Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verfahrens. Hamburgs Bürgermeister Tschentscher nennt das ein starkes Signal an die Bundesregierung.",
    "sources": [
     "Deutsche Welle",
     "Tagesschau",
@@ -54,17 +21,67 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefverfahren-thiele-arbeitsgruppe-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/faktencheck-siegmund-rede-bundesrat-100.html"
     }
    ]
   },
   {
-   "title": "Luigi Mangione zu mehr als 35 Jahren Haft verurteilt",
-   "summary": "Ein Bundesgericht in New York hat Luigi Mangione für die Tötung des UnitedHealthcare-Chefs Brian Thompson zu mehr als 35 Jahren Haft verurteilt. Er entschuldigte sich vor der Strafverkündung.",
+   "title": "US-Kongress kippt Trumps Veto zum Epstein-Gesetz",
+   "summary": "Der Kongress hat Trumps Veto gegen das Gesetz zur Freigabe weiterer Epstein-Unterlagen überstimmt. Die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
+   "sources": [
+    "Deutsche Welle",
+    "ZDFheute",
+    "NPR",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-epstein-akten-gesetz-veto-ueberstimmt-kongress-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Breitscheidplatz",
+   "summary": "Beim islamistischen Anschlag auf den Weihnachtsmarkt 2016 starben 13 Menschen, 67 wurden verletzt. Hinterbliebene fühlen sich beim Gedenken übergangen, eine Serie beleuchtet das Behördenversagen.",
+   "sources": [
+    "Tagesschau",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html"
+    }
+   ]
+  },
+  {
+   "title": "35 Jahre Haft für Luigi Mangione nach Mord an US-Krankenversicherungschef",
+   "summary": "Ein Bundesgericht in New York verurteilte Luigi Mangione wegen der Tötung von UnitedHealthcare-Chef Brian Thompson 2024 zu mehr als 35 Jahren Haft. Die Familie sagte unter Tränen aus, Mangione entschuldigte sich.",
    "sources": [
     "Tagesschau",
     "BBC World",
-    "Al Jazeera",
     "France 24"
    ],
    "links": [
@@ -77,53 +94,31 @@
      "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing"
     }
    ]
   },
   {
-   "title": "Zehn Jahre nach dem Anschlag am Breitscheidplatz",
-   "summary": "Der islamistische Anschlag auf den Berliner Weihnachtsmarkt jährt sich zum zehnten Mal. 13 Menschen starben, es gab Dutzende Verletzte.",
+   "title": "Ukraine greift erneut Krim-Brücke an, Russland meldet Zugausfälle",
+   "summary": "Laut dem russisch eingesetzten Gouverneur Aksjonow wurde die Krim-Brücke erneut angegriffen. Der Zugverkehr wurde zeitweise ausgesetzt, das Ausmaß der Schäden ist unklar.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "BBC World"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/breitscheidplatz-anschlag-zehn-jahre-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine greift erneut Krim-Brücke an",
-   "summary": "Laut russischen Angaben hat die Ukraine die Brücke zur Krim erneut angegriffen. Der Zugverkehr wurde zeitweise eingestellt, das Ausmaß der Schäden ist unklar.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/russland-meldet-neuen-angriff-der-ukraine-auf-krim-brücke/a-80260711?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich fester: Der DAX legte um 1,15 Prozent auf 25.464,88 Punkte zu, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 stieg um 1,2 Prozent. Gold gab um 1,59 Prozent auf 3.675,10 US-Dollar nach, der Euro verlor 0,57 Prozent auf 1,0669 US-Dollar.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent auf 3.677,90 US-Dollar nach, der Euro schwächte sich um 0,57 Prozent auf 1,0669 US-Dollar ab.",
  "markets": [
   {
    "name": "DAX",
@@ -152,8 +147,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3675.1,
-   "change_pct": -1.59
+   "value": 3677.9,
+   "change_pct": -1.52
   },
   {
    "name": "EUR/USD",
