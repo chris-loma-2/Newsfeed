@@ -1,124 +1,124 @@
 {
- "updated": "2026-12-19T17:21:00+00:00",
+ "updated": "2026-12-19T19:28:04+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Zehn Jahre nach Anschlag auf Berliner Weihnachtsmarkt: Gefährder festgenommen",
-   "summary": "Zum zehnten Jahrestag des Anschlags am Breitscheidplatz mit 13 Toten herrscht in Berlin erhöhte Alarmbereitschaft. Die Polizei nahm einen islamistischen Gefährder vorsorglich fest.",
+   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Steinmeier räumt Staatsversagen ein",
+   "summary": "Beim Gedenken an den Anschlag auf den Berliner Weihnachtsmarkt mit 13 Toten sagte Bundespräsident Steinmeier, der Staat sei nicht ausreichend auf Terror vorbereitet gewesen. Berlins Polizei nahm zudem einen Islamisten vorsorglich fest.",
    "sources": [
-    "Tagesschau",
     "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
-    },
-    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704234.html"
     }
    ]
   },
   {
-   "title": "Frankreich: 70.000 Polizisten vor landesweiten Protesten gegen hohe Lebenshaltungskosten",
-   "summary": "Wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise sind in Frankreich 70.000 Polizisten im Einsatz. Das Innenministerium verbot Kundgebungen in wichtigen Städten.",
+   "title": "Russland-Ukraine: Angriffe auf Raffinerie und Krim-Brücke, Drohnen auf Schiffe vor Rumänien",
+   "summary": "Die Ukraine griff eine Raffinerie bei Krasnodar und die Brücke zur Krim an. Rumänien beschuldigt Russland, drei Frachtschiffe in seinen Gewässern angegriffen zu haben; EU-Ratspräsident Costa verurteilte dies.",
    "sources": [
+    "France 24",
+    "BBC World",
     "Tagesschau",
-    "Al Jazeera",
-    "France 24"
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
-    },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed"
-    }
-   ]
-  },
-  {
-   "title": "Rumänien und EU werfen Russland Drohnenangriffe auf drei Handelsschiffe vor",
-   "summary": "Vor der rumänischen Küste im Schwarzen Meer sollen drei Handelsschiffe mit Drohnen angegriffen worden sein. EU-Ratspräsident Costa verurteilte die Angriffe.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
+     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704236.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Trumps Veto gekippt: Streit um Veröffentlichung der Epstein-Akten",
-   "summary": "Der US-Kongress hat Trumps Veto gegen ein Transparenzgesetz zu den Epstein-Akten überstimmt. Oklahoma klagt, die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
+   "title": "Mangione zu 35 Jahren Haft verurteilt",
+   "summary": "Luigi Mangione wurde für Stalking und die Tötung des UnitedHealthcare-Chefs Brian Thompson in New York zu mehr als 35 Jahren Haft verurteilt.",
+   "sources": [
+    "France 24",
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704240.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Bundesrat setzt Arbeitsgruppe zur Prüfung eines AfD-Verfahrens durch",
+   "summary": "Zwölf von 16 Landesregierungen stimmten im Bundesrat für eine Arbeitsgruppe zum Umgang mit der AfD. Innenminister Dobrindt will sich Berichten zufolge weigern, sie einzusetzen, und wird dafür scharf kritisiert.",
    "sources": [
     "Deutsche Welle",
-    "Tagesschau",
-    "BBC World",
-    "NPR"
+    "ZDFheute"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/oklahoma-reicht-klage-wegen-epstein-akten-an-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
     }
    ]
   },
   {
-   "title": "Trump droht Südkorea mit Truppenabzug und genehmigt Waffenverkäufe an Israel",
-   "summary": "Trump will US-Truppen aus Südkorea abziehen, falls das Handelsdefizit nicht sinkt. Zudem meldete seine Regierung dem Kongress Waffenverkäufe an Israel im Wert von rund 7 Milliarden Dollar.",
+   "title": "US-Regierung plant Waffenverkäufe an Israel und weitere Staaten über 7,8 Mrd. Dollar",
+   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Demokratische Abgeordnete kritisieren den Plan und sehen das Parlament übergangen.",
    "sources": [
+    "BBC World",
     "The Guardian",
     "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zuletzt deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent nach, der Euro verlor gegenüber dem US-Dollar 0,57 Prozent auf 1,0669.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab gegenüber dem Dollar um 0,57 Prozent auf 1,0669 nach.",
  "markets": [
   {
    "name": "DAX",
