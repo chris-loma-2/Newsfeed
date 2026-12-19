@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T19:28:04+00:00",
+ "updated": "2026-12-19T21:22:22+00:00",
  "ai": true,
  "items": [
   {
    "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Steinmeier räumt Staatsversagen ein",
-   "summary": "Beim Gedenken an den Anschlag auf den Berliner Weihnachtsmarkt mit 13 Toten sagte Bundespräsident Steinmeier, der Staat sei nicht ausreichend auf Terror vorbereitet gewesen. Berlins Polizei nahm zudem einen Islamisten vorsorglich fest.",
+   "summary": "Beim Gedenken an die 13 Todesopfer sagte Bundespräsident Steinmeier, der Staat sei nicht ausreichend auf Terror vorbereitet gewesen. In Berlin nahm die Polizei zudem einen islamistischen Gefährder fest.",
    "sources": [
     "ZDFheute",
     "Deutsche Welle",
@@ -21,88 +21,69 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704234.html"
+     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
     }
    ]
   },
   {
-   "title": "Russland-Ukraine: Angriffe auf Raffinerie und Krim-Brücke, Drohnen auf Schiffe vor Rumänien",
-   "summary": "Die Ukraine griff eine Raffinerie bei Krasnodar und die Brücke zur Krim an. Rumänien beschuldigt Russland, drei Frachtschiffe in seinen Gewässern angegriffen zu haben; EU-Ratspräsident Costa verurteilte dies.",
+   "title": "Proteste in Frankreich: 70.000 Polizisten im Einsatz, Tränengas gegen Demonstranten",
+   "summary": "Gegen hohe Preise und soziale Ungleichheit gingen in Frankreich Tausende auf die Straße. Ein Marsch in Paris war verboten; die Polizei setzte Tränengas ein, es gab Hunderte Festnahmen.",
    "sources": [
-    "France 24",
-    "BBC World",
     "Tagesschau",
-    "Al Jazeera"
+    "France 24",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261219-eu-chief-condemns-russian-drone-attacks-on-commercial-vessels-in-romanian-waters"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704236.html"
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/russian-strike-kills-a-child-in-ukraines-zaporizhzhia?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
     }
    ]
   },
   {
-   "title": "Mangione zu 35 Jahren Haft verurteilt",
-   "summary": "Luigi Mangione wurde für Stalking und die Tötung des UnitedHealthcare-Chefs Brian Thompson in New York zu mehr als 35 Jahren Haft verurteilt.",
-   "sources": [
-    "France 24",
-    "Tagesschau",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261219-luigi-mangione-sentenced-to-35-years-in-prison-for-killing-health-insurance-ceo"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704240.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/luigi-mangione-haft-35-jahre-versicherungschef-erschossen-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Bundesrat setzt Arbeitsgruppe zur Prüfung eines AfD-Verfahrens durch",
-   "summary": "Zwölf von 16 Landesregierungen stimmten im Bundesrat für eine Arbeitsgruppe zum Umgang mit der AfD. Innenminister Dobrindt will sich Berichten zufolge weigern, sie einzusetzen, und wird dafür scharf kritisiert.",
+   "title": "US-Kongress kippt Trumps Veto zu den Epstein-Akten",
+   "summary": "In einer historischen Abstimmung überstimmte der Kongress das Veto des Präsidenten zum Transparenz-Gesetz. Die Regierung droht mit einem Rechtsstreit, was neue Veröffentlichungen verzögern könnte.",
    "sources": [
     "Deutsche Welle",
-    "ZDFheute"
+    "BBC World",
+    "NPR"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bundesrat-beschließt-arbeitsgruppe-für-afd-prüfverfahren/a-80262308?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
     }
    ]
   },
   {
-   "title": "US-Regierung plant Waffenverkäufe an Israel und weitere Staaten über 7,8 Mrd. Dollar",
-   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Demokratische Abgeordnete kritisieren den Plan und sehen das Parlament übergangen.",
+   "title": "USA genehmigen Waffenverkäufe an Israel und Verbündete über 7 Milliarden Dollar",
+   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Eine demokratische Senatorin kritisiert, der Kongress werde übergangen.",
    "sources": [
+    "Deutsche Welle",
     "BBC World",
-    "The Guardian",
-    "Deutsche Welle"
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
@@ -110,10 +91,29 @@
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: Angriffe auf Raffinerie und Krim-Brücke, Anklage nach Autobombe in Kiew",
+   "summary": "Die Ukraine griff eine Ölraffinerie bei Krasnodar sowie eine Brücke zur Krim an. Zudem erhob Kiew Anklage gegen einen Verdächtigen nach der Autobombe, die einen hochrangigen General tötete.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704236.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
     }
    ]
   }
