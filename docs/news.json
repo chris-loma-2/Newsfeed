@@ -1,10 +1,56 @@
 {
- "updated": "2026-12-19T15:24:41+00:00",
+ "updated": "2026-12-19T17:21:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Rumänien und EU werfen Russland Drohnenangriffe auf Handelsschiffe vor",
-   "summary": "Vor Rumäniens Küste im Schwarzen Meer sollen drei Frachtschiffe mit Drohnen angegriffen worden sein. Rumänien macht Russland verantwortlich, EU-Ratspräsident Costa verurteilt die Angriffe.",
+   "title": "Zehn Jahre nach Anschlag auf Berliner Weihnachtsmarkt: Gefährder festgenommen",
+   "summary": "Zum zehnten Jahrestag des Anschlags am Breitscheidplatz mit 13 Toten herrscht in Berlin erhöhte Alarmbereitschaft. Die Polizei nahm einen islamistischen Gefährder vorsorglich fest.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/festnahme-islamist-anschlag-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Frankreich: 70.000 Polizisten vor landesweiten Protesten gegen hohe Lebenshaltungskosten",
+   "summary": "Wegen neuer Proteste gegen soziale Ungleichheit und hohe Preise sind in Frankreich 70.000 Polizisten im Einsatz. Das Innenministerium verbot Kundgebungen in wichtigen Städten.",
+   "sources": [
+    "Tagesschau",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-256.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/france-deploys-police-nationwide-ahead-of-cost-of-living-protests?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/fresh-nationwide-protests-in-france-thousands-of-police-officers-deployed"
+    }
+   ]
+  },
+  {
+   "title": "Rumänien und EU werfen Russland Drohnenangriffe auf drei Handelsschiffe vor",
+   "summary": "Vor der rumänischen Küste im Schwarzen Meer sollen drei Handelsschiffe mit Drohnen angegriffen worden sein. EU-Ratspräsident Costa verurteilte die Angriffe.",
    "sources": [
     "Tagesschau",
     "BBC World",
@@ -26,31 +72,8 @@
    ]
   },
   {
-   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt",
-   "summary": "Am Breitscheidplatz starben 13 Menschen, 67 wurden verletzt. Hinterbliebene fühlen sich beim Gedenken teils übergangen. Zugleich nahm die Berliner Polizei einen islamistischen Gefährder vorsorglich fest.",
-   "sources": [
-    "Deutsche Welle",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/jahrestag-terroranschlag-berlin-weihnachtsmarkt-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/berlin/berlin-polizei-festnahme-islamistischer-gefaehrder-100.html"
-    }
-   ]
-  },
-  {
-   "title": "US-Kongress kippt Trumps Veto zu Epstein-Akten, Streit geht juristisch weiter",
-   "summary": "Der Kongress hat Trumps Veto gegen das Transparenzgesetz überstimmt. Oklahoma klagt, die Regierung droht mit einem Rechtsstreit, was die Veröffentlichung neuer Akten laut Experten verzögern könnte.",
+   "title": "Trumps Veto gekippt: Streit um Veröffentlichung der Epstein-Akten",
+   "summary": "Der US-Kongress hat Trumps Veto gegen ein Transparenzgesetz zu den Epstein-Akten überstimmt. Oklahoma klagt, die Regierung droht mit juristischem Widerstand, was neue Enthüllungen verzögern könnte.",
    "sources": [
     "Deutsche Welle",
     "Tagesschau",
@@ -77,8 +100,8 @@
    ]
   },
   {
-   "title": "Trump droht Südkorea mit Abzug von US-Truppen",
-   "summary": "Bei einem Treffen mit Präsident Lee Jae Myung in Mar-a-Lago sagte Trump, die US-Truppen würden abgezogen, sofern das Handelsdefizit nicht sinke. Ein Treffen mit Kim Jong-un plant er für nächstes Jahr.",
+   "title": "Trump droht Südkorea mit Truppenabzug und genehmigt Waffenverkäufe an Israel",
+   "summary": "Trump will US-Truppen aus Südkorea abziehen, falls das Handelsdefizit nicht sinkt. Zudem meldete seine Regierung dem Kongress Waffenverkäufe an Israel im Wert von rund 7 Milliarden Dollar.",
    "sources": [
     "The Guardian",
     "Deutsche Welle"
@@ -93,22 +116,9 @@
      "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
     }
    ]
-  },
-  {
-   "title": "Israels Premier Eisenkot: Kein Abzug aus Gaza in absehbarer Zeit",
-   "summary": "Hamas wirft Israels neuem Ministerpräsidenten Eisenkot vor, die Waffenruhe zu missachten. In Gaza verschärfen Überschwemmungen die humanitäre Lage der Vertriebenen.",
-   "sources": [
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/eisenkot-says-israel-won-t-leave-gaza-for-foreseeable-future"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,2 % zu. Gold gab um 1,52 % nach, der Euro verlor 0,57 % zum Dollar und notiert bei 1,0669.",
+ "markets_summary": "Die Börsen legten zuletzt deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent nach, der Euro verlor gegenüber dem US-Dollar 0,57 Prozent auf 1,0669.",
  "markets": [
   {
    "name": "DAX",
