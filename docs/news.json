@@ -1,46 +1,56 @@
 {
- "updated": "2026-12-19T11:23:24+00:00",
+ "updated": "2026-12-19T13:32:04+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Trump droht Südkorea mit Abzug der US-Truppen",
-   "summary": "Bei einem Treffen mit Präsident Lee Jae Myung in Mar-a-Lago drohte Trump mit dem Truppenabzug, sollte das Handelsdefizit nicht sinken. Zudem will er nächstes Jahr Kim Jong-un treffen.",
+   "title": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt: Gedenken und Sicherheitslage",
+   "summary": "Der Anschlag von 2016 forderte 13 Tote und 67 Verletzte. Hinterbliebene fühlen sich beim Gedenken übergangen. Die Berliner Polizei nahm vorsorglich einen islamistischen Gefährder fest.",
    "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/weihnachtsmarkt-attentat-2016-in-berlin-zehn-jahre-trauer/a-80253225?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-anschlag-weihnachtsmarkt-berlin-terror-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1704062.html"
+    }
+   ]
+  },
+  {
+   "title": "USA genehmigen Waffenverkäufe an Israel, Trump droht Südkorea mit Truppenabzug",
+   "summary": "Washington treibt Waffenverkäufe an Israel im Wert von rund 7 Milliarden Dollar voran; eine Senatorin sieht das Parlament übergangen. Trump droht Südkorea mit Truppenabzug, falls das Handelsdefizit nicht sinkt.",
+   "sources": [
+    "Deutsche Welle",
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/präsident-trump-droht-südkorea-mit-us-truppenabzug/a-80265835?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Israel startet Militäroperation im Westjordanland",
-   "summary": "Israelische Truppen führen Razzien im gesamten Westjordanland durch und schließen rund 50 Checkpoints, über zwei Millionen Menschen sind betroffen. Begründet wird dies mit unspezifizierten Sicherheitsbedrohungen.",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/19/israel-launches-large-scale-military-operation-in-occupied-west-bank?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "US-Kongress kippt Trumps Veto zu den Epstein-Files",
-   "summary": "Der Kongress hat in einer historischen Abstimmung Trumps Veto überstimmt. Die Regierung droht mit rechtlichem Widerstand, sodass sich neue Enthüllungen verzögern könnten.",
+   "title": "Kongress kippt Trumps Veto zu den Epstein-Files",
+   "summary": "Der US-Kongress hat Trumps Veto gegen das Transparenz-Gesetz überstimmt. Die Regierung droht laut Rechtsexperten mit einem Rechtsstreit, was neue Enthüllungen verzögern könnte.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
@@ -62,43 +72,53 @@
    ]
   },
   {
-   "title": "Rumänien wirft Russland Drohnenangriffe auf Handelsschiffe vor",
-   "summary": "Vor der rumänischen Küste im Schwarzen Meer sollen drei Schiffe mit Drohnen angegriffen worden sein. Zudem meldet Russland einen ukrainischen Angriff auf die Brücke zur Krim.",
+   "title": "Ukraine-Krieg: Angriffe auf Krim-Brücke und Handelsschiffe im Schwarzen Meer",
+   "summary": "Russland meldet einen ukrainischen Angriff auf die Brücke zur Krim; der Zugverkehr wurde zeitweise ausgesetzt. Rumänien wirft Russland Drohnenangriffe auf drei Handelsschiffe vor Rumäniens Küste vor.",
    "sources": [
+    "BBC World",
     "Tagesschau",
-    "BBC World"
+    "Al Jazeera",
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/rumaenien-wirft-russland-drohenangriffe-vor-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/19/russia-kills-one-injures-three-in-attacks-on-ukraines-zaporizhzhia?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/europe-russia-relations-knife-edge-spy-agencies-what-next-nato"
     }
    ]
   },
   {
-   "title": "ICE rammt Auto an Bahnübergang in Brandenburg: zwei Tote",
-   "summary": "Bei dem Zusammenstoß eines ICE mit einem Pkw sind die beiden Insassen des Autos gestorben, im Zug wurde niemand verletzt. Im Fernverkehr kommt es zu leichten Einschränkungen.",
+   "title": "Japan beschließt deutlich höhere Verteidigungsausgaben",
+   "summary": "Japan hat seine Sicherheitsstrategie überarbeitet und wegen eines „starken Krisengefühls“ höhere Verteidigungsausgaben gebilligt. China wird als größte strategische Herausforderung genannt; Peking warnt vor Gefahr für den Frieden.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute"
+    "BBC World",
+    "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/bahn-ice-unfall-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/ice-unfall-brandenburg-bahnuebergang-video-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich fester: Der DAX gewann 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls 1,15 Prozent. In den USA legten der S&P 500 um 1,46 Prozent und der Nasdaq um 1,92 Prozent zu, der Nikkei 225 stieg um 1,2 Prozent. Gold gab um 1,52 Prozent auf 3.677,90 US-Dollar nach, der Euro verlor 0,57 Prozent auf 1,0669 US-Dollar.",
+ "markets_summary": "Die Börsen legten deutlich zu: Der DAX gewann 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls 1,15 Prozent. Der S&P 500 stieg um 1,46 Prozent, die Technologiebörse Nasdaq um 1,92 Prozent, der Nikkei 225 um 1,2 Prozent. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab 0,57 Prozent auf 1,0669 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
