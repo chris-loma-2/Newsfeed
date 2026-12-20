@@ -1,115 +1,120 @@
 {
- "updated": "2026-12-19T21:22:22+00:00",
+ "updated": "2026-12-20T05:27:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Steinmeier räumt Staatsversagen ein",
-   "summary": "Beim Gedenken an die 13 Todesopfer sagte Bundespräsident Steinmeier, der Staat sei nicht ausreichend auf Terror vorbereitet gewesen. In Berlin nahm die Polizei zudem einen islamistischen Gefährder fest.",
+   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Gedenken und Festnahme eines Gefährders",
+   "summary": "Berlin gedenkt des Anschlags von 2016. Bundespräsident Steinmeier sagt, der Staat habe versagt. Kurz zuvor wurde ein islamistischer Gefährder festgenommen, die Polizei ist in erhöhter Alarmbereitschaft.",
    "sources": [
-    "ZDFheute",
     "Deutsche Welle",
-    "Tagesschau"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/gedenken-10-jahre-attentat-breitscheidplatz-100.html"
+     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/jahrestag-terroranschlag-berlin-weihnachtsmarkt-video-100.html"
     }
    ]
   },
   {
-   "title": "Proteste in Frankreich: 70.000 Polizisten im Einsatz, Tränengas gegen Demonstranten",
-   "summary": "Gegen hohe Preise und soziale Ungleichheit gingen in Frankreich Tausende auf die Straße. Ein Marsch in Paris war verboten; die Polizei setzte Tränengas ein, es gab Hunderte Festnahmen.",
+   "title": "Israel: Größte Proteste gegen neue Regierung Eisenkot, 29 Polizisten verletzt",
+   "summary": "In Tel Aviv demonstrierten Tausende auf Aufruf von Ex-Regierungschef Netanjahu, es kam zu Ausschreitungen. 29 Polizisten wurden verletzt, mehr als 20 Personen festgenommen.",
    "sources": [
+    "The Guardian",
+    "Al Jazeera",
+    "BBC World",
     "Tagesschau",
-    "France 24",
-    "The Guardian"
+    "ZDFheute",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-proteste-262.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/france/20261219-small-crowds-in-france-defy-bans-on-cost-of-living-protests-amid-high-police-presence"
-    },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/police-courts-crack-down-on-france-pre-christmas-protests"
-    }
-   ]
-  },
-  {
-   "title": "US-Kongress kippt Trumps Veto zu den Epstein-Akten",
-   "summary": "In einer historischen Abstimmung überstimmte der Kongress das Veto des Präsidenten zum Transparenz-Gesetz. Die Regierung droht mit einem Rechtsstreit, was neue Veröffentlichungen verzögern könnte.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+    },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trumps-veto-gekippt-was-nun-mit-den-epstein-files-passiert/a-80262914?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
     }
    ]
   },
   {
-   "title": "USA genehmigen Waffenverkäufe an Israel und Verbündete über 7 Milliarden Dollar",
-   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Eine demokratische Senatorin kritisiert, der Kongress werde übergangen.",
+   "title": "Serbien: Explosion in Sprengstofffabrik mit 16 Toten, Verdacht auf Russland",
+   "summary": "Bei der Explosion starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times verdächtigen US-Geheimdienste Russland; Serbien schließt keine Ursache aus und bittet um internationale Hilfe.",
    "sources": [
-    "Deutsche Welle",
     "BBC World",
-    "The Guardian"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    }
+   ]
+  },
+  {
+   "title": "USA genehmigen Waffenverkäufe im Wert von rund 7,8 Milliarden Dollar, u. a. an Israel",
+   "summary": "Die US-Regierung hat den Kongress über Rüstungsverkäufe an Israel, die Emirate, El Salvador und Georgia informiert. Demokratische Politiker kritisieren das Vorgehen und sehen den Kongress übergangen.",
+   "sources": [
+    "The Guardian",
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: Angriffe auf Raffinerie und Krim-Brücke, Anklage nach Autobombe in Kiew",
-   "summary": "Die Ukraine griff eine Ölraffinerie bei Krasnodar sowie eine Brücke zur Krim an. Zudem erhob Kiew Anklage gegen einen Verdächtigen nach der Autobombe, die einen hochrangigen General tötete.",
+   "title": "Rumänien beschuldigt Russland nach Angriffen auf Frachter, Ukraine klärt Autobombe auf",
+   "summary": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe in seinen Gewässern vor. Die Ukraine erhebt Anklage gegen einen Verdächtigen im Fall der Kiewer Autobombe, die einen hochrangigen General tötete.",
    "sources": [
-    "Tagesschau",
     "BBC World",
     "The Guardian"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704236.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
@@ -118,7 +123,7 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab gegenüber dem Dollar um 0,57 Prozent auf 1,0669 nach.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent auf 3.677,90 US-Dollar nach, der Euro verlor 0,57 Prozent auf 1,0669 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
