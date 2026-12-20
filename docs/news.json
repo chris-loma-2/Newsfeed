@@ -1,103 +1,62 @@
 {
- "updated": "2026-12-20T17:44:40+00:00",
+ "updated": "2026-12-20T19:33:14+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Serbien: US-Dienste vermuten Russland hinter Explosion in Sprengstofffabrik",
-   "summary": "US-Geheimdienste gehen laut Medienberichten davon aus, dass Russland hinter der Explosion in Baric steckt, bei der 16 Menschen starben. Serbien bittet um internationale Hilfe und schließt keine Ursache aus.",
+   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung unter Eisenkot",
+   "summary": "In Tel Aviv kam es zu gewaltsamen Protesten mit Dutzenden verletzten Polizisten. Ministerpräsident Eisenkot erklärt, die Regierung werde nicht weichen; Ex-Premier Netanjahu ruft zum Widerstand auf.",
    "sources": [
-    "BBC World",
     "Deutsche Welle",
+    "BBC World",
+    "The Guardian",
     "ZDFheute",
+    "NPR",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
     },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-russland-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung Eisenkot",
-   "summary": "In Tel Aviv eskalierten Proteste nach Aufrufen von Ex-Premier Netanjahu, dutzende Polizisten wurden verletzt. Ministerpräsident Eisenkot erklärt, die Regierung werde nicht nachgeben.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
-    "NPR",
-    "ZDFheute"
-   ],
-   "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html"
     }
    ]
   },
   {
-   "title": "Erneuter ukrainischer Angriff auf die Krim-Brücke",
-   "summary": "Nach russischen Angaben griffen 200 Drohnen und Raketen die Brücke an. Der Bahnverkehr wurde laut Ukraine eingestellt, die Struktur wird auf Schäden geprüft.",
+   "title": "Hisbollah mobilisiert in Beirut Zehntausende gegen die Regierung",
+   "summary": "Anhänger der Hisbollah protestierten in Beirut gegen die geplante Entwaffnung; laut AFP nahmen über 150.000 Menschen teil. Auf Rückkehrer von der Kundgebung wurde geschossen, mindestens eine Person starb.",
    "sources": [
     "BBC World",
     "Tagesschau",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-    }
-   ]
-  },
-  {
-   "title": "Massenprotest der Hisbollah-Anhänger in Beirut",
-   "summary": "Mehr als 150.000 Anhänger demonstrierten laut AFP in Beirut gegen die Regierung. Es ist die schwerste Konfrontation mit dem libanesischen Staat seit fast zwanzig Jahren; bei Schüssen auf Rückkehrende starb mindestens ein Mensch.",
-   "sources": [
-    "BBC World",
     "NPR",
     "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html"
     },
     {
      "source": "NPR",
@@ -110,12 +69,63 @@
    ]
   },
   {
+   "title": "Explosion in Serbien: Verdacht auf Russland als Urheber",
+   "summary": "Nach der Explosionskatastrophe mit 16 Toten vermuten US-Geheimdienste laut Medienberichten Russland dahinter. Serbien bittet um internationale Hilfe bei den Ermittlungen, Polen schützt den Betrieb Nitro-Chem.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704588.html"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: Neue Angriffe auf die Krimbrücke, Spannungen mit Europa",
+   "summary": "Die Ukraine meldet erneute Angriffe auf die Brücke von Kertsch, der Bahnverkehr ist ausgesetzt. Zugleich greifen sich beide Seiten weiter gegenseitig an; im Schwarzen Meer häufen sich Angriffe auf Handelsschiffe.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
+    }
+   ]
+  },
+  {
    "title": "Australien: Hackerangriffe treffen Innenministerium und Unternehmen",
-   "summary": "Das für Cybersicherheit zuständige Innenministerium wurde angegriffen und nahm Formulare und Portale vom Netz. Auch Firmen wie Aldi und Kmart sind betroffen, weitere Angriffe werden erwartet.",
+   "summary": "Das für Cybersicherheit zuständige Innenministerium wurde Ziel eines Angriffs; Teile seiner Online-Portale sind offline. Weitere Organisationen sind betroffen, es werden weitere Angriffe erwartet.",
    "sources": [
     "The Guardian",
-    "Deutsche Welle",
-    "BBC World"
+    "BBC World",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -123,17 +133,17 @@
      "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab um 0,57 Prozent auf 1,0669 US-Dollar nach.",
+ "markets_summary": "Die Börsen zeigten sich fest: Der DAX legte um 1,15 % auf 25.464,88 Punkte zu, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA stiegen der S&P 500 um 1,46 % und der Nasdaq um 1,92 %, der Nikkei 225 gewann 1,2 %. Gold gab um 1,52 % nach, der Euro verlor gegenüber dem US-Dollar 0,57 % auf 1,0669.",
  "markets": [
   {
    "name": "DAX",
