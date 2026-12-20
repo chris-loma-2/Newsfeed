@@ -1,52 +1,30 @@
 {
- "updated": "2026-12-20T07:43:19+00:00",
+ "updated": "2026-12-20T09:27:38+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Gedenken und Festnahme eines Gefährders",
-   "summary": "Berlin gedenkt des Anschlags auf den Weihnachtsmarkt vor zehn Jahren; Bundespräsident Steinmeier sagt, der Staat habe versagt. Zugleich wurde ein islamistischer Gefährder festgenommen.",
+   "title": "Gewaltsame Proteste gegen Israels neue Regierung unter Eisenkot",
+   "summary": "In Tel Aviv demonstrierten Tausende Anhänger von Ex-Regierungschef Netanjahu gegen die neue Regierung, 29 Polizisten wurden verletzt. Ministerpräsident Eisenkot erklärte, die Regierung werde nicht weichen.",
    "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/jahrestag-terroranschlag-berlin-weihnachtsmarkt-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Gewaltsame Proteste in Tel Aviv gegen Regierung Eisenkot",
-   "summary": "Anhänger von Ex-Regierungschef Netanjahu demonstrierten das zweite Wochenende in Folge gegen die neue Regierung. Laut Guardian wurden 29 Polizisten verletzt, Eisenkot rief zur Ruhe auf.",
-   "sources": [
-    "Tagesschau",
     "The Guardian",
     "BBC World",
+    "ZDFheute",
     "NPR",
-    "France 24"
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
     },
     {
      "source": "NPR",
@@ -55,61 +33,20 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
-    }
-   ]
-  },
-  {
-   "title": "Serbien: US-Dienste verdächtigen Russland nach Explosion in Sprengstofffabrik",
-   "summary": "Bei der Explosion in der Fabrik Prva Iskra starben 16 Menschen, über 1.700 wurden verletzt. Laut New York Times verdächtigen US-Geheimdienste russische Militärspione; Serbien bittet um internationale Hilfe.",
-   "sources": [
-    "Tagesschau",
-    "France 24",
-    "BBC World"
-   ],
-   "links": [
+    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
     }
    ]
   },
   {
-   "title": "USA genehmigen Waffenverkäufe an Israel und weitere Verbündete in Milliardenhöhe",
-   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Länder verkaufen, darunter Israel. Demokraten kritisieren, der Kongress werde übergangen.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
-    }
-   ]
-  },
-  {
-   "title": "Australien: Welle von Cyberangriffen trifft Innenministerium und Unternehmen",
-   "summary": "Das australische Innenministerium nahm nach Angriffen Online-Formulare und Portale vom Netz. Auch Unternehmen wie Aldi und Kmart sind betroffen; es wird mit weiteren KI-gestützten Angriffen gerechnet.",
+   "title": "Welle von Cyberangriffen in Australien erreicht Innenministerium",
+   "summary": "Nach Angriffen auf Woolworths und Aldi traf es nun das Innenministerium, das einzelne Online-Dienste vom Netz nahm. Es wird vor weiteren, KI-gestützten Angriffen gewarnt.",
    "sources": [
     "The Guardian",
     "BBC World",
+    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
@@ -122,13 +59,81 @@
      "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "USA verdächtigen Russland hinter Explosion in serbischer Sprengstofffabrik",
+   "summary": "Laut New York Times vermuten US-Geheimdienste russische Militärspione hinter der Explosion vom 12. Dezember, bei der 16 Menschen starben und über 1.700 verletzt wurden. Serbien bittet um internationale Hilfe bei den Ermittlungen.",
+   "sources": [
+    "France 24",
+    "Tagesschau",
+    "Deutsche Welle",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "AfD stellt Regierung in Sachsen-Anhalt, Debatte über Verbotsverfahren",
+   "summary": "In Sachsen-Anhalt stellt die AfD die Landesregierung und mit Matthias Büttner den Innenminister, was Fragen zum Verfassungsschutz aufwirft. Der Bundesrat stimmte für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-verfassungsschutz-matthias-buettner-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Regierung plant Waffenverkäufe an Israel und Verbündete in Milliardenhöhe",
+   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Eine demokratische Senatorin sieht den Kongress übergangen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,2 % zu. Gold gab um 1,52 % nach, und der Euro verlor gegenüber dem Dollar 0,57 % auf 1,0669.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent, und der Euro gab gegenüber dem Dollar um 0,57 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
