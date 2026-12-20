@@ -1,30 +1,34 @@
 {
- "updated": "2026-12-20T13:44:50+00:00",
+ "updated": "2026-12-20T15:29:09+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gewaltsame Proteste gegen Israels neue Regierung unter Eisenkot",
-   "summary": "In Tel Aviv kam es nach Aufrufen von Ex-Premier Netanjahu zu schweren Ausschreitungen, 29 Polizisten wurden verletzt. Ministerpräsident Eisenkot sagt, die Regierung werde nicht weichen, und mahnt die Opposition zur Verantwortung.",
+   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung Eisenkot",
+   "summary": "In Tel Aviv kam es bei Protesten der rechten Opposition zu Ausschreitungen, dabei wurden Dutzende Polizisten verletzt. Ex-Premier Netanjahu hatte zu den Protesten aufgerufen; Ministerpräsident Eisenkot mahnt zur Verantwortung.",
    "sources": [
-    "BBC World",
     "The Guardian",
     "Deutsche Welle",
+    "BBC World",
+    "NPR",
     "ZDFheute",
-    "Tagesschau",
-    "NPR"
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
      "source": "ZDFheute",
@@ -33,18 +37,15 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     }
    ]
   },
   {
-   "title": "Erneuter ukrainischer Angriff auf die Krim-Brücke",
-   "summary": "Die Ukraine hat die Krim-Brücke erneut angegriffen, nach russischen Angaben mit rund 200 Drohnen und Raketen. Russland griff nach Selenskyj Ziele in sieben Regionen an, vier Menschen starben in Saporischschja.",
+   "title": "Ukraine greift erneut die Krim-Brücke an",
+   "summary": "Nach russischen Angaben waren rund 200 Drohnen und Raketen im Einsatz. Der Bahnverkehr über die Brücke ist laut Ukraine ausgesetzt, Russland griff zugleich Ziele in sieben Regionen an.",
    "sources": [
     "Tagesschau",
+    "BBC World",
     "The Guardian",
     "Al Jazeera"
    ],
@@ -52,6 +53,10 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
@@ -64,8 +69,8 @@
    ]
   },
   {
-   "title": "Explosionskatastrophe in Serbien: USA vermuten Russland als Urheber",
-   "summary": "US-Geheimdienste machen laut Medienberichten Russland für die Explosion in Serbien verantwortlich, bei der 16 Menschen starben. Serbien bittet um internationale Hilfe bei den Ermittlungen und schließt keine Ursache aus.",
+   "title": "USA vermuten Russland hinter Explosionskatastrophe in Serbien",
+   "summary": "US-Geheimdienste machen laut Medienberichten Russland für die Explosion in einer Fabrik verantwortlich, bei der 16 Menschen starben. Serbien bittet um internationale Hilfe bei den Ermittlungen.",
    "sources": [
     "Deutsche Welle",
     "ZDFheute",
@@ -87,31 +92,8 @@
    ]
   },
   {
-   "title": "Hackerangriffswelle trifft Australiens Innenministerium und Unternehmen",
-   "summary": "Australiens Innenministerium, zuständig für die nationale Cybersicherheit, wurde Ziel eines Hackerangriffs und nahm Online-Formulare und Portale vom Netz. Auch Unternehmen sind betroffen, weitere Angriffe werden erwartet.",
-   "sources": [
-    "Deutsche Welle",
-    "The Guardian",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Bund und Länder ringen um Prüfung eines AfD-Verbotsverfahrens",
-   "summary": "Nachdem der Bundesrat für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens gestimmt hat, bremste Innenminister Dobrindt. Bund und Länder sind sich über das Vorgehen uneinig, Wüst wirbt für einen Kompromiss.",
+   "title": "Streit über AfD-Verbotsverfahren und AfD-Regierung in Sachsen-Anhalt",
+   "summary": "Bund und Länder sind uneinig über die Prüfung eines AfD-Verbotsverfahrens, Innenminister Dobrindt bremst. In Sachsen-Anhalt stellt die AfD die Landesregierung samt Innenminister.",
    "sources": [
     "Tagesschau",
     "ZDFheute"
@@ -126,9 +108,32 @@
      "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-spd-kluessendorf-kritik-dobrindt-100.html"
     }
    ]
+  },
+  {
+   "title": "Australien: Welle von Cyberangriffen trifft auch das Innenministerium",
+   "summary": "Das für Cybersicherheit zuständige Innenministerium nahm einige Online-Portale vom Netz. Betroffen sind auch Unternehmen wie Aldi und Kmart; Experten warnen vor weiteren KI-gestützten Angriffen.",
+   "sources": [
+    "The Guardian",
+    "Deutsche Welle",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent nach, der Euro verlor gegenüber dem Dollar 0,57 Prozent auf 1,0669.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent, der Euro gab gegenüber dem Dollar um 0,57 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
