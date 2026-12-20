@@ -1,53 +1,16 @@
 {
- "updated": "2026-12-20T19:33:14+00:00",
+ "updated": "2026-12-20T21:36:04+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung unter Eisenkot",
-   "summary": "In Tel Aviv kam es zu gewaltsamen Protesten mit Dutzenden verletzten Polizisten. Ministerpräsident Eisenkot erklärt, die Regierung werde nicht weichen; Ex-Premier Netanjahu ruft zum Widerstand auf.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
-    "The Guardian",
-    "ZDFheute",
-    "NPR",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html"
-    }
-   ]
-  },
-  {
-   "title": "Hisbollah mobilisiert in Beirut Zehntausende gegen die Regierung",
-   "summary": "Anhänger der Hisbollah protestierten in Beirut gegen die geplante Entwaffnung; laut AFP nahmen über 150.000 Menschen teil. Auf Rückkehrer von der Kundgebung wurde geschossen, mindestens eine Person starb.",
+   "title": "Hisbollah-Großkundgebung in Beirut gegen Regierung und Entwaffnung, ein Toter",
+   "summary": "Zehntausende Hisbollah-Anhänger protestierten in Beirut gegen die Regierung und die geplante Entwaffnung; AFP nennt über 150.000 Teilnehmer. Nach der Kundgebung fielen Schüsse, mindestens eine Person starb.",
    "sources": [
     "BBC World",
     "Tagesschau",
     "NPR",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -65,12 +28,59 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Explosion in Serbien: Verdacht auf Russland als Urheber",
-   "summary": "Nach der Explosionskatastrophe mit 16 Toten vermuten US-Geheimdienste laut Medienberichten Russland dahinter. Serbien bittet um internationale Hilfe bei den Ermittlungen, Polen schützt den Betrieb Nitro-Chem.",
+   "title": "Gewaltsame Proteste in Israel gegen Eisenkots neue Regierung",
+   "summary": "In Tel Aviv kam es auf Aufruf von Ex-Premier Netanjahu zu gewaltsamen Protesten, bei denen über 40 Polizisten verletzt wurden. Ministerpräsident Eisenkot erklärte, die Regierung werde nicht weichen.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute",
+    "Tagesschau",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
+   "summary": "Laut Medienberichten gehen US-Geheimdienste davon aus, dass Russland hinter der Explosion in Serbien mit 16 Toten steckt. Serbien bittet um internationale Hilfe bei den Ermittlungen, Polen schützt den Betrieb Nitro-Chem.",
    "sources": [
     "Deutsche Welle",
     "BBC World",
@@ -92,13 +102,12 @@
    ]
   },
   {
-   "title": "Ukraine-Krieg: Neue Angriffe auf die Krimbrücke, Spannungen mit Europa",
-   "summary": "Die Ukraine meldet erneute Angriffe auf die Brücke von Kertsch, der Bahnverkehr ist ausgesetzt. Zugleich greifen sich beide Seiten weiter gegenseitig an; im Schwarzen Meer häufen sich Angriffe auf Handelsschiffe.",
+   "title": "Neue Angriffe im Ukraine-Krieg, Krimbrücke erneut getroffen",
+   "summary": "Die Ukraine meldet neue Angriffe auf die Krim-Brücke, der Bahnverkehr ist unterbrochen. Beide Seiten greifen sich erneut gegenseitig an, zugleich wachsen die Spannungen zwischen Russland und Europa.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Tagesschau",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -112,16 +121,12 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/russia-ukraine-war-spillover-why-ship-attacks-are-surging-in-the-black-sea?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Australien: Hackerangriffe treffen Innenministerium und Unternehmen",
-   "summary": "Das für Cybersicherheit zuständige Innenministerium wurde Ziel eines Angriffs; Teile seiner Online-Portale sind offline. Weitere Organisationen sind betroffen, es werden weitere Angriffe erwartet.",
+   "title": "Hackerangriffe auf Australiens Innenministerium und weitere Organisationen",
+   "summary": "Das für Cybersicherheit zuständige australische Innenministerium wurde Ziel eines Hackerangriffs, Online-Portale wurden vom Netz genommen. Auch Unternehmen wie Aldi und Kmart sind betroffen.",
    "sources": [
     "The Guardian",
     "BBC World",
@@ -143,7 +148,7 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigten sich fest: Der DAX legte um 1,15 % auf 25.464,88 Punkte zu, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA stiegen der S&P 500 um 1,46 % und der Nasdaq um 1,92 %, der Nikkei 225 gewann 1,2 %. Gold gab um 1,52 % nach, der Euro verlor gegenüber dem US-Dollar 0,57 % auf 1,0669.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %, der S&P 500 um 1,46 % und die Nasdaq um 1,92 %. In Japan gewann der Nikkei 225 1,2 %. Gold verlor 1,52 % auf 3.677,90 US-Dollar, der Euro gab 0,57 % auf 1,0669 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
