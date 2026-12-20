@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-20T09:27:38+00:00",
+ "updated": "2026-12-20T11:23:03+00:00",
  "ai": true,
  "items": [
   {
    "title": "Gewaltsame Proteste gegen Israels neue Regierung unter Eisenkot",
-   "summary": "In Tel Aviv demonstrierten Tausende Anhänger von Ex-Regierungschef Netanjahu gegen die neue Regierung, 29 Polizisten wurden verletzt. Ministerpräsident Eisenkot erklärte, die Regierung werde nicht weichen.",
+   "summary": "In Tel Aviv kam es nach Aufrufen von Ex-Premier Netanjahu zu schweren Ausschreitungen, bis zu 45 Verletzte, darunter etwa 29 bis 43 Polizisten. Premier Eisenkot kündigte an, nicht zu weichen.",
    "sources": [
     "The Guardian",
     "BBC World",
+    "France 24",
     "ZDFheute",
     "NPR",
-    "France 24",
     "Tagesschau"
    ],
    "links": [
@@ -23,6 +23,10 @@
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/israel-pm-vows-no-surrender-after-violent-anti-government-protests"
+    },
+    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
     },
@@ -31,64 +35,32 @@
      "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261219-netanyahu-urges-protesters-in-tel-aviv-to-fight-new-israeli-government-everywhere"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
+     "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
     }
    ]
   },
   {
-   "title": "Welle von Cyberangriffen in Australien erreicht Innenministerium",
-   "summary": "Nach Angriffen auf Woolworths und Aldi traf es nun das Innenministerium, das einzelne Online-Dienste vom Netz nahm. Es wird vor weiteren, KI-gestützten Angriffen gewarnt.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "USA verdächtigen Russland hinter Explosion in serbischer Sprengstofffabrik",
-   "summary": "Laut New York Times vermuten US-Geheimdienste russische Militärspione hinter der Explosion vom 12. Dezember, bei der 16 Menschen starben und über 1.700 verletzt wurden. Serbien bittet um internationale Hilfe bei den Ermittlungen.",
+   "title": "USA vermuten Russland hinter Explosionskatastrophe in Serbien",
+   "summary": "US-Geheimdienste machen laut Medienberichten Russlands Militärgeheimdienst für die Explosion in einer Sprengstofffabrik verantwortlich. Serbien bittet um internationale Hilfe bei den Ermittlungen; 16 Menschen starben.",
    "sources": [
     "France 24",
-    "Tagesschau",
     "Deutsche Welle",
+    "ZDFheute",
     "BBC World"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+     "url": "https://www.france24.com/en/us-believes-russia-was-behind-serbia-explosives-factory-blast-nyt"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-russland-100.html"
     },
     {
      "source": "BBC World",
@@ -97,26 +69,59 @@
    ]
   },
   {
-   "title": "AfD stellt Regierung in Sachsen-Anhalt, Debatte über Verbotsverfahren",
-   "summary": "In Sachsen-Anhalt stellt die AfD die Landesregierung und mit Matthias Büttner den Innenminister, was Fragen zum Verfassungsschutz aufwirft. Der Bundesrat stimmte für eine Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens.",
+   "title": "Welle von Cyberangriffen in Australien erreicht Innenministerium",
+   "summary": "Nach Angriffen auf Woolworths, Aldi und Kmart traf es nun das Innenministerium, das einige Online-Formulare und Portale vom Netz nahm. Es wird mit weiteren KI-gestützten Angriffen gerechnet.",
    "sources": [
-    "ZDFheute",
+    "The Guardian",
+    "Deutsche Welle",
+    "BBC World",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-sachsen-anhalt-verfassungsschutz-matthias-buettner-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+     "url": "https://www.tagesschau.de/ausland/ozeanien/hackerangriff-australiern-100.html"
     }
    ]
   },
   {
-   "title": "US-Regierung plant Waffenverkäufe an Israel und Verbündete in Milliardenhöhe",
-   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, darunter Israel. Eine demokratische Senatorin sieht den Kongress übergangen.",
+   "title": "Neuer ukrainischer Angriff auf die Krim-Brücke",
+   "summary": "Die Krim-Brücke ist laut Meldungen erneut Ziel ukrainischer Angriffe geworden; nach russischen Angaben waren rund 200 Drohnen und Raketen beteiligt. Rumäniens Präsident macht Russland für Drohnenangriffe auf drei Schiffe im Schwarzen Meer verantwortlich.",
+   "sources": [
+    "Tagesschau",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/romanian-president-blames-russia-for-drone-attacks-on-3-ships-in-black-sea"
+    }
+   ]
+  },
+  {
+   "title": "USA genehmigen Waffenverkäufe an Israel, Kritik von Demokraten",
+   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Verbündete verkaufen, ein großer Teil davon an Israel. Eine demokratische Senatorin kritisiert, der Kongress werde übergangen.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -133,7 +138,7 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent, und der Euro gab gegenüber dem Dollar um 0,57 Prozent nach.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab gegenüber dem Dollar um 0,57 Prozent auf 1,0669 nach.",
  "markets": [
   {
    "name": "DAX",
