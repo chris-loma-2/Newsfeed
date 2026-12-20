@@ -1,23 +1,23 @@
 {
- "updated": "2026-12-20T05:27:00+00:00",
+ "updated": "2026-12-20T07:43:19+00:00",
  "ai": true,
  "items": [
   {
    "title": "Zehn Jahre nach Breitscheidplatz-Anschlag: Gedenken und Festnahme eines Gefährders",
-   "summary": "Berlin gedenkt des Anschlags von 2016. Bundespräsident Steinmeier sagt, der Staat habe versagt. Kurz zuvor wurde ein islamistischer Gefährder festgenommen, die Polizei ist in erhöhter Alarmbereitschaft.",
+   "summary": "Berlin gedenkt des Anschlags auf den Weihnachtsmarkt vor zehn Jahren; Bundespräsident Steinmeier sagt, der Staat habe versagt. Zugleich wurde ein islamistischer Gefährder festgenommen.",
    "sources": [
-    "Deutsche Welle",
     "Tagesschau",
+    "Deutsche Welle",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/gesellschaft/festnahme-gefaehrder-islamist-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/steinmeier-nach-breitscheidplatz-anschlag-der-staat-hat-versagt/a-80266524?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
@@ -26,36 +26,31 @@
    ]
   },
   {
-   "title": "Israel: Größte Proteste gegen neue Regierung Eisenkot, 29 Polizisten verletzt",
-   "summary": "In Tel Aviv demonstrierten Tausende auf Aufruf von Ex-Regierungschef Netanjahu, es kam zu Ausschreitungen. 29 Polizisten wurden verletzt, mehr als 20 Personen festgenommen.",
+   "title": "Israel: Gewaltsame Proteste in Tel Aviv gegen Regierung Eisenkot",
+   "summary": "Anhänger von Ex-Regierungschef Netanjahu demonstrierten das zweite Wochenende in Folge gegen die neue Regierung. Laut Guardian wurden 29 Polizisten verletzt, Eisenkot rief zur Ruhe auf.",
    "sources": [
-    "The Guardian",
-    "Al Jazeera",
-    "BBC World",
     "Tagesschau",
-    "ZDFheute",
+    "The Guardian",
+    "BBC World",
+    "NPR",
     "France 24"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/thousands-join-israels-biggest-protest-yet-against-new-government?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/19/six-police-injured-during-tel-aviv-protests-against-new-israeli-government"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-208.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/rechte-opposition-israel-protest-regierung-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
      "source": "France 24",
@@ -64,66 +59,76 @@
    ]
   },
   {
-   "title": "Serbien: Explosion in Sprengstofffabrik mit 16 Toten, Verdacht auf Russland",
-   "summary": "Bei der Explosion starben 16 Menschen, mehr als 1.700 wurden verletzt. Laut New York Times verdächtigen US-Geheimdienste Russland; Serbien schließt keine Ursache aus und bittet um internationale Hilfe.",
+   "title": "Serbien: US-Dienste verdächtigen Russland nach Explosion in Sprengstofffabrik",
+   "summary": "Bei der Explosion in der Fabrik Prva Iskra starben 16 Menschen, über 1.700 wurden verletzt. Laut New York Times verdächtigen US-Geheimdienste russische Militärspione; Serbien bittet um internationale Hilfe.",
    "sources": [
-    "BBC World",
-    "Tagesschau"
+    "Tagesschau",
+    "France 24",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/serbien-explosion-hintergrund-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261220-us-suspects-russia-was-behind-deadly-serbia-factory-explosion-nyt-reports"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "USA genehmigen Waffenverkäufe im Wert von rund 7,8 Milliarden Dollar, u. a. an Israel",
-   "summary": "Die US-Regierung hat den Kongress über Rüstungsverkäufe an Israel, die Emirate, El Salvador und Georgia informiert. Demokratische Politiker kritisieren das Vorgehen und sehen den Kongress übergangen.",
+   "title": "USA genehmigen Waffenverkäufe an Israel und weitere Verbündete in Milliardenhöhe",
+   "summary": "Das US-Außenministerium will Waffen im Wert von 7,8 Milliarden Dollar an vier Länder verkaufen, darunter Israel. Demokraten kritisieren, der Kongress werde übergangen.",
    "sources": [
-    "The Guardian",
+    "Deutsche Welle",
     "BBC World",
-    "Deutsche Welle"
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-verkaufen-israel-waffen-im-milliarden-wert/a-80265986?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"
     }
    ]
   },
   {
-   "title": "Rumänien beschuldigt Russland nach Angriffen auf Frachter, Ukraine klärt Autobombe auf",
-   "summary": "Rumänien wirft Russland Angriffe auf drei Frachtschiffe in seinen Gewässern vor. Die Ukraine erhebt Anklage gegen einen Verdächtigen im Fall der Kiewer Autobombe, die einen hochrangigen General tötete.",
+   "title": "Australien: Welle von Cyberangriffen trifft Innenministerium und Unternehmen",
+   "summary": "Das australische Innenministerium nahm nach Angriffen Online-Formulare und Portale vom Netz. Auch Unternehmen wie Aldi und Kmart sind betroffen; es wird mit weiteren KI-gestützten Angriffen gerechnet.",
    "sources": [
+    "The Guardian",
     "BBC World",
-    "The Guardian"
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/19/ukraine-charges-man-over-kyiv-car-bomb-that-killed-military-commander"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold gab um 1,52 Prozent auf 3.677,90 US-Dollar nach, der Euro verlor 0,57 Prozent auf 1,0669 US-Dollar.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,2 % zu. Gold gab um 1,52 % nach, und der Euro verlor gegenüber dem Dollar 0,57 % auf 1,0669.",
  "markets": [
   {
    "name": "DAX",
