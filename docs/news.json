@@ -1,82 +1,21 @@
 {
- "updated": "2026-12-20T15:29:09+00:00",
+ "updated": "2026-12-20T17:44:40+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung Eisenkot",
-   "summary": "In Tel Aviv kam es bei Protesten der rechten Opposition zu Ausschreitungen, dabei wurden Dutzende Polizisten verletzt. Ex-Premier Netanjahu hatte zu den Protesten aufgerufen; Ministerpräsident Eisenkot mahnt zur Verantwortung.",
+   "title": "Serbien: US-Dienste vermuten Russland hinter Explosion in Sprengstofffabrik",
+   "summary": "US-Geheimdienste gehen laut Medienberichten davon aus, dass Russland hinter der Explosion in Baric steckt, bei der 16 Menschen starben. Serbien bittet um internationale Hilfe und schließt keine Ursache aus.",
    "sources": [
-    "The Guardian",
-    "Deutsche Welle",
     "BBC World",
-    "NPR",
+    "Deutsche Welle",
     "ZDFheute",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
     },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/israel-eisenkot-ausschreitungen-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine greift erneut die Krim-Brücke an",
-   "summary": "Nach russischen Angaben waren rund 200 Drohnen und Raketen im Einsatz. Der Bahnverkehr über die Brücke ist laut Ukraine ausgesetzt, Russland griff zugleich Ziele in sieben Regionen an.",
-   "sources": [
-    "Tagesschau",
-    "BBC World",
-    "The Guardian",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "USA vermuten Russland hinter Explosionskatastrophe in Serbien",
-   "summary": "US-Geheimdienste machen laut Medienberichten Russland für die Explosion in einer Fabrik verantwortlich, bei der 16 Menschen starben. Serbien bittet um internationale Hilfe bei den Ermittlungen.",
-   "sources": [
-    "Deutsche Welle",
-    "ZDFheute",
-    "BBC World"
-   ],
-   "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
@@ -86,32 +25,93 @@
      "url": "https://www.zdfheute.de/politik/ausland/serbien-explosion-russland-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-sprengstofffabrik-102.html"
     }
    ]
   },
   {
-   "title": "Streit über AfD-Verbotsverfahren und AfD-Regierung in Sachsen-Anhalt",
-   "summary": "Bund und Länder sind uneinig über die Prüfung eines AfD-Verbotsverfahrens, Innenminister Dobrindt bremst. In Sachsen-Anhalt stellt die AfD die Landesregierung samt Innenminister.",
+   "title": "Israel: Gewaltsame Proteste gegen die neue Regierung Eisenkot",
+   "summary": "In Tel Aviv eskalierten Proteste nach Aufrufen von Ex-Premier Netanjahu, dutzende Polizisten wurden verletzt. Ministerpräsident Eisenkot erklärt, die Regierung werde nicht nachgeben.",
    "sources": [
-    "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "Deutsche Welle",
+    "NPR",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-debatte-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-pruefung-spd-kluessendorf-kritik-dobrindt-100.html"
+     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
     }
    ]
   },
   {
-   "title": "Australien: Welle von Cyberangriffen trifft auch das Innenministerium",
-   "summary": "Das für Cybersicherheit zuständige Innenministerium nahm einige Online-Portale vom Netz. Betroffen sind auch Unternehmen wie Aldi und Kmart; Experten warnen vor weiteren KI-gestützten Angriffen.",
+   "title": "Erneuter ukrainischer Angriff auf die Krim-Brücke",
+   "summary": "Nach russischen Angaben griffen 200 Drohnen und Raketen die Brücke an. Der Bahnverkehr wurde laut Ukraine eingestellt, die Struktur wird auf Schäden geprüft.",
+   "sources": [
+    "BBC World",
+    "Tagesschau",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/angriff-ukraine-krim-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+    }
+   ]
+  },
+  {
+   "title": "Massenprotest der Hisbollah-Anhänger in Beirut",
+   "summary": "Mehr als 150.000 Anhänger demonstrierten laut AFP in Beirut gegen die Regierung. Es ist die schwerste Konfrontation mit dem libanesischen Staat seit fast zwanzig Jahren; bei Schüssen auf Rückkehrende starb mindestens ein Mensch.",
+   "sources": [
+    "BBC World",
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+    }
+   ]
+  },
+  {
+   "title": "Australien: Hackerangriffe treffen Innenministerium und Unternehmen",
+   "summary": "Das für Cybersicherheit zuständige Innenministerium wurde angegriffen und nahm Formulare und Portale vom Netz. Auch Firmen wie Aldi und Kmart sind betroffen, weitere Angriffe werden erwartet.",
    "sources": [
     "The Guardian",
     "Deutsche Welle",
@@ -133,7 +133,7 @@
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent, der Euro gab gegenüber dem Dollar um 0,57 Prozent nach.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 Prozent auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 Prozent. In den USA gewannen der S&P 500 1,46 Prozent und der Nasdaq 1,92 Prozent, der Nikkei 225 legte um 1,2 Prozent zu. Gold verlor 1,52 Prozent auf 3.677,90 US-Dollar, der Euro gab um 0,57 Prozent auf 1,0669 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
