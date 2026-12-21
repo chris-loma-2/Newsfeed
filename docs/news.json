@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-21T08:18:32+00:00",
+ "updated": "2026-12-21T09:48:38+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Hisbollah-Anhänger protestieren massenhaft in Beirut, mindestens ein Toter",
-   "summary": "Bis zu 200.000 Anhänger der Hisbollah demonstrierten in Beirut gegen die libanesische Regierung; auf Rückkehrer wurde geschossen. Macron will am Montag französische UNIFIL-Soldaten besuchen.",
+   "title": "Hisbollah-Anhänger protestieren zu Hunderttausenden gegen Entwaffnung im Libanon",
+   "summary": "Rund 200.000 Anhänger der proiranischen Hisbollah demonstrierten in Beirut gegen die vereinbarte Entwaffnung. Ein Mensch kam ums Leben; der Hisbollah-Chef kündigte \"keine Grenzen\" an.",
    "sources": [
     "The Guardian",
+    "Deutsche Welle",
     "BBC World",
-    "France 24",
     "NPR"
    ],
    "links": [
@@ -17,12 +17,12 @@
      "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/rund-200-000-hisbollah-anhänger-protestieren-im-libanon/a-80268984?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
@@ -31,10 +31,11 @@
    ]
   },
   {
-   "title": "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
-   "summary": "Laut Medienbericht gehen US-Dienste von russischer Urheberschaft aus. In Deutschland wächst die Sorge vor Sabotage; CDU-Politiker Röwekamp fordert ein gemeinsames Lagezentrum der Sicherheitsbehörden.",
+   "title": "Explosion in Serbien: US-Geheimdienste vermuten Russland, Sorge vor Sabotage",
+   "summary": "US-Geheimdienste gehen laut Medienbericht von einer russischen Beteiligung aus. Eurojust unterstützt die Ermittlungen, in Deutschland fordert die CDU ein gemeinsames Lagezentrum der Sicherheitsbehörden.",
    "sources": [
     "Deutsche Welle",
+    "BBC World",
     "Tagesschau"
    ],
    "links": [
@@ -43,37 +44,54 @@
      "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
     }
    ]
   },
   {
-   "title": "Israel: Gewaltsame Proteste gegen die Regierung von Ministerpräsident Eisenkot",
-   "summary": "In Tel Aviv wurden bei Protesten mindestens 45 Menschen verletzt, darunter viele Polizisten. Der Sicherheitsminister wirft Netanjahu vor, Hass gegen die Polizei zu schüren.",
+   "title": "Trump rechnet mit Republikanern ab, Vance wird ausgebuht",
+   "summary": "Trump griff 17 Republikaner an, darunter jene, die 2021 für seine Amtsenthebung stimmten. Bei einem Treffen junger Konservativer wurde Vizepräsident Vance mehrfach ausgebuht.",
    "sources": [
-    "The Guardian",
-    "Deutsche Welle",
-    "NPR"
+    "Tagesschau",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/trump-friedhof-liste-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/buhrufe-fuer-jd-vance-video-100.html"
     }
    ]
   },
   {
-   "title": "Waffenruhe zwischen Russland und der Ukraine ausgehandelt, Angriffe auf Krimbrücke",
-   "summary": "Papst Leo XIV. begrüßt die ausgehandelte Waffenruhe. Die Ukraine meldet zugleich neue Angriffe auf die Krimbrücke, der Zugverkehr ist unterbrochen.",
+   "title": "Israel: Proteste gegen Regierung Eisenkot eskalieren",
+   "summary": "Die bislang größten Proteste seit Amtsantritt von Ministerpräsident Eisenkot blockierten eine Autobahn und wurden gewaltsam. Ex-Premier Netanjahu fordert den Sturz der Regierung.",
+   "sources": [
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Waffenruhe in der Ukraine: Papst begrüßt Einigung, Krim-Brücke angegriffen",
+   "summary": "Papst Leo XIV. begrüßte die ausgehandelte Waffenruhe zwischen Russland und der Ukraine. Die Ukraine meldet Angriffe auf die Krim-Brücke, der Verkehr dort wurde eingestellt.",
    "sources": [
     "Deutsche Welle",
     "NPR",
@@ -93,32 +111,19 @@
      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
     }
    ]
-  },
-  {
-   "title": "Malaysia: Koalitionspartner zieht sich aus Regierung von Anwar Ibrahim zurück",
-   "summary": "Die Barisan Nasional will alle ihre Minister aus der Regierung abziehen. Dies könnte laut Al Jazeera zu vorgezogenen Neuwahlen führen.",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/21/key-political-coalition-pulls-support-for-malaysia-pm-anwar-ibrahim?traffic_source=rss"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen legten deutlich zu: Der DAX stieg um 0,82 % auf 25.672,81 Punkte, der Euro Stoxx 50 um 0,55 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,58 % zu. Gold gab um 0,42 % nach, der Euro fiel gegenüber dem Dollar um 0,52 % auf 1,0675.",
+ "markets_summary": "Die Börsen zeigen sich im Plus: Der DAX legte um 0,8 Prozent auf 25.667,73 Punkte zu, der Euro Stoxx 50 um 0,53 Prozent. In den USA stiegen der S&P 500 um 1,46 Prozent und der Nasdaq um 1,92 Prozent, der Nikkei gewann 1,58 Prozent. Gold gab um 0,36 Prozent auf 3.664,80 US-Dollar nach, der Euro verlor 0,29 Prozent auf 1,07 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25672.81,
-   "change_pct": 0.82
+   "value": 25667.73,
+   "change_pct": 0.8
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6154.53,
-   "change_pct": 0.55
+   "value": 6152.96,
+   "change_pct": 0.53
   },
   {
    "name": "S&P 500",
@@ -137,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3662.5,
-   "change_pct": -0.42
+   "value": 3664.8,
+   "change_pct": -0.36
   },
   {
    "name": "EUR/USD",
-   "value": 1.0675,
-   "change_pct": -0.52
+   "value": 1.07,
+   "change_pct": -0.29
   }
  ]
 }
