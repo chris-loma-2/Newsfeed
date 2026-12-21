@@ -1,89 +1,12 @@
 {
- "updated": "2026-12-20T21:36:04+00:00",
+ "updated": "2026-12-21T05:52:25+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Hisbollah-Großkundgebung in Beirut gegen Regierung und Entwaffnung, ein Toter",
-   "summary": "Zehntausende Hisbollah-Anhänger protestierten in Beirut gegen die Regierung und die geplante Entwaffnung; AFP nennt über 150.000 Teilnehmer. Nach der Kundgebung fielen Schüsse, mindestens eine Person starb.",
-   "sources": [
-    "BBC World",
-    "Tagesschau",
-    "NPR",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqkgg2n19l4ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704594.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/beirut-shooting-leaves-one-person-dead-after-hezbollah-rally?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Gewaltsame Proteste in Israel gegen Eisenkots neue Regierung",
-   "summary": "In Tel Aviv kam es auf Aufruf von Ex-Premier Netanjahu zu gewaltsamen Protesten, bei denen über 40 Polizisten verletzt wurden. Ministerpräsident Eisenkot erklärte, die Regierung werde nicht weichen.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
-    "ZDFheute",
-    "Tagesschau",
-    "NPR",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/gadi-eisenkot-condemns-violence-rightwing-protests-israel-police-injured"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/israel-rechte-proteste-gegen-regierung-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704596.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/jerusalem-daily-israeli-protests-against-eisenkot-government-intensify?traffic_source=rss"
-    }
-   ]
-  },
-  {
    "title": "US-Geheimdienste vermuten Russland hinter Explosion in Serbien",
-   "summary": "Laut Medienberichten gehen US-Geheimdienste davon aus, dass Russland hinter der Explosion in Serbien mit 16 Toten steckt. Serbien bittet um internationale Hilfe bei den Ermittlungen, Polen schützt den Betrieb Nitro-Chem.",
+   "summary": "Laut Medienbericht gehen US-Geheimdienste von russischer Urheberschaft bei der Explosionskatastrophe in Serbien aus. In Deutschland wächst die Sorge vor Sabotage, Röwekamp fordert ein gemeinsames Lagezentrum.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
     "Tagesschau"
    ],
    "links": [
@@ -92,63 +15,105 @@
      "url": "https://www.dw.com/de/usa-vermuten-moskau-hinter-explosionskatastrophe-in-serbien/a-80267405?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704588.html"
+     "url": "https://www.tagesschau.de/inland/roewekamp-lagezentrum-100.html"
     }
    ]
   },
   {
-   "title": "Neue Angriffe im Ukraine-Krieg, Krimbrücke erneut getroffen",
-   "summary": "Die Ukraine meldet neue Angriffe auf die Krim-Brücke, der Bahnverkehr ist unterbrochen. Beide Seiten greifen sich erneut gegenseitig an, zugleich wachsen die Spannungen zwischen Russland und Europa.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1704590.html"
-    }
-   ]
-  },
-  {
-   "title": "Hackerangriffe auf Australiens Innenministerium und weitere Organisationen",
-   "summary": "Das für Cybersicherheit zuständige australische Innenministerium wurde Ziel eines Hackerangriffs, Online-Portale wurden vom Netz genommen. Auch Unternehmen wie Aldi und Kmart sind betroffen.",
+   "title": "Israel: Gewaltsame Proteste gegen die Regierung von Ministerpräsident Eisenkot",
+   "summary": "Die Proteste gegen das neue Kabinett eskalierten, in Tel Aviv wurden mindestens 45 Menschen verletzt, darunter viele Polizisten. Eisenkot mahnt die Opposition, Netanjahu kündigt Widerstand an.",
    "sources": [
     "The Guardian",
-    "BBC World",
+    "NPR",
     "Deutsche Welle"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"
+     "url": "https://www.theguardian.com/world/live/2026/dec/20/israel-benjamin-netanyahu-protests-gadi-eisenkot-tel-aviv-yair-golan-police-injured-latest-news-updates"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqp8686d0k52o?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/australien-meldet-hackerangriff-auf-innenministerium/a-80267671?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/israel-gewaltsame-proteste-netanjahu-fordert-sturz-der-regierung/a-80267689?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Hisbollah-Großdemonstration in Beirut mit Todesopfer",
+   "summary": "Zehntausende Anhänger der Hisbollah protestierten in Beirut gegen die Regierung, Berichten zufolge mit rund 200.000 Teilnehmern. Mindestens ein Mensch wurde getötet. Macron will französische UNIFIL-Soldaten besuchen.",
+   "sources": [
+    "The Guardian",
+    "BBC World",
+    "NPR",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/beirut-anti-government-protest-hezbollah-lebanon"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/20/g-s1-160581/hezbollah-supporters-stream-into-beirut-anti-government-protest"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/shots-fired-at-hezbollah-supporters-in-beirut-at-least-1-killed"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine greift erneut die Krim-Brücke an, Bahnverkehr unterbrochen",
+   "summary": "Nach neuen Angriffen auf die Brücke bei Kertsch ist der Zugverkehr laut Ukraine gestoppt, die Struktur wird auf Schäden geprüft. Der Papst begrüßte zudem eine Waffenruhe in der Ukraine.",
+   "sources": [
+    "The Guardian",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/20/ukraine-fresh-attack-kerch-bridge-russia-europe-tensions"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "US-Senat beschließt Exportkontrollen für Chips und bestätigt über 100 Nominierte",
+   "summary": "Der Senat verabschiedete Gesetze zu Exportkontrollen für fortgeschrittene Chips und schickt sie ans Repräsentantenhaus. Zudem bestätigte er mehr als 100 Nominierte Trumps, bevor die Republikaner die Mehrheit verlieren.",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/21/us-senate-passes-chip-export-controls-amid-nvidia-scandal?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261220-us-senate-confirms-more-than-100-trump-nominees-before-gop-loses-majority-to-democrats"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %, der S&P 500 um 1,46 % und die Nasdaq um 1,92 %. In Japan gewann der Nikkei 225 1,2 %. Gold verlor 1,52 % auf 3.677,90 US-Dollar, der Euro gab 0,57 % auf 1,0669 US-Dollar nach.",
+ "markets_summary": "Die Börsen legten zu: Der DAX stieg um 1,15 % auf 25.464,88 Punkte, der Euro Stoxx 50 ebenfalls um 1,15 %. In den USA gewannen der S&P 500 1,46 % und der Nasdaq 1,92 %, der Nikkei 225 legte um 1,54 % zu. Gold gab um 0,14 % nach, der Euro verlor 0,41 % auf 1,0687 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -172,18 +137,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60482.35,
-   "change_pct": 1.2
+   "value": 61413.19,
+   "change_pct": 1.54
   },
   {
    "name": "Gold (USD)",
-   "value": 3677.9,
-   "change_pct": -1.52
+   "value": 3672.6,
+   "change_pct": -0.14
   },
   {
    "name": "EUR/USD",
-   "value": 1.0669,
-   "change_pct": -0.57
+   "value": 1.0687,
+   "change_pct": -0.41
   }
  ]
 }
