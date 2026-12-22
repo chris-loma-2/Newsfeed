@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-22T19:41:48+00:00",
+ "updated": "2026-12-22T21:27:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips, China und EU üben Kritik",
-   "summary": "Der US-Kongress hat strengere Ausfuhrregeln für KI-Chips beschlossen. China und die EU kritisieren den Schritt, Peking droht mit Gegenmaßnahmen, falls die USA ihn umsetzen.",
+   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips, China droht mit Gegenmaßnahmen",
+   "summary": "Der US-Kongress hat nach dem Nvidia-Skandal strengere Exportregeln für KI-Chips beschlossen. China und die EU kritisieren den Schritt, Peking droht mit Gegenmaßnahmen, falls die USA die Regeln umsetzen.",
    "sources": [
     "BBC World",
     "France 24",
@@ -31,69 +31,34 @@
    ]
   },
   {
-   "title": "Tödlicher Drohnenangriff im Irak: Iran beschuldigt die USA und droht mit Rache",
-   "summary": "Im Südirak wurden drei Iraner und ein Iraker bei einem Angriff auf ein Auto getötet. Teheran macht die USA verantwortlich; Iraks Regierungschef spricht von einem klaren Völkerrechtsbruch.",
+   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete auf",
+   "summary": "Dem Raumfahrtunternehmen ist beim Testflug ein Durchbruch gelungen: Nach der Antriebsstufe landete auch die Oberstufe sicher am Startplatz. Das gilt als wichtiger Schritt zur Wiederverwendbarkeit.",
    "sources": [
-    "The Guardian",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Explosion in Serbien: 20 Tote, Verdacht gegen russischen Geheimdienst",
-   "summary": "Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen GRU. Serbiens Behörden schließen Sabotage nicht aus, der Kreml nennt die Vorwürfe haltlos.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "AfD-Verbotsverfahren: Kritik an Merz nach Absage an Prüfung",
-   "summary": "Kanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab. Zahlreiche SPD-Ministerpräsidenten kritisieren ihn; Manuela Schwesig kündigt Gespräche zwischen Kanzler und Ländern an.",
-   "sources": [
+    "France 24",
     "Tagesschau",
     "ZDFheute"
    ],
    "links": [
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+     "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+     "url": "https://www.zdfheute.de/video/panorama-spacex-testflug-mission-video-100.html"
     }
    ]
   },
   {
-   "title": "Israels neuer Premier Eisenkot trifft erstmals US-Präsident Trump",
-   "summary": "Eisenkot reist zu seinem ersten Treffen mit Trump nach Florida. Iran steht weit oben auf der Tagesordnung; der Besuch dürfte den Ton der Beziehung zwischen beiden prägen.",
+   "title": "Israels neuer Premier Eisenkot trifft Trump in Florida",
+   "summary": "Auf seiner ersten Auslandsreise als Ministerpräsident besucht Gadi Eisenkot den US-Präsidenten in Mar-a-Lago. Das Thema Iran steht weit oben auf der Agenda.",
    "sources": [
     "BBC World",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
@@ -102,13 +67,53 @@
      "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705574.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705750.html"
+    }
+   ]
+  },
+  {
+   "title": "Merz lehnt Bund-Länder-Prüfung eines AfD-Verbotsverfahrens ab",
+   "summary": "Der Kanzler ist gegen eine Prüfung durch eine Bund-Länder-Arbeitsgruppe und erntet Kritik mehrerer SPD-Ministerpräsidenten. Manuela Schwesig kündigt Gespräche zwischen Kanzler und Ländern an.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html"
+    }
+   ]
+  },
+  {
+   "title": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, zwei Letten festgenommen",
+   "summary": "Die beiden Männer stehen unter Terrorverdacht. Sie sollen einen Brandanschlag vorbereitet haben, der nach Angaben der Ermittler einen Rüstungshersteller treffen sollte.",
+   "sources": [
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,59 Prozent auf 25.939,93 Punkte, der Euro Stoxx 50 um 0,21 Prozent. Dagegen verlieren der S&P 500 0,56 Prozent, der Nasdaq 1,16 Prozent und der Nikkei 225 0,69 Prozent. Gold gibt um 0,69 Prozent nach, der Euro gewinnt 0,23 Prozent auf 1,0705 US-Dollar.",
+ "markets_summary": "Die Börsen zeigen sich uneinheitlich: Der DAX legt um 0,59 % und der Euro Stoxx 50 um 0,21 % zu, während der S&P 500 um 0,42 %, der Nasdaq um 1,08 % und der Nikkei 225 um 0,69 % nachgeben. Gold verliert 0,54 %, der Euro gewinnt 0,22 % und steht bei 1,0704 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -122,13 +127,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7308.17,
-   "change_pct": -0.56
+   "value": 7318.07,
+   "change_pct": -0.42
   },
   {
    "name": "Nasdaq",
-   "value": 24726.37,
-   "change_pct": -1.16
+   "value": 24745.98,
+   "change_pct": -1.08
   },
   {
    "name": "Nikkei 225",
@@ -137,13 +142,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3610.7,
-   "change_pct": -0.69
+   "value": 3616.3,
+   "change_pct": -0.54
   },
   {
    "name": "EUR/USD",
-   "value": 1.0705,
-   "change_pct": 0.23
+   "value": 1.0704,
+   "change_pct": 0.22
   }
  ]
 }
