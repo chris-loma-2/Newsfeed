@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-22T09:41:43+00:00",
+ "updated": "2026-12-22T11:33:45+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips",
-   "summary": "Der US-Kongress will China den Zugang zu modernsten Chips erschweren; das Gesetz sieht auch Ortungstechnik für die Chips vor. China und die EU-Kommission kritisieren das Vorhaben.",
+   "title": "US-Kongress beschließt schärfere Exportkontrollen für KI-Chips",
+   "summary": "Nach einem Skandal um Nvidia will der Kongress den Verkauf moderner Chips an Gegner der USA stärker beschränken. China kündigt Gegenmaßnahmen an, die EU bedauert den Schritt.",
    "sources": [
     "NPR",
     "BBC World",
+    "France 24",
     "Tagesschau",
-    "France 24"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -21,54 +22,12 @@
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
-    }
-   ]
-  },
-  {
-   "title": "Iran meldet neuen Angriff auf US-Ziele in Kuwait",
-   "summary": "Irans Revolutionsgarden erklären, eine US-Patriot-Raketenabwehrstellung in Kuwait angegriffen zu haben. Kuwait verurteilt die Angriffe.",
-   "sources": [
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
-    }
-   ]
-  },
-  {
-   "title": "UN: Catherine Pollard übernimmt Spitze übergangsweise",
-   "summary": "Weil die Suche nach einer Nachfolge für Generalsekretär Guterres feststeckt, hat der Sicherheitsrat Pollard als Interimschefin bestimmt. Sie übernimmt ab 1. Januar.",
-   "sources": [
-    "France 24",
-    "Al Jazeera",
-    "The Guardian",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+     "url": "https://www.tagesschau.de/video/video-1705374.html"
     },
     {
      "source": "Deutsche Welle",
@@ -77,31 +36,72 @@
    ]
   },
   {
-   "title": "Israels Premier Eisenkot vor erstem Treffen mit Trump",
-   "summary": "Eisenkot will Trump am Dienstag in Mar-a-Lago treffen und die Beziehungen neu ausrichten. Bei israelischen Angriffen in Gaza wurden laut Gesundheitsbehörden sieben Menschen getötet.",
+   "title": "UN: Catherine Pollard übernimmt übergangsweise Nachfolge von Guterres",
+   "summary": "Der Sicherheitsrat hat Pollard als Interimschefin ausgewählt. Die Suche nach einer dauerhaften Besetzung bleibt wegen der Blockade unter den Weltmächten festgefahren.",
    "sources": [
+    "Al Jazeera",
     "France 24",
-    "BBC World",
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1705286.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Iran-Konflikt: Vorwürfe gegen die USA und Angriffe nahe Kuwait",
+   "summary": "Teheran macht die USA für einen Angriff im Irak mit drei toten Iranern und einem toten Iraker verantwortlich. Irans Revolutionsgarden melden einen Treffer auf eine US-Patriot-Stellung, Kuwait verurteilt Angriffe Irans.",
+   "sources": [
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-    },
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Tote bei Angriffen in Gaza, Israels Premier Eisenkot reist zu Trump",
+   "summary": "Bei israelischen Angriffen wurden laut Gesundheitsbehörden sieben Menschen getötet. Der neue Ministerpräsident Eisenkot will auf seiner ersten Auslandsreise US-Präsident Trump in Florida treffen.",
+   "sources": [
+    "BBC World",
+    "France 24",
+    "NPR"
+   ],
+   "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief"
     }
    ]
   },
   {
    "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD ab",
-   "summary": "Der Bundesrat hatte eine Arbeitsgruppe gefordert, die einen möglichen AfD-Verbotsantrag prüfen soll. Kanzler Merz erklärt, dass es diese nicht geben wird.",
+   "summary": "Der Bundesrat hatte eine Arbeitsgruppe gefordert, die einen möglichen AfD-Verbotsantrag prüfen soll. Kanzler Merz erklärte, es werde sie nicht geben.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -113,22 +113,22 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+     "url": "https://www.tagesschau.de/video/video-1705370.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legt um 1,06 Prozent auf 26.060 Punkte zu, der Euro Stoxx 50 gewinnt 0,69 Prozent, der S&P 500 0,66 Prozent und der Nasdaq 0,52 Prozent. Dagegen gibt der Nikkei 225 um 0,69 Prozent nach. Gold verliert 0,74 Prozent, während der Euro zum Dollar um 0,28 Prozent auf 1,0711 steigt.",
+ "markets_summary": "Der DAX liegt 0,79 % im Plus bei 25.991,67 Punkten, der Euro Stoxx 50 gewinnt 0,33 %, der S&P 500 0,66 % und der Nasdaq 0,52 %. Dagegen gibt der Nikkei 225 um 0,69 % nach. Gold verliert 0,81 % auf 3.606,40 US-Dollar, der Euro steigt um 0,17 % auf 1,0699 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26060.26,
-   "change_pct": 1.06
+   "value": 25991.67,
+   "change_pct": 0.79
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6202.5,
-   "change_pct": 0.69
+   "value": 6180.7,
+   "change_pct": 0.33
   },
   {
    "name": "S&P 500",
@@ -147,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3609.0,
-   "change_pct": -0.74
+   "value": 3606.4,
+   "change_pct": -0.81
   },
   {
    "name": "EUR/USD",
-   "value": 1.0711,
-   "change_pct": 0.28
+   "value": 1.0699,
+   "change_pct": 0.17
   }
  ]
 }
