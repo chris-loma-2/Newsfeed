@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22T05:40:44+00:00",
+ "updated": "2026-12-22T07:57:08+00:00",
  "ai": true,
  "items": [
   {
    "title": "US-Kongress verschärft Exportkontrollen für KI-Chips nach China",
-   "summary": "Das Gesetz erschwert den Verkauf fortschrittlicher Chips an Staaten wie China, verlangt Ortungstechnik und geht nun an Präsident Trump. Die EU-Kommission und China kritisieren das Vorhaben.",
+   "summary": "Das Gesetz liegt nun bei Präsident Trump und soll vor allem Chinas Zugang zu Spitzenchips erschweren. China und die EU-Kommission kritisieren es; Peking droht mit Gegenmaßnahmen.",
    "sources": [
     "NPR",
-    "France 24",
+    "BBC World",
     "ZDFheute",
     "Tagesschau",
-    "BBC World"
+    "France 24"
    ],
    "links": [
     {
@@ -18,8 +18,8 @@
      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "ZDFheute",
@@ -30,32 +30,55 @@
      "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261222-us-lawmakers-pass-bill-tightening-ai-chip-exports-to-china"
     }
    ]
   },
   {
-   "title": "UN: Catherine Pollard soll Generalsekretariat übergangsweise führen",
-   "summary": "Weil sich der Sicherheitsrat nicht auf eine Nachfolge für António Guterres einigen konnte, nominierte er einstimmig Pollard als Interimschefin. Sie übernimmt ab 1. Januar für zwei Monate.",
+   "title": "Israels Premier Eisenkot trifft erstmals Trump",
+   "summary": "Eisenkot kommt am Dienstag in Mar-a-Lago mit Trump zusammen und will die Beziehungen neu ausrichten. Im Fokus dürfte vor allem der Iran stehen.",
    "sources": [
     "France 24",
-    "The Guardian",
+    "ZDFheute",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-iran-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "UN: Catherine Pollard wird Generalsekretärin auf Zeit",
+   "summary": "Da die Suche nach einer Nachfolge für Guterres stockt, hat der Sicherheitsrat Pollard als Übergangslösung bestimmt. Sie übernimmt ab 1. Januar.",
+   "sources": [
+    "France 24",
     "Al Jazeera",
+    "The Guardian",
     "Tagesschau"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
+     "url": "https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
     },
     {
      "source": "Tagesschau",
@@ -64,66 +87,38 @@
    ]
   },
   {
-   "title": "Israels Premier Eisenkot trifft erstmals US-Präsident Trump",
-   "summary": "Das Treffen in Mar-a-Lago soll die belasteten Beziehungen reparieren. Im Mittelpunkt dürfte Iran stehen.",
+   "title": "Merz lehnt Arbeitsgruppe zur Prüfung eines AfD-Verbots ab",
+   "summary": "Der Bundesrat hatte eine Bund-Länder-Arbeitsgruppe gefordert, die einen möglichen Verbotsantrag prüfen soll. Kanzler Merz erklärte, es werde sie nicht geben.",
    "sources": [
-    "France 24",
-    "Al Jazeera",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-iran-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Explosion in Serbien: Verdacht gegen russischen Militärgeheimdienst",
-   "summary": "Laut \"New York Times\" verdächtigen US-Geheimdienste den GRU, hinter den Explosionen in der Sprengstofffabrik in Baric zu stecken. Ein Eurojust-Team hilft bei der Klärung der Ursache.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World",
+    "ZDFheute",
     "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cvrllr2w18n0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-russland-102.html"
-    }
-   ]
-  },
-  {
-   "title": "AfD-Verbot: Merz lehnt Bund-Länder-Arbeitsgruppe ab",
-   "summary": "Der Bundesrat hatte eine Arbeitsgruppe gefordert, die einen möglichen Verbotsantrag prüfen soll. Laut Kanzler Merz wird es sie nicht geben.",
-   "sources": [
-    "ZDFheute"
    ],
    "links": [
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
+   "summary": "Die Revolutionsgarde hat nach eigener Darstellung ein US-Raketenabwehrsystem in Kuwait beschossen.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt 1,26 % im Plus, der Euro Stoxx 50 gewinnt 0,65 %, der S&P 500 0,66 % und der Nasdaq 0,52 %. Dagegen gibt der Nikkei 225 um 0,53 % nach, Gold verliert 0,43 %, und der Euro legt um 0,1 % auf 1,0691 US-Dollar zu.",
+ "markets_summary": "Die Börsen in Europa und den USA liegen im Plus: Der DAX gewinnt 1,26 %, der Euro Stoxx 50 0,65 %, der S&P 500 0,66 % und der Nasdaq 0,52 %. Dagegen verlieren der Nikkei 0,69 % und Gold 0,67 %, der Euro ist zum Dollar kaum verändert (+0,05 %). Laut Marktbericht drücken die neuen US-Exportkontrollen für KI-Chips auf die Anlegerstimmung.",
  "markets": [
   {
    "name": "DAX",
@@ -147,18 +142,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 61110.84,
-   "change_pct": -0.53
+   "value": 61013.6,
+   "change_pct": -0.69
   },
   {
    "name": "Gold (USD)",
-   "value": 3620.3,
-   "change_pct": -0.43
+   "value": 3611.5,
+   "change_pct": -0.67
   },
   {
    "name": "EUR/USD",
-   "value": 1.0691,
-   "change_pct": 0.1
+   "value": 1.0686,
+   "change_pct": 0.05
   }
  ]
 }
