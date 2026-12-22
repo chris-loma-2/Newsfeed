@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-22T13:51:55+00:00",
+ "updated": "2026-12-22T15:39:08+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress beschließt schärfere Exportkontrollen für KI-Chips",
-   "summary": "Die Regeln sollen Chipexporte nach China stärker beschränken und treffen auch europäische Firmen wie ASML. China droht mit Gegenmaßnahmen, auch die EU-Kommission kritisiert das Gesetz.",
+   "title": "US-Kongress verschärft Chip-Exportkontrollen – Kritik aus China und der EU",
+   "summary": "Der US-Kongress hat strengere Exportkontrollen für KI-Chips beschlossen, die auch europäische Firmen treffen. China droht mit Gegenmaßnahmen, auch die EU kritisiert den Schritt.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
-    "Tagesschau",
+    "NPR",
     "France 24",
-    "NPR"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -22,68 +22,22 @@
      "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-    }
-   ]
-  },
-  {
-   "title": "Iran droht nach tödlichem Drohnenangriff im Irak mit Vergeltung",
-   "summary": "Bei dem Angriff im Südirak starben drei Iraner und ein Iraker. Teheran macht die USA verantwortlich und kündigt Rache an; Iraks Regierungschef spricht von einem Völkerrechtsbruch.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Israels neuer Premier Eisenkot trifft erstmals Trump",
-   "summary": "Beim Besuch in Florida steht Iran weit oben auf der Agenda. Vor den Gesprächen nehmen die tödlichen israelischen Angriffe in Gaza zu; Eisenkot lehnt deren Stopp ab.",
-   "sources": [
-    "BBC World",
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html"
     }
    ]
   },
   {
-   "title": "Explosionen in Serbien: 20 Tote, Verdacht gegen Russland",
-   "summary": "Laut „New York Times“ verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU. Der Kreml bestreitet eine Beteiligung, Serbiens Behörden schließen Sabotage nicht aus.",
+   "title": "Explosion in Serbien: 20 Tote, Verdacht gegen Russland",
+   "summary": "Die Zahl der Toten ist auf 20 gestiegen. Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU, der Kreml weist eine Beteiligung zurück.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
@@ -105,45 +59,76 @@
    ]
   },
   {
-   "title": "AfD-Regierung in Sachsen-Anhalt will Medienstaatsverträge kündigen",
-   "summary": "Die Landesregierung hat die Kündigung der Verträge für den öffentlich-rechtlichen Rundfunk auf den Weg gebracht. Zudem plant sie eine „Koordinierungsstelle für Remigration“.",
+   "title": "Iran droht nach tödlichem Drohnenangriff im Irak mit Vergeltung",
+   "summary": "Bei dem Angriff im Südirak starben drei Iraner und ein Iraker. Teheran macht die USA verantwortlich und kündigt Rache an, Iraks Regierungschef spricht von einem Völkerrechtsbruch.",
    "sources": [
-    "ZDFheute",
-    "Deutsche Welle"
+    "The Guardian",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/sachsen-anhalt-wie-weit-reichen-die-remigrationspläne-der-afd/a-80270353?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Israels neuer Premier Eisenkot vor erstem Treffen mit Trump",
+   "summary": "Bei dem Besuch in Florida steht Iran weit oben auf der Agenda. Unterdessen nehmen die tödlichen israelischen Angriffe im Gazastreifen zu.",
+   "sources": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Merz lehnt Prüfung eines AfD-Verbotsverfahrens ab",
+   "summary": "Der Kanzler erteilt der vom Bundesrat geforderten Prüfung eine Absage und erntet dafür Kritik. Das Ringen um ein Prüfverfahren geht weiter.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Aktienmärkte in Europa und den USA liegen im Plus: Der DAX gewinnt 0,5 Prozent, der Euro Stoxx 50 0,14 Prozent, der S&P 500 0,66 Prozent und der Nasdaq 0,52 Prozent. Dagegen verliert der japanische Nikkei 225 0,69 Prozent. Gold gibt um 1,13 Prozent nach, während der Euro zum Dollar um 0,2 Prozent auf 1,0702 zulegt.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,94 % auf 26.030,58 Punkte, der Euro Stoxx 50 um 0,45 %. Dagegen verlieren der S&P 500 0,52 %, der Nasdaq 1,14 % und der Nikkei 225 0,69 %. Gold gibt um 0,21 % nach, der Euro gewinnt zum Dollar 0,28 % auf 1,071.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25916.62,
-   "change_pct": 0.5
+   "value": 26030.58,
+   "change_pct": 0.94
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6168.78,
-   "change_pct": 0.14
+   "value": 6187.96,
+   "change_pct": 0.45
   },
   {
    "name": "S&P 500",
-   "value": 7349.16,
-   "change_pct": 0.66
+   "value": 7310.73,
+   "change_pct": -0.52
   },
   {
    "name": "Nasdaq",
-   "value": 25017.28,
-   "change_pct": 0.52
+   "value": 24731.27,
+   "change_pct": -1.14
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3594.7,
-   "change_pct": -1.13
+   "value": 3628.2,
+   "change_pct": -0.21
   },
   {
    "name": "EUR/USD",
-   "value": 1.0702,
-   "change_pct": 0.2
+   "value": 1.071,
+   "change_pct": 0.28
   }
  ]
 }
