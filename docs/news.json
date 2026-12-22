@@ -1,134 +1,139 @@
 {
- "updated": "2026-12-22T11:33:45+00:00",
+ "updated": "2026-12-22T13:51:55+00:00",
  "ai": true,
  "items": [
   {
    "title": "US-Kongress beschließt schärfere Exportkontrollen für KI-Chips",
-   "summary": "Nach einem Skandal um Nvidia will der Kongress den Verkauf moderner Chips an Gegner der USA stärker beschränken. China kündigt Gegenmaßnahmen an, die EU bedauert den Schritt.",
-   "sources": [
-    "NPR",
-    "BBC World",
-    "France 24",
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/business/20261222-eu-regrets-adoption-of-new-us-chip-export-restrictions-while-china-vows-countermeasures"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705374.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "UN: Catherine Pollard übernimmt übergangsweise Nachfolge von Guterres",
-   "summary": "Der Sicherheitsrat hat Pollard als Interimschefin ausgewählt. Die Suche nach einer dauerhaften Besetzung bleibt wegen der Blockade unter den Weltmächten festgefahren.",
-   "sources": [
-    "Al Jazeera",
-    "France 24",
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/un-security-council-picks-interim-chief"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705286.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Iran-Konflikt: Vorwürfe gegen die USA und Angriffe nahe Kuwait",
-   "summary": "Teheran macht die USA für einen Angriff im Irak mit drei toten Iranern und einem toten Iraker verantwortlich. Irans Revolutionsgarden melden einen Treffer auf eine US-Patriot-Stellung, Kuwait verurteilt Angriffe Irans.",
-   "sources": [
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Tote bei Angriffen in Gaza, Israels Premier Eisenkot reist zu Trump",
-   "summary": "Bei israelischen Angriffen wurden laut Gesundheitsbehörden sieben Menschen getötet. Der neue Ministerpräsident Eisenkot will auf seiner ersten Auslandsreise US-Präsident Trump in Florida treffen.",
+   "summary": "Die Regeln sollen Chipexporte nach China stärker beschränken und treffen auch europäische Firmen wie ASML. China droht mit Gegenmaßnahmen, auch die EU-Kommission kritisiert das Gesetz.",
    "sources": [
     "BBC World",
+    "Deutsche Welle",
+    "Tagesschau",
     "France 24",
     "NPR"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/gadi-eisenkot-to-meet-with-trump-in-florida"
+     "url": "https://www.france24.com/en/us-house-approves-chip-export-controls"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/22/nx-s1-6081709/morning-news-brief"
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
     }
    ]
   },
   {
-   "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD ab",
-   "summary": "Der Bundesrat hatte eine Arbeitsgruppe gefordert, die einen möglichen AfD-Verbotsantrag prüfen soll. Kanzler Merz erklärte, es werde sie nicht geben.",
+   "title": "Iran droht nach tödlichem Drohnenangriff im Irak mit Vergeltung",
+   "summary": "Bei dem Angriff im Südirak starben drei Iraner und ein Iraker. Teheran macht die USA verantwortlich und kündigt Rache an; Iraks Regierungschef spricht von einem Völkerrechtsbruch.",
+   "sources": [
+    "The Guardian",
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/bodies-of-iranians-killed-in-drone-strike-arrive-in-iran?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Israels neuer Premier Eisenkot trifft erstmals Trump",
+   "summary": "Beim Besuch in Florida steht Iran weit oben auf der Agenda. Vor den Gesprächen nehmen die tödlichen israelischen Angriffe in Gaza zu; Eisenkot lehnt deren Stopp ab.",
+   "sources": [
+    "BBC World",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/eisenkot-antrittsbesuch-bei-trump-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Explosionen in Serbien: 20 Tote, Verdacht gegen Russland",
+   "summary": "Laut „New York Times“ verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU. Der Kreml bestreitet eine Beteiligung, Serbiens Behörden schließen Sabotage nicht aus.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "AfD-Regierung in Sachsen-Anhalt will Medienstaatsverträge kündigen",
+   "summary": "Die Landesregierung hat die Kündigung der Verträge für den öffentlich-rechtlichen Rundfunk auf den Weg gebracht. Zudem plant sie eine „Koordinierungsstelle für Remigration“.",
    "sources": [
     "ZDFheute",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/bund-laender-arbeitsgruppe-afd-verbotsverfahren-merz-100.html"
+     "url": "https://www.zdfheute.de/politik/deutschland/siegmund-medienstaatsvertrag-kuendigung-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1705370.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/sachsen-anhalt-wie-weit-reichen-die-remigrationspläne-der-afd/a-80270353?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt 0,79 % im Plus bei 25.991,67 Punkten, der Euro Stoxx 50 gewinnt 0,33 %, der S&P 500 0,66 % und der Nasdaq 0,52 %. Dagegen gibt der Nikkei 225 um 0,69 % nach. Gold verliert 0,81 % auf 3.606,40 US-Dollar, der Euro steigt um 0,17 % auf 1,0699 US-Dollar.",
+ "markets_summary": "Die Aktienmärkte in Europa und den USA liegen im Plus: Der DAX gewinnt 0,5 Prozent, der Euro Stoxx 50 0,14 Prozent, der S&P 500 0,66 Prozent und der Nasdaq 0,52 Prozent. Dagegen verliert der japanische Nikkei 225 0,69 Prozent. Gold gibt um 1,13 Prozent nach, während der Euro zum Dollar um 0,2 Prozent auf 1,0702 zulegt.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25991.67,
-   "change_pct": 0.79
+   "value": 25916.62,
+   "change_pct": 0.5
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6180.7,
-   "change_pct": 0.33
+   "value": 6168.78,
+   "change_pct": 0.14
   },
   {
    "name": "S&P 500",
@@ -147,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3606.4,
-   "change_pct": -0.81
+   "value": 3594.7,
+   "change_pct": -1.13
   },
   {
    "name": "EUR/USD",
-   "value": 1.0699,
-   "change_pct": 0.17
+   "value": 1.0702,
+   "change_pct": 0.2
   }
  ]
 }
