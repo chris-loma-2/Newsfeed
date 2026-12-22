@@ -1,14 +1,13 @@
 {
- "updated": "2026-12-22T07:57:08+00:00",
+ "updated": "2026-12-22T09:41:43+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips nach China",
-   "summary": "Das Gesetz liegt nun bei Präsident Trump und soll vor allem Chinas Zugang zu Spitzenchips erschweren. China und die EU-Kommission kritisieren es; Peking droht mit Gegenmaßnahmen.",
+   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips",
+   "summary": "Der US-Kongress will China den Zugang zu modernsten Chips erschweren; das Gesetz sieht auch Ortungstechnik für die Chips vor. China und die EU-Kommission kritisieren das Vorhaben.",
    "sources": [
     "NPR",
     "BBC World",
-    "ZDFheute",
     "Tagesschau",
     "France 24"
    ],
@@ -22,10 +21,6 @@
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-chipexportkontrolle-100.html"
     },
@@ -36,36 +31,31 @@
    ]
   },
   {
-   "title": "Israels Premier Eisenkot trifft erstmals Trump",
-   "summary": "Eisenkot kommt am Dienstag in Mar-a-Lago mit Trump zusammen und will die Beziehungen neu ausrichten. Im Fokus dürfte vor allem der Iran stehen.",
+   "title": "Iran meldet neuen Angriff auf US-Ziele in Kuwait",
+   "summary": "Irans Revolutionsgarden erklären, eine US-Patriot-Raketenabwehrstellung in Kuwait angegriffen zu haben. Kuwait verurteilt die Angriffe.",
    "sources": [
-    "France 24",
-    "ZDFheute",
-    "Al Jazeera"
+    "Al Jazeera",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-eisenkot-treffen-iran-100.html"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/trump-to-meet-israels-eisenkot-in-florida-what-to-expect?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
     }
    ]
   },
   {
-   "title": "UN: Catherine Pollard wird Generalsekretärin auf Zeit",
-   "summary": "Da die Suche nach einer Nachfolge für Guterres stockt, hat der Sicherheitsrat Pollard als Übergangslösung bestimmt. Sie übernimmt ab 1. Januar.",
+   "title": "UN: Catherine Pollard übernimmt Spitze übergangsweise",
+   "summary": "Weil die Suche nach einer Nachfolge für Generalsekretär Guterres feststeckt, hat der Sicherheitsrat Pollard als Interimschefin bestimmt. Sie übernimmt ab 1. Januar.",
    "sources": [
     "France 24",
     "Al Jazeera",
     "The Guardian",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -81,14 +71,37 @@
      "url": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/vorlaeufige-un-generalsekretaerin-nominiert-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-un-finden-guterres-nachfolgerin-auf-zeit/a-80273415?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Merz lehnt Arbeitsgruppe zur Prüfung eines AfD-Verbots ab",
-   "summary": "Der Bundesrat hatte eine Bund-Länder-Arbeitsgruppe gefordert, die einen möglichen Verbotsantrag prüfen soll. Kanzler Merz erklärte, es werde sie nicht geben.",
+   "title": "Israels Premier Eisenkot vor erstem Treffen mit Trump",
+   "summary": "Eisenkot will Trump am Dienstag in Mar-a-Lago treffen und die Beziehungen neu ausrichten. Bei israelischen Angriffen in Gaza wurden laut Gesundheitsbehörden sieben Menschen getötet.",
+   "sources": [
+    "France 24",
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261222-israel-s-eisenkot-to-meet-trump-for-first-time-seeking-reset-in-ties-after-netanyahu"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/palestine-weekly-new-israeli-government-talks-change-continue-attacks?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Merz lehnt Bund-Länder-Arbeitsgruppe zur AfD ab",
+   "summary": "Der Bundesrat hatte eine Arbeitsgruppe gefordert, die einen möglichen AfD-Verbotsantrag prüfen soll. Kanzler Merz erklärt, dass es diese nicht geben wird.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -103,32 +116,19 @@
      "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
     }
    ]
-  },
-  {
-   "title": "Iran meldet neue Angriffe auf US-Ziele in Kuwait",
-   "summary": "Die Revolutionsgarde hat nach eigener Darstellung ein US-Raketenabwehrsystem in Kuwait beschossen.",
-   "sources": [
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/angriffe-kuwait-irak-100.html"
-    }
-   ]
   }
  ],
- "markets_summary": "Die Börsen in Europa und den USA liegen im Plus: Der DAX gewinnt 1,26 %, der Euro Stoxx 50 0,65 %, der S&P 500 0,66 % und der Nasdaq 0,52 %. Dagegen verlieren der Nikkei 0,69 % und Gold 0,67 %, der Euro ist zum Dollar kaum verändert (+0,05 %). Laut Marktbericht drücken die neuen US-Exportkontrollen für KI-Chips auf die Anlegerstimmung.",
+ "markets_summary": "Der DAX legt um 1,06 Prozent auf 26.060 Punkte zu, der Euro Stoxx 50 gewinnt 0,69 Prozent, der S&P 500 0,66 Prozent und der Nasdaq 0,52 Prozent. Dagegen gibt der Nikkei 225 um 0,69 Prozent nach. Gold verliert 0,74 Prozent, während der Euro zum Dollar um 0,28 Prozent auf 1,0711 steigt.",
  "markets": [
   {
    "name": "DAX",
-   "value": 25786.97,
-   "change_pct": 1.26
+   "value": 26060.26,
+   "change_pct": 1.06
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6160.26,
-   "change_pct": 0.65
+   "value": 6202.5,
+   "change_pct": 0.69
   },
   {
    "name": "S&P 500",
@@ -147,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3611.5,
-   "change_pct": -0.67
+   "value": 3609.0,
+   "change_pct": -0.74
   },
   {
    "name": "EUR/USD",
-   "value": 1.0686,
-   "change_pct": 0.05
+   "value": 1.0711,
+   "change_pct": 0.28
   }
  ]
 }
