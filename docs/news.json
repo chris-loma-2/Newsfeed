@@ -1,16 +1,33 @@
 {
- "updated": "2026-12-22T15:39:08+00:00",
+ "updated": "2026-12-22T17:35:28+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress verschärft Chip-Exportkontrollen – Kritik aus China und der EU",
-   "summary": "Der US-Kongress hat strengere Exportkontrollen für KI-Chips beschlossen, die auch europäische Firmen treffen. China droht mit Gegenmaßnahmen, auch die EU kritisiert den Schritt.",
+   "title": "Merz lehnt Prüfung eines AfD-Verbotsverfahrens ab und erntet Kritik",
+   "summary": "Kanzler Merz und Innenminister Dobrindt sind gegen eine Bund-Länder-Arbeitsgruppe zur AfD. Zahlreiche SPD-Ministerpräsidenten kritisieren das; Schwesig kündigt Gespräche zwischen Kanzler und Ländern an.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Kongress verschärft Kontrollen für KI-Chip-Exporte, China droht Gegenmaßnahmen",
+   "summary": "Der US-Kongress hat ein Gesetz zur Beschränkung von Chip-Exporten beschlossen. China und die EU kritisieren den Schritt, Peking warnt für den Fall der Umsetzung vor Gegenmaßnahmen.",
    "sources": [
     "BBC World",
-    "Deutsche Welle",
-    "NPR",
     "France 24",
-    "Tagesschau"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -18,52 +35,26 @@
      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Explosion in Serbien: 20 Tote, Verdacht gegen Russland",
-   "summary": "Die Zahl der Toten ist auf 20 gestiegen. Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU, der Kreml weist eine Beteiligung zurück.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/death-toll-in-serbia-blasts-rises-to-20-as-russia-denies-involvement?traffic_source=rss"
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Iran droht nach tödlichem Drohnenangriff im Irak mit Vergeltung",
-   "summary": "Bei dem Angriff im Südirak starben drei Iraner und ein Iraker. Teheran macht die USA verantwortlich und kündigt Rache an, Iraks Regierungschef spricht von einem Völkerrechtsbruch.",
+   "title": "Iran macht USA für tödlichen Drohnenangriff im Irak verantwortlich",
+   "summary": "Bei einem Angriff auf ein Auto im Südirak starben drei Iraner und ein Iraker. Teheran droht mit Rache, der irakische Regierungschef spricht von Völkerrechtsbruch. Die USA äußerten sich laut BBC zunächst nicht.",
    "sources": [
     "The Guardian",
-    "BBC World"
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -73,62 +64,71 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/22/mystery-drone-attack-kills-one-iraqi-and-three-iranians-what-do-we-know?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Israels neuer Premier Eisenkot vor erstem Treffen mit Trump",
-   "summary": "Bei dem Besuch in Florida steht Iran weit oben auf der Agenda. Unterdessen nehmen die tödlichen israelischen Angriffe im Gazastreifen zu.",
+   "title": "Explosion in Serbien: Russland unter Sabotageverdacht",
+   "summary": "Die Zahl der Toten ist auf 20 gestiegen. Laut \"New York Times\" verdächtigen US-Geheimdienste den russischen Militärgeheimdienst GRU. Der Kreml weist die Vorwürfe als haltlos zurück.",
    "sources": [
     "BBC World",
-    "Al Jazeera"
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/22/deadly-israeli-attacks-on-gaza-surge-as-eisenkot-set-to-meet-trump-in-us?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbien-steckt-russlands-militärgeheimdienst-hinter-der-explosion/a-80270849?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Merz lehnt Prüfung eines AfD-Verbotsverfahrens ab",
-   "summary": "Der Kanzler erteilt der vom Bundesrat geforderten Prüfung eine Absage und erntet dafür Kritik. Das Ringen um ein Prüfverfahren geht weiter.",
+   "title": "Russland und Ukraine greifen vor Weihnachtswaffenruhe verstärkt Brücken an",
+   "summary": "Vor der ersten Waffenruhe zu Weihnachten nehmen beide Seiten Brücken ins Visier, die Ukraine traf die Krimbrücke. Sie meldet zudem den erfolgreichen Start einer neuen ballistischen Rakete aus eigener Produktion.",
    "sources": [
-    "Tagesschau"
+    "BBC World",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-merz-kritik-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/krimbruecke-f-16-kampfjets-ukraine-krieg-russland-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,94 % auf 26.030,58 Punkte, der Euro Stoxx 50 um 0,45 %. Dagegen verlieren der S&P 500 0,52 %, der Nasdaq 1,14 % und der Nikkei 225 0,69 %. Gold gibt um 0,21 % nach, der Euro gewinnt zum Dollar 0,28 % auf 1,071.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,59 Prozent auf 25.939,93 Punkte, der Euro Stoxx 50 0,21 Prozent. Dagegen verlieren der S&P 500 0,93 Prozent, der Nasdaq 1,75 Prozent und der Nikkei 225 0,69 Prozent. Gold gibt um 0,81 Prozent auf 3.606,60 US-Dollar nach, der Euro legt um 0,19 Prozent auf 1,0701 US-Dollar zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26030.58,
-   "change_pct": 0.94
+   "value": 25939.93,
+   "change_pct": 0.59
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6187.96,
-   "change_pct": 0.45
+   "value": 6173.03,
+   "change_pct": 0.21
   },
   {
    "name": "S&P 500",
-   "value": 7310.73,
-   "change_pct": -0.52
+   "value": 7281.08,
+   "change_pct": -0.93
   },
   {
    "name": "Nasdaq",
-   "value": 24731.27,
-   "change_pct": -1.14
+   "value": 24578.55,
+   "change_pct": -1.75
   },
   {
    "name": "Nikkei 225",
@@ -137,13 +137,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3628.2,
-   "change_pct": -0.21
+   "value": 3606.6,
+   "change_pct": -0.81
   },
   {
    "name": "EUR/USD",
-   "value": 1.071,
-   "change_pct": 0.28
+   "value": 1.0701,
+   "change_pct": 0.19
   }
  ]
 }
