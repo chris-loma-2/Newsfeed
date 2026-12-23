@@ -1,47 +1,87 @@
 {
- "updated": "2026-12-22T21:27:00+00:00",
+ "updated": "2026-12-23T05:41:11+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Kongress verschärft Exportkontrollen für KI-Chips, China droht mit Gegenmaßnahmen",
-   "summary": "Der US-Kongress hat nach dem Nvidia-Skandal strengere Exportregeln für KI-Chips beschlossen. China und die EU kritisieren den Schritt, Peking droht mit Gegenmaßnahmen, falls die USA die Regeln umsetzen.",
+   "title": "Russische Angriffe auf Kiew und Saporischschja kurz vor Feiertags-Waffenruhe",
+   "summary": "Russland hat Kiew mit ballistischen Raketen angegriffen, in Saporischschja starben mindestens sechs Menschen. Kurz darauf sollte die erste von drei 48-stündigen Waffenruhen beginnen.",
    "sources": [
+    "The Guardian",
     "BBC World",
-    "France 24",
-    "NPR",
-    "Deutsche Welle"
+    "Tagesschau",
+    "France 24"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261222-nvidia-scandal-us-congress-passes-bill-tightening-chip-export-controls"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
     }
    ]
   },
   {
-   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete auf",
-   "summary": "Dem Raumfahrtunternehmen ist beim Testflug ein Durchbruch gelungen: Nach der Antriebsstufe landete auch die Oberstufe sicher am Startplatz. Das gilt als wichtiger Schritt zur Wiederverwendbarkeit.",
+   "title": "Trump empfängt Eisenkot: Vorerst kein neues Vorgehen gegen Iran geplant",
+   "summary": "US-Präsident Trump hat Israels neuen Premier Eisenkot erstmals in Florida empfangen. Danach sagte er, es gebe keinen unmittelbaren Plan für weitere Militäraktionen gegen Iran.",
    "sources": [
-    "France 24",
+    "BBC World",
     "Tagesschau",
-    "ZDFheute"
+    "ZDFheute",
+    "The Guardian",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
+   "summary": "Beim 16. Starship-Testflug hat SpaceX auch die Oberstufe eingefangen. Erstmals wurden damit beide Stufen einer Orbitalrakete geborgen, ein wichtiger Schritt zur Wiederverwendbarkeit.",
+   "sources": [
+    "BBC World",
+    "Tagesschau",
+    "ZDFheute",
+    "France 24",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
@@ -49,71 +89,71 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-spacex-testflug-mission-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israels neuer Premier Eisenkot trifft Trump in Florida",
-   "summary": "Auf seiner ersten Auslandsreise als Ministerpräsident besucht Gadi Eisenkot den US-Präsidenten in Mar-a-Lago. Das Thema Iran steht weit oben auf der Agenda.",
-   "sources": [
-    "BBC World",
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
+     "url": "https://www.zdfheute.de/video/panorama-space-x-mond-mars-100.html"
+    },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-lands-in-florida-as-netanyahu-takes-to-fox-news?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705750.html"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Merz lehnt Bund-Länder-Prüfung eines AfD-Verbotsverfahrens ab",
-   "summary": "Der Kanzler ist gegen eine Prüfung durch eine Bund-Länder-Arbeitsgruppe und erntet Kritik mehrerer SPD-Ministerpräsidenten. Manuela Schwesig kündigt Gespräche zwischen Kanzler und Ländern an.",
+   "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
+   "summary": "Der Oscar-prämierte Filmemacher und Schauspieler Clint Eastwood, dessen Karriere mehr als sieben Jahrzehnte umfasste, ist tot.",
    "sources": [
+    "Tagesschau",
     "ZDFheute",
-    "Tagesschau"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
+    },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/merz-afd-verbot-pruefung-ministerpraesidenten-bundesrat-100.html"
+     "url": "https://www.zdfheute.de/panorama/prominente/hollywoodstar-clint-eastwood-tot-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705746.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Anschlag auf Rüstungsfirma in Südbaden vereitelt, zwei Letten festgenommen",
-   "summary": "Die beiden Männer stehen unter Terrorverdacht. Sie sollen einen Brandanschlag vorbereitet haben, der nach Angaben der Ermittler einen Rüstungshersteller treffen sollte.",
+   "title": "AfD: Merz gegen Arbeitsgruppe zum Verbot, Debatte um Pläne in Sachsen-Anhalt",
+   "summary": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots. In Sachsen-Anhalt will die neue Landesregierung eine „Koordinierungsstelle für Remigration“ einrichten.",
    "sources": [
+    "Tagesschau",
     "Deutsche Welle",
-    "Tagesschau"
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1705758.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/sachsen-anhalt-wie-weit-reichen-die-remigrationspläne-der-afd/a-80270353?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-merz-politikwissenschaftler-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigen sich uneinheitlich: Der DAX legt um 0,59 % und der Euro Stoxx 50 um 0,21 % zu, während der S&P 500 um 0,42 %, der Nasdaq um 1,08 % und der Nikkei 225 um 0,69 % nachgeben. Gold verliert 0,54 %, der Euro gewinnt 0,22 % und steht bei 1,0704 US-Dollar.",
+ "markets_summary": "Europas Börsen zeigen sich im Plus: Der DAX gewinnt 0,59 Prozent auf 25.939,93 Punkte, der Euro Stoxx 50 legt 0,21 Prozent zu. Schwächer sind der S&P 500 (-0,42 Prozent), die Nasdaq (-1,08 Prozent) und der japanische Nikkei 225 (-1,91 Prozent). Gold und der Euro zum US-Dollar geben jeweils um 0,19 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
@@ -137,18 +177,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 61013.6,
-   "change_pct": -0.69
+   "value": 60264.79,
+   "change_pct": -1.91
   },
   {
    "name": "Gold (USD)",
-   "value": 3616.3,
-   "change_pct": -0.54
+   "value": 3600.5,
+   "change_pct": -0.19
   },
   {
    "name": "EUR/USD",
-   "value": 1.0704,
-   "change_pct": 0.22
+   "value": 1.0686,
+   "change_pct": -0.19
   }
  ]
 }
