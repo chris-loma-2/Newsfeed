@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T17:38:04+00:00",
+ "updated": "2026-12-23T19:39:56+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere russische Angriffe auf die Ukraine kurz vor der Weihnachts-Waffenruhe",
-   "summary": "Bei russischen Raketen- und Drohnenangriffen starben mindestens 19 Menschen. Moskau und Kiew haben über Weihnachten und den Jahreswechsel drei Feuerpausen vereinbart.",
+   "title": "Schwere russische Angriffe auf die Ukraine vor Weihnachts-Waffenruhe",
+   "summary": "Kurz vor der ersten von drei vereinbarten Feuerpausen über die Feiertage hat Russland die Ukraine massiv mit Raketen und Drohnen angegriffen. Laut Guardian starben mindestens 19 Menschen.",
    "sources": [
     "The Guardian",
-    "Deutsche Welle",
     "BBC World",
+    "Deutsche Welle",
     "Tagesschau",
-    "Al Jazeera"
+    "ZDFheute"
    ],
    "links": [
     {
@@ -18,33 +18,32 @@
      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/video/video-1706190.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/major-feuerpause-weihnachten-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Trump empfängt Eisenkot: Vorerst keine weiteren Angriffe auf Iran geplant",
-   "summary": "Beim ersten Treffen mit Israels neuem Regierungschef in Florida erklärte US-Präsident Trump, es gebe keine unmittelbaren Pläne für weitere Militärschläge gegen Iran.",
+   "title": "Trump empfängt Israels neuen Regierungschef Eisenkot",
+   "summary": "Beim ersten Treffen in Florida erklärte US-Präsident Trump, derzeit seien keine weiteren Militärschläge gegen den Iran geplant. Der Ölpreis gab daraufhin nach.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
-    "France 24",
-    "Tagesschau",
     "NPR",
-    "The Guardian"
+    "The Guardian",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -56,26 +55,22 @@
      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706188.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706188.html"
     }
    ]
   },
   {
-   "title": "Frankreich zieht Präsidentschaftswahl 2027 auf den 11. und 25. April vor",
-   "summary": "Der Élysée-Palast verlegt die beiden Wahlgänge nach vorn. Damit wird eine Abstimmung kurz nach dem 1. Mai vermieden; die Stichwahl war ursprünglich für den 2. Mai vorgesehen.",
+   "title": "Frankreich zieht Präsidentschaftswahl 2027 vor",
+   "summary": "Die beiden Wahlgänge finden nun am 11. und 25. April statt, teilte der Élysée-Palast mit. So wird eine Abstimmung direkt nach dem 1. Mai vermieden.",
    "sources": [
     "France 24",
     "Tagesschau"
@@ -92,8 +87,26 @@
    ]
   },
   {
-   "title": "Finnland schießt unbekanntes Flugobjekt an der Grenze zu Russland ab",
-   "summary": "Das Objekt hatte die Ostgrenze überquert und war laut Behörden wahrscheinlich eine Drohne oder Rakete. Ob es von Russland aus abgefeuert wurde, ließen sie offen.",
+   "title": "Serbiens Studentenbewegung nominiert Soskic als Regierungschef",
+   "summary": "Zwei Monate nach dem Sturz von Vučić hat sich die Bewegung auf Dejan Soskic geeinigt. Der Wirtschaftsprofessor und frühere Notenbankchef steht vor tiefgreifenden Reformen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Finnland schießt unbemanntes Flugobjekt an Ostgrenze ab",
+   "summary": "Das Objekt war von Russland aus über die Grenze gekommen, vermutlich eine Drohne oder Rakete. Ob es von Russland abgefeuert wurde, ließen die Behörden offen.",
    "sources": [
     "BBC World",
     "Tagesschau"
@@ -108,27 +121,9 @@
      "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
     }
    ]
-  },
-  {
-   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
-   "summary": "In Peru starben Dutzende beim zweiten tödlichen Erdrutsch binnen einer Woche. In Bolivien sind Dutzende Bergleute eingeschlossen, Paraguay hat den Katastrophenfall ausgerufen.",
-   "sources": [
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
-    }
-   ]
   }
  ],
- "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX steigt um 2,01 % auf 26.305,62 Punkte, der Euro Stoxx 50 um 1,32 %. Schwächer zeigen sich der S&P 500 (-0,11 %), der Nasdaq (-0,60 %) und vor allem der Nikkei 225 (-2,02 %). Gold legt um 0,29 % zu, der Euro gibt zum Dollar um 0,27 % auf 1,0678 nach.",
+ "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 2,01 Prozent und der Euro Stoxx 50 1,32 Prozent, während der Nikkei 225 um 2,02 Prozent nachgibt. In den USA zeigt sich ein gemischtes Bild mit dem S&P 500 bei plus 0,15 und der Nasdaq bei minus 0,26 Prozent. Gold legt um 0,4 Prozent zu, der Euro verliert zum Dollar 0,28 Prozent.",
  "markets": [
   {
    "name": "DAX",
@@ -142,13 +137,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7340.81,
-   "change_pct": -0.11
+   "value": 7359.98,
+   "change_pct": 0.15
   },
   {
    "name": "Nasdaq",
-   "value": 24867.35,
-   "change_pct": -0.6
+   "value": 24952.1,
+   "change_pct": -0.26
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3617.6,
-   "change_pct": 0.29
+   "value": 3621.6,
+   "change_pct": 0.4
   },
   {
    "name": "EUR/USD",
-   "value": 1.0678,
-   "change_pct": -0.27
+   "value": 1.0677,
+   "change_pct": -0.28
   }
  ]
 }
