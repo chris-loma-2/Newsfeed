@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-23T15:39:08+00:00",
+ "updated": "2026-12-23T17:38:04+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine: Schwere russische Angriffe kurz vor der Weihnachts-Feuerpause",
-   "summary": "Bei russischen Raketen- und Drohnenangriffen starben laut Guardian mindestens 19 Menschen. Kurz darauf sollte die erste von drei vereinbarten Feiertags-Waffenruhen beginnen.",
+   "title": "Schwere russische Angriffe auf die Ukraine kurz vor der Weihnachts-Waffenruhe",
+   "summary": "Bei russischen Raketen- und Drohnenangriffen starben mindestens 19 Menschen. Moskau und Kiew haben über Weihnachten und den Jahreswechsel drei Feuerpausen vereinbart.",
    "sources": [
     "The Guardian",
+    "Deutsche Welle",
     "BBC World",
-    "France 24",
-    "ZDFheute",
+    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
@@ -18,16 +18,16 @@
      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/angriffe-weihnachten-waffenruhe-ukraine-krieg-russland-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706190.html"
     },
     {
      "source": "Al Jazeera",
@@ -36,14 +36,15 @@
    ]
   },
   {
-   "title": "Trump empfängt Eisenkot: Vorerst keine neuen Angriffe auf Iran geplant",
-   "summary": "Beim ersten Treffen mit Israels neuem Regierungschef Gadi Eisenkot erklärte US-Präsident Trump, es gebe keine unmittelbaren Pläne für weitere Militärschläge gegen Iran.",
+   "title": "Trump empfängt Eisenkot: Vorerst keine weiteren Angriffe auf Iran geplant",
+   "summary": "Beim ersten Treffen mit Israels neuem Regierungschef in Florida erklärte US-Präsident Trump, es gebe keine unmittelbaren Pläne für weitere Militärschläge gegen Iran.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
-    "The Guardian",
     "France 24",
-    "NPR"
+    "Tagesschau",
+    "NPR",
+    "The Guardian"
    ],
    "links": [
     {
@@ -55,50 +56,62 @@
      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706188.html"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
     }
    ]
   },
   {
-   "title": "Serbien: Studentenbewegung nominiert Dejan Šoškić als Regierungschef",
-   "summary": "Die Studentenbewegung will den früheren Notenbankchef Dejan Šoškić an der Regierungsspitze. Das Land steht unter dem Eindruck einer tödlichen Explosion in einer Sprengstofffabrik.",
+   "title": "Frankreich zieht Präsidentschaftswahl 2027 auf den 11. und 25. April vor",
+   "summary": "Der Élysée-Palast verlegt die beiden Wahlgänge nach vorn. Damit wird eine Abstimmung kurz nach dem 1. Mai vermieden; die Stichwahl war ursprünglich für den 2. Mai vorgesehen.",
+   "sources": [
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
+    }
+   ]
+  },
+  {
+   "title": "Finnland schießt unbekanntes Flugobjekt an der Grenze zu Russland ab",
+   "summary": "Das Objekt hatte die Ostgrenze überquert und war laut Behörden wahrscheinlich eine Drohne oder Rakete. Ob es von Russland aus abgefeuert wurde, ließen sie offen.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-deadly-factory-blast-in-serbia-puts-spotlight-on-complex-relations-with-russia"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
     }
    ]
   },
   {
-   "title": "El Niño: Tödliche Schlammlawine in Peru, Überflutungen in Südamerika",
-   "summary": "In Peru starben Dutzende bei der zweiten tödlichen Schlammlawine binnen einer Woche. In Bolivien sind Bergleute eingeschlossen, Paraguay hat wegen der Fluten den Katastrophenfall erklärt.",
+   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
+   "summary": "In Peru starben Dutzende beim zweiten tödlichen Erdrutsch binnen einer Woche. In Bolivien sind Dutzende Bergleute eingeschlossen, Paraguay hat den Katastrophenfall ausgerufen.",
    "sources": [
     "BBC World",
     "The Guardian"
@@ -113,47 +126,29 @@
      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
     }
    ]
-  },
-  {
-   "title": "Kenia erklärt Ebola-Ausbruch für beendet",
-   "summary": "Nach 42 Tagen ohne neue Fälle gilt Kenia als Ebola-frei. Insgesamt gab es neun Erkrankungen und zwei Todesfälle, alle im Zusammenhang mit der ersten Infektion.",
-   "sources": [
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqm22902kn23o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261223-kenya-declares-end-of-ebola-outbreak-after-42-days-without-new-case"
-    }
-   ]
   }
  ],
- "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 2,32 Prozent, der Euro Stoxx 50 1,51 Prozent. Dagegen geben der S&P 500 um 0,35, der Nasdaq um 0,86 und der Nikkei 225 um 2,02 Prozent nach. Gold verliert 0,43 Prozent und der Euro zum Dollar 0,31 Prozent; der Ölpreis sank, nachdem Trump erklärt hatte, vorerst keine Angriffe auf Iran zu planen.",
+ "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX steigt um 2,01 % auf 26.305,62 Punkte, der Euro Stoxx 50 um 1,32 %. Schwächer zeigen sich der S&P 500 (-0,11 %), der Nasdaq (-0,60 %) und vor allem der Nikkei 225 (-2,02 %). Gold legt um 0,29 % zu, der Euro gibt zum Dollar um 0,27 % auf 1,0678 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26385.94,
-   "change_pct": 2.32
+   "value": 26305.62,
+   "change_pct": 2.01
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6253.03,
-   "change_pct": 1.51
+   "value": 6241.5,
+   "change_pct": 1.32
   },
   {
    "name": "S&P 500",
-   "value": 7323.49,
-   "change_pct": -0.35
+   "value": 7340.81,
+   "change_pct": -0.11
   },
   {
    "name": "Nasdaq",
-   "value": 24801.3,
-   "change_pct": -0.86
+   "value": 24867.35,
+   "change_pct": -0.6
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3591.7,
-   "change_pct": -0.43
+   "value": 3617.6,
+   "change_pct": 0.29
   },
   {
    "name": "EUR/USD",
-   "value": 1.0673,
-   "change_pct": -0.31
+   "value": 1.0678,
+   "change_pct": -0.27
   }
  ]
 }
