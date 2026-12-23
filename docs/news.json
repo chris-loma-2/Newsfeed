@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-23T09:42:02+00:00",
+ "updated": "2026-12-23T11:34:07+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere russische Angriffe auf die Ukraine kurz vor der Weihnachtswaffenruhe",
-   "summary": "Bei Angriffen auf Kiew und Saporischschja starben mindestens zehn Menschen, Tausende waren ohne Strom. Die erste von drei Feiertags-Waffenruhen soll am Mittwochabend beginnen.",
+   "title": "Russische Angriffe auf die Ukraine kurz vor Weihnachts-Waffenruhe",
+   "summary": "Bei russischen Raketen- und Drohnenangriffen starben mindestens zehn Menschen, in Kiew fiel für Tausende der Strom aus. Am Mittwochabend soll die erste von drei vereinbarten Feiertags-Waffenruhen beginnen.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -23,11 +23,11 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+     "url": "https://www.tagesschau.de/video/video-1706064.html"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+     "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
     },
     {
      "source": "Al Jazeera",
@@ -36,124 +36,129 @@
    ]
   },
   {
-   "title": "Trump und Eisenkot: Vorerst keine neuen Angriffe auf Iran geplant",
-   "summary": "Beim ersten Treffen mit Israels neuem Premier sagte Trump, es gebe keine unmittelbaren Pläne für weitere Militäraktionen. Laut Tagesschau will er zudem die Militärhilfe einstellen.",
+   "title": "Trump empfängt Israels Premier Eisenkot: Vorerst keine neuen Angriffe auf Iran",
+   "summary": "Beim ersten Treffen sagte Trump, es gebe keinen unmittelbaren Plan für weitere Militäraktionen gegen Iran. Laut Tagesschau bekräftigte er zudem das Ende der US-Militärhilfe für Israel.",
    "sources": [
-    "BBC World",
     "NPR",
     "Tagesschau",
-    "ZDFheute",
-    "The Guardian",
-    "France 24",
+    "BBC World",
     "Deutsche Welle",
-    "Al Jazeera"
+    "The Guardian",
+    "ZDFheute",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
+     "url": "https://www.tagesschau.de/video/video-1706056.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/iran-und-usa-wie-geht-der-konflikt-2027-weiter/a-80253525?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago"
     }
    ]
   },
   {
-   "title": "SpaceX birgt erstmals beide Stufen der Starship-Rakete",
-   "summary": "Beim 16. Testflug wurden sowohl die Antriebsstufe als auch die Oberstufe aufgefangen. Es ist ein entscheidender Schritt zu mehrfach einsetzbaren Raumschiffen.",
+   "title": "Serbiens Studentenbewegung nominiert Dejan Šoškić als Regierungschef",
+   "summary": "Der frühere Notenbankchef soll nach dem Willen der Studentenbewegung Ministerpräsident werden. Die Einigung kommt zwei Monate nach der Ablösung von Vučić.",
    "sources": [
     "BBC World",
-    "ZDFheute"
+    "Deutsche Welle",
+    "The Guardian",
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-space-x-mond-mars-100.html"
-    }
-   ]
-  },
-  {
-   "title": "US-Kongress will Chip-Exporte nach China begrenzen, Peking droht",
-   "summary": "China kündigt Gegenmaßnahmen an, falls die USA die vom Kongress vorangetriebenen KI-Exportkontrollen in Kraft setzen. Analysten erwarten mögliche Verzögerungen für chinesische KI-Modelle.",
-   "sources": [
-    "NPR",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/serbia-student-movement-picks-new-pm-dejan-soskic"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706048.html"
     }
    ]
   },
   {
-   "title": "Australien: Kriminelle stecken hinter Welle von Cyberangriffen",
-   "summary": "Laut Regierung handeln nicht staatliche Akteure, sondern kriminelle Gruppen mit finanziellen Motiven. Zahlreiche Behörden und Firmen waren betroffen, einige Online-Dienste wurden über Weihnachten abgeschaltet.",
+   "title": "Trump-Regierung verkauft Grundstück am Weißen Haus an Trump-Stiftung",
+   "summary": "Die Stiftung für Trumps Bibliothek erwirbt das Rotkreuz-Areal. Kritiker halten den Preis von 25 Millionen Dollar für weit unter Wert, die Regierung sieht das Recht gewahrt.",
    "sources": [
-    "NPR",
-    "Deutsche Welle",
+    "BBC World",
+    "Tagesschau",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief"
+    }
+   ]
+  },
+  {
+   "title": "China erwägt laut Bericht Exportverbot für Seltene Erden",
+   "summary": "Peking prüft demnach ein Ausfuhrverbot als Reaktion auf US-Beschränkungen bei KI-Chips. China dominiert den Markt für kritische Mineralien.",
+   "sources": [
     "The Guardian"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 1,76 Prozent auf 26.240 Punkte, der Euro Stoxx 50 um 1,05 Prozent. Dagegen verlieren der S&P 500 0,42 Prozent, der Nasdaq 1,08 Prozent und der Nikkei 2,02 Prozent. Gold gewinnt 0,36 Prozent auf 3.620 US-Dollar, der Euro gibt leicht auf 1,0691 US-Dollar nach.",
+ "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX steigt um 1,95 Prozent, der Euro Stoxx 50 um 1,22 Prozent. Dagegen verlieren der S&P 500 0,42 Prozent, der Nasdaq 1,08 Prozent und der Nikkei 225 2,02 Prozent. Gold legt um 0,46 Prozent zu, der Euro gibt gegenüber dem Dollar um 0,2 Prozent nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26240.13,
-   "change_pct": 1.76
+   "value": 26289.03,
+   "change_pct": 1.95
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6225.0,
-   "change_pct": 1.05
+   "value": 6235.67,
+   "change_pct": 1.22
   },
   {
    "name": "S&P 500",
@@ -172,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3620.2,
-   "change_pct": 0.36
+   "value": 3623.8,
+   "change_pct": 0.46
   },
   {
    "name": "EUR/USD",
-   "value": 1.0691,
-   "change_pct": -0.15
+   "value": 1.0685,
+   "change_pct": -0.2
   }
  ]
 }
