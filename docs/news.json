@@ -1,91 +1,103 @@
 {
- "updated": "2026-12-23T05:41:11+00:00",
+ "updated": "2026-12-23T07:56:30+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffe auf Kiew und Saporischschja kurz vor Feiertags-Waffenruhe",
-   "summary": "Russland hat Kiew mit ballistischen Raketen angegriffen, in Saporischschja starben mindestens sechs Menschen. Kurz darauf sollte die erste von drei 48-stündigen Waffenruhen beginnen.",
+   "title": "Trump empfängt Israels Premier Eisenkot: vorerst keine neuen Angriffe auf Iran",
+   "summary": "Nach dem Treffen in Florida sagte Trump, es gebe keinen unmittelbaren Plan für neue Militäraktionen gegen Iran. Laut Tagesschau will er zudem die Militärhilfe für Israel einstellen.",
    "sources": [
-    "The Guardian",
-    "BBC World",
+    "NPR",
     "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "ZDFheute",
     "France 24"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-treffen-trump-eisenkot-100.html"
     },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
-    }
-   ]
-  },
-  {
-   "title": "Trump empfängt Eisenkot: Vorerst kein neues Vorgehen gegen Iran geplant",
-   "summary": "US-Präsident Trump hat Israels neuen Premier Eisenkot erstmals in Florida empfangen. Danach sagte er, es gebe keinen unmittelbaren Plan für weitere Militäraktionen gegen Iran.",
-   "sources": [
-    "BBC World",
-    "Tagesschau",
-    "ZDFheute",
-    "The Guardian",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-eisenkot-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/trump-meets-israels-eisenkot-says-he-has-no-immediate-plan-on-iran?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261223-trump-says-no-immediate-plan-for-new-strikes-on-iran-after-meeting-eisenkot"
     }
    ]
   },
   {
-   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete ein",
-   "summary": "Beim 16. Starship-Testflug hat SpaceX auch die Oberstufe eingefangen. Erstmals wurden damit beide Stufen einer Orbitalrakete geborgen, ein wichtiger Schritt zur Wiederverwendbarkeit.",
+   "title": "Schwere russische Angriffe auf die Ukraine kurz vor vereinbarter Feuerpause",
+   "summary": "Russland griff unter anderem Kiew und Saporischschja an, laut BBC starben mindestens zehn Menschen. Die Angriffe erfolgten kurz vor der ersten von drei 48-stündigen Feuerpausen über die Feiertage.",
    "sources": [
     "BBC World",
-    "Tagesschau",
-    "ZDFheute",
+    "The Guardian",
     "France 24",
-    "Al Jazeera"
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-live-russian-ballistic-missiles-strike-kyiv-and-zaporizhzhia-ahead-of-holiday-ceasefires"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/kiew-massiv-angegriffen-100.html"
+    }
+   ]
+  },
+  {
+   "title": "US-Kongress will Exporte von KI-Chips nach China stärker beschränken",
+   "summary": "Der US-Kongress geht gegen Chip-Exporte nach China vor. China droht mit Gegenmaßnahmen, falls die Kontrollen in Kraft treten.",
+   "sources": [
+    "NPR",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160810/china-warns-of-countermeasures-if-u-s-enacts-congress-ai-export-controls"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-kongress-schiebt-chip-exporten-nach-china-riegel-vor/a-80275928?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX fängt erstmals beide Stufen der Starship-Rakete wieder ein",
+   "summary": "Beim 16. Testflug wurden laut BBC erstmals beide Stufen einer Orbitalrakete geborgen. Für SpaceX ist das ein entscheidender Schritt zu mehrfach einsetzbaren Raumschiffen.",
+   "sources": [
+    "BBC World",
+    "ZDFheute",
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wissen/weltraum/beide-stufen-von-spacex-rakete-wieder-gelandet-100.html"
     },
     {
      "source": "ZDFheute",
@@ -94,66 +106,34 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/technology/20261222-spacex-completes-historic-starship-double-catch"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/spacex-completes-historic-double-catch-of-orbital-rocket?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Schauspieler und Regisseur Clint Eastwood mit 96 Jahren gestorben",
-   "summary": "Der Oscar-prämierte Filmemacher und Schauspieler Clint Eastwood, dessen Karriere mehr als sieben Jahrzehnte umfasste, ist tot.",
+   "title": "Australien: Kriminelle hinter Welle von Cyberangriffen",
+   "summary": "Zahlreiche Behörden, Unternehmen und Organisationen waren betroffen, einige Behörden schalteten Onlinedienste ab. Laut Regierung stecken kriminelle Gruppen und keine staatlichen Akteure dahinter.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "France 24",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/kultur/clint-eastwood-tot-102.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/prominente/hollywoodstar-clint-eastwood-tot-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/culture/20261223-hollywood-star-and-oscar-winning-director-clint-eastwood-dies-at-96"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/23-12-clint-eastwood-dies-96-hollywood-actor-director?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "AfD: Merz gegen Arbeitsgruppe zum Verbot, Debatte um Pläne in Sachsen-Anhalt",
-   "summary": "Kanzler Merz will keine Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbots. In Sachsen-Anhalt will die neue Landesregierung eine „Koordinierungsstelle für Remigration“ einrichten.",
-   "sources": [
-    "Tagesschau",
+    "NPR",
     "Deutsche Welle",
-    "ZDFheute"
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1705826.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/22/g-s1-160806/australia-says-criminal-groups-not-state-actors-are-behind-a-wave-of-cyberattacks"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/sachsen-anhalt-wie-weit-reichen-die-remigrationspläne-der-afd/a-80270353?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/australien-keine-staatlichen-akteure-hinter-cyberangriffen/a-80274996?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/afd-verbot-merz-politikwissenschaftler-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/australia-news/2026/dec/23/several-government-bodies-shut-down-online-services-over-christmas-break-amid-australias-cyber-attack-crisis"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen zeigen sich im Plus: Der DAX gewinnt 0,59 Prozent auf 25.939,93 Punkte, der Euro Stoxx 50 legt 0,21 Prozent zu. Schwächer sind der S&P 500 (-0,42 Prozent), die Nasdaq (-1,08 Prozent) und der japanische Nikkei 225 (-1,91 Prozent). Gold und der Euro zum US-Dollar geben jeweils um 0,19 Prozent nach.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,59 Prozent auf 25.939,93 Punkte, der Euro Stoxx 50 um 0,21 Prozent. Dagegen verliert der S&P 500 0,42 Prozent, der Nasdaq 1,08 Prozent und der Nikkei 225 2,02 Prozent. Gold verteuert sich um 0,37 Prozent auf 3.620,70 US-Dollar, der Euro gibt um 0,17 Prozent auf 1,0688 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
@@ -177,18 +157,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60264.79,
-   "change_pct": -1.91
+   "value": 60196.63,
+   "change_pct": -2.02
   },
   {
    "name": "Gold (USD)",
-   "value": 3600.5,
-   "change_pct": -0.19
+   "value": 3620.7,
+   "change_pct": 0.37
   },
   {
    "name": "EUR/USD",
-   "value": 1.0686,
-   "change_pct": -0.19
+   "value": 1.0688,
+   "change_pct": -0.17
   }
  ]
 }
