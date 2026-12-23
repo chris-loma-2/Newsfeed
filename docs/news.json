@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T11:34:07+00:00",
+ "updated": "2026-12-23T13:51:30+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Angriffe auf die Ukraine kurz vor Weihnachts-Waffenruhe",
-   "summary": "Bei russischen Raketen- und Drohnenangriffen starben mindestens zehn Menschen, in Kiew fiel für Tausende der Strom aus. Am Mittwochabend soll die erste von drei vereinbarten Feiertags-Waffenruhen beginnen.",
+   "title": "Schwere russische Angriffe auf die Ukraine kurz vor vereinbarter Waffenruhe",
+   "summary": "Bei russischen Angriffen starben laut BBC mindestens 14 Menschen, in Kiew fiel für Tausende der Strom aus. Die erste von drei Feiertags-Waffenruhen soll am Mittwochabend beginnen.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Tagesschau",
+    "ZDFheute",
     "France 24",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -22,70 +22,65 @@
      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706064.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/angriffe-weihnachten-waffenruhe-ukraine-krieg-russland-100.html"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/ukraine-waves-of-russian-missiles-launches-hours-before-holiday-ceasefire"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/deadly-russian-strikes-hit-ukraine-ahead-of-christmas-ceasefire?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706064.html"
     }
    ]
   },
   {
-   "title": "Trump empfängt Israels Premier Eisenkot: Vorerst keine neuen Angriffe auf Iran",
-   "summary": "Beim ersten Treffen sagte Trump, es gebe keinen unmittelbaren Plan für weitere Militäraktionen gegen Iran. Laut Tagesschau bekräftigte er zudem das Ende der US-Militärhilfe für Israel.",
+   "title": "Trump empfängt Israels neuen Premier Eisenkot",
+   "summary": "Nach dem ersten Treffen erklärte Trump, es gebe keine unmittelbaren Pläne für neue Militärschläge gegen Iran. Zudem bekräftigte er das Ende der Militärhilfe für Israel.",
    "sources": [
-    "NPR",
-    "Tagesschau",
     "BBC World",
+    "NPR",
     "Deutsche Welle",
+    "Tagesschau",
     "The Guardian",
-    "ZDFheute",
-    "Al Jazeera",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706056.html"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706056.html"
+    },
+    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/donald-trump-israel-gadi-eisenkot-mar-a-lago"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/treffen-trump-eisenkot-israel-usa-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting?traffic_source=rss"
+     "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/trump-and-eisenkot-meet-at-mar-a-lago"
+     "url": "https://www.france24.com/en/us-president-no-immediate-plan-for-more-stikres-on-iran"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/after-eisenkot-talks-trump-puts-israeli-withdrawal-from-syria-on-the-table?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Serbiens Studentenbewegung nominiert Dejan Šoškić als Regierungschef",
-   "summary": "Der frühere Notenbankchef soll nach dem Willen der Studentenbewegung Ministerpräsident werden. Die Einigung kommt zwei Monate nach der Ablösung von Vučić.",
+   "title": "Serbiens Studentenbewegung nominiert Dejan Šoškić als Premier",
+   "summary": "Der Wirtschaftsprofessor und frühere Notenbankchef soll neuer Regierungschef werden. Auf ihn warten tiefgreifende Reformen und die Folgen der Explosion in einer Fabrik.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
@@ -99,7 +94,7 @@
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/serbien-ein-ökonom-vor-gewaltigen-herausforderungen/a-80285175?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "The Guardian",
@@ -107,58 +102,58 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706048.html"
+     "url": "https://www.tagesschau.de/ausland/europa/soskic-neuer-premier-in-serbien-100.html"
     }
    ]
   },
   {
-   "title": "Trump-Regierung verkauft Grundstück am Weißen Haus an Trump-Stiftung",
-   "summary": "Die Stiftung für Trumps Bibliothek erwirbt das Rotkreuz-Areal. Kritiker halten den Preis von 25 Millionen Dollar für weit unter Wert, die Regierung sieht das Recht gewahrt.",
+   "title": "Mutmaßlicher Brandanschlag auf Rüstungsfirma vereitelt",
+   "summary": "In Baden-Württemberg wurden zwei Letten unter Terrorverdacht festgenommen. Sie sollen einen Brandanschlag auf ein rüstungsnahes Unternehmen vorbereitet haben; ein Hinweis kam vom Verfassungsschutz.",
    "sources": [
-    "BBC World",
     "Tagesschau",
-    "NPR"
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-trump-verkauft-regierungsgebaude-100.html"
+     "url": "https://www.tagesschau.de/inland/regional/badenwuerttemberg/badenwuerttemberg-anschlagsplaene-ruestungsfirma-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6081710/morning-news-brief"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/zwei-letten-in-deutschland-wegen-terrorverdacht-festgenommen/a-80279406?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "China erwägt laut Bericht Exportverbot für Seltene Erden",
-   "summary": "Peking prüft demnach ein Ausfuhrverbot als Reaktion auf US-Beschränkungen bei KI-Chips. China dominiert den Markt für kritische Mineralien.",
+   "title": "Tödliche Erdrutsche und Sturzfluten in Peru und Bolivien",
+   "summary": "In Peru starben Dutzende beim zweiten tödlichen Erdrutsch binnen einer Woche. In Bolivien sind nach Sturzfluten Dutzende Bergleute eingeschlossen. Beides wird mit El Niño in Verbindung gebracht.",
    "sources": [
+    "BBC World",
     "The Guardian"
    ],
    "links": [
     {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX steigt um 1,95 Prozent, der Euro Stoxx 50 um 1,22 Prozent. Dagegen verlieren der S&P 500 0,42 Prozent, der Nasdaq 1,08 Prozent und der Nikkei 225 2,02 Prozent. Gold legt um 0,46 Prozent zu, der Euro gibt gegenüber dem Dollar um 0,2 Prozent nach.",
+ "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 1,91 Prozent, der Euro Stoxx 50 1,25 Prozent. Dagegen geben der S&P 500 um 0,42 Prozent, die Nasdaq um 1,08 Prozent und der Nikkei um 2,02 Prozent nach. Gold ist mit minus 0,07 Prozent nahezu unverändert, der Euro fällt gegenüber dem Dollar um 0,29 Prozent.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26289.03,
-   "change_pct": 1.95
+   "value": 26278.64,
+   "change_pct": 1.91
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6235.67,
-   "change_pct": 1.22
+   "value": 6237.34,
+   "change_pct": 1.25
   },
   {
    "name": "S&P 500",
@@ -177,13 +172,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3623.8,
-   "change_pct": 0.46
+   "value": 3604.9,
+   "change_pct": -0.07
   },
   {
    "name": "EUR/USD",
-   "value": 1.0685,
-   "change_pct": -0.2
+   "value": 1.0676,
+   "change_pct": -0.29
   }
  ]
 }
