@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-23T19:39:56+00:00",
+ "updated": "2026-12-23T21:29:05+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere russische Angriffe auf die Ukraine vor Weihnachts-Waffenruhe",
-   "summary": "Kurz vor der ersten von drei vereinbarten Feuerpausen über die Feiertage hat Russland die Ukraine massiv mit Raketen und Drohnen angegriffen. Laut Guardian starben mindestens 19 Menschen.",
+   "title": "Schwere russische Angriffe auf die Ukraine kurz vor der Weihnachts-Waffenruhe",
+   "summary": "Bei russischen Raketen- und Drohnenangriffen starben laut Guardian mindestens 19 Menschen. Kurz darauf sollte die erste von drei vereinbarten Feuerpausen über die Feiertage beginnen.",
    "sources": [
     "The Guardian",
     "BBC World",
     "Deutsche Welle",
-    "Tagesschau",
-    "ZDFheute"
+    "Al Jazeera",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -26,24 +26,24 @@
      "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706190.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/major-feuerpause-weihnachten-ukraine-krieg-russland-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706350.html"
     }
    ]
   },
   {
    "title": "Trump empfängt Israels neuen Regierungschef Eisenkot",
-   "summary": "Beim ersten Treffen in Florida erklärte US-Präsident Trump, derzeit seien keine weiteren Militärschläge gegen den Iran geplant. Der Ölpreis gab daraufhin nach.",
+   "summary": "Beim ersten Treffen der beiden erklärte Trump, vorerst keine weiteren Militärschläge gegen den Iran zu planen.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
     "NPR",
-    "The Guardian",
-    "Tagesschau"
+    "Tagesschau",
+    "The Guardian"
    ],
    "links": [
     {
@@ -59,18 +59,46 @@
      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706348.html"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+    }
+   ]
+  },
+  {
+   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
+   "summary": "In Peru starben bei einem Erdrutsch mindestens 34 Menschen, dem zweiten tödlichen binnen einer Woche. In Bolivien sind Bergleute eingeschlossen, Paraguay hat den Katastrophenfall ausgerufen.",
+   "sources": [
+    "Al Jazeera",
+    "BBC World",
+    "The Guardian",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706188.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
     }
    ]
   },
   {
    "title": "Frankreich zieht Präsidentschaftswahl 2027 vor",
-   "summary": "Die beiden Wahlgänge finden nun am 11. und 25. April statt, teilte der Élysée-Palast mit. So wird eine Abstimmung direkt nach dem 1. Mai vermieden.",
+   "summary": "Die beiden Wahlrunden sollen nun am 11. und 25. April stattfinden. Damit wird eine Abstimmung kurz nach dem 1. Mai vermieden.",
    "sources": [
     "France 24",
     "Tagesschau"
@@ -87,43 +115,20 @@
    ]
   },
   {
-   "title": "Serbiens Studentenbewegung nominiert Soskic als Regierungschef",
-   "summary": "Zwei Monate nach dem Sturz von Vučić hat sich die Bewegung auf Dejan Soskic geeinigt. Der Wirtschaftsprofessor und frühere Notenbankchef steht vor tiefgreifenden Reformen.",
+   "title": "China erwägt laut Bericht Exportverbot für Seltene Erden",
+   "summary": "Hintergrund sind US-Beschränkungen bei KI-Chips. Peking hat bereits gezeigt, dass es seine Dominanz bei kritischen Mineralien als Druckmittel gegen Washington einzusetzen bereit ist.",
    "sources": [
-    "BBC World",
-    "Deutsche Welle"
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Finnland schießt unbemanntes Flugobjekt an Ostgrenze ab",
-   "summary": "Das Objekt war von Russland aus über die Grenze gekommen, vermutlich eine Drohne oder Rakete. Ob es von Russland abgefeuert wurde, ließen die Behörden offen.",
-   "sources": [
-    "BBC World",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-schiesst-drohne-ab-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 2,01 Prozent und der Euro Stoxx 50 1,32 Prozent, während der Nikkei 225 um 2,02 Prozent nachgibt. In den USA zeigt sich ein gemischtes Bild mit dem S&P 500 bei plus 0,15 und der Nasdaq bei minus 0,26 Prozent. Gold legt um 0,4 Prozent zu, der Euro verliert zum Dollar 0,28 Prozent.",
+ "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 2,01 % und der Euro Stoxx 50 1,32 %, während in den USA der S&P 500 um 0,4 % zulegt und der Nasdaq mit 0,05 % kaum verändert ist. Der Nikkei 225 verliert dagegen 2,02 %, Gold steigt um 0,8 % und der Euro gibt zum Dollar um 0,25 % nach. Der Ölpreis fiel laut Guardian um rund 3 %, nachdem Trump erklärt hatte, vorerst keine Angriffe auf den Iran zu planen.",
  "markets": [
   {
    "name": "DAX",
@@ -137,13 +142,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7359.98,
-   "change_pct": 0.15
+   "value": 7378.44,
+   "change_pct": 0.4
   },
   {
    "name": "Nasdaq",
-   "value": 24952.1,
-   "change_pct": -0.26
+   "value": 25028.96,
+   "change_pct": 0.05
   },
   {
    "name": "Nikkei 225",
@@ -152,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3621.6,
-   "change_pct": 0.4
+   "value": 3636.2,
+   "change_pct": 0.8
   },
   {
    "name": "EUR/USD",
-   "value": 1.0677,
-   "change_pct": -0.28
+   "value": 1.068,
+   "change_pct": -0.25
   }
  ]
 }
