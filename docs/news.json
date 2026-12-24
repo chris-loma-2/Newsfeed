@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-24T07:57:40+00:00",
+ "updated": "2026-12-24T09:42:56+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Weihnachts-Waffenruhe in der Ukraine nach schweren Angriffen in Kraft",
-   "summary": "Die erste von drei zweitägigen Feuerpausen gilt. Zuvor wurden bei russischen Angriffen mindestens 19 Menschen getötet; trotz Waffenruhe meldet Russland zwei Tote durch ukrainische Drohnen.",
+   "title": "Weihnachts-Waffenruhe zwischen Russland und der Ukraine in Kraft",
+   "summary": "Nach heftigen Angriffen gilt eine 48-stündige Feuerpause. Selenskyj fordert eine Verlängerung; die EU und fünf europäische Mächte unterstützen eine durchgehende Waffenruhe bis 8. Januar.",
    "sources": [
     "France 24",
-    "The Guardian",
     "BBC World",
     "ZDFheute",
-    "Al Jazeera",
+    "The Guardian",
     "Deutsche Welle",
     "Tagesschau"
    ],
@@ -18,10 +17,6 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     },
     {
      "source": "BBC World",
@@ -32,8 +27,8 @@
      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
      "source": "Deutsche Welle",
@@ -47,30 +42,30 @@
   },
   {
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Die Zölle bleiben bis Juli auf dem aktuellen Niveau. Beide Seiten wollen zudem Exportbeschränkungen lockern, etwa bei chinesischen Seltenen Erden.",
+   "summary": "Beide Länder halten die Zölle auf dem jetzigen Niveau, laut France 24 bis zum 10. Juli. Auch Lockerungen bei Exportbeschränkungen, etwa für seltene Erden, gehören zur Einigung.",
    "sources": [
-    "NPR",
     "France 24",
-    "Deutsche Welle",
+    "NPR",
     "BBC World",
+    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
@@ -79,13 +74,11 @@
    ]
   },
   {
-   "title": "Dutzende Tote nach Erdrutsch in Peru, Überschwemmungen in Südamerika",
-   "summary": "In Peru starben nach heftigen Regenfällen mindestens 61 Menschen. In Bolivien sind Bergleute durch Fluten eingeschlossen, Paraguay hat den Katastrophenfall erklärt.",
+   "title": "Peru: Mindestens 61 Tote nach Erdrutsch infolge heftiger Regenfälle",
+   "summary": "Eine Lawine aus Schlamm und Gestein verschüttete im Südosten des Landes Häuser, Fahrzeuge und Teile einer Fernstraße. Der Regen wird mit El Niño in Verbindung gebracht.",
    "sources": [
     "France 24",
-    "BBC World",
-    "The Guardian",
-    "Al Jazeera"
+    "BBC World"
    ],
    "links": [
     {
@@ -95,65 +88,52 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Catherine Pollard führt die Vereinten Nationen kommissarisch",
+   "summary": "Die UN-Vollversammlung hat die Diplomatin aus Guyana als Interims-Generalsekretärin bestätigt. Sie ist die erste Frau in diesem Amt, ihre Ernennung ist auf zwei Monate befristet.",
+   "sources": [
+    "France 24",
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
     },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
+    }
+   ]
+  },
+  {
+   "title": "SpaceX bestätigt Einschränkung von Starlink in der Ukraine",
+   "summary": "Das Unternehmen erklärt, es habe den Dienst wegen nicht autorisierter Drohnennutzung durch die Ukraine gedrosselt.",
+   "sources": [
+    "The Guardian",
+    "BBC World"
+   ],
+   "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods"
+     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Serbien: Ökonom Dejan Soskic soll neue Regierung bilden",
-   "summary": "Die Studentenbewegung, die die Wahl im Oktober gewonnen hat, nominierte den früheren Notenbankchef als Ministerpräsidenten. Auf ihn warten tiefgreifende Reformen.",
-   "sources": [
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesthemen/video-1706410.html"
-    }
-   ]
-  },
-  {
-   "title": "Steinmeier wirbt in letzter Weihnachtsansprache für Dankbarkeit",
-   "summary": "Der Bundespräsident nennt Dankbarkeit ein Gegenmittel zu Hass und Wut. Er würdigt Menschen, die Verantwortung übernehmen, und betont die Stärke der Demokratie.",
-   "sources": [
-    "Deutsche Welle",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/steinmeier-demokratie-ist-stärker-als-manche-glauben/a-80286670?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/steinmeier-weihnachten-ansprache-dankbarkeit-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/steinmeier-weihnachtsansprache-126.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Aktienmärkte liegen im Plus: Der DAX steigt um 1,41 Prozent auf 26.305,62 Punkte, der Euro Stoxx 50 um 1,11 Prozent. Der S&P 500 gewinnt 0,82 Prozent, die Nasdaq 1,14 Prozent und der Nikkei 225 0,7 Prozent. Gold verteuert sich um 1,44 Prozent auf 3.670,70 US-Dollar, während der Euro zum Dollar 0,13 Prozent auf 1,0689 nachgibt.",
+ "markets_summary": "Der DAX steht mit 1,41 Prozent im Plus bei 26.305,62 Punkten, während der Euro Stoxx 50 unverändert ist. Auch S&P 500 (+0,82 Prozent), Nasdaq (+1,14 Prozent) und Nikkei 225 (+0,7 Prozent) liegen im Plus. Gold verteuert sich um 1,36 Prozent auf 3.667,80 US-Dollar, der Euro gibt um 0,24 Prozent auf 1,0677 Dollar nach.",
  "markets": [
   {
    "name": "DAX",
@@ -163,7 +143,7 @@
   {
    "name": "Euro Stoxx 50",
    "value": 6241.5,
-   "change_pct": 1.11
+   "change_pct": 0.0
   },
   {
    "name": "S&P 500",
@@ -182,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3670.7,
-   "change_pct": 1.44
+   "value": 3667.8,
+   "change_pct": 1.36
   },
   {
    "name": "EUR/USD",
-   "value": 1.0689,
-   "change_pct": -0.13
+   "value": 1.0677,
+   "change_pct": -0.24
   }
  ]
 }
