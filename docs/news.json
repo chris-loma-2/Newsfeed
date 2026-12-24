@@ -1,34 +1,39 @@
 {
- "updated": "2026-12-24T13:50:56+00:00",
+ "updated": "2026-12-24T15:39:12+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine: Weihnachts-Waffenruhe begonnen, Ruf nach Verlängerung",
-   "summary": "Die 48-stündige Feuerpause scheint weitgehend zu halten, beide Seiten werfen sich aber Verstöße vor. Selenskyj und europäische Staaten fordern eine Verlängerung.",
+   "title": "Waffenruhe im Ukraine-Krieg hält weitgehend, Kreml lehnt Verlängerung ab",
+   "summary": "Trotz gegenseitiger Vorwürfe von Verstößen hält die 48-stündige Feuerpause weitgehend. Selenskyj und europäische Verbündete fordern eine Verlängerung, der Kreml weist das zurück.",
    "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle",
     "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "NPR",
+    "Deutsche Welle",
     "ZDFheute",
     "France 24"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
     },
     {
      "source": "ZDFheute",
@@ -41,13 +46,13 @@
    ]
   },
   {
-   "title": "Unwetter in den USA stören den Weihnachtsreiseverkehr",
-   "summary": "Schneestürme, Starkregen und heftige Winde treffen Teile der USA. Hunderte Flüge fallen aus, Tausende sind verspätet.",
+   "title": "Unwetter in den USA stören den Weihnachtsreiseverkehr massiv",
+   "summary": "Schneestürme, Starkregen und heftige Winde treffen Teile der USA. Flüge fallen aus oder verspäten sich, Straßen sind überflutet oder verschneit.",
    "sources": [
     "BBC World",
-    "France 24",
-    "ZDFheute",
     "Tagesschau",
+    "ZDFheute",
+    "France 24",
     "NPR"
    ],
    "links": [
@@ -56,16 +61,16 @@
      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel"
     },
     {
      "source": "NPR",
@@ -74,21 +79,26 @@
    ]
   },
   {
-   "title": "Pakistan: Viele Tote bei Selbstmordanschlag auf Trauerfeier",
-   "summary": "Im Nordwesten Pakistans hat ein Attentäter bei einer Trauerfeier eine Sprengstoffweste gezündet. Laut NPR und France 24 starben mindestens 27 Menschen.",
+   "title": "Selbstmordanschlag auf Trauerfeier in Pakistan",
+   "summary": "Im Nordwesten Pakistans hat ein Attentäter bei einer Trauerfeier eine Sprengstoffweste gezündet. Die Angaben zu den Todesopfern schwanken zwischen mindestens 19 und 27.",
    "sources": [
-    "NPR",
+    "BBC World",
     "France 24",
+    "NPR",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
     },
     {
      "source": "Tagesschau",
@@ -98,7 +108,7 @@
   },
   {
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Die beiden größten Volkswirtschaften verlängern ihren Handelsfrieden. Zugleich erwägt Präsident Trump strengere Chip-Beschränkungen, was Peking kritisiert.",
+   "summary": "Die beiden größten Volkswirtschaften verlängern ihren Handelsfrieden. Zugleich erwägt Präsident Trump strengere Beschränkungen für Chips, was Peking kritisiert.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -115,25 +125,35 @@
    ]
   },
   {
-   "title": "Peru: Zahl der Toten nach Erdrutsch steigt auf 61",
-   "summary": "Heftige Regenfälle haben im Südosten Perus eine Schlammlawine ausgelöst, die Häuser und einen Teil einer Fernstraße zerstörte. Die Rettungsarbeiten dauern an.",
+   "title": "Bethlehem feiert nach Jahren des Krieges wieder Weihnachten",
+   "summary": "In Bethlehem ziehen zu Heiligabend wieder Pfadfinder durch die Stadt, manche schöpfen neue Hoffnung. Die Lage in Gaza und die Gewalt im Westjordanland überschatten das Fest.",
    "sources": [
     "France 24",
-    "BBC World"
+    "Deutsche Welle",
+    "Al Jazeera",
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
+     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX steht 1,41 Prozent im Plus bei 26.305,62 Punkten, während der Euro Stoxx 50 unverändert ist. Der S&P 500 legt 0,82 Prozent zu, die Nasdaq 1,14 Prozent und der Nikkei 225 0,70 Prozent. Gold verteuert sich um 1,11 Prozent auf 3.658,80 US-Dollar, der Euro notiert unverändert bei 1,0703 US-Dollar.",
+ "markets_summary": "Der DAX legt um 1,41 Prozent auf 26.305,62 Punkte zu, während der Euro Stoxx 50 unverändert bei 6.241,50 Punkten steht. S&P 500 (+0,69 Prozent), Nasdaq (+0,76 Prozent) und Nikkei 225 (+0,70 Prozent) notieren ebenfalls im Plus. Gold verteuert sich um 1,07 Prozent auf 3.657,40 US-Dollar, der Euro liegt mit 1,0712 US-Dollar leicht höher (+0,08 Prozent).",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +167,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7378.44,
-   "change_pct": 0.82
+   "value": 7429.33,
+   "change_pct": 0.69
   },
   {
    "name": "Nasdaq",
-   "value": 25028.96,
-   "change_pct": 1.14
+   "value": 25218.48,
+   "change_pct": 0.76
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +182,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3658.8,
-   "change_pct": 1.11
+   "value": 3657.4,
+   "change_pct": 1.07
   },
   {
    "name": "EUR/USD",
-   "value": 1.0703,
-   "change_pct": 0.0
+   "value": 1.0712,
+   "change_pct": 0.08
   }
  ]
 }
