@@ -1,16 +1,17 @@
 {
- "updated": "2026-12-23T21:29:05+00:00",
+ "updated": "2026-12-24T05:42:39+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Schwere russische Angriffe auf die Ukraine kurz vor der Weihnachts-Waffenruhe",
-   "summary": "Bei russischen Raketen- und Drohnenangriffen starben laut Guardian mindestens 19 Menschen. Kurz darauf sollte die erste von drei vereinbarten Feuerpausen über die Feiertage beginnen.",
+   "title": "Weihnachts-Waffenruhe in der Ukraine nach schweren russischen Angriffen",
+   "summary": "Kurz vor Beginn der ersten von drei zweitägigen Feuerpausen töteten russische Angriffe mindestens 19 Menschen. Kiew und Moskau warnen sich gegenseitig vor einem Bruch der Waffenruhe.",
    "sources": [
     "The Guardian",
+    "France 24",
+    "Tagesschau",
     "BBC World",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Tagesschau"
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -18,73 +19,78 @@
      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit"
     },
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706350.html"
     }
    ]
   },
   {
-   "title": "Trump empfängt Israels neuen Regierungschef Eisenkot",
-   "summary": "Beim ersten Treffen der beiden erklärte Trump, vorerst keine weiteren Militärschläge gegen den Iran zu planen.",
+   "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
+   "summary": "Die Zölle bleiben bis zum 10. Juli 2027 auf dem jetzigen Stand. Berichten zufolge erwägt China wegen US-Beschränkungen bei KI-Chips ein Exportverbot für Seltene Erden.",
    "sources": [
+    "France 24",
+    "Al Jazeera",
     "BBC World",
-    "Deutsche Welle",
-    "NPR",
     "Tagesschau",
     "The Guardian"
    ],
    "links": [
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says?traffic_source=rss"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-empfängt-eisenkot-rückendeckung-und-hohe-erwartungen/a-80283803?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel"
+     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706348.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/23/oil-price-falls-trump-no-plans-strikes-on-iran"
+     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
     }
    ]
   },
   {
-   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
-   "summary": "In Peru starben bei einem Erdrutsch mindestens 34 Menschen, dem zweiten tödlichen binnen einer Woche. In Bolivien sind Bergleute eingeschlossen, Paraguay hat den Katastrophenfall ausgerufen.",
+   "title": "El Niño: Dutzende Tote in Peru, Überschwemmungen in Südamerika",
+   "summary": "In Peru starben bei einer Schlammlawine mindestens 54 Menschen, 60 werden vermisst. In Bolivien sitzen Bergleute wegen Fluten fest, Paraguay hat den Notstand ausgerufen.",
    "sources": [
-    "Al Jazeera",
+    "France 24",
     "BBC World",
     "The Guardian",
-    "Tagesschau"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c8755641ylxeo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
@@ -93,77 +99,86 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/el-nino-auswirkungen-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Frankreich zieht Präsidentschaftswahl 2027 vor",
-   "summary": "Die beiden Wahlrunden sollen nun am 11. und 25. April stattfinden. Damit wird eine Abstimmung kurz nach dem 1. Mai vermieden.",
+   "title": "Golfregion: Huthi-Drohnen auf Riad, Tanker in der Straße von Hormus in Brand",
+   "summary": "Die von Saudi-Arabien geführte Koalition schoss nach eigenen Angaben vier Huthi-Drohnen auf Riad ab. Laut Iran sind in der Straße von Hormus vier Öltanker auf Seeminen gelaufen.",
    "sources": [
-    "France 24",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Serbien: Ex-Notenbankchef Dejan Soskic soll Regierung bilden",
+   "summary": "Die Studentenbewegung, die die Wahl im Oktober gewonnen hat, nominierte den Ökonomen als Regierungschef. Auf ihn warten tiefgreifende Reformen.",
+   "sources": [
+    "Al Jazeera",
+    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/france-s-2027-presidential-election-brought-forward-to-avoid-post-may-day-vote"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbiens-studenten-benennen-ex-banker-als-regierungschef/a-80284582?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/frankreich-praesidentschaftswahl-106.html"
-    }
-   ]
-  },
-  {
-   "title": "China erwägt laut Bericht Exportverbot für Seltene Erden",
-   "summary": "Hintergrund sind US-Beschränkungen bei KI-Chips. Peking hat bereits gezeigt, dass es seine Dominanz bei kritischen Mineralien als Druckmittel gegen Washington einzusetzen bereit ist.",
-   "sources": [
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips"
+     "url": "https://www.tagesschau.de/tagesthemen/video-1706410.html"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen deutlich im Plus: Der DAX gewinnt 2,01 % und der Euro Stoxx 50 1,32 %, während in den USA der S&P 500 um 0,4 % zulegt und der Nasdaq mit 0,05 % kaum verändert ist. Der Nikkei 225 verliert dagegen 2,02 %, Gold steigt um 0,8 % und der Euro gibt zum Dollar um 0,25 % nach. Der Ölpreis fiel laut Guardian um rund 3 %, nachdem Trump erklärt hatte, vorerst keine Angriffe auf den Iran zu planen.",
+ "markets_summary": "Die Aktienmärkte liegen im Plus: Der DAX steigt um 1,41 % auf 26.305,62 Punkte, der Euro Stoxx 50 um 1,11 %. In den USA gewinnen der S&P 500 0,82 % und der Nasdaq 1,14 %, in Japan der Nikkei 225 0,75 %. Gold verteuert sich um 1,16 % auf 3.660,70 US-Dollar, während der Euro um 0,13 % auf 1,0689 US-Dollar nachgibt.",
  "markets": [
   {
    "name": "DAX",
    "value": 26305.62,
-   "change_pct": 2.01
+   "change_pct": 1.41
   },
   {
    "name": "Euro Stoxx 50",
    "value": 6241.5,
-   "change_pct": 1.32
+   "change_pct": 1.11
   },
   {
    "name": "S&P 500",
    "value": 7378.44,
-   "change_pct": 0.4
+   "change_pct": 0.82
   },
   {
    "name": "Nasdaq",
    "value": 25028.96,
-   "change_pct": 0.05
+   "change_pct": 1.14
   },
   {
    "name": "Nikkei 225",
-   "value": 60196.63,
-   "change_pct": -2.02
+   "value": 60647.4,
+   "change_pct": 0.75
   },
   {
    "name": "Gold (USD)",
-   "value": 3636.2,
-   "change_pct": 0.8
+   "value": 3660.7,
+   "change_pct": 1.16
   },
   {
    "name": "EUR/USD",
-   "value": 1.068,
-   "change_pct": -0.25
+   "value": 1.0689,
+   "change_pct": -0.13
   }
  ]
 }
