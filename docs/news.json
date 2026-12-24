@@ -1,54 +1,58 @@
 {
- "updated": "2026-12-24T09:42:56+00:00",
+ "updated": "2026-12-24T11:38:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Weihnachts-Waffenruhe zwischen Russland und der Ukraine in Kraft",
-   "summary": "Nach heftigen Angriffen gilt eine 48-stündige Feuerpause. Selenskyj fordert eine Verlängerung; die EU und fünf europäische Mächte unterstützen eine durchgehende Waffenruhe bis 8. Januar.",
+   "title": "Weihnachts-Waffenruhe in der Ukraine: Kyjiw und Europäer wollen Verlängerung",
+   "summary": "Die 48-stündige Feuerpause ist in Kraft. Selenskyj und europäische Staaten wollen sie ausweiten; Russland wirft Kyjiw vor, sie mit Drohnen- und Artillerieangriffen gebrochen zu haben.",
    "sources": [
     "France 24",
     "BBC World",
-    "ZDFheute",
     "The Guardian",
-    "Deutsche Welle",
-    "Tagesschau"
+    "ZDFheute",
+    "Tagesschau",
+    "Al Jazeera",
+    "Deutsche Welle"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261223-fragile-christmas-truce-begins-in-ukraine-after-deadly-russian-strikes"
+     "url": "https://www.france24.com/en/europe/20261224-live-ukrainian-drone-strikes-kill-two-people-in-russia-overnight-say-governors"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/ukraine-waffenruhe-saporischschja-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-ceasefire-begins-history-suggests-these-deals-rarely-hold?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-krieg-heftige-angriffe-kurz-vor-weihnachts-waffenruhe/a-80288142?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Beide Länder halten die Zölle auf dem jetzigen Niveau, laut France 24 bis zum 10. Juli. Auch Lockerungen bei Exportbeschränkungen, etwa für seltene Erden, gehören zur Einigung.",
+   "summary": "Die Zölle bleiben bis zum 10. Juli auf dem aktuellen Niveau. Trump erwägt zugleich strengere Beschränkungen für US-Chips, was Peking kritisiert.",
    "sources": [
     "France 24",
-    "NPR",
     "BBC World",
-    "Deutsche Welle",
-    "Tagesschau"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -56,26 +60,60 @@
      "url": "https://www.france24.com/en/americas/20261224-us-and-china-extend-trade-truce-by-six-months-freezing-tariffs-until-july"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Peru: Mindestens 61 Tote nach Erdrutsch infolge heftiger Regenfälle",
-   "summary": "Eine Lawine aus Schlamm und Gestein verschüttete im Südosten des Landes Häuser, Fahrzeuge und Teile einer Fernstraße. Der Regen wird mit El Niño in Verbindung gebracht.",
+   "title": "Unwetter stören den Weihnachtsreiseverkehr in den USA",
+   "summary": "Regen, Schnee und Sturm behindern kurz vor Weihnachten den Verkehr. Hunderte Flüge fallen aus, Tausende sind verspätet, und es gibt Hochwasserwarnungen.",
+   "sources": [
+    "France 24",
+    "BBC World",
+    "ZDFheute",
+    "Tagesschau",
+    "Al Jazeera",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-heavy-rain-and-snow-distrupts-holiday-air-travel-across-the-eastern-us"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/holiday-travellers-face-delays-as-storms-sweep-across-us?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+    }
+   ]
+  },
+  {
+   "title": "Peru: Dutzende Tote nach Erdrutsch infolge heftiger Regenfälle",
+   "summary": "Im Südosten Perus starben mindestens 54 Menschen, 60 werden vermisst. Schlamm und Geröll begruben Fahrzeuge und zerstörten Häuser sowie einen Teil einer Fernstraße.",
    "sources": [
     "France 24",
     "BBC World"
@@ -83,7 +121,7 @@
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-death-toll-rises-to-61-in-peru-mudslide-linked-to-el-nino"
+     "url": "https://www.france24.com/en/americas/20261224-dozens-killed-by-el-ni%C3%B1o-fueled-heavy-rain-in-peru"
     },
     {
      "source": "BBC World",
@@ -92,48 +130,25 @@
    ]
   },
   {
-   "title": "Catherine Pollard führt die Vereinten Nationen kommissarisch",
-   "summary": "Die UN-Vollversammlung hat die Diplomatin aus Guyana als Interims-Generalsekretärin bestätigt. Sie ist die erste Frau in diesem Amt, ihre Ernennung ist auf zwei Monate befristet.",
+   "title": "Selbstmordanschlag auf Trauerfeier im Nordwesten Pakistans",
+   "summary": "Ein Attentäter sprengte sich nahe Peshawar unter Trauernden in die Luft. Die Angaben zu den Todesopfern gehen auseinander: NPR meldet 27, Al Jazeera mindestens 12.",
    "sources": [
-    "France 24",
-    "Deutsche Welle",
-    "Tagesschau"
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261223-un-gives-final-approval-to-catherine-pollard-as-caretaker-secretary-general"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/un-bestätigen-catherine-pollard-als-übergangschefin/a-80291294?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/un-versammlung-pollard-100.html"
-    }
-   ]
-  },
-  {
-   "title": "SpaceX bestätigt Einschränkung von Starlink in der Ukraine",
-   "summary": "Das Unternehmen erklärt, es habe den Dienst wegen nicht autorisierter Drohnennutzung durch die Ukraine gedrosselt.",
-   "sources": [
-    "The Guardian",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/suicide-attack-kills-several-at-funeral-in-pakistan?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX steht mit 1,41 Prozent im Plus bei 26.305,62 Punkten, während der Euro Stoxx 50 unverändert ist. Auch S&P 500 (+0,82 Prozent), Nasdaq (+1,14 Prozent) und Nikkei 225 (+0,7 Prozent) liegen im Plus. Gold verteuert sich um 1,36 Prozent auf 3.667,80 US-Dollar, der Euro gibt um 0,24 Prozent auf 1,0677 Dollar nach.",
+ "markets_summary": "Der DAX liegt mit 1,41 Prozent im Plus, während der Euro Stoxx 50 unverändert ist. Auch Nasdaq (+1,14 Prozent), S&P 500 (+0,82 Prozent) und Nikkei 225 (+0,70 Prozent) verzeichnen Gewinne. Gold verteuert sich um 1,18 Prozent, der Euro gibt zum Dollar um 0,14 Prozent auf 1,0688 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -162,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3667.8,
-   "change_pct": 1.36
+   "value": 3661.3,
+   "change_pct": 1.18
   },
   {
    "name": "EUR/USD",
-   "value": 1.0677,
-   "change_pct": -0.24
+   "value": 1.0688,
+   "change_pct": -0.14
   }
  ]
 }
