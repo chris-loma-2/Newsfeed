@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-24T15:39:12+00:00",
+ "updated": "2026-12-24T17:32:24+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Waffenruhe im Ukraine-Krieg hält weitgehend, Kreml lehnt Verlängerung ab",
-   "summary": "Trotz gegenseitiger Vorwürfe von Verstößen hält die 48-stündige Feuerpause weitgehend. Selenskyj und europäische Verbündete fordern eine Verlängerung, der Kreml weist das zurück.",
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend, Kreml lehnt Verlängerung ab",
+   "summary": "Die 48-stündige Feuerpause hält trotz gegenseitiger Vorwürfe weitgehend. Selenskyj und europäische Staaten fordern eine Ausweitung, der Kreml weist das zurück.",
    "sources": [
-    "Tagesschau",
     "BBC World",
+    "Tagesschau",
     "The Guardian",
-    "NPR",
     "Deutsche Welle",
+    "NPR",
     "ZDFheute",
     "France 24"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
     },
     {
      "source": "ZDFheute",
@@ -41,74 +41,56 @@
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"
+     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
     }
    ]
   },
   {
-   "title": "Unwetter in den USA stören den Weihnachtsreiseverkehr massiv",
-   "summary": "Schneestürme, Starkregen und heftige Winde treffen Teile der USA. Flüge fallen aus oder verspäten sich, Straßen sind überflutet oder verschneit.",
+   "title": "Südamerika: Schwere Überschwemmungen und Erdrutsche nach Starkregen",
+   "summary": "In Peru stieg die Zahl der Toten nach einem Erdrutsch laut France 24 auf 61. In Bolivien wurden 26 Bergleute aus einer überfluteten Goldmine gerettet, einer starb.",
    "sources": [
-    "BBC World",
-    "Tagesschau",
-    "ZDFheute",
     "France 24",
-    "NPR"
+    "BBC World",
+    "The Guardian",
+    "Tagesschau",
+    "Al Jazeera",
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261224-peru-death-toll-rises-to-61-in-mudslide-linked-to-el-nino"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-us-snowstorms-heavy-rain-and-fierce-winds-sweep-across-the-country-disrupting-holiday-travel"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-    }
-   ]
-  },
-  {
-   "title": "Selbstmordanschlag auf Trauerfeier in Pakistan",
-   "summary": "Im Nordwesten Pakistans hat ein Attentäter bei einer Trauerfeier eine Sprengstoffweste gezündet. Die Angaben zu den Todesopfern schwanken zwischen mindestens 19 und 27.",
-   "sources": [
-    "BBC World",
-    "France 24",
-    "NPR",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261224-suicide-bomber-kills-at-least-27-in-northwest-pakistan"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/pakistan-selbstmordanschlag-trauerfeier-100.html"
+     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
     }
    ]
   },
   {
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Die beiden größten Volkswirtschaften verlängern ihren Handelsfrieden. Zugleich erwägt Präsident Trump strengere Beschränkungen für Chips, was Peking kritisiert.",
+   "summary": "Die beiden größten Volkswirtschaften verlängern ihren Handelsfrieden um ein halbes Jahr. Zugleich erwägt Präsident Trump schärfere Chip-Beschränkungen, was Peking kritisiert.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -125,35 +107,53 @@
    ]
   },
   {
-   "title": "Bethlehem feiert nach Jahren des Krieges wieder Weihnachten",
-   "summary": "In Bethlehem ziehen zu Heiligabend wieder Pfadfinder durch die Stadt, manche schöpfen neue Hoffnung. Die Lage in Gaza und die Gewalt im Westjordanland überschatten das Fest.",
+   "title": "Pakistan: Viele Tote bei Selbstmordanschlag auf Trauerfeier",
+   "summary": "Bei einem Anschlag auf eine Beerdigung im Nordwesten Pakistans wurden laut BBC mindestens 19 Menschen getötet, NPR berichtet von 27 Toten.",
    "sources": [
-    "France 24",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "Tagesschau"
+    "BBC World",
+    "NPR"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
+    }
+   ]
+  },
+  {
+   "title": "Niederländisches Gericht verbietet Verkauf von Meta-Datenbrillen",
+   "summary": "Ein Gericht in Amsterdam hat Meta den Verkauf seiner smarten Brillen mit Kamera in den Niederlanden wegen Datenschutzbedenken untersagt. Der Konzern will Berufung einlegen.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/westjordanland-bethlehem-weihnachten-100.html"
+     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX legt um 1,41 Prozent auf 26.305,62 Punkte zu, während der Euro Stoxx 50 unverändert bei 6.241,50 Punkten steht. S&P 500 (+0,69 Prozent), Nasdaq (+0,76 Prozent) und Nikkei 225 (+0,70 Prozent) notieren ebenfalls im Plus. Gold verteuert sich um 1,07 Prozent auf 3.657,40 US-Dollar, der Euro liegt mit 1,0712 US-Dollar leicht höher (+0,08 Prozent).",
+ "markets_summary": "Der DAX steht mit 1,41 Prozent deutlich im Plus bei 26.305,62 Punkten, während der Euro Stoxx 50 nur um 0,25 Prozent zulegt. Auch S&P 500 (+0,68 %), Nasdaq (+0,63 %) und Nikkei 225 (+0,70 %) verzeichnen Gewinne. Gold verteuert sich um 0,85 Prozent auf 3.649,40 US-Dollar, der Euro steigt leicht um 0,10 Prozent auf 1,0714 Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -162,18 +162,18 @@
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6241.5,
-   "change_pct": 0.0
+   "value": 6257.19,
+   "change_pct": 0.25
   },
   {
    "name": "S&P 500",
-   "value": 7429.33,
-   "change_pct": 0.69
+   "value": 7428.32,
+   "change_pct": 0.68
   },
   {
    "name": "Nasdaq",
-   "value": 25218.48,
-   "change_pct": 0.76
+   "value": 25185.85,
+   "change_pct": 0.63
   },
   {
    "name": "Nikkei 225",
@@ -182,13 +182,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3657.4,
-   "change_pct": 1.07
+   "value": 3649.4,
+   "change_pct": 0.85
   },
   {
    "name": "EUR/USD",
-   "value": 1.0712,
-   "change_pct": 0.08
+   "value": 1.0714,
+   "change_pct": 0.1
   }
  ]
 }
