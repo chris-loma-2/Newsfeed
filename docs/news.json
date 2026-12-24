@@ -1,31 +1,34 @@
 {
- "updated": "2026-12-24T19:36:38+00:00",
+ "updated": "2026-12-24T21:27:25+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachts-Waffenruhe hält weitgehend, Ruf nach Verlängerung",
-   "summary": "Russland und die Ukraine werfen sich Verstöße vor, sprechen aber von weitgehender Ruhe. Selenskyj und europäische Staats- und Regierungschefs fordern eine Verlängerung der Feuerpause.",
+   "title": "Ukraine-Krieg: Weihnachts-Waffenruhe hält offenbar weitgehend",
+   "summary": "Russland und die Ukraine werfen sich Verstöße vor, die Lage gilt aber als weitgehend ruhig. Selenskyj und europäische Staaten fordern eine Verlängerung der befristeten Feuerpause.",
    "sources": [
-    "BBC World",
-    "The Guardian",
     "Tagesschau",
-    "Deutsche Welle",
-    "NPR",
+    "BBC World",
     "France 24",
-    "ZDFheute"
+    "The Guardian",
+    "Deutsche Welle",
+    "NPR"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
      "source": "Deutsche Welle",
@@ -34,20 +37,12 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-nutzen-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
    "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Die beiden größten Volkswirtschaften dehnen ihre Handels-Waffenruhe aus. Zugleich erwägt Trump schärfere Beschränkungen für Chips, was Peking kritisiert.",
+   "summary": "Die beiden größten Volkswirtschaften verlängern ihre Handelspause. Zugleich erwägt US-Präsident Trump schärfere Beschränkungen für Chips, was Peking kritisiert.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -64,46 +59,8 @@
    ]
   },
   {
-   "title": "Überschwemmungen in Südamerika: Bergleute in Bolivien gerettet, Erdrutsch in Peru",
-   "summary": "Nach heftigen Regenfällen wurden in Bolivien Bergleute aus einer gefluteten Goldmine gerettet; laut Guardian starb einer. In Peru stieg die Zahl der Toten nach einem Erdrutsch deutlich.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle",
-    "Al Jazeera",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
-    }
-   ]
-  },
-  {
    "title": "Pakistan: Viele Tote bei Selbstmordanschlag auf Trauerfeier",
-   "summary": "Im Nordwesten Pakistans sprengte sich ein Attentäter unter Trauernden in die Luft. Die Angaben zur Zahl der Toten reichen von mindestens 19 bis 27.",
+   "summary": "Bei einer Beerdigung im Nordwesten Pakistans hat ein Attentäter eine Sprengweste gezündet. Die Angaben zur Zahl der Todesopfer gehen auseinander: BBC meldet mindestens 19, NPR 27.",
    "sources": [
     "NPR",
     "BBC World"
@@ -120,35 +77,63 @@
    ]
   },
   {
-   "title": "Niederländisches Gericht verbietet Verkauf von Metas Datenbrillen",
-   "summary": "Ein Gericht in Amsterdam untersagt wegen Datenschutzbedenken den Verkauf der Brillen mit Kamera und Mikrofon. Meta will Berufung einlegen.",
+   "title": "Wintersturm in den USA legt Weihnachtsreiseverkehr lahm",
+   "summary": "Ein schwerer Sturm sorgt für Hunderte Flugausfälle und Tausende Verspätungen. Mehr als 250.000 Haushalte waren laut Al Jazeera ohne Strom.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
-    "The Guardian",
-    "Al Jazeera"
+    "Al Jazeera",
+    "NPR",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/niederlande-meta-glasses-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
     },
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Südamerika: Erdrutsche und Überschwemmungen nach heftigem Regen",
+   "summary": "In Peru ist die Zahl der Toten nach einem Erdrutsch stark gestiegen. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet; laut Guardian starb einer.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html"
     }
    ]
   }
  ],
- "markets_summary": "Die Aktienmärkte liegen im Plus: Der DAX steigt um 1,41 % auf 26.305,62 Punkte, der Euro Stoxx 50 nur um 0,25 %. S&P 500 (+0,71 %), Nasdaq (+0,63 %) und Nikkei 225 (+0,70 %) legen ebenfalls zu. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro steht nahezu unverändert bei 1,0708 Dollar.",
+ "markets_summary": "Die Börsen zeigen sich im Plus: Der DAX steigt um 1,41 Prozent auf 26.305,62 Punkte, der Euro Stoxx 50 nur um 0,25 Prozent. S&P 500 (+0,71 %), Nasdaq (+0,63 %) und Nikkei 225 (+0,70 %) legen ebenfalls zu. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro ist mit 1,0707 Dollar nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
@@ -182,8 +167,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0708,
-   "change_pct": 0.05
+   "value": 1.0707,
+   "change_pct": 0.04
   }
  ]
 }
