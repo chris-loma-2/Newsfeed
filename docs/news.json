@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-25T09:39:52+00:00",
+ "updated": "2026-12-25T11:31:26+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend",
-   "summary": "Kiew und Moskau werfen sich Verstöße gegen die 48-stündige Feuerpause vor. Selenskyj und europäische Staaten fordern eine Verlängerung, die Russland laut France 24 ablehnt.",
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend, Russland lehnt Verlängerung ab",
+   "summary": "Kiew und Moskau werfen sich Verstöße gegen die befristete Feuerpause vor. Selenskyj und europäische Staats- und Regierungschefs fordern eine Verlängerung, die Russland zurückweist.",
    "sources": [
     "France 24",
-    "Tagesschau",
     "The Guardian",
-    "BBC World",
     "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "BBC World",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -19,16 +19,8 @@
      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
@@ -37,12 +29,20 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706740.html"
     }
    ]
   },
   {
-   "title": "Trump erwägt Militäreinsatz gegen Kuba, China warnt",
-   "summary": "US-Präsident Trump will in den nächsten Wochen über Militäroperationen gegen Kuba entscheiden. China fordert die USA auf, die Gewaltandrohungen zu beenden, und sagt Kuba Unterstützung zu.",
+   "title": "USA erwägen Militäraktion gegen Kuba, China warnt",
+   "summary": "Präsident Trump will in den nächsten Wochen über einen Militäreinsatz gegen Kuba entscheiden. China fordert die USA auf, alle Gewaltdrohungen einzustellen, und sagt Kuba Unterstützung zu.",
    "sources": [
     "France 24",
     "BBC World"
@@ -59,69 +59,64 @@
    ]
   },
   {
-   "title": "KI-Chips: Trump will schärfere Exportkontrollen unterzeichnen",
-   "summary": "Trotz früherer Warnungen will US-Präsident Trump ein Gesetz mit strengeren Kontrollen für den Export von KI-Chips unterzeichnen. China droht mit Gegenmaßnahmen.",
+   "title": "USA und China: Schärfere Chip-Kontrollen geplant, Zollpause verlängert",
+   "summary": "Trump will trotz Bedenken ein Gesetz unterzeichnen, das Chinas Zugang zu modernen Computerchips beschränkt. Im Zollstreit verlängern beide Länder ihre Pause um sechs Monate.",
    "sources": [
-    "Tagesschau",
+    "NPR",
+    "Al Jazeera",
     "ZDFheute",
-    "Al Jazeera"
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Überschwemmungen und Erdrutsche in Südamerika durch El Niño",
-   "summary": "In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 64. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet, ein Arbeiter starb laut Guardian.",
+   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+   "summary": "Tagelange Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen, Behörden warnen vor einem Cholera-Ausbruch.",
    "sources": [
-    "Al Jazeera",
-    "Tagesschau",
-    "The Guardian",
+    "France 24",
     "Deutsche Welle",
-    "ZDFheute"
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706746.html"
     }
    ]
   },
   {
-   "title": "Papst Leo XIV. ruft an Weihnachten zum Frieden auf",
-   "summary": "Bei der Christmette im Petersdom betete der Papst dafür, dass sich der Weihnachtsfrieden in der Welt ausbreitet.",
+   "title": "Papst Leo XIV. ruft zu Weihnachten zum Frieden auf",
+   "summary": "Beim Segen \"Urbi et Orbi\" betete der Papst für ein Ende der \"Dunkelheit\" in Gaza, im Sudan und in der Ukraine. Er sieht die Menschheit durch Kriege, Unrecht und auch Gefahren der KI bedroht.",
    "sources": [
     "France 24",
     "Tagesschau",
-    "ZDFheute",
     "BBC World",
+    "ZDFheute",
     "Al Jazeera"
    ],
    "links": [
@@ -131,15 +126,15 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
+     "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
     },
     {
      "source": "Al Jazeera",
@@ -148,7 +143,7 @@
    ]
   }
  ],
- "markets_summary": "Der DAX legte zuletzt deutlich um 1,41 % auf 26.305,62 Punkte zu, der Euro Stoxx 50 gewann 0,25 %, der S&P 500 0,71 % und der Nasdaq 0,63 %. Dagegen gab der japanische Nikkei 225 um 0,61 % nach. Gold verteuerte sich um 0,78 % auf 3.646,70 US-Dollar, und der Euro stieg um 0,39 % auf 1,0716 US-Dollar.",
+ "markets_summary": "Der DAX liegt mit 1,41 Prozent deutlich im Plus, der Euro Stoxx 50 legt um 0,25 Prozent zu. In den USA steigen der S&P 500 um 0,71 und die Nasdaq um 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgibt. Gold verteuert sich um 0,78 Prozent, der Euro gewinnt zum Dollar 0,39 Prozent.",
  "markets": [
   {
    "name": "DAX",
