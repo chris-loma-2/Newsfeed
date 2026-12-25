@@ -1,15 +1,16 @@
 {
- "updated": "2026-12-25T07:58:29+00:00",
+ "updated": "2026-12-25T09:39:52+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend, beide Seiten melden Verstöße",
-   "summary": "Kiew und Moskau werfen sich Verletzungen der Feuerpause vor. Selenskyj und europäische Staaten fordern eine Verlängerung, die Russland laut France 24 ablehnt.",
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend",
+   "summary": "Kiew und Moskau werfen sich Verstöße gegen die 48-stündige Feuerpause vor. Selenskyj und europäische Staaten fordern eine Verlängerung, die Russland laut France 24 ablehnt.",
    "sources": [
     "France 24",
-    "The Guardian",
-    "NPR",
     "Tagesschau",
+    "The Guardian",
+    "BBC World",
+    "NPR",
     "Deutsche Welle"
    ],
    "links": [
@@ -18,16 +19,20 @@
      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+    },
+    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
     },
     {
      "source": "Deutsche Welle",
@@ -36,12 +41,30 @@
    ]
   },
   {
-   "title": "Trump will Gesetz gegen KI-Chipexporte unterzeichnen, China droht mit Gegenmaßnahmen",
-   "summary": "Der US-Präsident will das Gesetz, das den Verkauf von KI-Chips an China einschränkt, trotz Bedenken absegnen. Peking wirft den USA vor, den Handel als Waffe einzusetzen.",
+   "title": "Trump erwägt Militäreinsatz gegen Kuba, China warnt",
+   "summary": "US-Präsident Trump will in den nächsten Wochen über Militäroperationen gegen Kuba entscheiden. China fordert die USA auf, die Gewaltandrohungen zu beenden, und sagt Kuba Unterstützung zu.",
+   "sources": [
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "KI-Chips: Trump will schärfere Exportkontrollen unterzeichnen",
+   "summary": "Trotz früherer Warnungen will US-Präsident Trump ein Gesetz mit strengeren Kontrollen für den Export von KI-Chips unterzeichnen. China droht mit Gegenmaßnahmen.",
    "sources": [
     "Tagesschau",
-    "Al Jazeera",
-    "ZDFheute"
+    "ZDFheute",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -49,22 +72,22 @@
      "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
-    },
-    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Südamerika: Tote und Überschwemmungen nach heftigen Regenfällen",
-   "summary": "In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 64. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet, laut Guardian starb einer.",
+   "title": "Überschwemmungen und Erdrutsche in Südamerika durch El Niño",
+   "summary": "In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 64. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet, ein Arbeiter starb laut Guardian.",
    "sources": [
     "Al Jazeera",
-    "The Guardian",
     "Tagesschau",
+    "The Guardian",
     "Deutsche Welle",
     "ZDFheute"
    ],
@@ -74,12 +97,12 @@
      "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
     },
     {
      "source": "Deutsche Welle",
@@ -92,42 +115,14 @@
    ]
   },
   {
-   "title": "USA: Winterstürme und Unwetter bringen Chaos im Weihnachtsverkehr",
-   "summary": "Nach Unwettern und einem Wintersturm an der Ostküste sind Flüge gestrichen oder stark verspätet. Für Küstengebiete gelten Hochwasserwarnungen.",
-   "sources": [
-    "ZDFheute",
-    "BBC World",
-    "Tagesschau",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
-    }
-   ]
-  },
-  {
    "title": "Papst Leo XIV. ruft an Weihnachten zum Frieden auf",
-   "summary": "Bei der Christmette im Petersdom betete der Papst für Frieden in der Welt. In Bethlehem standen die Feiern im Schatten der Lage im Gazastreifen.",
+   "summary": "Bei der Christmette im Petersdom betete der Papst dafür, dass sich der Weihnachtsfrieden in der Welt ausbreitet.",
    "sources": [
     "France 24",
-    "ZDFheute",
     "Tagesschau",
+    "ZDFheute",
     "BBC World",
-    "Deutsche Welle"
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -135,25 +130,25 @@
      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt mit 1,41 Prozent im Plus bei rund 26.306 Punkten, der Euro Stoxx 50 gewinnt 0,25 Prozent. In den USA steigen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der japanische Nikkei 0,61 Prozent verliert. Gold verteuert sich um 0,78 Prozent auf rund 3.647 US-Dollar, der Euro legt um 0,39 Prozent auf 1,0716 Dollar zu.",
+ "markets_summary": "Der DAX legte zuletzt deutlich um 1,41 % auf 26.305,62 Punkte zu, der Euro Stoxx 50 gewann 0,25 %, der S&P 500 0,71 % und der Nasdaq 0,63 %. Dagegen gab der japanische Nikkei 225 um 0,61 % nach. Gold verteuerte sich um 0,78 % auf 3.646,70 US-Dollar, und der Euro stieg um 0,39 % auf 1,0716 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
