@@ -1,16 +1,47 @@
 {
- "updated": "2026-12-25T17:29:18+00:00",
+ "updated": "2026-12-25T19:37:19+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend trotz gegenseitiger Vorwürfe",
-   "summary": "Kiew und Moskau werfen sich Verstöße vor. Selenskyj und europäische Staats- und Regierungschefs fordern eine Verlängerung, der Kreml sperrt sich dagegen.",
+   "title": "Finnland schießt russischen Marschflugkörper ab",
+   "summary": "Finnland hat einen Marschflugkörper abgeschossen, der laut Grenzschutz aus Russland stammt, und den russischen Botschafter einbestellt. Präsident Stubb sieht keine Belege für einen gezielten Angriff.",
+   "sources": [
+    "Al Jazeera",
+    "Deutsche Welle",
+    "Tagesschau",
+    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält trotz gegenseitiger Vorwürfe weitgehend",
+   "summary": "Moskau und Kiew werfen sich Verstöße vor. Selenskyj und europäische Spitzenpolitiker fordern eine Verlängerung der Waffenruhe, der Kreml sperrt sich dagegen.",
    "sources": [
     "BBC World",
     "The Guardian",
-    "Deutsche Welle",
     "France 24",
-    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
@@ -23,61 +54,29 @@
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706790.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706876.html"
     }
    ]
   },
   {
-   "title": "Finnland schießt Rakete ab und bestellt Russlands Botschafter ein",
-   "summary": "Das Flugobjekt war laut Finnland wahrscheinlich ein bewaffneter russischer Marschflugkörper. Präsident Stubb sieht keine Belege für einen gezielten Angriff auf das Land.",
+   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+   "summary": "Tagelanger extremer Regen hat in der Hauptstadt der DR Kongo Überschwemmungen und schwere Schäden verursacht. Tausende Haushalte sind betroffen.",
    "sources": [
-    "Al Jazeera",
-    "France 24",
     "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
-   "summary": "Tagelange extreme Regenfälle haben in der Hauptstadt schwere Schäden verursacht. Opfer ertranken, erlitten Stromschläge oder starben beim Einsturz von Gebäuden.",
-   "sources": [
     "BBC World",
     "France 24",
-    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
@@ -87,27 +86,28 @@
      "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706800.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706882.html"
     }
    ]
   },
   {
-   "title": "Papst Leo XIV. beklagt Kriege und warnt vor Risiken der KI",
-   "summary": "In seiner Weihnachtsbotschaft mit dem Segen „Urbi et orbi“ beklagte der Papst das Leid der Menschen in der Ukraine, in Gaza und im Sudan.",
+   "title": "Papst Leo XIV. beklagt in Weihnachtsbotschaft Kriege und warnt vor KI-Risiken",
+   "summary": "Vor dem Segen „Urbi et Orbi“ beklagte der Papst das Leid durch die Kriege, etwa in der Ukraine, im Gazastreifen und im Sudan. Er thematisierte auch die Risiken der Technik.",
    "sources": [
+    "Deutsche Welle",
     "The Guardian",
     "NPR",
-    "Deutsche Welle",
     "BBC World",
     "Al Jazeera",
-    "France 24"
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
@@ -115,10 +115,6 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
@@ -131,12 +127,16 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706880.html"
     }
    ]
   },
   {
-   "title": "US-Chipgesetz: Trump will unterzeichnen, China warnt vor Chaos",
-   "summary": "Das Gesetz soll Chinas Zugang zu fortschrittlichen US-Chips beschränken. Peking warnt vor Chaos in den internationalen Industrie- und Lieferketten.",
+   "title": "US-Chipgesetz: China warnt vor Chaos in den Lieferketten",
+   "summary": "Präsident Trump will ein Gesetz unterzeichnen, das Chinas Zugang zu fortschrittlichen US-Computerchips beschränkt. Peking warnt vor Chaos in den internationalen Industrie- und Lieferketten.",
    "sources": [
     "NPR",
     "Al Jazeera",
@@ -158,7 +158,7 @@
    ]
   }
  ],
- "markets_summary": "Nach den vorliegenden Kursen liegt der DAX mit 1,41 Prozent im Plus, der Euro Stoxx 50 gewinnt 0,25 Prozent, der S&P 500 0,71 Prozent und der Nasdaq 0,63 Prozent. Der Nikkei 225 gibt dagegen um 0,61 Prozent nach. Gold verteuert sich um 0,78 Prozent, der Euro legt zum US-Dollar um 0,39 Prozent auf 1,0716 zu.",
+ "markets_summary": "Der DAX liegt zuletzt 1,41 Prozent im Plus bei 26.305,62 Punkten, der Euro Stoxx 50 gewinnt 0,25 Prozent, der S&P 500 0,71 Prozent und der Nasdaq 0,63 Prozent. Der japanische Nikkei 225 gibt dagegen um 0,61 Prozent nach. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro steigt um 0,39 Prozent auf 1,0716 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
