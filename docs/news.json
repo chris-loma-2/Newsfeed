@@ -1,27 +1,19 @@
 {
- "updated": "2026-12-24T21:27:25+00:00",
+ "updated": "2026-12-25T05:44:51+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachts-Waffenruhe hält offenbar weitgehend",
-   "summary": "Russland und die Ukraine werfen sich Verstöße vor, die Lage gilt aber als weitgehend ruhig. Selenskyj und europäische Staaten fordern eine Verlängerung der befristeten Feuerpause.",
+   "title": "Ukraine: Weihnachtswaffenruhe hält größtenteils, Rufe nach Verlängerung",
+   "summary": "Russland und die Ukraine werfen sich Verstöße gegen die 48-stündige Waffenruhe vor. Selenskyj und europäische Staaten fordern, die Feuerpause auszuweiten.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
     "France 24",
     "The Guardian",
+    "NPR",
+    "Tagesschau",
     "Deutsche Welle",
-    "NPR"
+    "BBC World"
    ],
    "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-eu-102.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
@@ -31,109 +23,112 @@
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
     },
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/russland-ukraine-waffenruhe-116.html"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-    }
-   ]
-  },
-  {
-   "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
-   "summary": "Die beiden größten Volkswirtschaften verlängern ihre Handelspause. Zugleich erwägt US-Präsident Trump schärfere Beschränkungen für Chips, was Peking kritisiert.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Pakistan: Viele Tote bei Selbstmordanschlag auf Trauerfeier",
-   "summary": "Bei einer Beerdigung im Nordwesten Pakistans hat ein Attentäter eine Sprengweste gezündet. Die Angaben zur Zahl der Todesopfer gehen auseinander: BBC meldet mindestens 19, NPR 27.",
-   "sources": [
-    "NPR",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Wintersturm in den USA legt Weihnachtsreiseverkehr lahm",
-   "summary": "Ein schwerer Sturm sorgt für Hunderte Flugausfälle und Tausende Verspätungen. Mehr als 250.000 Haushalte waren laut Al Jazeera ohne Strom.",
+   "title": "DR Kongo: Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+   "summary": "Heftige Regenfälle haben in der Hauptstadt Sturzfluten ausgelöst. Laut Al Jazeera sind 5.600 Haushalte betroffen, schlechte Entwässerung verschärft die Gefahr.",
    "sources": [
     "Al Jazeera",
-    "NPR",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
+    }
+   ]
+  },
+  {
+   "title": "USA wollen Chip-Exporte strenger kontrollieren, China droht mit Gegenmaßnahmen",
+   "summary": "Präsident Trump will ein Gesetz unterzeichnen, das den Verkauf von KI-Chips an China beschränkt. Pekings Botschaft wirft den USA vor, den Handel als Waffe einzusetzen.",
+   "sources": [
+    "Al Jazeera",
     "ZDFheute"
    ],
    "links": [
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/24/raging-storm-leaves-more-than-250000-us-homes-powerless-before-christmas?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Trump prüft Militäreinsatz gegen Kuba",
+   "summary": "US-Präsident Trump will in den nächsten Wochen entscheiden, ob ein Militäreinsatz nötig ist. Trinidad und Tobago stuft unterdessen seine Beziehungen zu Kuba herab.",
+   "sources": [
+    "France 24",
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Unwetter in den USA: Flugchaos und Überflutungen an Heiligabend",
+   "summary": "Stürme stören den Weihnachtsreiseverkehr, zahlreiche Flüge sind verspätet oder gestrichen. An Küsten, auch in Kalifornien, gibt es Überflutungen und Hochwasserwarnungen.",
+   "sources": [
+    "BBC World",
+    "ZDFheute",
+    "NPR",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Südamerika: Erdrutsche und Überschwemmungen nach heftigem Regen",
-   "summary": "In Peru ist die Zahl der Toten nach einem Erdrutsch stark gestiegen. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet; laut Guardian starb einer.",
-   "sources": [
-    "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
-    "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706636.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die Börsen zeigen sich im Plus: Der DAX steigt um 1,41 Prozent auf 26.305,62 Punkte, der Euro Stoxx 50 nur um 0,25 Prozent. S&P 500 (+0,71 %), Nasdaq (+0,63 %) und Nikkei 225 (+0,70 %) legen ebenfalls zu. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro ist mit 1,0707 Dollar nahezu unverändert.",
+ "markets_summary": "Der DAX steht bei 26.305,62 Punkten und damit 1,41 % im Plus, der Euro Stoxx 50 legt um 0,25 % zu. In den USA gewinnt der S&P 500 0,71 % und die Nasdaq 0,63 %, während der japanische Nikkei 225 um 0,56 % nachgibt. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro steigt um 0,3 % auf 1,0707 Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -157,8 +152,8 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60615.39,
-   "change_pct": 0.7
+   "value": 60273.56,
+   "change_pct": -0.56
   },
   {
    "name": "Gold (USD)",
@@ -168,7 +163,7 @@
   {
    "name": "EUR/USD",
    "value": 1.0707,
-   "change_pct": 0.04
+   "change_pct": 0.3
   }
  ]
 }
