@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-25T05:44:51+00:00",
+ "updated": "2026-12-25T07:58:29+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine: Weihnachtswaffenruhe hält größtenteils, Rufe nach Verlängerung",
-   "summary": "Russland und die Ukraine werfen sich Verstöße gegen die 48-stündige Waffenruhe vor. Selenskyj und europäische Staaten fordern, die Feuerpause auszuweiten.",
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend, beide Seiten melden Verstöße",
+   "summary": "Kiew und Moskau werfen sich Verletzungen der Feuerpause vor. Selenskyj und europäische Staaten fordern eine Verlängerung, die Russland laut France 24 ablehnt.",
    "sources": [
     "France 24",
     "The Guardian",
     "NPR",
     "Tagesschau",
-    "Deutsche Welle",
-    "BBC World"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -33,39 +32,22 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "DR Kongo: Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "summary": "Heftige Regenfälle haben in der Hauptstadt Sturzfluten ausgelöst. Laut Al Jazeera sind 5.600 Haushalte betroffen, schlechte Entwässerung verschärft die Gefahr.",
+   "title": "Trump will Gesetz gegen KI-Chipexporte unterzeichnen, China droht mit Gegenmaßnahmen",
+   "summary": "Der US-Präsident will das Gesetz, das den Verkauf von KI-Chips an China einschränkt, trotz Bedenken absegnen. Peking wirft den USA vor, den Handel als Waffe einzusetzen.",
    "sources": [
-    "Al Jazeera",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/floods-kill-at-least-115-in-dr-congos-capital-affecting-5600-households?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/kongo-unwetter-regen-tote-100.html"
-    }
-   ]
-  },
-  {
-   "title": "USA wollen Chip-Exporte strenger kontrollieren, China droht mit Gegenmaßnahmen",
-   "summary": "Präsident Trump will ein Gesetz unterzeichnen, das den Verkauf von KI-Chips an China beschränkt. Pekings Botschaft wirft den USA vor, den Handel als Waffe einzusetzen.",
-   "sources": [
+    "Tagesschau",
     "Al Jazeera",
     "ZDFheute"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-china-streit-gesetz-ki-chips-100.html"
+    },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill?traffic_source=rss"
@@ -77,58 +59,101 @@
    ]
   },
   {
-   "title": "Trump prüft Militäreinsatz gegen Kuba",
-   "summary": "US-Präsident Trump will in den nächsten Wochen entscheiden, ob ein Militäreinsatz nötig ist. Trinidad und Tobago stuft unterdessen seine Beziehungen zu Kuba herab.",
+   "title": "Südamerika: Tote und Überschwemmungen nach heftigen Regenfällen",
+   "summary": "In Peru stieg die Zahl der Toten nach einem Erdrutsch auf 64. In Bolivien wurden Bergleute aus einer überfluteten Goldmine gerettet, laut Guardian starb einer.",
    "sources": [
-    "France 24",
-    "BBC World",
-    "Al Jazeera"
+    "Al Jazeera",
+    "The Guardian",
+    "Tagesschau",
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/25/peru-landslide-death-toll-climbs-to-64-as-rescue-operations-continue?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/unwetter-suedamerika-el-nino-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-25-bergleute-in-bolivien-aus-goldmine-gerettet/a-80291908?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-bolivien-bergleute-rettung-goldmine-video-100.html"
     }
    ]
   },
   {
-   "title": "Unwetter in den USA: Flugchaos und Überflutungen an Heiligabend",
-   "summary": "Stürme stören den Weihnachtsreiseverkehr, zahlreiche Flüge sind verspätet oder gestrichen. An Küsten, auch in Kalifornien, gibt es Überflutungen und Hochwasserwarnungen.",
+   "title": "USA: Winterstürme und Unwetter bringen Chaos im Weihnachtsverkehr",
+   "summary": "Nach Unwettern und einem Wintersturm an der Ostküste sind Flüge gestrichen oder stark verspätet. Für Küstengebiete gelten Hochwasserwarnungen.",
    "sources": [
-    "BBC World",
     "ZDFheute",
-    "NPR",
-    "Al Jazeera"
+    "BBC World",
+    "Tagesschau",
+    "NPR"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/panorama-usa-unwetter-schnee-sturm-regen-video-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/christmas-eve-flooding-hits-californias-bay-area?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-wetter-chaos-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires"
+    }
+   ]
+  },
+  {
+   "title": "Papst Leo XIV. ruft an Weihnachten zum Frieden auf",
+   "summary": "Bei der Christmette im Petersdom betete der Papst für Frieden in der Welt. In Bethlehem standen die Feiern im Schatten der Lage im Gazastreifen.",
+   "sources": [
+    "France 24",
+    "ZDFheute",
+    "Tagesschau",
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/papst-christmette-136.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bethlehem-empfängt-den-patriarchen-zu-weihnachten/a-80292504?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX steht bei 26.305,62 Punkten und damit 1,41 % im Plus, der Euro Stoxx 50 legt um 0,25 % zu. In den USA gewinnt der S&P 500 0,71 % und die Nasdaq 0,63 %, während der japanische Nikkei 225 um 0,56 % nachgibt. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro steigt um 0,3 % auf 1,0707 Dollar.",
+ "markets_summary": "Der DAX liegt mit 1,41 Prozent im Plus bei rund 26.306 Punkten, der Euro Stoxx 50 gewinnt 0,25 Prozent. In den USA steigen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der japanische Nikkei 0,61 Prozent verliert. Gold verteuert sich um 0,78 Prozent auf rund 3.647 US-Dollar, der Euro legt um 0,39 Prozent auf 1,0716 Dollar zu.",
  "markets": [
   {
    "name": "DAX",
@@ -152,8 +177,8 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60273.56,
-   "change_pct": -0.56
+   "value": 60245.04,
+   "change_pct": -0.61
   },
   {
    "name": "Gold (USD)",
@@ -162,8 +187,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0707,
-   "change_pct": 0.3
+   "value": 1.0716,
+   "change_pct": 0.39
   }
  ]
 }
