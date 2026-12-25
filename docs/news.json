@@ -1,26 +1,30 @@
 {
- "updated": "2026-12-25T11:31:26+00:00",
+ "updated": "2026-12-25T13:45:58+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend, Russland lehnt Verlängerung ab",
-   "summary": "Kiew und Moskau werfen sich Verstöße gegen die befristete Feuerpause vor. Selenskyj und europäische Staats- und Regierungschefs fordern eine Verlängerung, die Russland zurückweist.",
+   "title": "Ukraine: Weihnachtswaffenruhe hält weitgehend, beide Seiten melden Verstöße",
+   "summary": "Moskau und Kiew werfen sich Verletzungen der Feuerpause vor. Selenskyj und europäische Spitzenpolitiker fordern eine Verlängerung, der Kreml sträubt sich dagegen.",
    "sources": [
-    "France 24",
+    "BBC World",
     "The Guardian",
+    "France 24",
     "NPR",
     "Deutsche Welle",
-    "BBC World",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261224-ukraine-russia-christmas-truce-largely-holding-despite-violations-reported-both-sides"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
     },
     {
      "source": "NPR",
@@ -31,77 +35,50 @@
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-verstoesse-tote-verletzte-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Finnland: Abgeschossenes Flugobjekt war wohl eine russische Rakete",
+   "summary": "Laut Präsident Stubb handelte es sich höchstwahrscheinlich um eine Rakete aus Russland. NATO-Chef Rutte sichert Finnland Solidarität zu und nennt die Luftraumverletzung gefährlich.",
+   "sources": [
+    "Tagesschau",
+    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706740.html"
-    }
-   ]
-  },
-  {
-   "title": "USA erwägen Militäraktion gegen Kuba, China warnt",
-   "summary": "Präsident Trump will in den nächsten Wochen über einen Militäreinsatz gegen Kuba entscheiden. China fordert die USA auf, alle Gewaltdrohungen einzustellen, und sagt Kuba Unterstützung zu.",
-   "sources": [
-    "France 24",
-    "BBC World"
-   ],
-   "links": [
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
+    },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261224-trump-says-weighing-whether-cuba-military-action-necessary"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "USA und China: Schärfere Chip-Kontrollen geplant, Zollpause verlängert",
-   "summary": "Trump will trotz Bedenken ein Gesetz unterzeichnen, das Chinas Zugang zu modernen Computerchips beschränkt. Im Zollstreit verlängern beide Länder ihre Pause um sechs Monate.",
-   "sources": [
-    "NPR",
-    "Al Jazeera",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know?traffic_source=rss"
+     "url": "https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-und-china-verlängern-pause-im-zollstreit-um-sechs-monate/a-80290657?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
     }
    ]
   },
   {
-   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "summary": "Tagelange Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen, Behörden warnen vor einem Cholera-Ausbruch.",
+   "title": "Kongo: Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+   "summary": "Tagelange extreme Regenfälle haben in der Hauptstadt schwere Schäden angerichtet, Tausende Haushalte sind betroffen. Behörden warnen vor einem Cholera-Ausbruch.",
    "sources": [
-    "France 24",
     "Deutsche Welle",
+    "France 24",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
     },
     {
      "source": "Tagesschau",
@@ -110,40 +87,53 @@
    ]
   },
   {
-   "title": "Papst Leo XIV. ruft zu Weihnachten zum Frieden auf",
-   "summary": "Beim Segen \"Urbi et Orbi\" betete der Papst für ein Ende der \"Dunkelheit\" in Gaza, im Sudan und in der Ukraine. Er sieht die Menschheit durch Kriege, Unrecht und auch Gefahren der KI bedroht.",
+   "title": "USA und Kuba: Trump schließt Militäraktion nicht aus",
+   "summary": "Die Spannungen zwischen Washington und Havanna nehmen zu. China fordert die USA auf, jede Gewaltandrohung zu unterlassen, und sagt Kuba feste Unterstützung zu.",
    "sources": [
     "France 24",
-    "Tagesschau",
-    "BBC World",
-    "ZDFheute",
-    "Al Jazeera"
+    "BBC World"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-refuses-to-rule-out-military-action-against-cuba"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Papst Leo XIV. beklagt in Weihnachtsbotschaft Kriege und Leid",
+   "summary": "Beim Segen \"Urbi et orbi\" betete der Papst für ein Ende der Konflikte in Gaza, Sudan und der Ukraine. Er warnte zudem vor Risiken der Technik und der Künstlichen Intelligenz.",
+   "sources": [
+    "Deutsche Welle",
+    "France 24",
+    "NPR",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261225-pope-leo-prays-for-peace-as-world-celebrates-christmas"
     },
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+    },
+    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/pope-leo-xiv-calls-for-peace-around-the-world-at-christmas-mass?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt mit 1,41 Prozent deutlich im Plus, der Euro Stoxx 50 legt um 0,25 Prozent zu. In den USA steigen der S&P 500 um 0,71 und die Nasdaq um 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgibt. Gold verteuert sich um 0,78 Prozent, der Euro gewinnt zum Dollar 0,39 Prozent.",
+ "markets_summary": "Nach den vorliegenden Kursen liegt der DAX mit 1,41 Prozent im Plus bei 26.305,62 Punkten, der Euro Stoxx 50 legt 0,25 Prozent zu. S&P 500 (+0,71 Prozent) und Nasdaq (+0,63 Prozent) verzeichnen Gewinne, der Nikkei 225 verliert 0,61 Prozent. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro steigt um 0,39 Prozent auf 1,0716 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
