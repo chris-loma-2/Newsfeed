@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-25T15:34:13+00:00",
+ "updated": "2026-12-25T17:29:18+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine: Gegenseitige Vorwürfe trotz Weihnachtswaffenruhe",
-   "summary": "Kiew und Moskau werfen sich Verstöße vor, die Waffenruhe hält laut Berichten aber weitgehend. Selenskyj und europäische Spitzenpolitiker fordern eine Verlängerung.",
+   "title": "Ukraine-Krieg: Weihnachtswaffenruhe hält weitgehend trotz gegenseitiger Vorwürfe",
+   "summary": "Kiew und Moskau werfen sich Verstöße vor. Selenskyj und europäische Staats- und Regierungschefs fordern eine Verlängerung, der Kreml sperrt sich dagegen.",
    "sources": [
     "BBC World",
     "The Guardian",
     "Deutsche Welle",
-    "ZDFheute",
-    "Al Jazeera",
     "France 24",
+    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
@@ -28,16 +27,12 @@
      "url": "https://www.dw.com/de/forderungen-nach-ausweitung-der-waffenruhe-im-ukraine-krieg/a-80291928?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/ukraine-militaer-gefechte-waffenruhe-weihnachten-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
     },
     {
      "source": "Tagesschau",
@@ -46,26 +41,26 @@
    ]
   },
   {
-   "title": "Finnland schießt wohl russische Rakete ab und bestellt Botschafter ein",
-   "summary": "Präsident Stubb spricht von einem ernsten Vorfall, sieht aber keine direkte militärische Bedrohung. Es gibt laut Finnland keine Belege, dass das Land gezielt angegriffen wurde.",
+   "title": "Finnland schießt Rakete ab und bestellt Russlands Botschafter ein",
+   "summary": "Das Flugobjekt war laut Finnland wahrscheinlich ein bewaffneter russischer Marschflugkörper. Präsident Stubb sieht keine Belege für einen gezielten Angriff auf das Land.",
    "sources": [
-    "Deutsche Welle",
-    "France 24",
     "Al Jazeera",
+    "France 24",
+    "Deutsche Welle",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
@@ -74,19 +69,15 @@
    ]
   },
   {
-   "title": "Kongo: Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "summary": "Heftige Regenfälle haben in der Hauptstadt Überschwemmungen und Erdrutsche ausgelöst. Tausende Haushalte sind betroffen.",
+   "title": "Kongo: Mindestens 115 Tote nach Überschwemmungen in Kinshasa",
+   "summary": "Tagelange extreme Regenfälle haben in der Hauptstadt schwere Schäden verursacht. Opfer ertranken, erlitten Stromschläge oder starben beim Einsturz von Gebäuden.",
    "sources": [
-    "Deutsche Welle",
     "BBC World",
     "France 24",
+    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
@@ -96,44 +87,25 @@
      "url": "https://www.france24.com/en/africa/20261225-at-least-115-people-killed-in-dr-congo-after-days-of-flooding-in-kinshasa"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/video/video-1706800.html"
     }
    ]
   },
   {
-   "title": "US-Chipgesetz gegen China: Peking warnt vor Chaos",
-   "summary": "Trump will das Gesetz unterzeichnen, das Chinas Zugang zu fortschrittlichen Chips beschränkt. Peking warnt vor Chaos in den internationalen Industrie- und Lieferketten.",
-   "sources": [
-    "NPR",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
-    }
-   ]
-  },
-  {
    "title": "Papst Leo XIV. beklagt Kriege und warnt vor Risiken der KI",
-   "summary": "In seiner Weihnachtsbotschaft erinnerte der Papst an das Leid der Menschen in Gaza, Sudan und der Ukraine und rief zu mehr Menschlichkeit auf.",
+   "summary": "In seiner Weihnachtsbotschaft mit dem Segen „Urbi et orbi“ beklagte der Papst das Leid der Menschen in der Ukraine, in Gaza und im Sudan.",
    "sources": [
     "The Guardian",
-    "Deutsche Welle",
     "NPR",
+    "Deutsche Welle",
+    "BBC World",
     "Al Jazeera",
-    "France 24",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
     {
@@ -141,12 +113,16 @@
      "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
     },
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/papst-beklagt-an-weihnachten-kriege-und-risiken-der-technik/a-80294989?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
@@ -155,15 +131,34 @@
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
+    }
+   ]
+  },
+  {
+   "title": "US-Chipgesetz: Trump will unterzeichnen, China warnt vor Chaos",
+   "summary": "Das Gesetz soll Chinas Zugang zu fortschrittlichen US-Chips beschränken. Peking warnt vor Chaos in den internationalen Industrie- und Lieferketten.",
+   "sources": [
+    "NPR",
+    "Al Jazeera",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/vatikan-papst-weihnachtspredigt-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX steht zuletzt 1,41 % höher bei 26.305,62 Punkten, der Euro Stoxx 50 legt 0,25 % zu. In den USA gewinnen der S&P 500 0,71 % und der Nasdaq 0,63 %, während der Nikkei 225 0,61 % verliert. Gold verteuert sich um 0,78 %, der Euro steigt um 0,39 % auf 1,0716 US-Dollar.",
+ "markets_summary": "Nach den vorliegenden Kursen liegt der DAX mit 1,41 Prozent im Plus, der Euro Stoxx 50 gewinnt 0,25 Prozent, der S&P 500 0,71 Prozent und der Nasdaq 0,63 Prozent. Der Nikkei 225 gibt dagegen um 0,61 Prozent nach. Gold verteuert sich um 0,78 Prozent, der Euro legt zum US-Dollar um 0,39 Prozent auf 1,0716 zu.",
  "markets": [
   {
    "name": "DAX",
