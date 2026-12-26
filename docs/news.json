@@ -1,28 +1,35 @@
 {
- "updated": "2026-12-26T19:28:50+00:00",
+ "updated": "2026-12-26T21:24:53+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe wieder an",
-   "summary": "Kurz nach Ablauf der Feuerpause trafen Raketen Kiew, mindestens ein Mensch starb, mehrere wurden verletzt. Präsident Selenskyj warnt vor einem möglichen Großangriff noch vor Neujahr.",
+   "title": "Nach der Weihnachtswaffenruhe: Russland beschießt Kyjiw mit Raketen",
+   "summary": "Bei den Angriffen starb in Kyjiw mindestens ein Mensch, in weiten Teilen der Stadt fiel die Wasserversorgung aus. Präsident Selenskyj warnt vor einem massiven russischen Angriff noch vor Jahresende.",
    "sources": [
-    "France 24",
+    "The Guardian",
     "NPR",
+    "BBC World",
+    "Deutsche Welle",
     "ZDFheute",
     "Tagesschau",
-    "Deutsche Welle",
-    "The Guardian",
-    "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
@@ -33,31 +40,41 @@
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Spannungen zwischen den USA und Kuba wachsen",
-   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden, im US-Parlament mehren sich Warnungen davor.",
+   "title": "Nigeria: Viele Tote bei Gedrängen um Lebensmittelspenden",
+   "summary": "Innerhalb von zwei Tagen kam es zu tödlichen Massengedrängen, unter anderem in Calabar und im Bundesstaat Bauchi. Berichten zufolge starben insgesamt rund 40 Menschen.",
+   "sources": [
+    "BBC World",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "USA und Kuba: Spannungen wegen möglichen Militäreinsatzes wachsen",
+   "summary": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden. Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet, im US-Parlament mehren sich Warnungen vor einem Eingreifen.",
    "sources": [
     "Deutsche Welle",
-    "France 24",
-    "Al Jazeera",
-    "BBC World"
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -65,59 +82,55 @@
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Mehr als 7.000 Ebola-Tote in der DR Kongo",
-   "summary": "Laut am Samstag veröffentlichten Regierungsdaten sind in der Demokratischen Republik Kongo trotz Eindämmungsversuchen mehr als 7.000 Menschen an Ebola gestorben.",
+   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
+   "summary": "In Ecuador starben mindestens 17 Menschen durch Erdrutsche, in Peru stieg die Zahl der Toten durch Schlammlawinen auf über 70. In Paraguay wird eine Stadt vorsorglich evakuiert.",
    "sources": [
-    "France 24",
-    "Tagesschau"
+    "The Guardian",
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707068.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707098.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Boko Haram tötet 56 Soldaten im Tschad",
-   "summary": "Bei einem Angriff der Islamistenmiliz in der Tschadseeregion starben laut Armee 56 Soldaten. Auch auf Seiten der Angreifer gab es viele Tote.",
+   "title": "Tschad: Boko Haram tötet zahlreiche Soldaten",
+   "summary": "Bei einem Angriff in der Tschadsee-Region wurden nach Armeeangaben 56 Soldaten getötet. Die Armee erklärt, mehr als 200 Kämpfer der Dschihadistenmiliz getötet zu haben.",
    "sources": [
-    "BBC World",
-    "France 24",
     "The Guardian",
+    "BBC World",
     "Deutsche Welle",
     "NPR"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
-    },
-    {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
@@ -128,32 +141,9 @@
      "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
     }
    ]
-  },
-  {
-   "title": "Kämpfe im Jemen eskalieren, Tote auch in Riad",
-   "summary": "Ein Drohnenangriff der Huthi auf eine Schule in Taiz tötete Berichten zufolge sieben Menschen. In der saudischen Hauptstadt Riad starben zwei Frauen durch Raketentrümmer.",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
-    }
-   ]
   }
  ],
- "markets_summary": "Der DAX steht bei 26.305,62 Punkten (+1,41 %) und damit deutlich stärker im Plus als der Euro Stoxx 50 (+0,25 %). In den USA legen der S&P 500 um 0,71 % und der Nasdaq um 0,63 % zu, während der Nikkei 225 um 0,61 % nachgibt. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro steigt um 0,28 % auf 1,0704 Dollar.",
+ "markets_summary": "Nach den zuletzt verfügbaren Kursen legte der DAX um 1,41 Prozent zu, der Euro Stoxx 50 um 0,25 Prozent. In den USA stiegen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der Nikkei 225 um 0,61 Prozent nachgab. Gold verteuerte sich um 0,78 Prozent, der Euro gewann zum Dollar 0,28 Prozent auf 1,0704.",
  "markets": [
   {
    "name": "DAX",
