@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-26T07:45:59+00:00",
+ "updated": "2026-12-26T09:28:20+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe an",
-   "summary": "Kurz nach Ablauf der Feuerpause trafen russische Raketen Kiew. Laut Behörden gab es mindestens einen Toten und Verletzte, vielerorts fiel die Wasserversorgung aus.",
+   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe mit Raketen an",
+   "summary": "Kurz nach Ablauf der Waffenruhe wurde Kiew beschossen. Mindestens ein Mensch starb, mehrere wurden verletzt, in großen Teilen der Stadt fiel die Wasserversorgung aus.",
    "sources": [
     "BBC World",
-    "The Guardian",
-    "Deutsche Welle",
+    "NPR",
     "France 24",
-    "ZDFheute",
-    "Tagesschau"
+    "The Guardian",
+    "Tagesschau",
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -19,67 +20,72 @@
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
     }
    ]
   },
   {
-   "title": "Finnland meldet Luftraumverletzungen durch Russland, Nato will Abwehr stärken",
-   "summary": "Nach dem Abschuss einer mutmaßlich russischen Rakete drang laut Finnland auch ein russisches Flugzeug ein. Helsinki bestellte den Botschafter ein, die Nato will die Ostflanke weiter stärken.",
+   "title": "Finnland meldet nach Raketenabschuss erneute Luftraumverletzung durch Russland",
+   "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers drang ein russisches Flugzeug ein. Finnland bestellte den Botschafter ein, die Nato will ihre Ostflanke weiter stärken.",
    "sources": [
-    "The Guardian",
     "France 24",
-    "Deutsche Welle",
+    "The Guardian",
+    "Tagesschau",
     "ZDFheute",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Erdrutsche und Überschwemmungen in Peru und Ecuador",
-   "summary": "In Peru stieg die Zahl der Toten nach einer Schlammlawine auf über 70, in Ecuador starben nach heftigen Regenfällen mindestens 17 Menschen. Die Unglücke werden mit El Niño in Verbindung gebracht.",
+   "title": "Erdrutsche in Ecuador und Peru fordern Dutzende Todesopfer",
+   "summary": "Nach Starkregen starben in Ecuador mindestens 17 Menschen. In Peru stieg die Zahl der Toten nach einem Schlammlawinenunglück auf 73, viele werden noch vermisst.",
    "sources": [
     "The Guardian",
     "France 24",
     "BBC World",
+    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
@@ -96,26 +102,40 @@
      "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+    },
+    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Trump will Gesetz gegen Chinas Zugang zu US-Chips unterzeichnen",
-   "summary": "US-Präsident Trump kündigte an, das Gesetz zu unterzeichnen, dabei aber auch präsidiales Ermessen zu nutzen. China warnt vor globalem Wirtschaftschaos.",
+   "title": "Tschad: 56 Soldaten bei Angriff von Boko Haram getötet",
+   "summary": "Die Islamistenmiliz griff das Militär in der Region um den Tschadsee an. Nach Armeeangaben wurden in den Gefechten auch mehr als 200 Kämpfer der Gruppe getötet.",
    "sources": [
-    "NPR",
-    "BBC World"
+    "The Guardian",
+    "France 24",
+    "BBC World",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
     }
    ]
   },
@@ -138,7 +158,7 @@
    ]
   }
  ],
- "markets_summary": "Die großen Aktienindizes liegen überwiegend im Plus: Der DAX gewann zuletzt 1,41 Prozent und der Euro Stoxx 50 0,25 Prozent, in den USA legten der S&P 500 um 0,71 und die Nasdaq um 0,63 Prozent zu. Der japanische Nikkei 225 gab dagegen 0,61 Prozent nach. Gold verteuerte sich um 0,78 Prozent, der Euro stieg zum Dollar um 0,28 Prozent auf 1,0704.",
+ "markets_summary": "Nach den vorliegenden Kursen liegt der DAX mit 1,41 Prozent im Plus bei 26.305,62 Punkten, der Euro Stoxx 50 legt 0,25 Prozent zu. In den USA gewinnen der S&P 500 0,71 und der Nasdaq 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgibt. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro steigt um 0,28 Prozent auf 1,0704 Dollar.",
  "markets": [
   {
    "name": "DAX",
