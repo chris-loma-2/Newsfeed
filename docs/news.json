@@ -1,27 +1,26 @@
 {
- "updated": "2026-12-26T11:23:15+00:00",
+ "updated": "2026-12-26T13:37:37+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe mit Raketen an",
-   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause schlugen ballistische Raketen in Kiew ein. Mindestens ein Mensch starb, mehrere wurden verletzt, in großen Teilen der Stadt fiel die Wasserversorgung aus.",
+   "title": "Russland beschießt Kiew nach Ende der Weihnachtswaffenruhe",
+   "summary": "Kurz nach Ablauf der Feuerpause trafen russische Raketen Kiew; mindestens ein Mensch starb, mehrere wurden verletzt. Über 3.000 Wohnblocks waren danach ohne Heizung.",
    "sources": [
-    "France 24",
     "BBC World",
+    "France 24",
     "The Guardian",
     "Tagesschau",
-    "NPR",
     "Deutsche Welle",
-    "ZDFheute"
+    "NPR"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/ukraine-several-russian-strikes-reported-after-christmas-truce-ends"
     },
     {
      "source": "The Guardian",
@@ -32,68 +31,36 @@
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     }
    ]
   },
   {
-   "title": "Finnland meldet erneute Luftraumverletzung durch Russland",
-   "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers drang laut Finnland ein russisches Militärflugzeug in den Luftraum ein. Die Nato will die Verteidigung an ihrer Ostflanke weiter stärken.",
+   "title": "US-Kriegsschiff vor Kuba: Sorge vor Militäreinsatz wächst",
+   "summary": "Nach wiederholten Drohungen von Präsident Trump wurde ein Schiff der US-Marine vor Kubas Küste gesichtet. China fordert die USA auf, die Drohungen gegen Kuba einzustellen.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau",
-    "France 24",
-    "The Guardian",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "US-Kriegsschiff vor Kuba gesichtet, Spannungen wachsen",
-   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesehen. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden. China fordert, die USA müssten aufhören, Kuba zu bedrohen.",
-   "sources": [
-    "Deutsche Welle",
     "Al Jazeera",
+    "Deutsche Welle",
+    "Tagesschau",
     "France 24"
    ],
    "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-kriegsschiff-100.html"
     },
     {
      "source": "France 24",
@@ -102,8 +69,59 @@
    ]
   },
   {
-   "title": "Dutzende Tote durch Erdrutsche in Peru und Ecuador",
-   "summary": "In Peru stieg die Zahl der Toten nach einer Schlammlawine auf 73, Dutzende werden vermisst. In Ecuador starben nach Starkregen mindestens 17 Menschen. Die Unglücke werden mit El Niño in Verbindung gebracht.",
+   "title": "Finnland meldet erneute Luftraumverletzung durch Russland",
+   "summary": "Nach dem Abschuss einer wohl aus Russland stammenden Rakete wirft Finnland Moskau einen weiteren Vorfall mit einem Militärflugzeug vor. Präsident Stubb spricht beim Raketenvorfall von einem ernsten Ereignis.",
+   "sources": [
+    "Deutsche Welle",
+    "ZDFheute",
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1706962.html"
+    }
+   ]
+  },
+  {
+   "title": "Kongo: Mehr als 7.000 Tote durch Ebola",
+   "summary": "Der Ausbruch in der Demokratischen Republik Kongo hat laut Regierungsdaten mehr als 7.000 Menschen das Leben gekostet. Die WHO warnt, Kämpfe im Osten erschwerten die Eindämmung.",
+   "sources": [
+    "Al Jazeera",
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Viele Tote durch Erdrutsche in Peru und Ecuador",
+   "summary": "In Peru stieg die Zahl der Toten nach einem Schlammrutsch auf mehr als 70, Dutzende werden vermisst. In Ecuador starben nach Starkregen mindestens 17 Menschen.",
    "sources": [
     "The Guardian",
     "France 24",
@@ -128,22 +146,9 @@
      "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ]
-  },
-  {
-   "title": "Ebola im Kongo: Mehr als 7.000 Tote bei Rekordausbruch",
-   "summary": "In der Demokratischen Republik Kongo sind laut am Samstag veröffentlichten Regierungsdaten trotz Eindämmungsmaßnahmen mehr als 7.000 Menschen an Ebola gestorben.",
-   "sources": [
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
-    }
-   ]
   }
  ],
- "markets_summary": "Der DAX lag zuletzt deutlich im Plus (+1,41 % auf 26.305,62 Punkte), der Euro Stoxx 50 gewann 0,25 %. In den USA stiegen der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,78 % auf 3.646,70 US-Dollar, der Euro legte auf 1,0704 US-Dollar zu (+0,28 %).",
+ "markets_summary": "Zum letzten Kursstand legte der DAX um 1,41 Prozent zu, der Euro Stoxx 50 um 0,25 Prozent; in den USA gewannen der S&P 500 0,71 und die Nasdaq 0,63 Prozent. Der japanische Nikkei 225 gab dagegen um 0,61 Prozent nach. Gold verteuerte sich um 0,78 Prozent, der Euro stieg zum Dollar um 0,28 Prozent auf 1,0704.",
  "markets": [
   {
    "name": "DAX",
