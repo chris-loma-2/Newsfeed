@@ -1,31 +1,27 @@
 {
- "updated": "2026-12-26T09:28:20+00:00",
+ "updated": "2026-12-26T11:23:15+00:00",
  "ai": true,
  "items": [
   {
    "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe mit Raketen an",
-   "summary": "Kurz nach Ablauf der Waffenruhe wurde Kiew beschossen. Mindestens ein Mensch starb, mehrere wurden verletzt, in großen Teilen der Stadt fiel die Wasserversorgung aus.",
+   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause schlugen ballistische Raketen in Kiew ein. Mindestens ein Mensch starb, mehrere wurden verletzt, in großen Teilen der Stadt fiel die Wasserversorgung aus.",
    "sources": [
-    "BBC World",
-    "NPR",
     "France 24",
+    "BBC World",
     "The Guardian",
     "Tagesschau",
+    "NPR",
     "Deutsche Welle",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
@@ -33,7 +29,11 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
      "source": "Deutsche Welle",
@@ -46,31 +46,31 @@
    ]
   },
   {
-   "title": "Finnland meldet nach Raketenabschuss erneute Luftraumverletzung durch Russland",
-   "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers drang ein russisches Flugzeug ein. Finnland bestellte den Botschafter ein, die Nato will ihre Ostflanke weiter stärken.",
+   "title": "Finnland meldet erneute Luftraumverletzung durch Russland",
+   "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers drang laut Finnland ein russisches Militärflugzeug in den Luftraum ein. Die Nato will die Verteidigung an ihrer Ostflanke weiter stärken.",
    "sources": [
+    "ZDFheute",
+    "Tagesschau",
     "France 24",
     "The Guardian",
-    "Tagesschau",
-    "ZDFheute",
     "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/suspected-russian-plane-near-porvoo"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
     },
     {
      "source": "Deutsche Welle",
@@ -79,41 +79,31 @@
    ]
   },
   {
-   "title": "Erdrutsche in Ecuador und Peru fordern Dutzende Todesopfer",
-   "summary": "Nach Starkregen starben in Ecuador mindestens 17 Menschen. In Peru stieg die Zahl der Toten nach einem Schlammlawinenunglück auf 73, viele werden noch vermisst.",
+   "title": "US-Kriegsschiff vor Kuba gesichtet, Spannungen wachsen",
+   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesehen. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden. China fordert, die USA müssten aufhören, Kuba zu bedrohen.",
    "sources": [
-    "The Guardian",
-    "France 24",
-    "BBC World",
-    "Tagesschau",
-    "Al Jazeera"
+    "Deutsche Welle",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
     }
    ]
   },
   {
-   "title": "Tschad: 56 Soldaten bei Angriff von Boko Haram getötet",
-   "summary": "Die Islamistenmiliz griff das Militär in der Region um den Tschadsee an. Nach Armeeangaben wurden in den Gefechten auch mehr als 200 Kämpfer der Gruppe getötet.",
+   "title": "Dutzende Tote durch Erdrutsche in Peru und Ecuador",
+   "summary": "In Peru stieg die Zahl der Toten nach einer Schlammlawine auf 73, Dutzende werden vermisst. In Ecuador starben nach Starkregen mindestens 17 Menschen. Die Unglücke werden mit El Niño in Verbindung gebracht.",
    "sources": [
     "The Guardian",
     "France 24",
@@ -123,42 +113,37 @@
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261226-boko-haram-attack-kills-more-than-50-chadian-soldiers"
+     "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/boko-haram-tschad-102.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/ecuador-el-nino-104.html"
     }
    ]
   },
   {
-   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "summary": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen.",
+   "title": "Ebola im Kongo: Mehr als 7.000 Tote bei Rekordausbruch",
+   "summary": "In der Demokratischen Republik Kongo sind laut am Samstag veröffentlichten Regierungsdaten trotz Eindämmungsmaßnahmen mehr als 7.000 Menschen an Ebola gestorben.",
    "sources": [
-    "Deutsche Welle",
     "France 24"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+     "url": "https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"
     }
    ]
   }
  ],
- "markets_summary": "Nach den vorliegenden Kursen liegt der DAX mit 1,41 Prozent im Plus bei 26.305,62 Punkten, der Euro Stoxx 50 legt 0,25 Prozent zu. In den USA gewinnen der S&P 500 0,71 und der Nasdaq 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgibt. Gold verteuert sich um 0,78 Prozent auf 3.646,70 US-Dollar, der Euro steigt um 0,28 Prozent auf 1,0704 Dollar.",
+ "markets_summary": "Der DAX lag zuletzt deutlich im Plus (+1,41 % auf 26.305,62 Punkte), der Euro Stoxx 50 gewann 0,25 %. In den USA stiegen der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,78 % auf 3.646,70 US-Dollar, der Euro legte auf 1,0704 US-Dollar zu (+0,28 %).",
  "markets": [
   {
    "name": "DAX",
