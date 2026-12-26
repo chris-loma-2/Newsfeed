@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-26T05:31:55+00:00",
+ "updated": "2026-12-26T07:45:59+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russische Raketenangriffe auf Kiew nach Ende der Weihnachtswaffenruhe",
-   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause griff Russland Kiew an. Mindestens 11 Menschen wurden laut Meldungen verletzt, im Osten der Stadt fiel die Wasserversorgung aus.",
+   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe an",
+   "summary": "Kurz nach Ablauf der Feuerpause trafen russische Raketen Kiew. Laut Behörden gab es mindestens einen Toten und Verletzte, vielerorts fiel die Wasserversorgung aus.",
    "sources": [
     "BBC World",
     "The Guardian",
+    "Deutsche Welle",
+    "France 24",
     "ZDFheute",
-    "Al Jazeera",
-    "Tagesschau",
-    "France 24"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -23,38 +23,34 @@
      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261226-ukraine-war-live-russian-missiles-hit-kyiv-after-christmas-truce-ends"
+    },
+    {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/russian-missile-attack-hits-kyiv-after-christmas-truce-ends-says-mayor?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/kyiv-moscow-trade-blame-over-ceasefire-violations"
     }
    ]
   },
   {
-   "title": "Finnland meldet nach Raketenabschuss weitere russische Luftraumverletzung",
-   "summary": "Nach dem Abschuss eines mutmaßlich russischen Marschflugkörpers drang laut Finnland ein russisches Flugzeug ein. Helsinki bestellte Russlands Botschafter ein, die Nato will die Ostflanke weiter stärken.",
+   "title": "Finnland meldet Luftraumverletzungen durch Russland, Nato will Abwehr stärken",
+   "summary": "Nach dem Abschuss einer mutmaßlich russischen Rakete drang laut Finnland auch ein russisches Flugzeug ein. Helsinki bestellte den Botschafter ein, die Nato will die Ostflanke weiter stärken.",
    "sources": [
-    "ZDFheute",
     "The Guardian",
     "France 24",
-    "Tagesschau",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
-    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/25/nato-bolster-defences-suspected-russian-missile-shot-down-over-finland"
@@ -64,41 +60,50 @@
      "url": "https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
     }
    ]
   },
   {
-   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
-   "summary": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo zu Überschwemmungen und Erdrutschen geführt. Tausende Haushalte sind betroffen.",
+   "title": "Erdrutsche und Überschwemmungen in Peru und Ecuador",
+   "summary": "In Peru stieg die Zahl der Toten nach einer Schlammlawine auf über 70, in Ecuador starben nach heftigen Regenfällen mindestens 17 Menschen. Die Unglücke werden mit El Niño in Verbindung gebracht.",
    "sources": [
-    "Deutsche Welle",
+    "The Guardian",
     "France 24",
+    "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
+     "url": "https://www.france24.com/en/americas/20261225-death-toll-in-peru-rises-to-73-after-mudslide-triggered-by-heavy-rains"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Streit um US-Chipgesetz: China warnt vor globalem Wirtschaftschaos",
-   "summary": "Trump will ein Gesetz unterzeichnen, das Chinas Zugang zu modernen US-Chips beschränkt, dabei aber auch Ermessensspielraum nutzen. China warnt vor weltweitem wirtschaftlichem Chaos.",
+   "title": "Trump will Gesetz gegen Chinas Zugang zu US-Chips unterzeichnen",
+   "summary": "US-Präsident Trump kündigte an, das Gesetz zu unterzeichnen, dabei aber auch präsidiales Ermessen zu nutzen. China warnt vor globalem Wirtschaftschaos.",
    "sources": [
     "NPR",
     "BBC World"
@@ -115,40 +120,25 @@
    ]
   },
   {
-   "title": "Papst Leo XIV. beklagt in Weihnachtsbotschaft das Leid der Kriege",
-   "summary": "Der Papst erinnerte an das Leid von Kindern und Zivilisten in der Ukraine, in Gaza und im Sudan. Laut Guardian warnte er zudem vor Risiken der Künstlichen Intelligenz.",
+   "title": "Mindestens 115 Tote bei Überschwemmungen in Kinshasa",
+   "summary": "Extreme Regenfälle haben in der Hauptstadt der Demokratischen Republik Kongo schwere Schäden angerichtet. Tausende Haushalte sind betroffen.",
    "sources": [
-    "The Guardian",
-    "NPR",
-    "BBC World",
-    "France 24",
-    "Tagesschau"
+    "Deutsche Welle",
+    "France 24"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/25/pope-leo-laments-darkness-of-wars-warns-ai-risks-christmas-message"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mindestens-115-tote-bei-überschwemmungen-in-kinshasa/a-80294702?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/pope-seeks-end-to-humanity-s-darkness"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1706884.html"
+     "url": "https://www.france24.com/en/ndjili-river-overflows-banks-causing-landslides"
     }
    ]
   }
  ],
- "markets_summary": "An den Börsen überwiegen laut den jüngsten Kursdaten die Gewinne: Der DAX steht bei 26.305,62 Punkten (+1,41 %), der Euro Stoxx 50 legt 0,25 %, der S&P 500 0,71 % und der Nasdaq 0,63 % zu. Der japanische Nikkei 225 gibt dagegen um 0,61 % nach. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro gewinnt 0,28 % auf 1,0704 US-Dollar.",
+ "markets_summary": "Die großen Aktienindizes liegen überwiegend im Plus: Der DAX gewann zuletzt 1,41 Prozent und der Euro Stoxx 50 0,25 Prozent, in den USA legten der S&P 500 um 0,71 und die Nasdaq um 0,63 Prozent zu. Der japanische Nikkei 225 gab dagegen 0,61 Prozent nach. Gold verteuerte sich um 0,78 Prozent, der Euro stieg zum Dollar um 0,28 Prozent auf 1,0704.",
  "markets": [
   {
    "name": "DAX",
