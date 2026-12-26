@@ -1,27 +1,21 @@
 {
- "updated": "2026-12-26T17:23:56+00:00",
+ "updated": "2026-12-26T19:28:50+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland greift Kyjiw nach Ende der Weihnachtswaffenruhe wieder an",
-   "summary": "Kurz nach Ablauf der Feuerpause trafen russische Raketen Kyjiw, mindestens ein Mensch starb, mehrere wurden verletzt. Präsident Selenskyj warnt vor weiteren Angriffen.",
+   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe wieder an",
+   "summary": "Kurz nach Ablauf der Feuerpause trafen Raketen Kiew, mindestens ein Mensch starb, mehrere wurden verletzt. Präsident Selenskyj warnt vor einem möglichen Großangriff noch vor Neujahr.",
    "sources": [
-    "BBC World",
-    "The Guardian",
     "France 24",
     "NPR",
+    "ZDFheute",
+    "Tagesschau",
     "Deutsche Welle",
-    "Tagesschau"
+    "The Guardian",
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/ukraine-one-killed-13-wounded-in-kyiv-as-christmas-ceasefire-ends"
@@ -31,18 +25,34 @@
      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1706998.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Spannungen zwischen USA und Kuba: US-Kriegsschiff vor der Küste gesichtet",
-   "summary": "Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden. Im US-Parlament mehren sich die Warnungen davor.",
+   "title": "Spannungen zwischen den USA und Kuba wachsen",
+   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden, im US-Parlament mehren sich Warnungen davor.",
    "sources": [
     "Deutsche Welle",
     "France 24",
@@ -69,31 +79,8 @@
    ]
   },
   {
-   "title": "Finnland meldet nach Raketenabschuss neue Luftraumverletzung durch Russland",
-   "summary": "Tage nach dem Abschuss eines Flugkörpers, der wohl aus Russland kam, untersucht Finnland einen weiteren mutmaßlichen Vorfall mit einem russischen Militärflugzeug.",
-   "sources": [
-    "BBC World",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-sprengstoff-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/über-finnland-abgeschossene-rakete-kam-wohl-aus-russland/a-80295775?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Ebola im Kongo: Mehr als 7.000 Tote",
-   "summary": "Beim Rekordausbruch in der Demokratischen Republik Kongo sind laut Regierungsdaten trotz Eindämmungsversuchen mehr als 7.000 Menschen gestorben.",
+   "title": "Mehr als 7.000 Ebola-Tote in der DR Kongo",
+   "summary": "Laut am Samstag veröffentlichten Regierungsdaten sind in der Demokratischen Republik Kongo trotz Eindämmungsversuchen mehr als 7.000 Menschen an Ebola gestorben.",
    "sources": [
     "France 24",
     "Tagesschau"
@@ -105,35 +92,68 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+     "url": "https://www.tagesschau.de/video/video-1707068.html"
     }
    ]
   },
   {
-   "title": "Erdrutsche in Peru und Ecuador fordern Dutzende Todesopfer",
-   "summary": "Nach heftigen Regenfällen im Zusammenhang mit El Niño starben in Peru mindestens 73 Menschen, Dutzende werden vermisst. In Ecuador gibt es mindestens 17 Tote.",
+   "title": "Boko Haram tötet 56 Soldaten im Tschad",
+   "summary": "Bei einem Angriff der Islamistenmiliz in der Tschadseeregion starben laut Armee 56 Soldaten. Auch auf Seiten der Angreifer gab es viele Tote.",
    "sources": [
-    "The Guardian",
+    "BBC World",
     "France 24",
-    "BBC World"
+    "The Guardian",
+    "Deutsche Welle",
+    "NPR"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/peru-mudslide-death-toll-rises-to-73"
+     "url": "https://www.france24.com/en/boko-haram-attacks-kill-56-in-chad"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cklyyvr00yvpo?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+    }
+   ]
+  },
+  {
+   "title": "Kämpfe im Jemen eskalieren, Tote auch in Riad",
+   "summary": "Ein Drohnenangriff der Huthi auf eine Schule in Taiz tötete Berichten zufolge sieben Menschen. In der saudischen Hauptstadt Riad starben zwei Frauen durch Raketentrümmer.",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt mit 1,41 Prozent im Plus bei rund 26.306 Punkten, der Euro Stoxx 50 gewinnt 0,25 Prozent. In den USA legen S&P 500 (+0,71 Prozent) und Nasdaq (+0,63 Prozent) zu, während der japanische Nikkei 225 um 0,61 Prozent nachgibt. Gold verteuert sich um 0,78 Prozent, der Euro steigt um 0,28 Prozent auf 1,0704 US-Dollar.",
+ "markets_summary": "Der DAX steht bei 26.305,62 Punkten (+1,41 %) und damit deutlich stärker im Plus als der Euro Stoxx 50 (+0,25 %). In den USA legen der S&P 500 um 0,71 % und der Nasdaq um 0,63 % zu, während der Nikkei 225 um 0,61 % nachgibt. Gold verteuert sich um 0,78 % auf 3.646,70 US-Dollar, der Euro steigt um 0,28 % auf 1,0704 Dollar.",
  "markets": [
   {
    "name": "DAX",
