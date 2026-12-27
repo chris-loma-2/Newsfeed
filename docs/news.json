@@ -1,156 +1,29 @@
 {
- "updated": "2026-12-27T07:45:29+00:00",
+ "updated": "2026-12-27T09:28:44+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Russland beschießt Kyjiw nach Ende der Weihnachtswaffenruhe",
-   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause trafen russische Raketen Kyjiw. Mindestens ein Mensch wurde getötet, 13 wurden verletzt. Selenskyj hält einen Großangriff vor Neujahr für möglich.",
+   "title": "USA verlegen Militär in Kubas Nähe, Spekulationen über Angriff",
+   "summary": "Die US-Luftwaffe hat mindestens 22 Tankflugzeuge nach Florida verlegt. Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden; Kuba sieht sich dafür gewappnet.",
    "sources": [
     "France 24",
-    "The Guardian",
     "Deutsche Welle",
-    "NPR",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel tötet Militärchef der Hisbollah nahe Beirut",
-   "summary": "Die Hisbollah bestätigt den Tod ihres Generalstabschefs Abu Issa bei einem israelischen Angriff. Der Schlag gefährdet die fragile Waffenruhe im Libanon.",
-   "sources": [
     "Tagesschau",
-    "BBC World",
-    "Al Jazeera",
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Gewalt bei Protesten gegen Regierung Eisenkot",
-   "summary": "Am dritten Samstag in Folge demonstrierten Regierungsgegner, auch Ex-Premier Netanjahu hatte dazu aufgerufen. Es kam zu Ausschreitungen; Eisenkot warnte vor gefährlicher Hetze.",
-   "sources": [
-    "The Guardian",
-    "ZDFheute",
-    "NPR",
-    "BBC World",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
-    }
-   ]
-  },
-  {
-   "title": "Serbien wählt nach Sturz des Vučić-Lagers einen neuen Präsidenten",
-   "summary": "Nach dem Sieg der Studentenbewegung bei der Parlamentswahl stimmt Serbien über das Staatsoberhaupt ab. Tödliche Explosionen in einer Fabrik überschatteten den Wahlkampf.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera",
-    "NPR",
-    "ZDFheute",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election"
-    }
-   ]
-  },
-  {
-   "title": "US-Kriegsschiff vor Kuba: Spekulationen über Militäreinsatz",
-   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Inselstaat entscheiden.",
-   "sources": [
-    "Deutsche Welle",
-    "France 24",
     "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261226-wave-of-us-military-aircraft-positioning-near-cuba-afp-analysis"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
     },
     {
      "source": "BBC World",
@@ -161,9 +34,141 @@
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
     }
    ]
+  },
+  {
+   "title": "Russland beschießt Kyjiw nach Ende der Weihnachtswaffenruhe",
+   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause trafen russische Raketen Kyjiw. Mindestens ein Mensch wurde getötet, 13 wurden verletzt. Selenskyj hält einen Großangriff vor Neujahr für möglich.",
+   "sources": [
+    "France 24",
+    "NPR",
+    "The Guardian",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Israel tötet Hisbollah-Militärchef nahe Beirut",
+   "summary": "Die Hisbollah bestätigt den Tod ihres Kommandeurs Abu Issa bei einem israelischen Angriff. In Beirut blockierten zudem Anhänger der Miliz aus Protest gegen Festnahmen die Straßen zum Flughafen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "The Guardian",
+    "France 24",
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/gallery/2026/12/27/photos-chaos-lingers-at-beirut-airport-despite-road-reopening-efforts?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Gewalt bei Protest gegen Israels neue Regierung",
+   "summary": "Demonstrierende Netanjahu-Anhänger stießen in Tel Aviv mit der Polizei zusammen, viele wurden verletzt. Ministerpräsident Eisenkot warnt vor gefährlicher Hetze.",
+   "sources": [
+    "BBC World",
+    "The Guardian",
+    "NPR",
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707190.html"
+    }
+   ]
+  },
+  {
+   "title": "Serbien wählt einen neuen Präsidenten",
+   "summary": "Nach dem Sieg der Studentenbewegung bei der Parlamentswahl im Oktober stimmt das Land nun über das Staatsoberhaupt ab. Die Wahl wird von einer tödlichen Fabrikexplosion überschattet.",
+   "sources": [
+    "France 24",
+    "NPR",
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-open-in-serbian-presidential-vote-after-deadly-factory-blasts-overshadow-campaign"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html"
+    }
+   ]
   }
  ],
- "markets_summary": "Der DAX legte zuletzt um 1,41 % auf 26.305,62 Punkte zu, der Euro Stoxx 50 gewann 0,25 %. In den USA stiegen der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,91 % auf 3.651,50 US-Dollar, der Euro gewann 0,28 % auf 1,0704 US-Dollar.",
+ "markets_summary": "Der DAX steht zuletzt bei 26.305,62 Punkten (+1,41 %), der Euro Stoxx 50 legte um 0,25 % zu. In den USA gewannen der S&P 500 0,71 % und die Nasdaq 0,63 %, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,91 % auf 3.651,50 US-Dollar, der Euro stieg um 0,28 % auf 1,0704 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
