@@ -1,20 +1,55 @@
 {
- "updated": "2026-12-26T21:24:53+00:00",
+ "updated": "2026-12-27T05:36:20+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nach der Weihnachtswaffenruhe: Russland beschießt Kyjiw mit Raketen",
-   "summary": "Bei den Angriffen starb in Kyjiw mindestens ein Mensch, in weiten Teilen der Stadt fiel die Wasserversorgung aus. Präsident Selenskyj warnt vor einem massiven russischen Angriff noch vor Jahresende.",
+   "title": "Israel tötet Hisbollah-Stabschef bei Luftangriff nahe Beirut",
+   "summary": "Der Angriff gefährdet die fragile Waffenruhe. Hisbollah-Anhänger blockieren Zufahrten zum Flughafen Beirut, Flüge wurden gestrichen.",
    "sources": [
-    "The Guardian",
-    "NPR",
-    "BBC World",
-    "Deutsche Welle",
-    "ZDFheute",
+    "Al Jazeera",
     "Tagesschau",
-    "Al Jazeera"
+    "The Guardian",
+    "BBC World",
+    "France 24"
    ],
    "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
+    }
+   ]
+  },
+  {
+   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe an",
+   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause trafen russische Raketen Kiew. Mindestens ein Mensch starb, mehrere wurden verletzt. Selenskyj hält einen Großangriff vor Neujahr für möglich.",
+   "sources": [
+    "France 24",
+    "The Guardian",
+    "NPR",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261226-russian-strikes-on-kyiv-kill-1-wound-13-after-christmas-ceasefire-ends"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
@@ -24,55 +59,87 @@
      "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-beendet-ukraine-krieg-russland-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/ukraine-accuses-russia-of-firing-north-korean-missiles-at-kyiv-power-plant?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Nigeria: Viele Tote bei Gedrängen um Lebensmittelspenden",
-   "summary": "Innerhalb von zwei Tagen kam es zu tödlichen Massengedrängen, unter anderem in Calabar und im Bundesstaat Bauchi. Berichten zufolge starben insgesamt rund 40 Menschen.",
+   "title": "Gewalt bei Protesten gegen neue Regierung in Israel",
+   "summary": "Gegner der Regierung von Ministerpräsident Eisenkot, darunter Netanjahu-Anhänger, stießen in Tel Aviv mit der Polizei zusammen. Eisenkot warnt vor gefährlicher Hetze.",
    "sources": [
+    "The Guardian",
+    "NPR",
     "BBC World",
+    "ZDFheute",
     "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/nigeria-spendenausgabe-102.html"
+     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "USA und Kuba: Spannungen wegen möglichen Militäreinsatzes wachsen",
-   "summary": "US-Präsident Trump will in den kommenden Wochen über einen Militäreinsatz entscheiden. Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet, im US-Parlament mehren sich Warnungen vor einem Eingreifen.",
+   "title": "Serbien wählt nach Vučićs Rücktritt einen neuen Präsidenten",
+   "summary": "Nach dem Sieg der Studentenbewegung bei der Parlamentswahl führt ein von Studenten unterstützter Kandidat das Rennen an. Eine tödliche Fabrikexplosion überschattete den Wahlkampf.",
+   "sources": [
+    "Al Jazeera",
+    "Tagesschau",
+    "ZDFheute",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-studentenliste-radomir-saicic--vucic-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/serbia-to-hold-presidential-election"
+    }
+   ]
+  },
+  {
+   "title": "Spannungen zwischen den USA und Kuba nehmen zu",
+   "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Inselstaat entscheiden.",
    "sources": [
     "Deutsche Welle",
+    "France 24",
     "BBC World",
     "Al Jazeera"
    ],
@@ -82,68 +149,21 @@
      "url": "https://www.dw.com/de/us-kriegsschiff-vor-kubas-küste-gesichtet/a-80297619?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261226-us-warship-spotted-off-the-coast-of-cuba-amid-mounting-tensions"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "El Niño: Tödliche Erdrutsche und Überschwemmungen in Südamerika",
-   "summary": "In Ecuador starben mindestens 17 Menschen durch Erdrutsche, in Peru stieg die Zahl der Toten durch Schlammlawinen auf über 70. In Paraguay wird eine Stadt vorsorglich evakuiert.",
-   "sources": [
-    "The Guardian",
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707098.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/26/paraguay-announces-evacuation-of-town-before-anticipated-el-nino-flooding?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Tschad: Boko Haram tötet zahlreiche Soldaten",
-   "summary": "Bei einem Angriff in der Tschadsee-Region wurden nach Armeeangaben 56 Soldaten getötet. Die Armee erklärt, mehr als 200 Kämpfer der Dschihadistenmiliz getötet zu haben.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/boko-haram-attack-chad-military"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/islamisten-miliz-boko-haram-tötet-viele-soldaten-im-tschad/a-80297793?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161168/boko-haram-attack-kills-dozens-of-chadian-soldiers"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-ambassador-says-cuba-is-the-most-isolated-it-has-ever-been?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Nach den zuletzt verfügbaren Kursen legte der DAX um 1,41 Prozent zu, der Euro Stoxx 50 um 0,25 Prozent. In den USA stiegen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der Nikkei 225 um 0,61 Prozent nachgab. Gold verteuerte sich um 0,78 Prozent, der Euro gewann zum Dollar 0,28 Prozent auf 1,0704.",
+ "markets_summary": "Nach den zuletzt verfügbaren Kursen legte der DAX um 1,41 % zu, der Euro Stoxx 50 um 0,25 %, der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,78 % auf 3646,70 US-Dollar, der Euro gewann 0,28 % auf 1,0704 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
