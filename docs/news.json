@@ -1,22 +1,31 @@
 {
- "updated": "2026-12-27T13:39:34+00:00",
+ "updated": "2026-12-27T15:25:08+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel tötet Hisbollah-Militärchef nahe Beirut",
-   "summary": "Die Hisbollah bestätigt den Tod ihres Generalstabschefs Abu Issa. Danach griff Israel auch die Bekaa-Ebene an; Libanons Präsident Aoun spricht von gefährlicher Eskalation.",
+   "title": "Israel tötet Militärchef der Hisbollah nahe Beirut",
+   "summary": "Die Hisbollah hat den Tod ihres Generalstabschefs Abu Issa durch einen israelischen Angriff bestätigt. Es ist Israels bedeutendster Schlag gegen die Miliz seit dem Amtsantritt von Premier Eisenkot.",
    "sources": [
+    "NPR",
     "Deutsche Welle",
+    "BBC World",
     "The Guardian",
     "Tagesschau",
-    "Al Jazeera",
-    "BBC World",
-    "France 24"
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
@@ -27,22 +36,18 @@
      "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/features/2026/12/27/hezbollah-commanders-killing-thrusts-lebanon-into-new-round-of-uncertainty?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Israel: Ausschreitungen bei Protesten von Netanjahu-Anhängern",
-   "summary": "Am dritten Samstag in Folge kam es bei Demonstrationen gegen die Regierung Eisenkot zu Gewalt. Der Premier setzte für Sonntag ein Sondertreffen an.",
+   "title": "Gewaltsame Proteste in Israel gegen die Regierung Eisenkot",
+   "summary": "In Tel Aviv stießen Anhänger von Ex-Premier Netanjahu mit der Polizei zusammen, die Blendgranaten und Wasserwerfer einsetzte. Eisenkot warnt vor Hetze und hat eine Sondersitzung angesetzt.",
    "sources": [
     "NPR",
     "BBC World",
@@ -59,7 +64,7 @@
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
@@ -79,19 +84,19 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
+     "url": "https://www.tagesschau.de/video/video-1707240.html"
     }
    ]
   },
   {
-   "title": "Spekulationen über US-Militäreinsatz gegen Kuba wachsen",
-   "summary": "Präsident Trump will in den kommenden Wochen entscheiden. Vor Kuba wurde ein US-Kriegsschiff gesichtet; Präsident Díaz-Canel erklärt, sein Land werde sich nicht ergeben.",
+   "title": "Spekulationen über US-Militäreinsatz gegen Kuba",
+   "summary": "US-Präsident Trump will in den kommenden Wochen über ein Eingreifen entscheiden, vor Kuba wurde ein US-Kriegsschiff gesichtet. Präsident Díaz-Canel will sich nicht ergeben, US-Abgeordnete warnen Trump.",
    "sources": [
     "Deutsche Welle",
-    "Tagesschau",
     "France 24",
+    "BBC World",
     "Al Jazeera",
-    "BBC World"
+    "Tagesschau"
    ],
    "links": [
     {
@@ -99,40 +104,40 @@
      "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-angriff-100.html"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/27/why-have-us-lawmakers-warned-trump-over-attacking-cuba?traffic_source=rss"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1707246.html"
     }
    ]
   },
   {
-   "title": "Serbien wählt neuen Präsidenten",
-   "summary": "Zwei Monate nach ihrem Sieg bei der Parlamentswahl will die von Studierenden getragene Bewegung ihren Erfolg ausbauen. Der Machtapparat von Vučić war dabei gestürzt worden.",
+   "title": "Serbien wählt einen neuen Präsidenten",
+   "summary": "Zwei Monate nach ihrem Sieg bei der Parlamentswahl, der den Machtapparat von Vučić stürzte, hofft die von Studierenden getragene Bewegung auf einen weiteren Erfolg.",
    "sources": [
-    "NPR",
     "France 24",
+    "NPR",
     "ZDFheute",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
-    },
-    {
      "source": "France 24",
      "url": "https://www.france24.com/en/voting-underway-in-serbia"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     },
     {
      "source": "ZDFheute",
@@ -145,30 +150,35 @@
    ]
   },
   {
-   "title": "Tote durch Huthi-Angriffe in Saudi-Arabien und im Jemen",
-   "summary": "In Riad starben laut Behörden zwei Frauen durch Trümmer einer abgefangenen Huthi-Rakete. Ein Drohnenangriff auf eine Schule in Taiz tötete Berichten zufolge sieben Menschen.",
+   "title": "Viele Tote bei Massenpanik vor Konzert in Kamerun",
+   "summary": "Beim Einlass in ein Stadion in der Hauptstadt Jaunde vor einem Auftritt des Rappers Tiakola kam es zu tödlichem Gedränge. Die Angaben reichen von mindestens 9 bis zu mindestens 21 Toten.",
    "sources": [
+    "France 24",
+    "Deutsche Welle",
     "BBC World",
-    "The Guardian",
-    "NPR"
+    "Al Jazeera"
    ],
    "links": [
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/stampede-kills-concertgoers-at-french-rapper-tiakolas-cameroon-show?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX liegt zuletzt mit 1,41 % im Plus bei 26.305,62 Punkten, der Euro Stoxx 50 gewinnt 0,25 %. In den USA steigen der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der Nikkei 225 um 0,61 % nachgibt. Gold verteuert sich um 0,91 % auf 3.651,50 US-Dollar, der Euro legt um 0,28 % auf 1,0704 Dollar zu.",
+ "markets_summary": "Der DAX steht zuletzt bei 26.305,62 Punkten und damit 1,41 % im Plus, der Euro Stoxx 50 bei +0,25 %. In den USA legten der S&P 500 um 0,71 % und der Nasdaq um 0,63 % zu, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,91 % auf 3.651,50 US-Dollar, der Euro gewann 0,28 % auf 1,0704 Dollar.",
  "markets": [
   {
    "name": "DAX",
