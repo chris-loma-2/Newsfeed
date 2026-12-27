@@ -1,15 +1,134 @@
 {
- "updated": "2026-12-27T19:29:35+00:00",
+ "updated": "2026-12-27T21:25:03+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel: Erneut Ausschreitungen bei Protesten gegen die neue Regierung",
-   "summary": "In Tel Aviv wurden bei Krawallen von Netanjahu-Anhängern mehr als 120 Menschen verletzt. Premier Eisenkot verurteilte die Gewalt; Ex-Premier Netanjahu will die Proteste bis zum Sturz der Regierung fortsetzen.",
+   "title": "Serbien: Studentenkandidat Saičić liegt bei Präsidentenwahl klar vorn",
+   "summary": "Laut vorläufigen Daten des Instituts CRTA erhielt der Chemieprofessor Radomir Saičić 83,7 Prozent. Die Studentenbewegung erklärte ihn zum Sieger; er folgt auf Aleksandar Vučić.",
+   "sources": [
+    "BBC World",
+    "ZDFheute",
+    "The Guardian",
+    "Tagesschau",
+    "France 24",
+    "Al Jazeera",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesident-wahl-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/serbias-student-backed-saicic-projected-to-win-presidential-election?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+    }
+   ]
+  },
+  {
+   "title": "USA und Kuba: Sorge vor Militäreinsatz wächst",
+   "summary": "Trump will in den kommenden Wochen über ein militärisches Eingreifen entscheiden. Kubas Präsident will sich nicht ergeben, die Karibikgemeinschaft Caricom bietet Vermittlung an.",
+   "sources": [
+    "Deutsche Welle",
+    "NPR",
+    "The Guardian",
+    "Al Jazeera",
+    "France 24",
+    "BBC World",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Israel tötet Hisbollah-Militärchef und weitet Angriffe im Libanon aus",
+   "summary": "Israels Militär tötete den ranghöchsten Militärkommandeur der Hisbollah bei einem Luftangriff nahe Beirut. Einen Tag später folgten Angriffe, unter anderem in der Bekaa-Region.",
+   "sources": [
+    "The Guardian",
+    "NPR",
+    "Deutsche Welle",
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Ausschreitungen bei Protesten von Netanjahu-Anhängern",
+   "summary": "In Tel Aviv wurden am Samstagabend mehr als 120 Menschen verletzt, darunter mehr als 30 Polizisten. Premier Eisenkot kündigte ein entschlossenes Vorgehen an.",
    "sources": [
     "ZDFheute",
     "The Guardian",
-    "BBC World",
     "NPR",
+    "BBC World",
     "Deutsche Welle",
     "Tagesschau"
    ],
@@ -23,12 +142,12 @@
      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
@@ -36,79 +155,13 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707394.html"
     }
    ]
   },
   {
-   "title": "Israel tötet Militärchef der Hisbollah nahe Beirut",
-   "summary": "Bei einem Luftangriff südlich von Beirut hat Israel den ranghöchsten Militärkommandeur der Hisbollah getötet. Einen Tag später folgten weitere Angriffe, unter anderem in der Bekaa-Region.",
-   "sources": [
-    "NPR",
-    "The Guardian",
-    "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
-    }
-   ]
-  },
-  {
-   "title": "Sorge vor US-Militäreinsatz gegen Kuba wächst",
-   "summary": "US-Präsident Trump will in den kommenden Wochen über ein militärisches Eingreifen entscheiden. Kubas Präsident Díaz-Canel erklärt, sein Land werde sich nicht ergeben.",
-   "sources": [
-    "Deutsche Welle",
-    "France 24",
-    "Tagesschau",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Ebola im Kongo: Mehr als 14.000 bestätigte Fälle",
-   "summary": "Laut dem Gesundheitsministerium wurden seit Ausrufung des Ausbruchs im Mai 14.001 Fälle erfasst, darunter 7.066 Todesfälle.",
+   "title": "Ebola im Kongo: Mehr als 14.000 Fälle",
+   "summary": "Seit Ausrufung des Ausbruchs im Mai wurden laut Gesundheitsministerium 14.001 Fälle erfasst, darunter 7.066 Todesfälle.",
    "sources": [
     "NPR",
     "Al Jazeera"
@@ -123,27 +176,9 @@
      "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
     }
    ]
-  },
-  {
-   "title": "Ukraine: Erneut Tote bei russischen Angriffen",
-   "summary": "Bei russischen Drohnen- und Bombenangriffen sind in der Ukraine mindestens zwölf Menschen getötet worden. Die Ukraine meldet ihrerseits einen Treffer auf eine russische Fabrik für Raketenteile.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
-    }
-   ]
   }
  ],
- "markets_summary": "Zuletzt legte der DAX deutlich um 1,41 Prozent zu, der Euro Stoxx 50 gewann 0,25 Prozent. In den USA stiegen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgab. Gold verteuerte sich um 0,91 Prozent auf 3.651,50 US-Dollar, der Euro gewann 0,28 Prozent auf 1,0704 Dollar.",
+ "markets_summary": "Der DAX legte zuletzt um 1,41 Prozent auf 26.305,62 Punkte zu, der Euro Stoxx 50 um 0,25 Prozent. In den USA stiegen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der Nikkei 225 um 0,61 Prozent nachgab. Gold verteuerte sich um 0,91 Prozent auf 3.651,50 US-Dollar, der Euro gewann 0,2 Prozent auf 1,0696 Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -177,8 +212,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0704,
-   "change_pct": 0.28
+   "value": 1.0696,
+   "change_pct": 0.2
   }
  ]
 }
