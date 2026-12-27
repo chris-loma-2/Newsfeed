@@ -1,17 +1,55 @@
 {
- "updated": "2026-12-27T17:24:03+00:00",
+ "updated": "2026-12-27T19:29:35+00:00",
  "ai": true,
  "items": [
   {
+   "title": "Israel: Erneut Ausschreitungen bei Protesten gegen die neue Regierung",
+   "summary": "In Tel Aviv wurden bei Krawallen von Netanjahu-Anhängern mehr als 120 Menschen verletzt. Premier Eisenkot verurteilte die Gewalt; Ex-Premier Netanjahu will die Proteste bis zum Sturz der Regierung fortsetzen.",
+   "sources": [
+    "ZDFheute",
+    "The Guardian",
+    "BBC World",
+    "NPR",
+    "Deutsche Welle",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/eisenkot-herzog-sicherheitsrat-100.html"
+    }
+   ]
+  },
+  {
    "title": "Israel tötet Militärchef der Hisbollah nahe Beirut",
-   "summary": "Israels Militär hat den militärischen Stabschef der Hisbollah bei einem Luftangriff nahe Beirut getötet. Zum Trauerzug versammelten sich zahlreiche Anhänger.",
+   "summary": "Bei einem Luftangriff südlich von Beirut hat Israel den ranghöchsten Militärkommandeur der Hisbollah getötet. Einen Tag später folgten weitere Angriffe, unter anderem in der Bekaa-Region.",
    "sources": [
     "NPR",
     "The Guardian",
     "Deutsche Welle",
     "BBC World",
-    "France 24",
-    "Al Jazeera"
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
@@ -20,7 +58,7 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
     },
     {
      "source": "Deutsche Welle",
@@ -28,48 +66,15 @@
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cmjrr8nyyrjyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/hezbollah-holds-funeral-for-commander-killed-in-israeli-strike?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Erneut Krawalle bei Protesten gegen Regierung Eisenkot",
-   "summary": "In Tel Aviv stießen Netanjahu-Anhänger mit der Polizei zusammen, mehr als 120 Menschen wurden verletzt. Netanjahu will die Proteste bis zum Sturz der Regierung fortsetzen.",
-   "sources": [
-    "ZDFheute",
-    "Deutsche Welle",
-    "The Guardian",
-    "NPR",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/hezbollah-commander-killed-near-beirut"
     }
    ]
   },
@@ -79,9 +84,8 @@
    "sources": [
     "Deutsche Welle",
     "France 24",
-    "BBC World",
     "Tagesschau",
-    "Al Jazeera"
+    "BBC World"
    ],
    "links": [
     {
@@ -93,82 +97,53 @@
      "url": "https://www.france24.com/en/us-warship-spotted-off-cuba-cuban-president-promeses-he-will-not-surrender"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/faq-usa-kuba-drohungen-100.html"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707300.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/us-pressure-on-cuba-is-causing-enormous-mental-health?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Kamerun: Mindestens 21 Tote bei Massenpanik vor Konzert",
-   "summary": "Vor einem Konzert des französischen Rappers Tiakola in der Hauptstadt Jaunde kam es zu einem tödlichen Gedränge. Der Andrang war deutlich größer als erwartet.",
+   "title": "Ebola im Kongo: Mehr als 14.000 bestätigte Fälle",
+   "summary": "Laut dem Gesundheitsministerium wurden seit Ausrufung des Ausbruchs im Mai 14.001 Fälle erfasst, darunter 7.066 Todesfälle.",
    "sources": [
-    "Deutsche Welle",
-    "The Guardian",
-    "BBC World",
-    "Al Jazeera",
-    "Tagesschau",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mehr-als-20-tote-bei-massenpanik-in-kamerun/a-80300939?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/crowd-crush-kills-at-least-21-before-rapper-tiakolas-concert-in-cameroon?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/afrika/kamerun-konzert-jaunde-tote-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/africa/20261227-at-least-nine-people-killed-in-stadium-crush-before-french-rapper-s-cameroon-concert"
-    }
-   ]
-  },
-  {
-   "title": "Serbien wählt neuen Präsidenten",
-   "summary": "Die Wahl findet zwei Monate nach dem Sieg einer von Studierenden unterstützten Bewegung bei der Parlamentswahl statt und gilt als wichtig für diese Bewegung.",
-   "sources": [
-    "France 24",
     "NPR",
-    "Tagesschau"
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/voting-underway-in-serbia"
-    },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
     },
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/ebola-cases-soar-to-14000-in-dr-congo?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine: Erneut Tote bei russischen Angriffen",
+   "summary": "Bei russischen Drohnen- und Bombenangriffen sind in der Ukraine mindestens zwölf Menschen getötet worden. Die Ukraine meldet ihrerseits einen Treffer auf eine russische Fabrik für Raketenteile.",
+   "sources": [
+    "Tagesschau",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707304.html"
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-224.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Zuletzt legte der DAX um 1,41 % auf 26.305,62 Punkte zu, der Euro Stoxx 50 um 0,25 %, der S&P 500 um 0,71 % und der Nasdaq um 0,63 %. Der Nikkei 225 gab dagegen um 0,61 % nach. Gold verteuerte sich um 0,91 % auf 3.651,50 US-Dollar, der Euro stieg um 0,28 % auf 1,0704 US-Dollar.",
+ "markets_summary": "Zuletzt legte der DAX deutlich um 1,41 Prozent zu, der Euro Stoxx 50 gewann 0,25 Prozent. In den USA stiegen der S&P 500 um 0,71 und der Nasdaq um 0,63 Prozent, während der japanische Nikkei 225 um 0,61 Prozent nachgab. Gold verteuerte sich um 0,91 Prozent auf 3.651,50 US-Dollar, der Euro gewann 0,28 Prozent auf 1,0704 Dollar.",
  "markets": [
   {
    "name": "DAX",
