@@ -1,48 +1,15 @@
 {
- "updated": "2026-12-27T05:36:20+00:00",
+ "updated": "2026-12-27T07:45:29+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Israel tötet Hisbollah-Stabschef bei Luftangriff nahe Beirut",
-   "summary": "Der Angriff gefährdet die fragile Waffenruhe. Hisbollah-Anhänger blockieren Zufahrten zum Flughafen Beirut, Flüge wurden gestrichen.",
-   "sources": [
-    "Al Jazeera",
-    "Tagesschau",
-    "The Guardian",
-    "BBC World",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261226-hezbollah-supporters-keep-up-beirut-airport-roads-blockade-in-fresh-protests"
-    }
-   ]
-  },
-  {
-   "title": "Russland greift Kiew nach Ende der Weihnachtswaffenruhe an",
-   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause trafen russische Raketen Kiew. Mindestens ein Mensch starb, mehrere wurden verletzt. Selenskyj hält einen Großangriff vor Neujahr für möglich.",
+   "title": "Russland beschießt Kyjiw nach Ende der Weihnachtswaffenruhe",
+   "summary": "Kurz nach Ablauf der 48-stündigen Feuerpause trafen russische Raketen Kyjiw. Mindestens ein Mensch wurde getötet, 13 wurden verletzt. Selenskyj hält einen Großangriff vor Neujahr für möglich.",
    "sources": [
     "France 24",
     "The Guardian",
-    "NPR",
     "Deutsche Welle",
+    "NPR",
     "ZDFheute"
    ],
    "links": [
@@ -55,12 +22,12 @@
      "url": "https://www.theguardian.com/world/2026/dec/26/kyiv-hit-missiles-after-christmas-ceasefire-ends-russia"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/kurze-waffenruhe-im-ukraine-krieg-vorbei-kyjiw-unter-beschuss/a-80297048?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends"
     },
     {
      "source": "ZDFheute",
@@ -69,20 +36,56 @@
    ]
   },
   {
-   "title": "Gewalt bei Protesten gegen neue Regierung in Israel",
-   "summary": "Gegner der Regierung von Ministerpräsident Eisenkot, darunter Netanjahu-Anhänger, stießen in Tel Aviv mit der Polizei zusammen. Eisenkot warnt vor gefährlicher Hetze.",
+   "title": "Israel tötet Militärchef der Hisbollah nahe Beirut",
+   "summary": "Die Hisbollah bestätigt den Tod ihres Generalstabschefs Abu Issa bei einem israelischen Angriff. Der Schlag gefährdet die fragile Waffenruhe im Libanon.",
+   "sources": [
+    "Tagesschau",
+    "BBC World",
+    "Al Jazeera",
+    "The Guardian",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/israel-hisbollah-libanon-110.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/26/israel-hits-military-target-near-beirut-in-worst-breach-of-june-ceasefire"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/middle-east/20261227-live-hezbollah-confirms-senior-commander-killed-in-israeli-strike-near-beirut"
+    }
+   ]
+  },
+  {
+   "title": "Israel: Gewalt bei Protesten gegen Regierung Eisenkot",
+   "summary": "Am dritten Samstag in Folge demonstrierten Regierungsgegner, auch Ex-Premier Netanjahu hatte dazu aufgerufen. Es kam zu Ausschreitungen; Eisenkot warnte vor gefährlicher Hetze.",
    "sources": [
     "The Guardian",
+    "ZDFheute",
     "NPR",
     "BBC World",
-    "ZDFheute",
-    "Tagesschau",
-    "Al Jazeera"
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
     },
     {
      "source": "NPR",
@@ -93,36 +96,33 @@
      "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/israel-eisenkot-demonstration-100.html"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-210.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Serbien wählt nach Vučićs Rücktritt einen neuen Präsidenten",
-   "summary": "Nach dem Sieg der Studentenbewegung bei der Parlamentswahl führt ein von Studenten unterstützter Kandidat das Rennen an. Eine tödliche Fabrikexplosion überschattete den Wahlkampf.",
+   "title": "Serbien wählt nach Sturz des Vučić-Lagers einen neuen Präsidenten",
+   "summary": "Nach dem Sieg der Studentenbewegung bei der Parlamentswahl stimmt Serbien über das Staatsoberhaupt ab. Tödliche Explosionen in einer Fabrik überschatteten den Wahlkampf.",
    "sources": [
-    "Al Jazeera",
     "Tagesschau",
+    "Al Jazeera",
+    "NPR",
     "ZDFheute",
     "France 24"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+    },
+    {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     },
     {
      "source": "ZDFheute",
@@ -135,7 +135,7 @@
    ]
   },
   {
-   "title": "Spannungen zwischen den USA und Kuba nehmen zu",
+   "title": "US-Kriegsschiff vor Kuba: Spekulationen über Militäreinsatz",
    "summary": "Vor Kubas Küste wurde ein US-Kriegsschiff gesichtet. Präsident Trump will in den kommenden Wochen über einen Militäreinsatz gegen den Inselstaat entscheiden.",
    "sources": [
     "Deutsche Welle",
@@ -154,7 +154,7 @@
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
@@ -163,7 +163,7 @@
    ]
   }
  ],
- "markets_summary": "Nach den zuletzt verfügbaren Kursen legte der DAX um 1,41 % zu, der Euro Stoxx 50 um 0,25 %, der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,78 % auf 3646,70 US-Dollar, der Euro gewann 0,28 % auf 1,0704 US-Dollar.",
+ "markets_summary": "Der DAX legte zuletzt um 1,41 % auf 26.305,62 Punkte zu, der Euro Stoxx 50 gewann 0,25 %. In den USA stiegen der S&P 500 um 0,71 % und der Nasdaq um 0,63 %, während der japanische Nikkei 225 um 0,61 % nachgab. Gold verteuerte sich um 0,91 % auf 3.651,50 US-Dollar, der Euro gewann 0,28 % auf 1,0704 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -192,8 +192,8 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3646.7,
-   "change_pct": 0.78
+   "value": 3651.5,
+   "change_pct": 0.91
   },
   {
    "name": "EUR/USD",
