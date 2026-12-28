@@ -1,18 +1,19 @@
 {
- "updated": "2026-12-28T17:39:19+00:00",
+ "updated": "2026-12-28T19:40:31+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba: Havanna bricht diplomatische Beziehungen ab",
-   "summary": "Die USA haben Militärziele in Havanna angegriffen; Trump spricht von Erfolg und warnt vor Vergeltung. International gibt es überwiegend Kritik, die Bundesregierung sieht einen möglichen Völkerrechtsverstoß.",
+   "title": "USA greifen Ziele in Havanna an, Kuba bricht diplomatische Beziehungen ab",
+   "summary": "Trump nennt die Schläge gegen Drohnen- und Militäranlagen einen Erfolg und warnt Kuba vor Vergeltung. International gibt es überwiegend Verurteilungen.",
    "sources": [
     "France 24",
     "Deutsche Welle",
-    "Tagesschau",
     "NPR",
+    "Al Jazeera",
+    "The Guardian",
+    "Tagesschau",
     "ZDFheute",
-    "BBC World",
-    "The Guardian"
+    "BBC World"
    ],
    "links": [
     {
@@ -24,12 +25,20 @@
      "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707928.html"
     },
     {
      "source": "ZDFheute",
@@ -38,29 +47,25 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
     }
    ]
   },
   {
-   "title": "Wohnhaus in Leverkusen nach Explosion eingestürzt",
-   "summary": "Beim Einsturz eines Mehrfamilienhauses sind mindestens zwei Menschen ums Leben gekommen. Einsatzkräfte suchen in den Trümmern nach Verschütteten.",
+   "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
+   "summary": "Nach einer Explosion ist ein Mehrfamilienhaus eingestürzt. Es gibt mehrere Verletzte, Rettungskräfte suchen weiter nach Vermissten.",
    "sources": [
-    "ZDFheute",
     "Tagesschau",
+    "ZDFheute",
     "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-leverkusen-wohnhaus-einsturz-tote-video-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -69,47 +74,51 @@
    ]
   },
   {
-   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentschaftswahl",
-   "summary": "Radomir Saičić, Kandidat der von Studenten getragenen Bewegung, hat die Wahl deutlich gewonnen. Nach vorläufigen Daten des Instituts CRTA erhielt er 83,7 Prozent.",
-   "sources": [
-    "Deutsche Welle",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    }
-   ]
-  },
-  {
-   "title": "Russische Angriffe auf Ukraine, Putin räumt Verantwortung für Rakete über Finnland ein",
-   "summary": "Bei russischen Angriffen starben mindestens vier Menschen, in Kiew fiel der Strom aus. Putin übernahm gegenüber Finnlands Präsident Stubb die Verantwortung für eine abgeschossene Rakete und sprach von einer Fehlfunktion.",
+   "title": "Putin räumt Eindringen eines Marschflugkörpers nach Finnland ein",
+   "summary": "Putin spricht gegenüber Finnlands Präsident Stubb von einer technischen Störung. Unterdessen wurden bei russischen Angriffen in der Ukraine mehrere Menschen getötet.",
    "sources": [
     "France 24",
-    "BBC World"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "KI-Chips: Trump verweigert Unterschrift, Singapur klagt Megaspeed an",
-   "summary": "Trump will ein Gesetz für strenge Exportgrenzen bei KI-Chips nicht unterzeichnen, es aber passieren lassen. Singapur erhebt Anklage gegen Megaspeed wegen mutmaßlich illegaler Weitergabe von Nvidia-Chips.",
+   "title": "Serbien: Studentenkandidat Saičić gewinnt Präsidentschaftswahl deutlich",
+   "summary": "Radomir Saičić, Kandidat der Studentenliste, kommt laut vorläufigen Daten des Instituts CRTA auf 83,7 Prozent der Stimmen.",
    "sources": [
     "BBC World",
-    "NPR",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Trump will Gesetz zu strengen Exportgrenzen für KI-Chips nicht unterzeichnen",
+   "summary": "Trump sieht durch das Gesetz die Beziehungen zu China belastet. Er will es laut BBC aber auch ohne seine Unterschrift passieren lassen.",
+   "sources": [
+    "BBC World",
     "Deutsche Welle"
    ],
    "links": [
@@ -118,17 +127,13 @@
      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent auf 26.454,58 Punkte, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,36 Prozent), der Nasdaq (-0,72 Prozent) und der Nikkei 225 (-0,49 Prozent) nach. Gold verliert 1,18 Prozent, der Euro steht nahezu unverändert bei 1,067 US-Dollar.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent auf 26.454,58 Punkte, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,14 Prozent), die Nasdaq (-0,42 Prozent) und der Nikkei (-0,49 Prozent) nach. Gold verliert 1,26 Prozent auf 3.600,60 US-Dollar, der Euro steht nahezu unverändert bei 1,0673 Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -142,13 +147,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7404.03,
-   "change_pct": -0.36
+   "value": 7420.73,
+   "change_pct": -0.14
   },
   {
    "name": "Nasdaq",
-   "value": 25006.25,
-   "change_pct": -0.72
+   "value": 25081.54,
+   "change_pct": -0.42
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3603.8,
-   "change_pct": -1.18
+   "value": 3600.6,
+   "change_pct": -1.26
   },
   {
    "name": "EUR/USD",
-   "value": 1.067,
-   "change_pct": -0.04
+   "value": 1.0673,
+   "change_pct": -0.02
   }
  ]
 }
