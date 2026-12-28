@@ -1,60 +1,56 @@
 {
- "updated": "2026-12-28T11:40:02+00:00",
+ "updated": "2026-12-28T13:55:48+00:00",
  "ai": true,
  "items": [
   {
    "title": "USA greifen militärische Ziele in Kuba an",
-   "summary": "Laut Präsident Trump hat das US-Militär Anlagen in Havanna angegriffen, er droht mit weiteren Schlägen. Kuba und der Kreml verurteilen den Angriff, auch SPD, Linke und Grüne sehen einen Völkerrechtsbruch.",
+   "summary": "Laut Trump galt der Schlag in Havanna Kubas Drohnen- und Raketenprogramm. Kuba will eine Eskalation vermeiden, droht aber bei weiteren Angriffen mit Gegenwehr. Die Bundesregierung sieht möglichen Völkerrechtsbruch.",
    "sources": [
-    "Tagesschau",
-    "NPR",
-    "BBC World",
     "Deutsche Welle",
-    "ZDFheute",
+    "Tagesschau",
+    "BBC World",
     "Al Jazeera",
     "France 24",
-    "The Guardian"
+    "The Guardian",
+    "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+     "url": "https://www.france24.com/en/video/20261228-here-s-what-to-know-about-the-us-military-strikes-on-cuba"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-attack-trump-administration"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/kuba-usa-angriff-trump-reaktionen-spd-linke-parteien-100.html"
     }
    ]
   },
   {
-   "title": "Haus in Leverkusen eingestürzt: ein Toter, mehrere Vermisste",
-   "summary": "In Leverkusen ist ein Mehrfamilienhaus eingestürzt. In den Trümmern wurde ein Toter gefunden, zuvor war von elf Vermissten die Rede.",
+   "title": "Hauseinsturz in Leverkusen: mindestens ein Toter, mehrere Vermisste",
+   "summary": "In Leverkusen ist ein Mehrfamilienhaus nach einer Explosion eingestürzt. Ein Toter wurde in den Trümmern gefunden, Rettungskräfte suchen nach Vermissten.",
    "sources": [
     "ZDFheute",
+    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
@@ -63,78 +59,51 @@
      "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-ein-toter-mehrere-vermisste/a-80307028?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ]
   },
   {
-   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentenwahl",
-   "summary": "Der Chemieprofessor und Politikneuling Radomir Saičić hat die Präsidentschaftswahl nach vorläufigen Zahlen mit mehr als 80 Prozent klar gewonnen.",
+   "title": "Serbien: Studenten-Kandidat Saicic gewinnt Präsidentenwahl",
+   "summary": "Der Chemieprofessor Radomir Saicic hat die Wahl deutlich gewonnen. Nach vorläufigen Daten des Instituts CRTA erhielt der Kandidat der Studentenliste 83,7 Prozent der Stimmen.",
    "sources": [
-    "BBC World",
     "Deutsche Welle",
-    "Al Jazeera",
-    "The Guardian",
-    "France 24"
+    "BBC World",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/who-is-radomir-saicic-serbias-new-president?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
-   "summary": "Sheikh Hasina ist mit der Rückkehr aus dem Exil gescheitert, obwohl Hasina in Bangladesch die Todesstrafe droht. Hasina will es nach eigenen Angaben erneut versuchen.",
+   "title": "KI-Chips: Trump will Gesetz zu Exportgrenzen nicht unterzeichnen",
+   "summary": "Das Gesetz soll laut Trump dennoch ohne Unterschrift weiter vorankommen. China hatte vor Gegenmaßnahmen gewarnt. In Singapur ist die Firma Megaspeed wegen mutmaßlich illegaler Chip-Transfers angeklagt.",
    "sources": [
+    "BBC World",
     "Deutsche Welle",
-    "BBC World",
-    "Tagesschau",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
-    }
-   ]
-  },
-  {
-   "title": "Trump will Gesetz zu KI-Chip-Exporten nicht unterzeichnen",
-   "summary": "Trump sieht durch die strengen Exportgrenzen die Beziehungen zu China belastet. Das Gesetz will er aber auch ohne seine Unterschrift passieren lassen.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
+    "Al Jazeera",
+    "NPR"
    ],
    "links": [
     {
@@ -144,21 +113,52 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+    }
+   ]
+  },
+  {
+   "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
+   "summary": "Sheikh Hasina ist mit dem Versuch gescheitert, aus dem Exil zurückzukehren. In der Heimat droht Hasina die Todesstrafe, dennoch soll ein neuer Anlauf folgen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen liegen im Plus: Der S&P 500 gewinnt 0,71 Prozent, der Nasdaq 0,63 Prozent. In Europa steigen der Euro Stoxx 50 um 0,15 Prozent und der DAX nur um 0,02 Prozent, während der Nikkei 225 um 0,49 Prozent nachgibt. Gold verliert 1,0 Prozent, der Euro legt zum Dollar leicht um 0,05 Prozent zu.",
+ "markets_summary": "Die Aktienmärkte in Europa und den USA liegen im Plus: DAX +0,26 %, Euro Stoxx 50 +0,27 %, S&P 500 +0,71 % und Nasdaq +0,63 %, während der Nikkei 225 um 0,49 % nachgibt. Gold verliert 1,24 % auf 3601,40 US-Dollar, der Euro steht nahezu unverändert bei 1,0673 US-Dollar. Laut Tagesschau zeigt sich der DAX trotz des US-Angriffs auf Kuba recht robust, Kryptowährungen geraten dagegen unter Druck.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26311.07,
-   "change_pct": 0.02
+   "value": 26373.46,
+   "change_pct": 0.26
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6250.84,
-   "change_pct": 0.15
+   "value": 6258.35,
+   "change_pct": 0.27
   },
   {
    "name": "S&P 500",
@@ -177,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3610.2,
-   "change_pct": -1.0
+   "value": 3601.4,
+   "change_pct": -1.24
   },
   {
    "name": "EUR/USD",
-   "value": 1.068,
-   "change_pct": 0.05
+   "value": 1.0673,
+   "change_pct": -0.02
   }
  ]
 }
