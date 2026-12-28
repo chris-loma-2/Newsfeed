@@ -1,152 +1,58 @@
 {
- "updated": "2026-12-28T09:50:29+00:00",
+ "updated": "2026-12-28T11:40:02+00:00",
  "ai": true,
  "items": [
   {
-   "title": "USA greifen Ziele in Kubas Hauptstadt Havanna an",
-   "summary": "Laut Trump traf ein \"Präzisionsangriff\" Militäranlagen am Hafen von Havanna. Kuba und der Kreml verurteilen die Attacke; Trump sagt, er strebe keine weiteren Schläge an.",
+   "title": "USA greifen militärische Ziele in Kuba an",
+   "summary": "Laut Präsident Trump hat das US-Militär Anlagen in Havanna angegriffen, er droht mit weiteren Schlägen. Kuba und der Kreml verurteilen den Angriff, auch SPD, Linke und Grüne sehen einen Völkerrechtsbruch.",
    "sources": [
-    "NPR",
     "Tagesschau",
+    "NPR",
     "BBC World",
+    "Deutsche Welle",
+    "ZDFheute",
     "Al Jazeera",
     "France 24",
-    "ZDFheute",
-    "Deutsche Welle"
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+    },
+    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/kremlin-condemns-us-strike-on-cuba-calling-it?traffic_source=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-starten-laut-trump-präzisionsangriff-auf-kuba/a-80303578?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentenwahl deutlich",
-   "summary": "Der Chemieprofessor und Politik-Neuling Radomir Saičić liegt laut vorläufigen Zahlen bei mehr als 80 Prozent. Die wichtigste Oppositionskraft hatte die Wahl boykottiert.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "The Guardian",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+     "url": "https://www.theguardian.com/world/2026/dec/28/donald-trump-aggressive-foreign-policy-strikes-dare-cuba-respond"
     }
    ]
   },
   {
-   "title": "Israel tötet Militärchef der Hisbollah und greift weiter im Libanon an",
-   "summary": "Ein israelischer Luftschlag nahe Beirut tötete den ranghöchsten Militärkommandeur der Hisbollah. Einen Tag später folgten weitere Angriffe, unter anderem in der Bekaa-Region.",
-   "sources": [
-    "NPR",
-    "The Guardian",
-    "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/israeli-air-strike-interrupts-live-report-in-eastern-lebanon?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung",
-   "summary": "Bei Krawallen von Netanjahu-Anhängern wurden in Tel Aviv mehr als 120 Menschen verletzt. Premier Eisenkot kündigt hartes Vorgehen an und setzt eine Taskforce gegen Gewalt ein.",
-   "sources": [
-    "The Guardian",
-    "France 24",
-    "ZDFheute",
-    "Deutsche Welle",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/asia-pacific/20261228-eisenkot-orders-task-force-to-tackle-violence-after-100-arrested-during-anti-govt-riots"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Leverkusen: Mehrfamilienhaus eingestürzt, ein Toter geborgen",
-   "summary": "In den Trümmern des eingestürzten Wohnhauses wurde laut NRW-Innenminister Reul ein Toter gefunden. Die Feuerwehr hatte zuvor elf Menschen als vermisst gemeldet.",
+   "title": "Haus in Leverkusen eingestürzt: ein Toter, mehrere Vermisste",
+   "summary": "In Leverkusen ist ein Mehrfamilienhaus eingestürzt. In den Trümmern wurde ein Toter gefunden, zuvor war von elf Vermissten die Rede.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -161,19 +67,98 @@
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ]
+  },
+  {
+   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentenwahl",
+   "summary": "Der Chemieprofessor und Politikneuling Radomir Saičić hat die Präsidentschaftswahl nach vorläufigen Zahlen mit mehr als 80 Prozent klar gewonnen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "Al Jazeera",
+    "The Guardian",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-student-backed-professor-radomir-saicic-wins-serbia-presidential-vote"
+    }
+   ]
+  },
+  {
+   "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
+   "summary": "Sheikh Hasina ist mit der Rückkehr aus dem Exil gescheitert, obwohl Hasina in Bangladesch die Todesstrafe droht. Hasina will es nach eigenen Angaben erneut versuchen.",
+   "sources": [
+    "Deutsche Welle",
+    "BBC World",
+    "Tagesschau",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-102.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-bangladesh-who-is-sheikh-hasina-the-former-pm-barred-from-returning-to-her-own-country"
+    }
+   ]
+  },
+  {
+   "title": "Trump will Gesetz zu KI-Chip-Exporten nicht unterzeichnen",
+   "summary": "Trump sieht durch die strengen Exportgrenzen die Beziehungen zu China belastet. Das Gesetz will er aber auch ohne seine Unterschrift passieren lassen.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
   }
  ],
- "markets_summary": "Die Aktienmärkte in Europa und den USA liegen im Plus: Der DAX gewinnt 0,17 Prozent auf 26.349,59 Punkte, der Euro Stoxx 50 0,22 Prozent, der S&P 500 0,71 Prozent und die Nasdaq 0,63 Prozent. Der japanische Nikkei 225 gibt dagegen um 0,49 Prozent nach. Gold verbilligt sich um 0,9 Prozent auf 3.614 US-Dollar, während der Euro um 0,12 Prozent auf 1,0687 Dollar zulegt.",
+ "markets_summary": "Die US-Börsen liegen im Plus: Der S&P 500 gewinnt 0,71 Prozent, der Nasdaq 0,63 Prozent. In Europa steigen der Euro Stoxx 50 um 0,15 Prozent und der DAX nur um 0,02 Prozent, während der Nikkei 225 um 0,49 Prozent nachgibt. Gold verliert 1,0 Prozent, der Euro legt zum Dollar leicht um 0,05 Prozent zu.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26349.59,
-   "change_pct": 0.17
+   "value": 26311.07,
+   "change_pct": 0.02
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6255.29,
-   "change_pct": 0.22
+   "value": 6250.84,
+   "change_pct": 0.15
   },
   {
    "name": "S&P 500",
@@ -192,13 +177,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3614.0,
-   "change_pct": -0.9
+   "value": 3610.2,
+   "change_pct": -1.0
   },
   {
    "name": "EUR/USD",
-   "value": 1.0687,
-   "change_pct": 0.12
+   "value": 1.068,
+   "change_pct": 0.05
   }
  ]
 }
