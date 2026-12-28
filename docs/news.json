@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-28T19:40:31+00:00",
+ "updated": "2026-12-28T21:30:01+00:00",
  "ai": true,
  "items": [
   {
-   "title": "USA greifen Ziele in Havanna an, Kuba bricht diplomatische Beziehungen ab",
-   "summary": "Trump nennt die Schläge gegen Drohnen- und Militäranlagen einen Erfolg und warnt Kuba vor Vergeltung. International gibt es überwiegend Verurteilungen.",
+   "title": "USA greifen Kuba an, Havanna bricht diplomatische Beziehungen ab",
+   "summary": "Die USA haben eine Marinewerft in Havanna bombardiert. Trump spricht von einer Bedrohung durch Kubas Waffenprogramm und schließt weitere Angriffe nicht aus. International gibt es viel Kritik.",
    "sources": [
     "France 24",
     "Deutsche Welle",
-    "NPR",
-    "Al Jazeera",
-    "The Guardian",
     "Tagesschau",
-    "ZDFheute",
-    "BBC World"
+    "NPR",
+    "The Guardian",
+    "Al Jazeera",
+    "BBC World",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -22,37 +22,37 @@
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707928.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-usa-angriff-kuba-pressekonferenz-100.html"
     }
    ]
   },
   {
    "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
-   "summary": "Nach einer Explosion ist ein Mehrfamilienhaus eingestürzt. Es gibt mehrere Verletzte, Rettungskräfte suchen weiter nach Vermissten.",
+   "summary": "Nach einer Explosion ist ein Mehrfamilienhaus eingestürzt, Rettungskräfte suchen nach Vermissten. Laut WDR gehen die Ermittler von Vorsatz oder Fahrlässigkeit aus.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -74,8 +74,8 @@
    ]
   },
   {
-   "title": "Putin räumt Eindringen eines Marschflugkörpers nach Finnland ein",
-   "summary": "Putin spricht gegenüber Finnlands Präsident Stubb von einer technischen Störung. Unterdessen wurden bei russischen Angriffen in der Ukraine mehrere Menschen getötet.",
+   "title": "Putin räumt Verantwortung für Marschflugkörper in Finnland ein",
+   "summary": "Putin sprach gegenüber Finnlands Präsident Stubb von einer technischen Störung. Bei russischen Angriffen auf die Ukraine wurden unterdessen mehrere Menschen getötet.",
    "sources": [
     "France 24",
     "Tagesschau",
@@ -97,8 +97,8 @@
    ]
   },
   {
-   "title": "Serbien: Studentenkandidat Saičić gewinnt Präsidentschaftswahl deutlich",
-   "summary": "Radomir Saičić, Kandidat der Studentenliste, kommt laut vorläufigen Daten des Instituts CRTA auf 83,7 Prozent der Stimmen.",
+   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentschaftswahl",
+   "summary": "Radomir Saičić, Kandidat der von Studenten getragenen Bewegung, hat die Wahl deutlich gewonnen. Laut vorläufigen Daten des Instituts CRTA kommt er auf 83,7 Prozent.",
    "sources": [
     "BBC World",
     "Deutsche Welle"
@@ -115,11 +115,12 @@
    ]
   },
   {
-   "title": "Trump will Gesetz zu strengen Exportgrenzen für KI-Chips nicht unterzeichnen",
-   "summary": "Trump sieht durch das Gesetz die Beziehungen zu China belastet. Er will es laut BBC aber auch ohne seine Unterschrift passieren lassen.",
+   "title": "KI-Chips: Trump will Exportgesetz nicht unterzeichnen, Anklage in Singapur",
+   "summary": "Trump will das Gesetz für strenge Exportgrenzen nicht unterschreiben, es aber passieren lassen. Singapur klagt die Firma Megaspeed wegen mutmaßlich illegaler Transfers von Nvidia-Chips an.",
    "sources": [
     "BBC World",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "NPR"
    ],
    "links": [
     {
@@ -129,11 +130,15 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent auf 26.454,58 Punkte, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,14 Prozent), die Nasdaq (-0,42 Prozent) und der Nikkei (-0,49 Prozent) nach. Gold verliert 1,26 Prozent auf 3.600,60 US-Dollar, der Euro steht nahezu unverändert bei 1,0673 Dollar.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,16 Prozent), die Nasdaq (-0,38 Prozent) und der Nikkei (-0,49 Prozent) nach. Gold verliert 1,06 Prozent, der Euro steht nahezu unverändert bei 1,0672 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -147,13 +152,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7420.73,
-   "change_pct": -0.14
+   "value": 7418.97,
+   "change_pct": -0.16
   },
   {
    "name": "Nasdaq",
-   "value": 25081.54,
-   "change_pct": -0.42
+   "value": 25090.63,
+   "change_pct": -0.38
   },
   {
    "name": "Nikkei 225",
@@ -162,12 +167,12 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3600.6,
-   "change_pct": -1.26
+   "value": 3608.0,
+   "change_pct": -1.06
   },
   {
    "name": "EUR/USD",
-   "value": 1.0673,
+   "value": 1.0672,
    "change_pct": -0.02
   }
  ]
