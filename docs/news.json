@@ -1,19 +1,66 @@
 {
- "updated": "2026-12-28T05:53:01+00:00",
+ "updated": "2026-12-28T08:23:10+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Serbien: Kandidat der Studentenbewegung gewinnt Präsidentenwahl",
-   "summary": "Der Chemieprofessor Radomir Saičić siegt nach vorläufigen Zahlen mit mehr als 80 Prozent und folgt auf Aleksandar Vučić. Die größte Oppositionskraft hatte die Wahl boykottiert.",
+   "title": "USA greifen Ziele in Kuba an",
+   "summary": "Laut Präsident Trump hat das US-Militär Ziele in Havanna angegriffen, um Kubas Drohnen- und Raketenprogramm zu treffen. US-Abgeordnete hatten zuvor vor einem Militäreinsatz gewarnt.",
    "sources": [
-    "The Guardian",
-    "BBC World",
     "ZDFheute",
-    "France 24",
+    "Tagesschau",
     "Al Jazeera",
-    "Tagesschau"
+    "France 24",
+    "Deutsche Welle",
+    "NPR",
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261228-us-military-launches-a-precision-strike-against-cuba-trump-announces"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-trump-meldet-us-angriff-auf-ziele-in-kuba/a-80302688?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+    }
+   ]
+  },
+  {
+   "title": "Serbien: Studentisch unterstützter Professor gewinnt Präsidentenwahl",
+   "summary": "Der Chemieprofessor Radomir Saičić hat die Präsidentenwahl nach vorläufigen Zahlen mit großer Mehrheit gewonnen. Die wichtigste Oppositionskraft hatte die Wahl laut Guardian boykottiert.",
+   "sources": [
+    "Deutsche Welle",
+    "The Guardian",
+    "BBC World",
+    "Al Jazeera",
+    "France 24",
+    "NPR"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/serbien-chemiker-radomir-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest"
@@ -23,36 +70,33 @@
      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/serbien-praesidentschaftswahl-radomir-saicic-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/28/political-earthquake-serbia-elects-student-backed-professor-as-president?traffic_source=rss"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261227-polls-close-in-serbia-s-presidential-election-with-student-backed-candidate-seen-as-favorite"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/serbias-saicic-set-to-win-presidential-vote?traffic_source=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707454.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093184/serbia-presidential-election-factory-blasts"
     }
    ]
   },
   {
-   "title": "Israel tötet Militärchef der Hisbollah und greift weiter im Libanon an",
-   "summary": "Nach der Tötung des Hisbollah-Militärchefs nahe Beirut folgten Luftangriffe in der Bekaa-Region. Explosionen in Südbeirut am Montag führt die Hisbollah auf einen Unfall in einer Schuhfabrik zurück.",
+   "title": "Israel tötet Militärchef der Hisbollah und weitet Angriffe aus",
+   "summary": "Israel hat den Militärchef der Hisbollah nahe Beirut getötet, so nah an der Hauptstadt wie seit der Waffenruhe im Juni nicht. Tags darauf folgten Luftangriffe in der Bekaa-Region.",
    "sources": [
+    "Deutsche Welle",
     "NPR",
     "The Guardian",
-    "Deutsche Welle",
-    "BBC World",
-    "France 24",
-    "Al Jazeera",
-    "Tagesschau"
+    "BBC World"
    ],
    "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
+    },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
@@ -62,118 +106,74 @@
      "url": "https://www.theguardian.com/world/2026/dec/27/israel-escalates-military-action-in-lebanon-with-airstrikes-aimed-at-hezbollah"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/israel-tötet-ranghohen-hisbollah-kommandeur-im-libanon/a-80300070?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-    },
+    }
+   ]
+  },
+  {
+   "title": "Wohnhaus in Leverkusen eingestürzt – elf Vermisste",
+   "summary": "In Leverkusen ist am frühen Morgen ein Mehrfamilienhaus eingestürzt. Die Feuerwehr sucht nach Verschütteten und geht von elf Vermissten aus.",
+   "sources": [
+    "ZDFheute",
+    "Tagesschau"
+   ],
+   "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261228-live-explosions-in-south-beirut-caused-by-factory-chemical-reaction-hezbollah-says"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/three-blasts-destroy-buildings-in-lebanons-beirut-suburbs?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1707462.html"
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ]
   },
   {
-   "title": "USA erhöhen Druck auf Kuba, Militäreinsatz steht im Raum",
-   "summary": "Trump will laut Deutscher Welle in den kommenden Wochen über ein militärisches Eingreifen entscheiden. US-Abgeordnete warnen davor, Kubas Präsident Díaz-Canel will nicht kapitulieren.",
+   "title": "Israel: Gewalt bei Protesten gegen die neue Regierung",
+   "summary": "Bei Protesten von Netanjahu-Anhängern gegen die Regierung von Premier Eisenkot kam es erneut zu Ausschreitungen. In Tel Aviv wurden am Samstag mehr als 120 Menschen verletzt.",
    "sources": [
-    "NPR",
     "Deutsche Welle",
-    "France 24",
+    "ZDFheute",
+    "NPR",
     "The Guardian",
-    "ZDFheute"
+    "Al Jazeera"
    ],
    "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
-    },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/kuba-sieht-sich-für-möglichen-us-militäreinsatz-gewappnet/a-80299737?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261228-us-lawmakers-warn-against-cuba-military-action"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/spannungen-usa-kuba-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Israel: Erneut Ausschreitungen bei Protesten gegen die Regierung",
-   "summary": "Bei Protesten von Netanjahu-Anhängern in Tel Aviv wurden am Samstagabend mehr als 120 Menschen verletzt. Premier Eisenkot kündigt ein entschlossenes Vorgehen an und warnt vor Aufhetzung.",
-   "sources": [
-    "The Guardian",
-    "NPR",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
+     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/video/politik-proteste-israel-eisenkot-video-100.html"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/wieder-krawalle-bei-protesten-gegen-regierung-in-israel/a-80300665?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine-Krieg: Mindestens zwölf Tote durch russische Angriffe",
-   "summary": "Bei russischen Angriffen starben laut Behörden mindestens zwölf Menschen. Präsident Selenskyj meldet zudem einen Schlag gegen Russland allein mit ukrainischen ballistischen Raketen und Marschflugkörpern.",
-   "sources": [
-    "France 24",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261227-russian-strikes-kill-at-least-12-in-ukraine-as-neighbouring-countries-report-airspace-incursions"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/27/protest-eisenkot-government-israel-violent"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/28/why-netanyahu-needs-chaos?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Der DAX steht bei 26.305,62 Punkten und damit 1,41 Prozent im Plus, der Euro Stoxx 50 gewinnt 0,25 Prozent. In den USA legen der S&P 500 um 0,71 und die Nasdaq um 0,63 Prozent zu, während der japanische Nikkei 0,63 Prozent verliert. Gold gibt um 0,8 Prozent auf 3.617,70 US-Dollar nach, der Euro notiert mit 1,0684 US-Dollar nahezu unverändert (+0,09 Prozent).",
+ "markets_summary": "Die US-Indizes liegen im Plus: Der S&P 500 gewinnt 0,71 Prozent, der Nasdaq 0,63 Prozent, während in Europa der DAX um 0,29 Prozent und der Euro Stoxx 50 um 0,2 Prozent zulegen. Der Nikkei 225 verliert dagegen 0,49 Prozent und Gold 0,92 Prozent; der Euro steigt leicht um 0,1 Prozent auf 1,0685 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26305.62,
-   "change_pct": 1.41
+   "value": 26381.49,
+   "change_pct": 0.29
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6257.19,
-   "change_pct": 0.25
+   "value": 6253.81,
+   "change_pct": 0.2
   },
   {
    "name": "S&P 500",
@@ -187,18 +187,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59867.93,
-   "change_pct": -0.63
+   "value": 59947.27,
+   "change_pct": -0.49
   },
   {
    "name": "Gold (USD)",
-   "value": 3617.7,
-   "change_pct": -0.8
+   "value": 3613.2,
+   "change_pct": -0.92
   },
   {
    "name": "EUR/USD",
-   "value": 1.0684,
-   "change_pct": 0.09
+   "value": 1.0685,
+   "change_pct": 0.1
   }
  ]
 }
