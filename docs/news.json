@@ -1,53 +1,63 @@
 {
- "updated": "2026-12-28T15:40:23+00:00",
+ "updated": "2026-12-28T17:39:19+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Ziele in Havanna: Kuba bricht Beziehungen zu den USA ab",
-   "summary": "Laut Trump galt der Schlag Kubas Drohnen- und Raketenprogramm. Kuba nennt den Angriff ungerechtfertigt; international und im US-Kongress gibt es Kritik, Exilkubaner in Miami feiern.",
+   "title": "US-Angriff auf Kuba: Havanna bricht diplomatische Beziehungen ab",
+   "summary": "Die USA haben Militärziele in Havanna angegriffen; Trump spricht von Erfolg und warnt vor Vergeltung. International gibt es überwiegend Kritik, die Bundesregierung sieht einen möglichen Völkerrechtsverstoß.",
    "sources": [
+    "France 24",
     "Deutsche Welle",
-    "ZDFheute",
-    "The Guardian",
+    "Tagesschau",
     "NPR",
-    "Al Jazeera",
-    "France 24"
+    "ZDFheute",
+    "BBC World",
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-us-militaer-kuba-angegriffen-100.html"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-kuba-angriff-104.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-us-launches-long-threatened-attack-on-cuban-military-targets"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
-   "summary": "Ein Mehrfamilienhaus ist nach einer Explosion eingestürzt. Bisher gibt es mindestens zwei Tote und vier Verletzte, Rettungskräfte suchen in den Trümmern nach Vermissten.",
+   "title": "Wohnhaus in Leverkusen nach Explosion eingestürzt",
+   "summary": "Beim Einsturz eines Mehrfamilienhauses sind mindestens zwei Menschen ums Leben gekommen. Einsatzkräfte suchen in den Trümmern nach Verschütteten.",
    "sources": [
+    "ZDFheute",
     "Tagesschau",
     "Deutsche Welle"
    ],
    "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-wohnhaus-einsturz-100.html"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
@@ -59,12 +69,11 @@
    ]
   },
   {
-   "title": "Serbien: Studentenkandidat Saičić gewinnt Präsidentenwahl deutlich",
-   "summary": "Radomir Saičić liegt laut vorläufigen Daten des Instituts CRTA bei 83,7 Prozent. Die von Studierenden getragene Liste hat den Sieg erklärt, amtliche Ergebnisse stehen noch aus.",
+   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentschaftswahl",
+   "summary": "Radomir Saičić, Kandidat der von Studenten getragenen Bewegung, hat die Wahl deutlich gewonnen. Nach vorläufigen Daten des Instituts CRTA erhielt er 83,7 Prozent.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
-    "France 24"
+    "BBC World"
    ],
    "links": [
     {
@@ -74,20 +83,34 @@
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-serbia-election-who-is-radomir-saicic-the-declared-winner"
     }
    ]
   },
   {
-   "title": "KI-Chips: Trump lehnt Unterschrift ab, Singapur klagt Megaspeed an",
-   "summary": "Trump will schärfere Exportgrenzen nicht unterzeichnen, das Gesetz aber passieren lassen. Singapur erhebt Anklage gegen Megaspeed wegen mutmaßlich illegaler Weitergabe von Nvidia-Chips.",
+   "title": "Russische Angriffe auf Ukraine, Putin räumt Verantwortung für Rakete über Finnland ein",
+   "summary": "Bei russischen Angriffen starben mindestens vier Menschen, in Kiew fiel der Strom aus. Putin übernahm gegenüber Finnlands Präsident Stubb die Verantwortung für eine abgeschossene Rakete und sprach von einer Fehlfunktion.",
+   "sources": [
+    "France 24",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "KI-Chips: Trump verweigert Unterschrift, Singapur klagt Megaspeed an",
+   "summary": "Trump will ein Gesetz für strenge Exportgrenzen bei KI-Chips nicht unterzeichnen, es aber passieren lassen. Singapur erhebt Anklage gegen Megaspeed wegen mutmaßlich illegaler Weitergabe von Nvidia-Chips.",
    "sources": [
     "BBC World",
-    "Deutsche Welle",
-    "NPR"
+    "NPR",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -95,60 +118,37 @@
      "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
-    }
-   ]
-  },
-  {
-   "title": "Bangladesch verweigert Ex-Regierungschefin Hasina die Einreise",
-   "summary": "Die im Exil lebende Sheikh Hasina, der die Todesstrafe droht, scheiterte mit ihrem Rückkehrversuch. Sie will es erneut versuchen. In Dhaka rissen Protestierende ein Büro ihrer Partei ein.",
-   "sources": [
-    "Al Jazeera",
-    "Deutsche Welle",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,55 Prozent auf 26.450,51 Punkte, der Euro Stoxx 50 um 0,69 Prozent. Dagegen verlieren der S&P 500 0,42 Prozent, die Nasdaq 0,8 Prozent und der Nikkei 225 0,49 Prozent. Gold gibt um 1,2 Prozent auf 3.603 US-Dollar nach, der Euro steht mit 1,0673 Dollar nahezu unverändert.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent auf 26.454,58 Punkte, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,36 Prozent), der Nasdaq (-0,72 Prozent) und der Nikkei 225 (-0,49 Prozent) nach. Gold verliert 1,18 Prozent, der Euro steht nahezu unverändert bei 1,067 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26450.51,
-   "change_pct": 0.55
+   "value": 26454.58,
+   "change_pct": 0.57
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6284.58,
-   "change_pct": 0.69
+   "value": 6290.64,
+   "change_pct": 0.79
   },
   {
    "name": "S&P 500",
-   "value": 7399.4,
-   "change_pct": -0.42
+   "value": 7404.03,
+   "change_pct": -0.36
   },
   {
    "name": "Nasdaq",
-   "value": 24985.59,
-   "change_pct": -0.8
+   "value": 25006.25,
+   "change_pct": -0.72
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3603.0,
-   "change_pct": -1.2
+   "value": 3603.8,
+   "change_pct": -1.18
   },
   {
    "name": "EUR/USD",
-   "value": 1.0673,
-   "change_pct": -0.02
+   "value": 1.067,
+   "change_pct": -0.04
   }
  ]
 }
