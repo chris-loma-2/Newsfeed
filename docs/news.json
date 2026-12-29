@@ -1,62 +1,58 @@
 {
- "updated": "2026-12-28T21:30:01+00:00",
+ "updated": "2026-12-29T06:18:10+00:00",
  "ai": true,
  "items": [
   {
-   "title": "USA greifen Kuba an, Havanna bricht diplomatische Beziehungen ab",
-   "summary": "Die USA haben eine Marinewerft in Havanna bombardiert. Trump spricht von einer Bedrohung durch Kubas Waffenprogramm und schließt weitere Angriffe nicht aus. International gibt es viel Kritik.",
+   "title": "US-Angriff auf Kuba: Havanna bricht diplomatische Beziehungen ab",
+   "summary": "Die USA haben Militärziele in Havanna angegriffen, Trump schließt weitere Schläge nicht aus. Die Kritik ist international groß; der UN-Sicherheitsrat will in einer Dringlichkeitssitzung beraten.",
    "sources": [
-    "France 24",
     "Deutsche Welle",
+    "France 24",
+    "The Guardian",
     "Tagesschau",
     "NPR",
-    "The Guardian",
-    "Al Jazeera",
-    "BBC World",
-    "ZDFheute"
+    "ZDFheute",
+    "BBC World"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
-    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261228-us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1707928.html"
+     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/28/treacherous-attack-cuba-severs-diplomatic-ties-with-us?traffic_source=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/trump-usa-angriff-kuba-pressekonferenz-100.html"
+     "url": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
-   "summary": "Nach einer Explosion ist ein Mehrfamilienhaus eingestürzt, Rettungskräfte suchen nach Vermissten. Laut WDR gehen die Ermittler von Vorsatz oder Fahrlässigkeit aus.",
+   "title": "Wohnhaus in Leverkusen eingestürzt: Mindestens zwei Tote",
+   "summary": "Nach dem Einsturz eines Wohnhauses suchen Rettungskräfte weiter nach mehreren Vermissten. Die Angaben zu deren Zahl gehen auseinander.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -65,80 +61,74 @@
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-leverkusen-wohnhaus-einsturz-tote-video-100.html"
+     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Putin räumt Verantwortung für Marschflugkörper in Finnland ein",
-   "summary": "Putin sprach gegenüber Finnlands Präsident Stubb von einer technischen Störung. Bei russischen Angriffen auf die Ukraine wurden unterdessen mehrere Menschen getötet.",
+   "title": "Sudan: Tausende fliehen vor Kämpfen an der Grenze zu Äthiopien",
+   "summary": "Die UN zeigt sich alarmiert über Berichte zu Opfern und über grenzüberschreitende Angriffe der RSF-Miliz. Sie warnt vor verheerenden Folgen, falls die Kämpfe nicht enden.",
    "sources": [
-    "France 24",
-    "Tagesschau",
-    "Al Jazeera"
+    "Al Jazeera",
+    "BBC World",
+    "France 24"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+    }
+   ]
+  },
+  {
+   "title": "Iran-Krieg: Teheran attackiert USA verbal, Schiffe in Straße von Hormus getroffen",
+   "summary": "Außenminister Araghchi nennt die USA eine Bedrohung für den Weltfrieden. Teheran tut einen durchgesickerten US-Gesprächsvorschlag als Stimmungsmache vor einem weiteren Angriff ab.",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
+    }
+   ]
+  },
+  {
+   "title": "Russische Angriffe auf die Ukraine: Mindestens vier Tote",
+   "summary": "Die Angriffe führten nach offiziellen Angaben auch zu Stromausfällen in Kiew. Sie erfolgten im Vorfeld einer geplanten Feiertags-Waffenruhe.",
+   "sources": [
+    "France 24"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/telefonat-stubb-putin-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Serbien: Studenten-Kandidat Saičić gewinnt Präsidentschaftswahl",
-   "summary": "Radomir Saičić, Kandidat der von Studenten getragenen Bewegung, hat die Wahl deutlich gewonnen. Laut vorläufigen Daten des Instituts CRTA kommt er auf 83,7 Prozent.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/serbien-studenten-kandidat-saicic-gewinnt-präsidentschaftswahl/a-80302727?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "KI-Chips: Trump will Exportgesetz nicht unterzeichnen, Anklage in Singapur",
-   "summary": "Trump will das Gesetz für strenge Exportgrenzen nicht unterschreiben, es aber passieren lassen. Singapur klagt die Firma Megaspeed wegen mutmaßlich illegaler Transfers von Nvidia-Chips an.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-rückt-von-exportbeschränkungen-für-ki-chips-ab/a-80304730?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips"
+     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent, der Euro Stoxx 50 um 0,79 Prozent. Dagegen geben der S&P 500 (-0,16 Prozent), die Nasdaq (-0,38 Prozent) und der Nikkei (-0,49 Prozent) nach. Gold verliert 1,06 Prozent, der Euro steht nahezu unverändert bei 1,0672 US-Dollar.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,57 Prozent, der Euro Stoxx 50 0,79 Prozent, während der S&P 500 um 0,16 und der Nasdaq um 0,38 Prozent nachgeben. Der Nikkei steigt um 1,06 Prozent; laut Al Jazeera legten die Märkte in Asien zu, weil Anleger die Folgen der US-Angriffe auf Kuba abschüttelten. Gold verteuert sich um 0,67 Prozent, der Euro verliert zum Dollar 0,27 Prozent.",
  "markets": [
   {
    "name": "DAX",
@@ -162,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 59947.27,
-   "change_pct": -0.49
+   "value": 60582.52,
+   "change_pct": 1.06
   },
   {
    "name": "Gold (USD)",
-   "value": 3608.0,
-   "change_pct": -1.06
+   "value": 3627.1,
+   "change_pct": 0.67
   },
   {
    "name": "EUR/USD",
-   "value": 1.0672,
-   "change_pct": -0.02
+   "value": 1.0669,
+   "change_pct": -0.27
   }
  ]
 }
