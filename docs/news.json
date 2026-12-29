@@ -1,52 +1,51 @@
 {
- "updated": "2026-12-29T15:40:06+00:00",
+ "updated": "2026-12-29T17:37:50+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Luftangriffe auf Kuba lösen breite Kritik aus",
-   "summary": "Die USA haben Militärziele in Havanna angegriffen. Trump begründet dies mit einer Bedrohung durch Drohnen und Waffen, Experten zweifeln daran. China und Russland beantragten eine Sitzung des UN-Sicherheitsrats.",
+   "title": "US-Luftangriffe auf Kuba lösen internationale Kritik aus",
+   "summary": "Die USA haben am Montag Ziele in Havanna angegriffen. UN-Generalsekretär Guterres sieht einen Völkerrechtsbruch; Experten zweifeln an Trumps Begründung mit einem kubanischen Drohnenprogramm.",
    "sources": [
-    "Deutsche Welle",
-    "Tagesschau",
-    "France 24",
     "ZDFheute",
+    "Deutsche Welle",
+    "BBC World",
     "NPR",
-    "BBC World"
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
+    },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708248.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-replay-un-chief-urges-end-to-military-action-in-cuba-after-us-strikes"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/usa-angriff-kuba-102.html"
     }
    ]
   },
   {
-   "title": "Ukraine: Tote bei Angriff auf Saporischschja, neuer Gefangenenaustausch geplant",
-   "summary": "Bei russischen Angriffen auf Saporischschja wurden drei Menschen getötet. Russland und die Ukraine haben zudem einen weiteren Austausch von Kriegsgefangenen vereinbart.",
+   "title": "Drei Tote bei russischem Angriff auf Saporischschja",
+   "summary": "Bei russischen Angriffen auf die südukrainische Stadt sind am Dienstag mindestens drei Menschen getötet worden, weitere wurden verletzt. Zuvor war eine erste Festtagsfeuerpause ausgelaufen.",
    "sources": [
     "France 24",
     "Deutsche Welle",
-    "Tagesschau",
     "Al Jazeera"
    ],
    "links": [
@@ -59,86 +58,97 @@
      "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Putin räumt Eindringen russischer Rakete in finnischen Luftraum ein",
-   "summary": "Nach einem Telefonat mit Finnlands Präsident Stubb erklärte Putin, ein russischer Marschflugkörper sei wegen eines technischen Fehlers in den finnischen Luftraum eingedrungen.",
+   "title": "Russische Rakete über Finnland: Putin entschuldigt sich laut Stubb",
+   "summary": "Finnland hat eine russische Rakete abgeschossen und rüstet seine Luftabwehr auf. Polens Premier Tusk warnt, Moskau wolle die Nato mit Luftraumverletzungen spalten.",
    "sources": [
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-    }
-   ]
-  },
-  {
-   "title": "Sudan: Sorge vor grenzüberschreitendem Konflikt mit Äthiopien",
-   "summary": "Die UN warnen vor alarmierenden Berichten über Opfer und Tausende Fliehende nahe der Grenze. Sudans Armee wirft Äthiopien vor, die RSF-Miliz zu unterstützen; Äthiopien betont seinen Willen zur Deeskalation.",
-   "sources": [
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Suche nach Vermissten dauert an",
-   "summary": "Nach einer Explosion und dem Einsturz eines Hauses in Leverkusen gehen die Rettungskräfte noch von sechs Vermissten aus und suchen weiter nach Überlebenden.",
+   "title": "Hauseinsturz in Leverkusen: Ermittlungen gegen 56-Jährigen",
+   "summary": "Nach der Explosion in einem Mehrfamilienhaus wird gegen einen Bewohner ermittelt, der sie verursacht haben soll. ZDFheute meldet ein weiteres Todesopfer.",
    "sources": [
+    "ZDFheute",
     "Tagesschau"
    ],
    "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+    },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     }
    ]
+  },
+  {
+   "title": "Gaza: Weiter Tote trotz Führungswechsel in Israel",
+   "summary": "Seit Gadi Eisenkot die Macht übernommen hat, wurden laut Guardian etwa 85 Menschen durch Luftangriffe und Schüsse getötet. Al Jazeera berichtet vom Tod eines zehnjährigen Mädchens im Norden Gazas.",
+   "sources": [
+    "The Guardian",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+    }
+   ]
   }
  ],
- "markets_summary": "Die europäischen Börsen liegen leicht im Plus: Der DAX steigt um 0,21 % auf 26.509 Punkte, der Euro Stoxx 50 um 0,07 %. In den USA geben S&P 500 (-0,17 %) und Nasdaq (-0,03 %) geringfügig nach, während der japanische Nikkei 225 um 1,35 % zulegt. Gold verliert 0,68 % auf 3.578,50 US-Dollar, der Euro gibt zum Dollar um 0,22 % auf 1,0675 nach.",
+ "markets_summary": "Europas Börsen liegen leicht im Plus: Der DAX steigt um 0,15 % auf 26.493,64 Punkte, der Euro Stoxx 50 um 0,1 %. In den USA geben S&P 500 (-0,4 %) und Nasdaq (-0,48 %) nach, während der Nikkei 225 um 1,35 % zulegt. Gold verliert 0,91 %, der Euro fällt um 0,52 % auf 1,0643 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26509.07,
-   "change_pct": 0.21
+   "value": 26493.64,
+   "change_pct": 0.15
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6294.99,
-   "change_pct": 0.07
+   "value": 6296.88,
+   "change_pct": 0.1
   },
   {
    "name": "S&P 500",
-   "value": 7406.47,
-   "change_pct": -0.17
+   "value": 7389.61,
+   "change_pct": -0.4
   },
   {
    "name": "Nasdaq",
-   "value": 25082.7,
-   "change_pct": -0.03
+   "value": 24970.34,
+   "change_pct": -0.48
   },
   {
    "name": "Nikkei 225",
@@ -147,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3578.5,
-   "change_pct": -0.68
+   "value": 3570.2,
+   "change_pct": -0.91
   },
   {
    "name": "EUR/USD",
-   "value": 1.0675,
-   "change_pct": -0.22
+   "value": 1.0643,
+   "change_pct": -0.52
   }
  ]
 }
