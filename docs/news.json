@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-29T13:52:33+00:00",
+ "updated": "2026-12-29T15:40:06+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Luftangriffe auf Kuba lösen internationale Kritik aus",
-   "summary": "Die USA haben eine Marineanlage in Havanna angegriffen. Russland und China beantragten eine Sitzung des UN-Sicherheitsrats, Großbritannien unterstützt den Einsatz nicht. In den USA wachsen Zweifel an Trumps Begründung.",
+   "title": "US-Luftangriffe auf Kuba lösen breite Kritik aus",
+   "summary": "Die USA haben Militärziele in Havanna angegriffen. Trump begründet dies mit einer Bedrohung durch Drohnen und Waffen, Experten zweifeln daran. China und Russland beantragten eine Sitzung des UN-Sicherheitsrats.",
    "sources": [
     "Deutsche Welle",
-    "BBC World",
     "Tagesschau",
-    "The Guardian",
+    "France 24",
+    "ZDFheute",
     "NPR",
-    "France 24"
+    "BBC World"
    ],
    "links": [
     {
@@ -19,90 +19,40 @@
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/video/video-1708248.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-a-war-in-search-of-justification-trump-offers-shifting-explanations-for-cuba-strikes"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
-    }
-   ]
-  },
-  {
-   "title": "Hauseinsturz in Leverkusen: Rettungskräfte suchen nach Vermissten",
-   "summary": "Beim Einsturz eines Wohnhauses nach einer Explosion starben mindestens zwei Menschen. Sechs Personen werden noch vermisst, die Suche dauert an.",
-   "sources": [
-    "Tagesschau",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Putin räumt Eindringen russischer Rakete nach Finnland ein",
-   "summary": "Russlands Präsident Putin hat nach einem Telefonat mit Finnlands Präsident Stubb die Verletzung des Luftraums durch einen Marschflugkörper eingeräumt und sich entschuldigt. Als Ursache nannte er einen technischen Fehler.",
-   "sources": [
-    "BBC World",
-    "ZDFheute",
-    "France 24",
-    "The Guardian"
-   ],
-   "links": [
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: Tote in Saporischschja, neuer Gefangenenaustausch geplant",
-   "summary": "Bei russischen Angriffen auf Saporischschja starben drei Menschen. Kiew und Moskau wollen zudem jeweils 700 Gefangene austauschen.",
+   "title": "Ukraine: Tote bei Angriff auf Saporischschja, neuer Gefangenenaustausch geplant",
+   "summary": "Bei russischen Angriffen auf Saporischschja wurden drei Menschen getötet. Russland und die Ukraine haben zudem einen weiteren Austausch von Kriegsgefangenen vereinbart.",
    "sources": [
-    "Al Jazeera",
+    "France 24",
     "Deutsche Welle",
-    "Tagesschau"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261229-russian-drone-strikes-ukraine-zaporizhzhia-kill-3-ahead-planned-holiday-ceasefire"
     },
     {
      "source": "Deutsche Welle",
@@ -111,12 +61,34 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Sudan: UN warnt vor Ausweitung des Konflikts an Äthiopiens Grenze",
-   "summary": "Die UN sind alarmiert über Berichte zu Opfern und Tausenden Fliehenden nahe der Grenze. Sudans Armee wirft Äthiopien vor, die RSF-Miliz zu unterstützen.",
+   "title": "Putin räumt Eindringen russischer Rakete in finnischen Luftraum ein",
+   "summary": "Nach einem Telefonat mit Finnlands Präsident Stubb erklärte Putin, ein russischer Marschflugkörper sei wegen eines technischen Fehlers in den finnischen Luftraum eingedrungen.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
+    }
+   ]
+  },
+  {
+   "title": "Sudan: Sorge vor grenzüberschreitendem Konflikt mit Äthiopien",
+   "summary": "Die UN warnen vor alarmierenden Berichten über Opfer und Tausende Fliehende nahe der Grenze. Sudans Armee wirft Äthiopien vor, die RSF-Miliz zu unterstützen; Äthiopien betont seinen Willen zur Deeskalation.",
    "sources": [
     "BBC World",
     "Al Jazeera"
@@ -131,29 +103,42 @@
      "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
     }
    ]
+  },
+  {
+   "title": "Hauseinsturz in Leverkusen: Suche nach Vermissten dauert an",
+   "summary": "Nach einer Explosion und dem Einsturz eines Hauses in Leverkusen gehen die Rettungskräfte noch von sechs Vermissten aus und suchen weiter nach Überlebenden.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    }
+   ]
   }
  ],
- "markets_summary": "Der Nikkei 225 legt deutlich um 1,35 Prozent zu, während der Nasdaq um 0,38 Prozent und der S&P 500 um 0,16 Prozent nachgeben. DAX (0,00 Prozent) und Euro Stoxx 50 (+0,01 Prozent) sind nahezu unverändert. Gold notiert mit +0,03 Prozent fast stabil bei 3604,10 US-Dollar, der Euro verliert 0,19 Prozent auf 1,0678 US-Dollar.",
+ "markets_summary": "Die europäischen Börsen liegen leicht im Plus: Der DAX steigt um 0,21 % auf 26.509 Punkte, der Euro Stoxx 50 um 0,07 %. In den USA geben S&P 500 (-0,17 %) und Nasdaq (-0,03 %) geringfügig nach, während der japanische Nikkei 225 um 1,35 % zulegt. Gold verliert 0,68 % auf 3.578,50 US-Dollar, der Euro gibt zum Dollar um 0,22 % auf 1,0675 nach.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26455.33,
-   "change_pct": 0.0
+   "value": 26509.07,
+   "change_pct": 0.21
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6291.13,
-   "change_pct": 0.01
+   "value": 6294.99,
+   "change_pct": 0.07
   },
   {
    "name": "S&P 500",
-   "value": 7418.97,
-   "change_pct": -0.16
+   "value": 7406.47,
+   "change_pct": -0.17
   },
   {
    "name": "Nasdaq",
-   "value": 25090.63,
-   "change_pct": -0.38
+   "value": 25082.7,
+   "change_pct": -0.03
   },
   {
    "name": "Nikkei 225",
@@ -162,13 +147,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3604.1,
-   "change_pct": 0.03
+   "value": 3578.5,
+   "change_pct": -0.68
   },
   {
    "name": "EUR/USD",
-   "value": 1.0678,
-   "change_pct": -0.19
+   "value": 1.0675,
+   "change_pct": -0.22
   }
  ]
 }
