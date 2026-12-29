@@ -1,26 +1,23 @@
 {
- "updated": "2026-12-29T09:43:56+00:00",
+ "updated": "2026-12-29T11:39:06+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba löst internationale Kritik aus",
-   "summary": "Die USA haben Ziele in Havanna bombardiert, Trump schließt weitere Angriffe nicht aus. Kuba bricht die diplomatischen Beziehungen ab; EU, China und andere Staaten reagieren mit Kritik oder Mahnungen.",
+   "title": "US-Luftangriffe auf Kuba lösen internationale Kritik aus",
+   "summary": "Die USA haben am Montag Ziele auf Kuba angegriffen. Havanna bricht die diplomatischen Beziehungen ab, EU und China kritisieren das Vorgehen. Der UN-Sicherheitsrat berät in einer Dringlichkeitssitzung.",
    "sources": [
     "Deutsche Welle",
-    "The Guardian",
     "ZDFheute",
     "BBC World",
+    "The Guardian",
     "France 24",
-    "NPR"
+    "NPR",
+    "Tagesschau"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
     },
     {
      "source": "ZDFheute",
@@ -31,18 +28,26 @@
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
     }
    ]
   },
   {
    "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
-   "summary": "Nach einer Explosion und dem Einsturz eines Mehrfamilienhauses suchen Rettungskräfte weiter nach Überlebenden. Die Einsatzleitung geht von sechs Vermissten aus.",
+   "summary": "Nach einer Explosion und dem Einsturz eines Mehrfamilienhauses suchen Rettungskräfte weiter nach Vermissten. Die Einsatzkräfte gehen inzwischen noch von sechs Vermissten aus.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -65,12 +70,18 @@
   },
   {
    "title": "Putin räumt Eindringen russischer Rakete nach Finnland ein",
-   "summary": "Ein russischer Marschflugkörper ist in den finnischen Luftraum eingedrungen. Putin sprach nach einem Telefonat mit Finnlands Präsident Stubb von einem technischen Fehler.",
+   "summary": "Ein russischer Marschflugkörper hatte vergangene Woche den finnischen Luftraum verletzt. Putin übernahm die Verantwortung und sprach von einem unbeabsichtigten Vorfall durch einen technischen Fehler.",
    "sources": [
+    "France 24",
     "BBC World",
-    "NPR"
+    "NPR",
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
@@ -78,30 +89,34 @@
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
     }
    ]
   },
   {
-   "title": "Gaza: Gesundheitsministerium meldet 75.000 Tote",
-   "summary": "Laut dem Gesundheitsministerium in Gaza ist die Zahl der getöteten Palästinenser im Krieg zwischen Israel und der Hamas auf 75.000 gestiegen.",
+   "title": "Gaza: 75.000 Tote laut Behörde, Sturm bedroht Zeltlager",
+   "summary": "Laut dem Gesundheitsministerium in Gaza sind im Krieg 75.000 Palästinenser getötet worden. Zudem warnt ein Notfallkomitee, 230.000 Familien seien durch Überflutungen gefährdet.",
    "sources": [
-    "France 24",
-    "NPR"
+    "NPR",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
     }
    ]
   },
   {
    "title": "Staat fördert ab 2027 das Aktiensparen für die Altersvorsorge",
-   "summary": "Ab Januar werden Wertpapiersparpläne staatlich gefördert, als weitere Säule der Altersvorsorge. Das Aktiensparen soll die Riester-Rente ersetzen.",
+   "summary": "Ab Januar werden Wertpapiersparpläne staatlich gefördert. Das Aktiensparen soll als weitere Säule der Altersvorsorge die Riester-Rente ersetzen.",
    "sources": [
     "Tagesschau"
    ],
@@ -113,17 +128,17 @@
    ]
   }
  ],
- "markets_summary": "In Europa liegen DAX und Euro Stoxx 50 jeweils 0,15 % im Plus, während der S&P 500 um 0,16 % und der Nasdaq um 0,38 % nachgeben. In Japan legt der Nikkei 225 um 1,35 % zu. Gold verteuert sich um 0,55 % auf 3.622,80 US-Dollar, der Euro verliert 0,21 % auf 1,0676 US-Dollar.",
+ "markets_summary": "In Europa zeigen sich die Börsen nahezu unverändert: Der DAX liegt bei -0,01 Prozent, der Euro Stoxx 50 bei 0,0 Prozent. In den USA geben der S&P 500 um 0,16 und der Nasdaq um 0,38 Prozent nach, während der Nikkei 225 um 1,35 Prozent zulegt. Gold notiert mit +0,06 Prozent kaum verändert, der Euro verliert zum US-Dollar 0,1 Prozent.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26493.31,
-   "change_pct": 0.15
+   "value": 26451.47,
+   "change_pct": -0.01
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6300.04,
-   "change_pct": 0.15
+   "value": 6290.92,
+   "change_pct": 0.0
   },
   {
    "name": "S&P 500",
@@ -142,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3622.8,
-   "change_pct": 0.55
+   "value": 3605.1,
+   "change_pct": 0.06
   },
   {
    "name": "EUR/USD",
-   "value": 1.0676,
-   "change_pct": -0.21
+   "value": 1.0688,
+   "change_pct": -0.1
   }
  ]
 }
