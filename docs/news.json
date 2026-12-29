@@ -1,40 +1,32 @@
 {
- "updated": "2026-12-29T19:42:38+00:00",
+ "updated": "2026-12-29T21:31:32+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba löst weltweit Kritik aus",
-   "summary": "Nach US-Luftschlägen auf eine Marineanlage in Havanna warf UN-Generalsekretär Guterres den USA Völkerrechtsbruch vor. Washington verweist auf ein Drohnenprogramm; Experten haben Zweifel.",
+   "title": "US-Angriff auf Kuba: Scharfe Kritik im UN-Sicherheitsrat",
+   "summary": "Nach den US-Luftschlägen auf Havanna wirft UN-Generalsekretär Guterres den USA Völkerrechtsbruch vor. Washington verweist auf eine Bedrohung durch Kubas Waffen, Experten zweifeln an den Angaben.",
    "sources": [
-    "The Guardian",
     "ZDFheute",
+    "The Guardian",
     "BBC World",
-    "Tagesschau",
-    "Deutsche Welle",
     "Al Jazeera",
     "NPR",
-    "France 24"
+    "Deutsche Welle",
+    "France 24",
+    "Tagesschau"
    ],
    "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
-    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
@@ -45,14 +37,22 @@
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
     },
     {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "France 24",
      "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
     }
    ]
   },
   {
-   "title": "Leverkusen: Ermittlungen gegen Bewohner nach Explosion in Wohnhaus",
-   "summary": "Nach der Explosion und dem Einsturz eines Mehrfamilienhauses ermittelt die Staatsanwaltschaft gegen einen 56-jährigen Bewohner. Er wird verdächtigt, die Explosion verursacht zu haben.",
+   "title": "Leverkusen: Ermittlungen nach Explosion in Wohnhaus",
+   "summary": "Nach der Explosion und dem Einsturz eines Mehrfamilienhauses ermittelt die Staatsanwaltschaft gegen einen 56-jährigen Bewohner. Er steht im Verdacht, die Explosion verursacht zu haben.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -70,7 +70,7 @@
   },
   {
    "title": "Russische Rakete über Finnland: Putin entschuldigt sich",
-   "summary": "Putin führte das Eindringen der Rakete in den finnischen Luftraum auf eine Fehlfunktion zurück. Polens Regierungschef Tusk warnt, Moskau wolle die Nato mit Luftraumverletzungen spalten.",
+   "summary": "Putin hat sich laut Finnlands Präsident Stubb für eine russische Rakete entschuldigt und eine Fehlfunktion verantwortlich gemacht. Polens Premier Tusk warnt, Moskau wolle die NATO mit Luftraumverletzungen spalten.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -92,43 +92,48 @@
    ]
   },
   {
-   "title": "UNICEF: Mehr als 200 Millionen Kinder brauchen 2027 Hilfe",
-   "summary": "Kriege, Konflikte und Klimawandel gefährden laut UNICEF das Leben von mehr als 200 Millionen Kindern und Jugendlichen. Das ist etwa jedes zwölfte Kind weltweit.",
+   "title": "ISS: Kühlsystem bei Außeneinsatz repariert",
+   "summary": "Die Astronauten Anil Menon und Joshua Kutryk haben beim dritten Außeneinsatz die Reparatur des ausgefallenen Kühlsystems der Raumstation abgeschlossen.",
    "sources": [
-    "Deutsche Welle",
+    "The Guardian",
+    "NPR",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/unicef-mehr-als-200-millionen-kinder-brauchen-2027-hilfe/a-80312452?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708334.html"
+     "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
     }
    ]
   },
   {
-   "title": "Gaza: Zahl der getöteten Palästinenser übersteigt laut Bericht 75.000",
-   "summary": "Laut Guardian wurden in Gaza mehr als 75.000 Palästinenser getötet. Zu den jüngsten Opfern gehört ein zehnjähriges Mädchen, das laut Al Jazeera durch israelische Schüsse starb.",
+   "title": "Sudan: Viele Tote in RSF-Gefängnis, UN alarmiert",
+   "summary": "In einem RSF-Gefängnis in Darfur starben laut einem Ärzteverband mindestens 69 Menschen in einer Woche. Die UN warnt zudem vor Opfern und Tausenden Flüchtenden durch Kämpfe nahe der Grenze zu Äthiopien.",
    "sources": [
-    "The Guardian",
-    "Al Jazeera"
+    "Al Jazeera",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "In Europa liegen die Börsen leicht im Plus: Der DAX steigt um 0,15 % und der Euro Stoxx 50 um 0,10 %, in Japan legt der Nikkei 225 um 1,35 % zu. In den USA geben der S&P 500 um 0,45 % und der Nasdaq um 0,76 % nach. Gold verliert 1,35 %, und der Euro fällt um 0,68 % auf 1,0626 US-Dollar.",
+ "markets_summary": "In Europa liegen die Börsen leicht im Plus: Der DAX gewinnt 0,15 Prozent, der Euro Stoxx 50 0,1 Prozent, während in den USA der S&P 500 um 0,34 Prozent und der Nasdaq um 0,61 Prozent nachgeben. Japans Nikkei 225 legt um 1,35 Prozent zu. Gold verbilligt sich um 1,4 Prozent auf 3.552,70 US-Dollar, der Euro verliert 0,65 Prozent auf 1,0629 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -142,13 +147,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7385.37,
-   "change_pct": -0.45
+   "value": 7393.4,
+   "change_pct": -0.34
   },
   {
    "name": "Nasdaq",
-   "value": 24898.93,
-   "change_pct": -0.76
+   "value": 24936.33,
+   "change_pct": -0.61
   },
   {
    "name": "Nikkei 225",
@@ -157,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3554.4,
-   "change_pct": -1.35
+   "value": 3552.7,
+   "change_pct": -1.4
   },
   {
    "name": "EUR/USD",
-   "value": 1.0626,
-   "change_pct": -0.68
+   "value": 1.0629,
+   "change_pct": -0.65
   }
  ]
 }
