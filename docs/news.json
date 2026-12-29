@@ -1,18 +1,17 @@
 {
- "updated": "2026-12-29T11:39:06+00:00",
+ "updated": "2026-12-29T13:52:33+00:00",
  "ai": true,
  "items": [
   {
    "title": "US-Luftangriffe auf Kuba lösen internationale Kritik aus",
-   "summary": "Die USA haben am Montag Ziele auf Kuba angegriffen. Havanna bricht die diplomatischen Beziehungen ab, EU und China kritisieren das Vorgehen. Der UN-Sicherheitsrat berät in einer Dringlichkeitssitzung.",
+   "summary": "Die USA haben eine Marineanlage in Havanna angegriffen. Russland und China beantragten eine Sitzung des UN-Sicherheitsrats, Großbritannien unterstützt den Einsatz nicht. In den USA wachsen Zweifel an Trumps Begründung.",
    "sources": [
     "Deutsche Welle",
-    "ZDFheute",
     "BBC World",
+    "Tagesschau",
     "The Guardian",
-    "France 24",
     "NPR",
-    "Tagesschau"
+    "France 24"
    ],
    "links": [
     {
@@ -20,38 +19,34 @@
      "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
-    },
-    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1708248.html"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261229-live-un-security-council-to-hold-emergency-meeting-on-us-strikes-on-cuba"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-is-the-us-attack-on-cuba-legal-trump-faces-mounting-questions"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote",
-   "summary": "Nach einer Explosion und dem Einsturz eines Mehrfamilienhauses suchen Rettungskräfte weiter nach Vermissten. Die Einsatzkräfte gehen inzwischen noch von sechs Vermissten aus.",
+   "title": "Hauseinsturz in Leverkusen: Rettungskräfte suchen nach Vermissten",
+   "summary": "Beim Einsturz eines Wohnhauses nach einer Explosion starben mindestens zwei Menschen. Sechs Personen werden noch vermisst, die Suche dauert an.",
    "sources": [
     "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "ZDFheute"
    ],
    "links": [
     {
@@ -59,36 +54,36 @@
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/hauseinsturz-in-leverkusen-mindestens-zwei-tote-mehrere-vermisste/a-80307028?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-vermisste-bergung-100.html"
     }
    ]
   },
   {
    "title": "Putin räumt Eindringen russischer Rakete nach Finnland ein",
-   "summary": "Ein russischer Marschflugkörper hatte vergangene Woche den finnischen Luftraum verletzt. Putin übernahm die Verantwortung und sprach von einem unbeabsichtigten Vorfall durch einen technischen Fehler.",
+   "summary": "Russlands Präsident Putin hat nach einem Telefonat mit Finnlands Präsident Stubb die Verletzung des Luftraums durch einen Marschflugkörper eingeräumt und sich entschuldigt. Als Ursache nannte er einen technischen Fehler.",
    "sources": [
-    "France 24",
     "BBC World",
-    "NPR",
+    "ZDFheute",
+    "France 24",
     "The Guardian"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/russland-finnland-rakete-putin-stubb-ukraine-krieg-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"
     },
     {
      "source": "The Guardian",
@@ -97,48 +92,58 @@
    ]
   },
   {
-   "title": "Gaza: 75.000 Tote laut Behörde, Sturm bedroht Zeltlager",
-   "summary": "Laut dem Gesundheitsministerium in Gaza sind im Krieg 75.000 Palästinenser getötet worden. Zudem warnt ein Notfallkomitee, 230.000 Familien seien durch Überflutungen gefährdet.",
+   "title": "Ukraine-Krieg: Tote in Saporischschja, neuer Gefangenenaustausch geplant",
+   "summary": "Bei russischen Angriffen auf Saporischschja starben drei Menschen. Kiew und Moskau wollen zudem jeweils 700 Gefangene austauschen.",
    "sources": [
-    "NPR",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/gaza-tents-flooded-as-officials-warn-storm-poses-extreme-danger?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Staat fördert ab 2027 das Aktiensparen für die Altersvorsorge",
-   "summary": "Ab Januar werden Wertpapiersparpläne staatlich gefördert. Das Aktiensparen soll als weitere Säule der Altersvorsorge die Riester-Rente ersetzen.",
-   "sources": [
+    "Al Jazeera",
+    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/russian-attacks-kill-three-in-ukraines-zaporizhzhia-before-prisoner-swap?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+    },
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/altersvorsortedepot-rente-aktienmarkt-100.html"
+     "url": "https://www.tagesschau.de/ausland/asien/russland-ukraine-gefangenenaustausch-108.html"
+    }
+   ]
+  },
+  {
+   "title": "Sudan: UN warnt vor Ausweitung des Konflikts an Äthiopiens Grenze",
+   "summary": "Die UN sind alarmiert über Berichte zu Opfern und Tausenden Fliehenden nahe der Grenze. Sudans Armee wirft Äthiopien vor, die RSF-Miliz zu unterstützen.",
+   "sources": [
+    "BBC World",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "In Europa zeigen sich die Börsen nahezu unverändert: Der DAX liegt bei -0,01 Prozent, der Euro Stoxx 50 bei 0,0 Prozent. In den USA geben der S&P 500 um 0,16 und der Nasdaq um 0,38 Prozent nach, während der Nikkei 225 um 1,35 Prozent zulegt. Gold notiert mit +0,06 Prozent kaum verändert, der Euro verliert zum US-Dollar 0,1 Prozent.",
+ "markets_summary": "Der Nikkei 225 legt deutlich um 1,35 Prozent zu, während der Nasdaq um 0,38 Prozent und der S&P 500 um 0,16 Prozent nachgeben. DAX (0,00 Prozent) und Euro Stoxx 50 (+0,01 Prozent) sind nahezu unverändert. Gold notiert mit +0,03 Prozent fast stabil bei 3604,10 US-Dollar, der Euro verliert 0,19 Prozent auf 1,0678 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26451.47,
-   "change_pct": -0.01
+   "value": 26455.33,
+   "change_pct": 0.0
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6290.92,
-   "change_pct": 0.0
+   "value": 6291.13,
+   "change_pct": 0.01
   },
   {
    "name": "S&P 500",
@@ -157,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3605.1,
-   "change_pct": 0.06
+   "value": 3604.1,
+   "change_pct": 0.03
   },
   {
    "name": "EUR/USD",
-   "value": 1.0688,
-   "change_pct": -0.1
+   "value": 1.0678,
+   "change_pct": -0.19
   }
  ]
 }
