@@ -1,23 +1,22 @@
 {
- "updated": "2026-12-29T06:18:10+00:00",
+ "updated": "2026-12-29T08:02:28+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba: Havanna bricht diplomatische Beziehungen ab",
-   "summary": "Die USA haben Militärziele in Havanna angegriffen, Trump schließt weitere Schläge nicht aus. Die Kritik ist international groß; der UN-Sicherheitsrat will in einer Dringlichkeitssitzung beraten.",
+   "title": "US-Luftangriff auf Kuba: Havanna bricht diplomatische Beziehungen ab",
+   "summary": "Die USA haben am Montag Militärziele in Havanna angegriffen; Trump schließt weitere Schläge nicht aus. Kuba will nicht kapitulieren, China, die EU und andere Staaten kritisieren den Angriff.",
    "sources": [
     "Deutsche Welle",
     "France 24",
     "The Guardian",
-    "Tagesschau",
-    "NPR",
     "ZDFheute",
+    "NPR",
     "BBC World"
    ],
    "links": [
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/us-angriffe-auf-kuba-was-bislang-bekannt-ist/a-80305829?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/kuba-bricht-nach-angriff-diplomatische-beziehungen-zu-usa-ab/a-80303578?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
@@ -25,19 +24,15 @@
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-us-angriff-kuba-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
+     "url": "https://www.theguardian.com/world/2026/dec/29/cuba-leader-no-surrender-us-trump-threatens-more-strikes"
     },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/liveblog-trump-usa-greifen-kuba-an-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba"
     },
     {
      "source": "BBC World",
@@ -46,8 +41,8 @@
    ]
   },
   {
-   "title": "Wohnhaus in Leverkusen eingestürzt: Mindestens zwei Tote",
-   "summary": "Nach dem Einsturz eines Wohnhauses suchen Rettungskräfte weiter nach mehreren Vermissten. Die Angaben zu deren Zahl gehen auseinander.",
+   "title": "Hauseinsturz in Leverkusen: Mindestens zwei Tote, Suche nach Vermissten",
+   "summary": "Nach dem Einsturz eines Wohnhauses in Leverkusen suchen Rettungskräfte weiter nach Überlebenden. Die Einsatzleitung geht inzwischen von sechs Vermissten aus.",
    "sources": [
     "Tagesschau",
     "ZDFheute",
@@ -74,61 +69,66 @@
    ]
   },
   {
-   "title": "Sudan: Tausende fliehen vor Kämpfen an der Grenze zu Äthiopien",
-   "summary": "Die UN zeigt sich alarmiert über Berichte zu Opfern und über grenzüberschreitende Angriffe der RSF-Miliz. Sie warnt vor verheerenden Folgen, falls die Kämpfe nicht enden.",
+   "title": "Putin räumt Eindringen eines russischen Marschflugkörpers nach Finnland ein",
+   "summary": "Nach einem Telefonat mit Finnlands Präsident Stubb sprach Putin von einem technischen Fehler. Die Rakete war vergangene Woche in den finnischen Luftraum gelangt.",
    "sources": [
-    "Al Jazeera",
-    "BBC World",
-    "France 24"
+    "NPR",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/thousands-flee-sudan-border-fighting-as-ethiopia-tensions-rise?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/29/g-s1-161471/russia-finland-missile"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261229-sudan-clashes-with-ethiopia-over-rsf-cross-border-attacks"
+     "url": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Iran-Krieg: Teheran attackiert USA verbal, Schiffe in Straße von Hormus getroffen",
-   "summary": "Außenminister Araghchi nennt die USA eine Bedrohung für den Weltfrieden. Teheran tut einen durchgesickerten US-Gesprächsvorschlag als Stimmungsmache vor einem weiteren Angriff ab.",
+   "title": "Gaza: Gesundheitsministerium meldet 75.000 Tote",
+   "summary": "Laut dem Gesundheitsministerium in Gaza hat die Zahl der getöteten Palästinenser 75.000 erreicht.",
    "sources": [
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/28/iran-dismisses-us-proposal-of-direct-talks"
-    }
-   ]
-  },
-  {
-   "title": "Russische Angriffe auf die Ukraine: Mindestens vier Tote",
-   "summary": "Die Angriffe führten nach offiziellen Angaben auch zu Stromausfällen in Kiew. Sie erfolgten im Vorfeld einer geplanten Feiertags-Waffenruhe.",
-   "sources": [
-    "France 24"
+    "France 24",
+    "NPR"
    ],
    "links": [
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261228-russian-strikes-ukraine-kill-at-least-4-cut-power-kyiv-ahead-planned-holiday-ceasefire"
+     "url": "https://www.france24.com/en/middle-east/20261229-death-toll-in-gaza-strip-reaches-75-000-health-ministry-says"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/29/nx-s1-6095016/palestinian-death-toll-gaza"
+    }
+   ]
+  },
+  {
+   "title": "Bangladesch wirft Indien Beteiligung an Hasinas Rückkehrversuch vor",
+   "summary": "Bangladesch hat die Einreise der gestürzten Ex-Regierungschefin Sheikh Hasina verhindert, der dort die Todesstrafe droht. Die Regierung äußert „große Sorge“ über eine mögliche Rolle indischer Behörden.",
+   "sources": [
+    "France 24",
+    "Deutsche Welle",
+    "BBC World"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/asia-pacific/20261229-bangladesh-accuses-indian-authorities-of-role-in-ousted-leader-hasina-s-return-bid"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/bangladesch-verhindert-einreise-von-ex-regierungschefin-hasina/a-80305291?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,57 Prozent, der Euro Stoxx 50 0,79 Prozent, während der S&P 500 um 0,16 und der Nasdaq um 0,38 Prozent nachgeben. Der Nikkei steigt um 1,06 Prozent; laut Al Jazeera legten die Märkte in Asien zu, weil Anleger die Folgen der US-Angriffe auf Kuba abschüttelten. Gold verteuert sich um 0,67 Prozent, der Euro verliert zum Dollar 0,27 Prozent.",
+ "markets_summary": "Die europäischen Börsen liegen im Plus: Der DAX steigt um 0,57 Prozent, der Euro Stoxx 50 um 0,79 Prozent, und der Nikkei gewinnt 1,35 Prozent, wobei Anleger in Asien laut Al Jazeera die US-Angriffe auf Kuba abschütteln. An der Wall Street geben S&P 500 (-0,16 Prozent) und Nasdaq (-0,38 Prozent) leicht nach. Gold verteuert sich um 0,72 Prozent, der Euro verliert zum Dollar 0,3 Prozent.",
  "markets": [
   {
    "name": "DAX",
@@ -152,18 +152,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60582.52,
-   "change_pct": 1.06
+   "value": 60755.81,
+   "change_pct": 1.35
   },
   {
    "name": "Gold (USD)",
-   "value": 3627.1,
-   "change_pct": 0.67
+   "value": 3629.0,
+   "change_pct": 0.72
   },
   {
    "name": "EUR/USD",
-   "value": 1.0669,
-   "change_pct": -0.27
+   "value": 1.0666,
+   "change_pct": -0.3
   }
  ]
 }
