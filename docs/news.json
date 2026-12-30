@@ -1,17 +1,16 @@
 {
- "updated": "2026-12-30T09:42:25+00:00",
+ "updated": "2026-12-30T11:34:41+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba stößt international auf scharfe Kritik",
-   "summary": "Nach den US-Luftschlägen verurteilten Mitglieder des UN-Sicherheitsrats, darunter Verbündete, das Vorgehen. Trump spricht von Gesprächen mit Kuba; Experten zweifeln an der Begründung der Angriffe.",
+   "title": "Nach US-Angriff auf Kuba: Kritik im UN-Sicherheitsrat, Trump spricht von Gesprächen",
+   "summary": "Mitglieder des Sicherheitsrats verurteilten die Luftschläge auf Havanna als Völkerrechtsbruch. Trump verteidigt sie und spricht von „extrem guten Gesprächen“ mit Kuba.",
    "sources": [
     "The Guardian",
-    "Deutsche Welle",
-    "BBC World",
     "France 24",
+    "BBC World",
+    "Deutsche Welle",
     "ZDFheute",
-    "NPR",
     "Tagesschau"
    ],
    "links": [
@@ -20,24 +19,20 @@
      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/usa-melden-gespräche-mit-kuba-nach-militärschlag/a-80318572?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/faktencheck-trump-kuba-drohnen-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
+     "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html"
     },
     {
      "source": "Tagesschau",
@@ -46,31 +41,31 @@
    ]
   },
   {
-   "title": "Russische Angriffe auf die Ukraine kurz vor Neujahrs-Waffenruhe",
-   "summary": "Wenige Stunden vor einer von den USA vermittelten 48-stündigen Waffenruhe trafen russische Raketen Kiew. Auch aus anderen Regionen werden Angriffe, Stromausfälle und Todesopfer gemeldet.",
+   "title": "Russische Angriffswelle auf die Ukraine kurz vor geplanter Waffenruhe",
+   "summary": "Nächtliche Angriffe unterbrachen in Kyjiw und weiteren Regionen die Strom- und Wasserversorgung. Nach russischen Angriffen sind zudem Bergleute unter Tage eingeschlossen.",
    "sources": [
-    "France 24",
     "Al Jazeera",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "France 24"
    ],
    "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
-    },
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Zahl der Toten steigt auf acht",
-   "summary": "Nach der Explosion in einem Mehrfamilienhaus wurde die letzte vermisste Person tot geborgen. Gegen einen 56-Jährigen wird ermittelt.",
+   "title": "Hauseinsturz in Leverkusen: Acht Tote, Ermittlungen gegen 56-Jährigen",
+   "summary": "Nach Explosion und Einsturz eines Mehrfamilienhauses ist die letzte vermisste Person tot geborgen worden. Gegen einen schwer verletzten 56-Jährigen wird ermittelt.",
    "sources": [
     "ZDFheute",
     "Tagesschau",
@@ -83,17 +78,17 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/hauseinsturz-leverkusen-ursache-100.html"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-letzter-vermisster-in-leverkusen-tot-geborgen/a-80318404?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Gaza: Regen und Überschwemmungen verschärfen Notlage der Vertriebenen",
-   "summary": "Laut UN verschlimmert starker Regen die Krise; an 16 Lagerstandorten sind mehr als 3.100 Menschen von Überflutungen betroffen. Es fehlt an Pumpen und Treibstoff.",
+   "title": "Gaza: Regen verschärft Krise, Zahl der getöteten Palästinenser über 75.000",
+   "summary": "Laut UN verschlimmert starker Regen die Lage; Überflutungen an 16 Vertriebenenstandorten treffen mehr als 3.100 Menschen. Die Zahl der Todesopfer steigt laut Guardian weiter.",
    "sources": [
     "Al Jazeera",
     "The Guardian"
@@ -110,35 +105,35 @@
    ]
   },
   {
-   "title": "Sprit dürfte zum Jahreswechsel deutlich teurer werden",
-   "summary": "Zum 1. Januar werden höhere Preise erwartet: Diesel und Benzin könnten um rund 20 Cent je Liter steigen. Hintergrund sind unter anderem das Ende des Tankrabatts und ein neuer Spritpreisdeckel.",
+   "title": "Google: Hacker kopierte Code von zwei Gemini-KI-Modellen",
+   "summary": "Ein unbekannter Angreifer hat sich laut Google Zugang verschafft und den Code von zwei KI-Modellen kopiert. Laut BBC geschah der Hack an Weihnachten.",
    "sources": [
-    "ZDFheute",
-    "Tagesschau"
+    "France 24",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708578.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,55 Prozent, der Euro Stoxx 50 0,42 Prozent, in Japan steht der Nikkei 0,50 Prozent höher. In den USA geben der S&P 500 um 0,34 Prozent und der Nasdaq um 0,61 Prozent nach. Der Euro verliert 0,59 Prozent auf 1,0613 US-Dollar, Gold ist mit minus 0,07 Prozent nahezu unverändert.",
+ "markets_summary": "In Europa liegen die Kurse im Plus: Der DAX gewinnt 0,3 Prozent auf 26.573,61 Punkte, der Euro Stoxx 50 0,23 Prozent, in Japan steigt der Nikkei um 0,5 Prozent. In den USA geben der S&P 500 um 0,34 Prozent und die Nasdaq um 0,61 Prozent nach. Gold verliert 0,3 Prozent, der Euro fällt gegenüber dem Dollar um 0,61 Prozent auf 1,0611.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26638.21,
-   "change_pct": 0.55
+   "value": 26573.61,
+   "change_pct": 0.3
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6323.07,
-   "change_pct": 0.42
+   "value": 6311.22,
+   "change_pct": 0.23
   },
   {
    "name": "S&P 500",
@@ -157,13 +152,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3561.8,
-   "change_pct": -0.07
+   "value": 3553.5,
+   "change_pct": -0.3
   },
   {
    "name": "EUR/USD",
-   "value": 1.0613,
-   "change_pct": -0.59
+   "value": 1.0611,
+   "change_pct": -0.61
   }
  ]
 }
