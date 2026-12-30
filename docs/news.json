@@ -1,19 +1,18 @@
 {
- "updated": "2026-12-30T07:58:16+00:00",
+ "updated": "2026-12-30T09:42:25+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Luftschläge auf Kuba stoßen im UN-Sicherheitsrat auf breite Kritik",
-   "summary": "Nach den US-Angriffen auf Havanna verurteilten auch Verbündete im Sicherheitsrat das Vorgehen. Trump spricht von sehr guten Gesprächen mit Kuba, Havanna bestreitet, dass es Gespräche gibt.",
+   "title": "US-Angriff auf Kuba stößt international auf scharfe Kritik",
+   "summary": "Nach den US-Luftschlägen verurteilten Mitglieder des UN-Sicherheitsrats, darunter Verbündete, das Vorgehen. Trump spricht von Gesprächen mit Kuba; Experten zweifeln an der Begründung der Angriffe.",
    "sources": [
     "The Guardian",
-    "Al Jazeera",
+    "Deutsche Welle",
     "BBC World",
-    "Tagesschau",
     "France 24",
-    "NPR",
     "ZDFheute",
-    "Deutsche Welle"
+    "NPR",
+    "Tagesschau"
    ],
    "links": [
     {
@@ -21,41 +20,61 @@
      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/usa-melden-gespräche-mit-kuba-nach-militärschlag/a-80318572?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708514.html"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
+     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/faktencheck-trump-kuba-drohnen-100.html"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/29/nx-s1-6094504/un-condemns-u-s-strikes-while-miami-cheers"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
     }
    ]
   },
   {
-   "title": "Leverkusen: Acht Tote nach Explosion in Mehrfamilienhaus",
-   "summary": "Nach der Explosion und dem Einsturz eines Wohnhauses ist die letzte vermisste Person tot geborgen worden. Damit kamen acht Menschen ums Leben.",
+   "title": "Russische Angriffe auf die Ukraine kurz vor Neujahrs-Waffenruhe",
+   "summary": "Wenige Stunden vor einer von den USA vermittelten 48-stündigen Waffenruhe trafen russische Raketen Kiew. Auch aus anderen Regionen werden Angriffe, Stromausfälle und Todesopfer gemeldet.",
+   "sources": [
+    "France 24",
+    "Al Jazeera",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Hauseinsturz in Leverkusen: Zahl der Toten steigt auf acht",
+   "summary": "Nach der Explosion in einem Mehrfamilienhaus wurde die letzte vermisste Person tot geborgen. Gegen einen 56-Jährigen wird ermittelt.",
    "sources": [
     "ZDFheute",
-    "Tagesschau"
+    "Tagesschau",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -65,48 +84,34 @@
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
-    }
-   ]
-  },
-  {
-   "title": "Russische Angriffe auf Kiew und Saporischschja",
-   "summary": "Wenige Stunden vor einer von den USA vermittelten 48-stündigen Neujahrs-Waffenruhe trafen russische Raketen Kiew. Bei einer Attacke auf Saporischschja gab es drei Tote.",
-   "sources": [
-    "France 24",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/news-kompakt-letzter-vermisster-in-leverkusen-tot-geborgen/a-80318404?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Google: Hacker haben Code von KI-Modellen gestohlen",
-   "summary": "Nach Angaben von Google haben Angreifer bei einem Hack an Weihnachten Code der Gemini-KI-Modelle entwendet. Die Mitteilung löste Forderungen nach mehr Klarheit über den Vorfall aus.",
+   "title": "Gaza: Regen und Überschwemmungen verschärfen Notlage der Vertriebenen",
+   "summary": "Laut UN verschlimmert starker Regen die Krise; an 16 Lagerstandorten sind mehr als 3.100 Menschen von Überflutungen betroffen. Es fehlt an Pumpen und Treibstoff.",
    "sources": [
-    "BBC World",
-    "Al Jazeera"
+    "Al Jazeera",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
     }
    ]
   },
   {
-   "title": "Sprit dürfte nach Silvester deutlich teurer werden",
-   "summary": "Zum Jahreswechsel endet der Tankrabatt, zugleich geht es um einen neuen Spritpreisdeckel. Diesel und Benzin könnten ab 2027 rund 20 Cent je Liter mehr kosten.",
+   "title": "Sprit dürfte zum Jahreswechsel deutlich teurer werden",
+   "summary": "Zum 1. Januar werden höhere Preise erwartet: Diesel und Benzin könnten um rund 20 Cent je Liter steigen. Hintergrund sind unter anderem das Ende des Tankrabatts und ein neuer Spritpreisdeckel.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -118,22 +123,22 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
+     "url": "https://www.tagesschau.de/video/video-1708578.html"
     }
    ]
   }
  ],
- "markets_summary": "In Europa liegen die Börsen leicht im Plus: Der DAX steigt um 0,15 Prozent, der Euro Stoxx 50 um 0,1 Prozent, in Japan gewinnt der Nikkei 0,5 Prozent. In den USA steht der S&P 500 mit 0,34 Prozent und die Nasdaq mit 0,61 Prozent im Minus. Gold legt um 0,16 Prozent zu, der Euro gibt gegenüber dem Dollar um 0,43 Prozent auf 1,063 nach.",
+ "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,55 Prozent, der Euro Stoxx 50 0,42 Prozent, in Japan steht der Nikkei 0,50 Prozent höher. In den USA geben der S&P 500 um 0,34 Prozent und der Nasdaq um 0,61 Prozent nach. Der Euro verliert 0,59 Prozent auf 1,0613 US-Dollar, Gold ist mit minus 0,07 Prozent nahezu unverändert.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26493.64,
-   "change_pct": 0.15
+   "value": 26638.21,
+   "change_pct": 0.55
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6296.88,
-   "change_pct": 0.1
+   "value": 6323.07,
+   "change_pct": 0.42
   },
   {
    "name": "S&P 500",
@@ -152,13 +157,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3569.8,
-   "change_pct": 0.16
+   "value": 3561.8,
+   "change_pct": -0.07
   },
   {
    "name": "EUR/USD",
-   "value": 1.063,
-   "change_pct": -0.43
+   "value": 1.0613,
+   "change_pct": -0.59
   }
  ]
 }
