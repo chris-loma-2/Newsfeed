@@ -1,39 +1,31 @@
 {
- "updated": "2026-12-30T17:35:23+00:00",
+ "updated": "2026-12-30T19:43:07+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nach US-Angriff auf Kuba wächst die Kritik",
-   "summary": "Kubas Präsident weist die US-Vorwürfe einer Drohnenbedrohung zurück. Deutschland sieht für den Angriff keine Grundlage im Völkerrecht, die Schweiz bietet Verhandlungen an.",
+   "title": "Nach US-Angriff auf Kuba: Havanna zeigt sich kämpferisch, Kritik wächst",
+   "summary": "Die USA begründen den Angriff in Havanna mit iranischen Drohnen, Präsident Díaz-Canel nennt das lächerlich. Trump wirbt bei Staaten Lateinamerikas um Unterstützung, die Schweiz bietet Vermittlung an.",
    "sources": [
-    "Al Jazeera",
     "The Guardian",
-    "Deutsche Welle",
     "BBC World",
-    "France 24",
+    "Al Jazeera",
     "NPR",
-    "Tagesschau"
+    "Tagesschau",
+    "France 24",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/cuban-president-says-us-claims-of-drone-threat-completely-ridiculous?traffic_source=rss"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows?traffic_source=rss"
     },
     {
      "source": "NPR",
@@ -41,55 +33,59 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708754.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-overturns-obama-s-openings-to-iran-and-cuba"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Ukraine: Schwere russische Angriffe vor Neujahrs-Waffenruhe",
-   "summary": "Russland überzog die Ukraine kurz vor der vereinbarten Feuerpause mit massiven Angriffen. Zugleich tauschten beide Seiten in Belarus je 350 Kriegsgefangene aus.",
+   "title": "Schwere Angriffe vor Neujahrs-Waffenruhe zwischen Russland und der Ukraine",
+   "summary": "Vor der zweitägigen Waffenruhe zum Jahreswechsel überzog Russland die Ukraine mit massiven Angriffen, auch die Ukraine schlug zu. Zugleich läuft der größte Gefangenenaustausch seit Kriegsbeginn.",
    "sources": [
-    "Deutsche Welle",
-    "France 24",
     "BBC World",
+    "France 24",
+    "Deutsche Welle",
     "The Guardian",
-    "Al Jazeera",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261230-russia-and-ukraine-swap-350-pows-each-ahead-brief-new-year-ceasefire"
+     "url": "https://www.france24.com/en/video/20261230-largest-russia-ukraine-pow-swap-since-start-of-war-enters-final-stage"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-russia-strikes-kyiv-kindergarten-ceasefire?traffic_source=rss"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708756.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708912.html"
     }
    ]
   },
   {
-   "title": "Leverkusen: Acht Tote nach Hauseinsturz, Haftbefehl wegen Mordes",
-   "summary": "Alle acht Vermissten wurden tot aus den Trümmern geborgen. Gegen einen 56-jährigen Bewohner erging Haftbefehl wegen des dringenden Verdachts auf achtfachen Mord.",
+   "title": "Hauseinsturz in Leverkusen: Haftbefehl wegen achtfachen Mordverdachts",
+   "summary": "Aus den Trümmern des Mehrfamilienhauses wurden acht Tote geborgen. Gegen einen 56-jährigen Bewohner erging Haftbefehl wegen dringenden Verdachts des achtfachen Mordes.",
    "sources": [
     "Tagesschau",
     "Deutsche Welle",
-    "ZDFheute"
+    "ZDFheute",
+    "France 24"
    ],
    "links": [
     {
@@ -103,12 +99,16 @@
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
     }
    ]
   },
   {
-   "title": "Ansturm auf Tankstellen vor Ende des Tankrabatts",
-   "summary": "Vor dem Auslaufen des Tankrabatts zum Jahreswechsel ist der Andrang an den Tankstellen groß. Branchenverbände erwarten ab Neujahr höhere Spritpreise.",
+   "title": "Ende des Tankrabatts: Großer Andrang an den Tankstellen",
+   "summary": "Vor dem Auslaufen des Tankrabatts zum Jahreswechsel bilden sich lange Schlangen an den Tankstellen. Branchenverbände erwarten ab Neujahr steigende Spritpreise.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -120,35 +120,35 @@
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1708768.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html"
     }
    ]
   },
   {
-   "title": "El Niño: Globale Temperaturen steigen, Sturm trifft Kalifornien",
-   "summary": "Ein rekordstarker El Niño geht mit Überschwemmungen und Dürren rund um den Pazifik einher. In Kalifornien setzte ein Wintersturm das Vorfeld des Flughafens San Francisco unter Wasser.",
+   "title": "Jugendschutz: Snapchat-Betreiber zahlt in US-Vergleich bis zu 500 Millionen Dollar",
+   "summary": "Snap legt einen Streit um den Schutz junger Nutzer bei. Das Unternehmen will zudem neue Schutzfunktionen einführen, darunter tägliche Zeitlimits für Jugendliche in einigen US-Bundesstaaten.",
    "sources": [
-    "The Guardian",
-    "France 24",
-    "BBC World"
+    "BBC World",
+    "Al Jazeera",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html"
     }
    ]
   }
  ],
- "markets_summary": "In Europa legte der DAX um 0,35 Prozent und der Euro Stoxx 50 um 0,23 Prozent zu, in Japan gewann der Nikkei 225 0,5 Prozent. In den USA gaben der S&P 500 um 0,65 Prozent und der Nasdaq um 0,69 Prozent nach, der Euro verlor zum Dollar 0,69 Prozent auf 1,0602. Das Börsenjahr 2026 schloss der DAX mit einem Plus von 8,5 Prozent ab.",
+ "markets_summary": "Die US-Börsen stehen im Minus: Der S&P 500 verliert 1,21 Prozent, der Nasdaq 1,43 Prozent. Dagegen legen der DAX um 0,35 Prozent, der Euro Stoxx 50 um 0,23 Prozent und der Nikkei 225 um 0,50 Prozent zu. Der Euro gibt zum Dollar um 0,67 Prozent auf 1,0604 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -162,13 +162,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7345.5,
-   "change_pct": -0.65
+   "value": 7303.84,
+   "change_pct": -1.21
   },
   {
    "name": "Nasdaq",
-   "value": 24764.13,
-   "change_pct": -0.69
+   "value": 24580.98,
+   "change_pct": -1.43
   },
   {
    "name": "Nikkei 225",
@@ -177,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0602,
-   "change_pct": -0.69
+   "value": 1.0604,
+   "change_pct": -0.67
   }
  ]
 }
