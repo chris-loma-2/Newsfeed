@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-30T11:34:41+00:00",
+ "updated": "2026-12-30T13:50:49+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nach US-Angriff auf Kuba: Kritik im UN-Sicherheitsrat, Trump spricht von Gesprächen",
-   "summary": "Mitglieder des Sicherheitsrats verurteilten die Luftschläge auf Havanna als Völkerrechtsbruch. Trump verteidigt sie und spricht von „extrem guten Gesprächen“ mit Kuba.",
+   "title": "US-Angriff auf Kuba stößt international auf Kritik",
+   "summary": "Die Bundesregierung sieht den Angriff nicht im Einklang mit dem Völkerrecht, auch im UN-Sicherheitsrat gab es Verurteilungen. Trump verteidigt den Schlag und spricht von \"extrem guten\" Gesprächen mit Kuba.",
    "sources": [
+    "Tagesschau",
     "The Guardian",
     "France 24",
-    "BBC World",
     "Deutsche Welle",
     "ZDFheute",
-    "Tagesschau"
+    "BBC World"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
+    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261230-live-trump-says-washington-is-having-extremely-good-talks-with-cuba"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.france24.com/en/video/20261230-trump-hails-extremely-good-talks-with-cuba-at-mar-a-lago-dinner"
     },
     {
      "source": "Deutsche Welle",
@@ -35,105 +35,115 @@
      "url": "https://www.zdfheute.de/politik/ausland/usa-kuba-rubio-verhandlungen-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-102.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Russische Angriffswelle auf die Ukraine kurz vor geplanter Waffenruhe",
-   "summary": "Nächtliche Angriffe unterbrachen in Kyjiw und weiteren Regionen die Strom- und Wasserversorgung. Nach russischen Angriffen sind zudem Bergleute unter Tage eingeschlossen.",
+   "title": "Leverkusen: Acht Tote nach Hauseinsturz, Verdacht auf Absicht",
+   "summary": "Alle Vermissten wurden tot geborgen. Laut Al Jazeera vermutet die Polizei eine absichtlich herbeigeführte Explosion; ein 56-jähriger Verdächtiger ist schwer verletzt.",
    "sources": [
+    "Tagesschau",
     "Al Jazeera",
+    "BBC World",
     "Deutsche Welle",
-    "France 24"
+    "ZDFheute"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/2026/12/30/german-police-suspect-leverkusen-explosion-that-killed-eight-was-deliberate?traffic_source=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"
-    }
-   ]
-  },
-  {
-   "title": "Hauseinsturz in Leverkusen: Acht Tote, Ermittlungen gegen 56-Jährigen",
-   "summary": "Nach Explosion und Einsturz eines Mehrfamilienhauses ist die letzte vermisste Person tot geborgen worden. Gegen einen schwer verletzten 56-Jährigen wird ermittelt.",
-   "sources": [
-    "ZDFheute",
-    "Tagesschau",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/hauseinsturz-leverkusen-ursache-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Gaza: Regen verschärft Krise, Zahl der getöteten Palästinenser über 75.000",
-   "summary": "Laut UN verschlimmert starker Regen die Lage; Überflutungen an 16 Vertriebenenstandorten treffen mehr als 3.100 Menschen. Die Zahl der Todesopfer steigt laut Guardian weiter.",
-   "sources": [
-    "Al Jazeera",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
     }
    ]
   },
   {
-   "title": "Google: Hacker kopierte Code von zwei Gemini-KI-Modellen",
-   "summary": "Ein unbekannter Angreifer hat sich laut Google Zugang verschafft und den Code von zwei KI-Modellen kopiert. Laut BBC geschah der Hack an Weihnachten.",
+   "title": "Ukraine: Massive russische Angriffe kurz vor der Waffenruhe",
+   "summary": "Wenige Stunden vor der geplanten Feuerpause zum Jahreswechsel griff Russland mit Raketen und Drohnen an. In mehreren Regionen fiel der Strom aus.",
    "sources": [
+    "The Guardian",
     "France 24",
+    "Tagesschau",
+    "Deutsche Welle",
     "BBC World"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/technology/20261230-hacker-copied-code-for-two-gemini-ai-models-google-says"
+     "url": "https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Verdacht auf von Russland beauftragten Brandanschlag",
+   "summary": "Die Bundesanwaltschaft ermittelt wegen Terrorverdachts: Zwei Letten sollen einen Brandanschlag auf ein Ingenieurbüro in Baden-Württemberg im Auftrag Russlands geplant haben.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/letten-sabotageverdacht-bundesanwaltschaft-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Sprit dürfte ab Neujahr deutlich teurer werden",
+   "summary": "Vor dem Jahreswechsel herrscht großer Andrang an den Tankstellen. Branchenverbände erwarten ab Neujahr höhere Preise; im Raum stehen rund 20 Cent mehr pro Liter.",
+   "sources": [
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
     }
    ]
   }
  ],
- "markets_summary": "In Europa liegen die Kurse im Plus: Der DAX gewinnt 0,3 Prozent auf 26.573,61 Punkte, der Euro Stoxx 50 0,23 Prozent, in Japan steigt der Nikkei um 0,5 Prozent. In den USA geben der S&P 500 um 0,34 Prozent und die Nasdaq um 0,61 Prozent nach. Gold verliert 0,3 Prozent, der Euro fällt gegenüber dem Dollar um 0,61 Prozent auf 1,0611.",
+ "markets_summary": "In Europa liegen die Börsen im Plus: Der DAX steigt um 0,35 Prozent, der Euro Stoxx 50 um 0,26 Prozent, in Japan gewinnt der Nikkei 0,5 Prozent. In den USA geben der S&P 500 um 0,34 Prozent und der Nasdaq um 0,61 Prozent nach. Gold verliert 0,73 Prozent, der Euro fällt gegenüber dem Dollar um 0,57 Prozent.",
  "markets": [
   {
    "name": "DAX",
-   "value": 26573.61,
-   "change_pct": 0.3
+   "value": 26585.06,
+   "change_pct": 0.35
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6311.22,
-   "change_pct": 0.23
+   "value": 6313.31,
+   "change_pct": 0.26
   },
   {
    "name": "S&P 500",
@@ -152,13 +162,13 @@
   },
   {
    "name": "Gold (USD)",
-   "value": 3553.5,
-   "change_pct": -0.3
+   "value": 3538.1,
+   "change_pct": -0.73
   },
   {
    "name": "EUR/USD",
-   "value": 1.0611,
-   "change_pct": -0.61
+   "value": 1.0615,
+   "change_pct": -0.57
   }
  ]
 }
