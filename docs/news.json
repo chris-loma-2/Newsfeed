@@ -1,58 +1,94 @@
 {
- "updated": "2026-12-29T21:31:32+00:00",
+ "updated": "2026-12-30T05:44:41+00:00",
  "ai": true,
  "items": [
   {
    "title": "US-Angriff auf Kuba: Scharfe Kritik im UN-Sicherheitsrat",
-   "summary": "Nach den US-Luftschlägen auf Havanna wirft UN-Generalsekretär Guterres den USA Völkerrechtsbruch vor. Washington verweist auf eine Bedrohung durch Kubas Waffen, Experten zweifeln an den Angaben.",
+   "summary": "Im Sicherheitsrat verurteilten auch Verbündete den US-Luftangriff auf Havanna, Guterres sieht einen Völkerrechtsbruch. Trump spricht von Gesprächen Rubios mit Kubas Führung, Kuba dementiert.",
    "sources": [
-    "ZDFheute",
     "The Guardian",
-    "BBC World",
+    "ZDFheute",
     "Al Jazeera",
-    "NPR",
-    "Deutsche Welle",
+    "Tagesschau",
     "France 24",
-    "Tagesschau"
+    "Deutsche Welle",
+    "BBC World"
    ],
    "links": [
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
-    },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriffe-havanna-trump-rubio-100.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/us-strikes-cuba-live-trump-says-rubio-in-talks-with-cuban-leaders?traffic_source=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095061/un-security-council-emergency-meeting-trump-cuba-attack"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/un-sicherheitsrat-usa-kuba-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/americas/20261229-cuba-warns-un-security-council-that-us-strikes-threaten-regional-security"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/trump-nach-us-militärschlag-gegen-kuba-unter-druck/a-80311906?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20261229-direct-threat-or-pretext-do-us-claims-cuban-drone-arsenal-hold-up"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/newsticker/liveblog-usa-angriff-kuba-100.html"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Leverkusen: Ermittlungen nach Explosion in Wohnhaus",
-   "summary": "Nach der Explosion und dem Einsturz eines Mehrfamilienhauses ermittelt die Staatsanwaltschaft gegen einen 56-jährigen Bewohner. Er steht im Verdacht, die Explosion verursacht zu haben.",
+   "title": "Leverkusen: Sieben Tote nach Explosion in Mehrfamilienhaus",
+   "summary": "Aus den Trümmern des eingestürzten Hauses wurden inzwischen sieben Tote geborgen. Die Staatsanwaltschaft ermittelt gegen einen 56-jährigen Bewohner.",
+   "sources": [
+    "Tagesschau",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+    }
+   ]
+  },
+  {
+   "title": "Ukraine: Russische Angriffe vor der Neujahrs-Feuerpause",
+   "summary": "Russland beschoss Kiew wenige Stunden vor einer von den USA vermittelten 48-stündigen Feuerpause. In Saporischschja wurden bei einem Angriff drei Menschen getötet.",
+   "sources": [
+    "France 24",
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261230-russian-missile-attack-hits-kyiv-hours-before-new-year-ceasefire"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriff-waffenruhe-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/ukraine-drei-tote-bei-russischer-attacke-auf-saporischschja/a-80312894?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Diesel und Benzin dürften zum Jahreswechsel deutlich teurer werden",
+   "summary": "Mit dem Ende des Tankrabatts könnten die Spritpreise ab 2027 um rund 20 Cent pro Liter steigen. Der Tankstellenverband rät, vorher noch vollzutanken.",
    "sources": [
     "ZDFheute",
     "Tagesschau"
@@ -60,80 +96,29 @@
    "links": [
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+     "url": "https://www.zdfheute.de/wirtschaft/tankrabatt-spritpreisdeckel-benzin-diesel-kosten-kritik-100.html"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/regional/nordrheinwestfalen/wdr-nach-explosionsgeraeuschen-mehrfamilienhaus-in-leverkusen-teilweise-eingestuerzt-100.html"
+     "url": "https://www.tagesschau.de/wirtschaft/energie/spritpreise-jahreswechsel-100.html"
     }
    ]
   },
   {
-   "title": "Russische Rakete über Finnland: Putin entschuldigt sich",
-   "summary": "Putin hat sich laut Finnlands Präsident Stubb für eine russische Rakete entschuldigt und eine Fehlfunktion verantwortlich gemacht. Polens Premier Tusk warnt, Moskau wolle die NATO mit Luftraumverletzungen spalten.",
+   "title": "Iran-Krieg: Teheran meldet zwei brennende Tanker",
+   "summary": "Nach Angaben aus Teheran stehen zwei Tanker in Flammen. Zugleich übt Iran scharfe Kritik an Südkoreas Hormus-Mission.",
    "sources": [
-    "BBC World",
-    "The Guardian",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261229-poland-tusk-warns-russian-attempts-divide-nato-airspace-violations"
-    }
-   ]
-  },
-  {
-   "title": "ISS: Kühlsystem bei Außeneinsatz repariert",
-   "summary": "Die Astronauten Anil Menon und Joshua Kutryk haben beim dritten Außeneinsatz die Reparatur des ausgefallenen Kühlsystems der Raumstation abgeschlossen.",
-   "sources": [
-    "The Guardian",
-    "NPR",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/raumfahrt-iss-reparatur-104.html"
-    }
-   ]
-  },
-  {
-   "title": "Sudan: Viele Tote in RSF-Gefängnis, UN alarmiert",
-   "summary": "In einem RSF-Gefängnis in Darfur starben laut einem Ärzteverband mindestens 69 Menschen in einer Woche. Die UN warnt zudem vor Opfern und Tausenden Flüchtenden durch Kämpfe nahe der Grenze zu Äthiopien.",
-   "sources": [
-    "Al Jazeera",
-    "BBC World"
+    "Al Jazeera"
    ],
    "links": [
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/30/iran-war-live-trump-says-tehran-desperate-for-deal-yemen-fighting-rages?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "In Europa liegen die Börsen leicht im Plus: Der DAX gewinnt 0,15 Prozent, der Euro Stoxx 50 0,1 Prozent, während in den USA der S&P 500 um 0,34 Prozent und der Nasdaq um 0,61 Prozent nachgeben. Japans Nikkei 225 legt um 1,35 Prozent zu. Gold verbilligt sich um 1,4 Prozent auf 3.552,70 US-Dollar, der Euro verliert 0,65 Prozent auf 1,0629 US-Dollar.",
+ "markets_summary": "In Europa liegen DAX (+0,15 %) und Euro Stoxx 50 (+0,10 %) leicht im Plus, der Nikkei gewinnt 0,42 %. In den USA geben S&P 500 (-0,34 %) und Nasdaq (-0,61 %) nach. Gold steigt um 0,34 %, der Euro fällt um 0,44 % auf 1,0629 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -157,18 +142,18 @@
   },
   {
    "name": "Nikkei 225",
-   "value": 60755.81,
-   "change_pct": 1.35
+   "value": 61012.2,
+   "change_pct": 0.42
   },
   {
    "name": "Gold (USD)",
-   "value": 3552.7,
-   "change_pct": -1.4
+   "value": 3576.4,
+   "change_pct": 0.34
   },
   {
    "name": "EUR/USD",
    "value": 1.0629,
-   "change_pct": -0.65
+   "change_pct": -0.44
   }
  ]
 }
