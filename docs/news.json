@@ -1,50 +1,62 @@
 {
- "updated": "2026-12-31T19:37:00+00:00",
+ "updated": "2026-12-31T21:28:49+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Lawine in Kaschmir: Offenbar Dutzende Tote",
-   "summary": "Eine Lawine hat im indisch kontrollierten Teil Kaschmirs ein abgelegenes Dorf verschüttet. Laut einem indischen Minister starben mindestens 65 Menschen; Anwohner fordern schnellere Rettungsarbeiten.",
+   "title": "Kuba nach US-Angriff: Dissident im Hausarrest, Kritik an Trump wächst",
+   "summary": "Kuba fordert einen „respektvollen“ Dialog und stationiert Flugabwehr in Havanna. US-Geheimdiensteinschätzungen widersprechen offenbar Trumps Begründung für die Angriffe.",
    "sources": [
-    "NPR",
-    "BBC World",
     "France 24",
-    "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
+    "Al Jazeera",
+    "The Guardian",
+    "Deutsche Welle",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+     "url": "https://www.france24.com/en/americas/20261231-cuba-calls-for-respectful-dialogue-with-us-deploys-anti-aircraft-guns-in-havana"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine: Waffenruhe zum Jahreswechsel und Gefangenenaustausch",
-   "summary": "Während einer 48-stündigen Feuerpause tauschten beide Seiten 700 Gefangene über zwei Tage aus. Sie werfen sich Verstöße vor; in Charkiw wurde laut Bürgermeister ein Teenager durch eine Drohne getötet.",
+   "title": "Iran warnt die USA, Ölpreis springt um mehr als 6 Prozent",
+   "summary": "Trump erwägt Berichten zufolge, größere Kampfhandlungen gegen Iran wieder aufzunehmen. Teheran erklärt, man sei „locked and loaded“, also schussbereit.",
    "sources": [
-    "Al Jazeera",
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    }
+   ]
+  },
+  {
+   "title": "Zweitägige Waffenruhe und Gefangenenaustausch zwischen Russland und Ukraine",
+   "summary": "Die 48-stündige Feuerpause hält offenbar weitgehend, beide Seiten melden jedoch Verstöße. Zudem tauschten sie Hunderte weitere Gefangene aus.",
+   "sources": [
     "BBC World",
     "NPR",
     "Deutsche Welle",
@@ -52,10 +64,6 @@
     "The Guardian"
    ],
    "links": [
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
-    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
@@ -79,59 +87,51 @@
    ]
   },
   {
-   "title": "Kuba nach US-Luftangriff: Kritik an Trumps Begründung",
-   "summary": "Nach dem US-Angriff in Havanna wächst in den USA der Widerstand. Einschätzungen der US-Geheimdienste widersprechen offenbar Trumps Begründung. Kuba ließ einen festgenommenen Dissidenten in den Hausarrest.",
+   "title": "Lawine in Kaschmir: Laut Minister mindestens 65 Tote",
+   "summary": "Im indisch kontrollierten Gurez-Tal wurde ein abgelegenes Dorf verschüttet, die Rettungsarbeiten dauern an. Anwohner protestierten für eine schnellere Hilfe.",
    "sources": [
+    "NPR",
+    "Tagesschau",
     "France 24",
-    "Deutsche Welle",
-    "The Guardian",
     "BBC World",
-    "Al Jazeera"
+    "ZDFheute",
+    "Al Jazeera",
+    "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Iran-Konflikt: Trump erwägt laut Berichten neue Angriffe, Ölpreis springt",
-   "summary": "Trump soll mit Sicherheitsberatern über eine Wiederaufnahme größerer Kampfhandlungen gesprochen haben. Iran warnt, man sei \"locked and loaded\", also schussbereit. Der Ölpreis stieg um mehr als 6 Prozent.",
-   "sources": [
-    "BBC World",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
    "title": "USA verbieten Import chinesischer Autos, Peking protestiert",
-   "summary": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt, und zwar mit Blick auf nationale Sicherheit und Arbeitsplätze. China erklärt seine entschiedene Ablehnung.",
+   "summary": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt, mit Verweis auf nationale Sicherheit und Jobs. China lehnt das Verbot entschieden ab.",
    "sources": [
     "BBC World",
     "Deutsche Welle",
@@ -158,7 +158,7 @@
    ]
   }
  ],
- "markets_summary": "Die US-Börsen stehen deutlich im Minus: Der S&P 500 verliert 1,22 Prozent, der Nasdaq 1,37 Prozent. Uneinheitlich zeigen sich der DAX (+0,35 Prozent), der Euro Stoxx 50 (-0,17 Prozent) und der Nikkei 225 (+0,50 Prozent). Der Euro gibt zum Dollar um 0,77 Prozent auf 1,0547 nach.",
+ "markets_summary": "Die US-Börsen liegen im Minus: Der S&P 500 verliert 0,90 Prozent und der Nasdaq 0,96 Prozent. In Europa gewinnt der DAX 0,35 Prozent, während der Euro Stoxx 50 um 0,17 Prozent nachgibt; der Nikkei 225 legt 0,50 Prozent zu. Der Euro fällt um 0,82 Prozent auf 1,0542 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -172,13 +172,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7242.35,
-   "change_pct": -1.22
+   "value": 7265.61,
+   "change_pct": -0.9
   },
   {
    "name": "Nasdaq",
-   "value": 24390.98,
-   "change_pct": -1.37
+   "value": 24493.17,
+   "change_pct": -0.96
   },
   {
    "name": "Nikkei 225",
@@ -187,8 +187,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0547,
-   "change_pct": -0.77
+   "value": 1.0542,
+   "change_pct": -0.82
   }
  ]
 }
