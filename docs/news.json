@@ -1,43 +1,10 @@
 {
- "updated": "2026-12-31T15:39:47+00:00",
+ "updated": "2026-12-31T17:37:59+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba: Geheimdienste widersprechen Trumps Begründung",
-   "summary": "Laut Berichten stützen US-Geheimdiensterkenntnisse Trumps Begründung für die Luftschläge vom Montag nicht. Havanna hat die diplomatischen Beziehungen zu Washington abgebrochen.",
-   "sources": [
-    "France 24",
-    "Tagesschau",
-    "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Iran warnt USA nach Berichten über mögliche neue Großangriffe",
-   "summary": "Trump erwägt Berichten zufolge, größere Kampfhandlungen wieder aufzunehmen. Teheran erklärt, man sei „locked and loaded“. Die Ölpreise sprangen um mehr als 6 Prozent.",
+   "title": "Iran warnt USA nach Berichten über mögliche neue Angriffe",
+   "summary": "Laut Berichten erwägt Trump neue große Angriffe auf den Iran. Teheran sieht sich nach eigenen Worten „geladen und entsichert“. Der Ölpreis sprang um mehr als 6 Prozent.",
    "sources": [
     "BBC World",
     "The Guardian",
@@ -59,18 +26,27 @@
    ]
   },
   {
-   "title": "Zweitägige Waffenruhe zwischen Russland und der Ukraine in Kraft",
-   "summary": "Zum Jahreswechsel gilt eine 48-stündige Feuerpause, beide Seiten tauschen weitere Gefangene aus. Laut Bürgermeister wurde in Charkiw dennoch ein Teenager durch eine russische Drohne getötet.",
+   "title": "Russland und Ukraine tauschen während Waffenruhe Gefangene aus",
+   "summary": "Während der 48-stündigen Feuerpause kamen 700 Gefangene frei. Beide Seiten werfen sich Verstöße vor, die Bemühungen um ein Kriegsende stocken.",
    "sources": [
+    "Al Jazeera",
     "BBC World",
+    "Tagesschau",
     "NPR",
-    "Deutsche Welle",
-    "The Guardian"
+    "Deutsche Welle"
    ],
    "links": [
     {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/russia-ukraine-accuse-each-other-of-truce-breaches-swap-700-prisoners?traffic_source=rss"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709112.html"
     },
     {
      "source": "NPR",
@@ -79,20 +55,48 @@
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
     }
    ]
   },
   {
-   "title": "Trump unterzeichnet Einfuhrverbot für chinesische Autos",
-   "summary": "Das Gesetz verbannt chinesische Autos vom US-Markt und wird mit Sorgen um nationale Sicherheit und Arbeitsplätze begründet. China protestiert und erklärt seine „entschiedene Ablehnung“.",
+   "title": "Lawine verschüttet Dorf im indischen Teil Kaschmirs",
+   "summary": "Laut einem indischen Minister starben mindestens 65 Menschen, andere Berichte hatten niedrigere Zahlen genannt. Anwohner fordern eine schnellere Rettung.",
+   "sources": [
+    "NPR",
+    "France 24",
+    "BBC World",
+    "Deutsche Welle",
+    "ZDFheute"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
+    }
+   ]
+  },
+  {
+   "title": "USA verbieten Import chinesischer Autos, China protestiert",
+   "summary": "Präsident Trump hat das Einfuhrverbot per Gesetz besiegelt und damit Sorgen um nationale Sicherheit und Jobs aufgegriffen. Peking erklärt seine „entschiedene Ablehnung“.",
    "sources": [
     "BBC World",
     "ZDFheute",
-    "The Guardian",
     "Deutsche Welle"
    ],
    "links": [
@@ -105,50 +109,41 @@
      "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
-    },
-    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Lawine verschüttet Dorf in Kaschmir",
-   "summary": "Im indisch kontrollierten Teil Kaschmirs wurden laut einem indischen Minister mindestens 65 Menschen getötet; andere Berichte nennen niedrigere Zahlen. Die Such- und Rettungsarbeiten dauern an.",
+   "title": "US-Angriffe auf Kuba stoßen auf Kritik und Zweifel",
+   "summary": "Trumps Vorgehen trifft im eigenen Land auf Widerstand. Einschätzungen der US-Geheimdienste widersprechen offenbar seiner Begründung für die Luftangriffe.",
    "sources": [
-    "NPR",
-    "Al Jazeera",
+    "France 24",
+    "Deutsche Welle",
     "BBC World",
-    "Tagesschau",
-    "Deutsche Welle"
+    "NPR"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen stehen im Minus: Der S&P 500 verliert 0,87 Prozent und die Nasdaq 1,1 Prozent. Dagegen legen der DAX um 0,35 Prozent und der Nikkei 225 um 0,5 Prozent zu, während der Euro Stoxx 50 unverändert ist. Der Euro gibt zum Dollar um 0,51 Prozent auf 1,0575 nach; die Ölpreise sprangen laut Meldungen nach den Berichten über mögliche US-Angriffe auf Iran um mehr als 6 Prozent.",
+ "markets_summary": "Die US-Börsen stehen deutlich im Minus: Der S&P 500 verliert 1,4 Prozent, die Nasdaq 1,65 Prozent. Uneinheitlich zeigen sich der DAX (+0,35 Prozent), der Euro Stoxx 50 (-0,17 Prozent) und der Nikkei (+0,5 Prozent). Der Euro gibt um 0,78 Prozent auf 1,0546 Dollar nach, während der Ölpreis nach Berichten über mögliche US-Angriffe auf den Iran stark gestiegen ist.",
  "markets": [
   {
    "name": "DAX",
@@ -157,18 +152,18 @@
   },
   {
    "name": "Euro Stoxx 50",
-   "value": 6311.32,
-   "change_pct": 0.0
+   "value": 6300.81,
+   "change_pct": -0.17
   },
   {
    "name": "S&P 500",
-   "value": 7267.46,
-   "change_pct": -0.87
+   "value": 7228.72,
+   "change_pct": -1.4
   },
   {
    "name": "Nasdaq",
-   "value": 24458.82,
-   "change_pct": -1.1
+   "value": 24321.72,
+   "change_pct": -1.65
   },
   {
    "name": "Nikkei 225",
@@ -177,8 +172,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0575,
-   "change_pct": -0.51
+   "value": 1.0546,
+   "change_pct": -0.78
   }
  ]
 }
