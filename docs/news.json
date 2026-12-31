@@ -1,62 +1,64 @@
 {
- "updated": "2026-12-31T11:38:34+00:00",
+ "updated": "2026-12-31T13:52:32+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine und Russland: Waffenruhe zum Jahreswechsel und Gefangenenaustausch",
-   "summary": "Eine zweitägige Feuerpause ist in Kraft, beide Seiten tauschten erneut Gefangene aus. Russland wirft der Ukraine mehr als 420 Verstöße gegen die Waffenruhe vor.",
+   "title": "Ukraine-Krieg: Neujahrs-Waffenruhe und großer Gefangenenaustausch",
+   "summary": "Die 48-stündige Waffenruhe zwischen Russland und der Ukraine scheint zu halten. Beim bislang größten Gefangenenaustausch des Krieges kamen insgesamt mehr als 3.400 Menschen frei.",
    "sources": [
-    "BBC World",
     "Tagesschau",
-    "NPR",
+    "BBC World",
     "France 24",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "NPR",
+    "The Guardian"
    ],
    "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+    },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
     }
    ]
   },
   {
-   "title": "Kuba nach US-Luftangriffen: Díaz-Canel will sich nicht beugen",
-   "summary": "Nach den US-Angriffen erklärt Präsident Díaz-Canel, Kuba werde niemals kapitulieren. Die USA legen Amerikanern nahe, eine Ausreise zu erwägen; Kuba nimmt mehrere Dissidenten fest.",
+   "title": "Nach US-Luftangriff: Kuba bricht diplomatische Beziehungen zu Washington ab",
+   "summary": "Die USA haben am Montag eine Marinewerft in Havanna bombardiert. Trump zielt auf einen Regimewechsel, Kubas Präsident Díaz-Canel will sich den USA nicht beugen.",
    "sources": [
-    "The Guardian",
     "France 24",
-    "NPR",
+    "Deutsche Welle",
     "BBC World",
-    "Al Jazeera"
+    "Al Jazeera",
+    "The Guardian",
+    "NPR"
    ],
    "links": [
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
+     "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "BBC World",
@@ -64,16 +66,44 @@
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss"
+     "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
     }
    ]
   },
   {
-   "title": "Lawine in Kaschmir: Viele Tote in abgelegenem Dorf",
-   "summary": "Eine Lawine hat ein Dorf im indisch kontrollierten Kaschmir verschüttet. Ein indischer Minister spricht von mindestens 65 Toten; zuvor war von mindestens 28 Toten und mehr als 60 Vermissten die Rede.",
+   "title": "Iran warnt USA nach Berichten über geplanten Großangriff",
+   "summary": "Trump erwägt Berichten zufolge umfangreiche Angriffe auf Iran. Teheran erklärt, man sei „geladen und entsichert“. Der Ölpreis sprang nach den Berichten um mehr als 6 Prozent.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    }
+   ]
+  },
+  {
+   "title": "Lawine in Kaschmir: Viele Tote in verschüttetem Dorf",
+   "summary": "Im indisch kontrollierten Teil Kaschmirs hat eine Lawine ein abgelegenes Dorf verschüttet. Laut einem indischen Minister starben mindestens 65 Menschen, andere Berichte nannten zunächst niedrigere Zahlen.",
    "sources": [
     "NPR",
-    "BBC World"
+    "Tagesschau",
+    "BBC World",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -81,18 +111,26 @@
      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Trump setzt Verbot chinesischer Autos auf dem US-Markt in Kraft",
-   "summary": "Mit Trumps Unterschrift gilt das Verbot, das mit Sorgen um nationale Sicherheit und Arbeitsplätze begründet wird. China protestiert.",
+   "title": "USA verbieten Import chinesischer Autos",
+   "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt. China protestiert und erklärt seine „entschiedene Ablehnung“.",
    "sources": [
     "BBC World",
-    "Tagesschau",
-    "The Guardian"
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -100,35 +138,17 @@
      "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
-    }
-   ]
-  },
-  {
-   "title": "Libanon: UNIFIL-Mandat läuft nach fast 50 Jahren aus",
-   "summary": "Die UN-Blauhelme beginnen trotz wachsender Spannungen mit dem Abzug aus dem Südlibanon. UN-Generalsekretär Guterres würdigt, die Mission habe unzählige Leben gerettet.",
-   "sources": [
-    "France 24",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen liegen im Minus: Der S&P 500 verliert 0,84 Prozent und der Nasdaq 0,83 Prozent. Dagegen gewinnen der DAX 0,35 Prozent und der Nikkei 225 0,5 Prozent, während der Euro Stoxx 50 unverändert ist. Der Euro gibt zum Dollar um 0,28 Prozent auf 1,06 nach.",
+ "markets_summary": "Der DAX liegt 0,35 Prozent im Plus bei rund 26.585 Punkten und der Nikkei gewinnt 0,5 Prozent, während der Euro Stoxx 50 unverändert ist. In den USA geben der S&P 500 um 0,84 Prozent und der Nasdaq um 0,83 Prozent nach, der Euro verliert 0,51 Prozent auf 1,0575 Dollar.",
  "markets": [
   {
    "name": "DAX",
@@ -157,8 +177,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.06,
-   "change_pct": -0.28
+   "value": 1.0575,
+   "change_pct": -0.51
   }
  ]
 }
