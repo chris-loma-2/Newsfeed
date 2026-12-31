@@ -1,54 +1,58 @@
 {
- "updated": "2026-12-31T08:00:46+00:00",
+ "updated": "2026-12-31T09:44:09+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Nach US-Angriff auf Havanna: Kuba bestreitet Gespräche mit Washington",
-   "summary": "Trump spricht von \"äußerst guten Gesprächen\" mit kubanischen Vertretern, Kuba widerspricht. Die USA hatten zuvor ein Lagerhaus im Hafen von Havanna angegriffen.",
+   "title": "Kuba nach US-Luftangriffen: Havanna will nicht kapitulieren",
+   "summary": "Präsident Díaz-Canel erklärt, Kuba werde sich nie ergeben. Trump spricht von „äußerst guten Gesprächen“, Havanna bestreitet Verhandlungen. US-Abgeordnete bezweifeln eine akute Bedrohung durch Kuba.",
    "sources": [
-    "ZDFheute",
-    "BBC World",
     "The Guardian",
-    "Tagesschau",
+    "ZDFheute",
     "NPR",
-    "Al Jazeera"
+    "BBC World",
+    "Tagesschau",
+    "Al Jazeera",
+    "France 24"
    ],
    "links": [
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+    },
     {
      "source": "ZDFheute",
      "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
     },
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Tagesschau",
      "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
     },
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/brazils-president-dismisses-us-claims-about-cubas-drone-programme?traffic_source=rss"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: 48-stündige Waffenruhe nach schweren Angriffen in Kraft",
-   "summary": "Russland und die Ukraine haben zum Jahreswechsel eine Waffenruhe begonnen, die laut BBC offenbar hält. Kurz zuvor hatte Russland die Ukraine massiv mit Raketen und Drohnen angegriffen.",
+   "title": "Waffenruhe zwischen Russland und der Ukraine in Kraft",
+   "summary": "Die zweitägige Feuerpause zum Jahreswechsel scheint bislang zu halten. Kurz zuvor hatte Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen.",
    "sources": [
     "BBC World",
-    "ZDFheute",
-    "The Guardian",
-    "Tagesschau",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "France 24",
+    "The Guardian"
    ],
    "links": [
     {
@@ -56,89 +60,85 @@
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
     },
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-waffenruhe-156.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Merz ruft in Neujahrsansprache zu Zuversicht und Zusammenhalt auf",
-   "summary": "Kanzler Merz wirbt angesichts innen- und außenpolitischer Herausforderungen für Geduld und Selbstvertrauen. Spaltung dürfe das Land nicht prägen.",
+   "title": "Türkei: Mindestens 23 Tote bei Reisebus-Unglück",
+   "summary": "Ein Reisebus auf dem Weg zu Silvesterfeiern in Georgien kam im Osten der Türkei auf eisiger Straße ab und stürzte einen Abhang hinunter. 25 Menschen wurden verletzt.",
    "sources": [
-    "Tagesschau",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "Hauseinsturz in Leverkusen: Acht Tote geborgen",
-   "summary": "Nach dem Einsturz eines Mehrfamilienhauses in Leverkusen haben Rettungskräfte alle acht Vermissten tot aus den Trümmern geborgen.",
-   "sources": [
+    "The Guardian",
     "Deutsche Welle",
-    "Tagesschau"
+    "Tagesschau",
+    "Al Jazeera"
    ],
    "links": [
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+    },
+    {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/mindestens-23-tote-bei-reisebus-unglück-in-der-türkei/a-80324167?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html"
+     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Heftiger Wintersturm trifft Kalifornien",
-   "summary": "Starkregen, Schnee und Sturmböen führen zu Sturzfluten und Stromausfällen. Die Rose Parade an Neujahr wird erstmals in ihrer 137-jährigen Geschichte wegen des Wetters verschoben.",
+   "title": "Lawine in Kaschmir: Dutzende Tote befürchtet",
+   "summary": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine ein Dorf verschüttet. Mindestens 60 Menschen sollen unter den Schneemassen begraben sein, Rettungskräfte versuchen, das Gebiet zu erreichen.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
-    "NPR"
+    "Al Jazeera",
+    "BBC World"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    }
+   ]
+  },
+  {
+   "title": "Berichte: Trump erwägt neue Angriffe auf Iran",
+   "summary": "Laut Berichten erwägt die US-Regierung, die großen Kampfhandlungen gegen Iran wieder aufzunehmen. Der Preis für die Ölsorte Brent stieg daraufhin um mehr als 4 Prozent.",
+   "sources": [
+    "Al Jazeera",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX steigt um 0,35 % auf 26.585 Punkte, der Euro Stoxx 50 um 0,23 %. In den USA geben der S&P 500 um 0,84 % und die Nasdaq um 0,83 % nach, während der japanische Nikkei 225 0,5 % zulegt. Der Euro verliert 0,5 % auf 1,0576 US-Dollar.",
+ "markets_summary": "Die US-Börsen stehen im Minus: Der S&P 500 verliert 0,84 Prozent, der Nasdaq 0,83 Prozent. Der DAX liegt 0,35 Prozent und der Nikkei 225 0,5 Prozent im Plus, der Euro Stoxx 50 ist unverändert. Der Euro gibt um 0,26 Prozent auf 1,0602 US-Dollar nach, während Brent-Öl nach Berichten über mögliche neue US-Angriffe auf Iran um mehr als 4 Prozent zulegte.",
  "markets": [
   {
    "name": "DAX",
@@ -148,7 +148,7 @@
   {
    "name": "Euro Stoxx 50",
    "value": 6311.32,
-   "change_pct": 0.23
+   "change_pct": 0.0
   },
   {
    "name": "S&P 500",
@@ -167,8 +167,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0576,
-   "change_pct": -0.5
+   "value": 1.0602,
+   "change_pct": -0.26
   }
  ]
 }
