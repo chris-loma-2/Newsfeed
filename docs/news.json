@@ -1,58 +1,16 @@
 {
- "updated": "2026-12-31T09:44:09+00:00",
+ "updated": "2026-12-31T11:38:34+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Kuba nach US-Luftangriffen: Havanna will nicht kapitulieren",
-   "summary": "Präsident Díaz-Canel erklärt, Kuba werde sich nie ergeben. Trump spricht von „äußerst guten Gesprächen“, Havanna bestreitet Verhandlungen. US-Abgeordnete bezweifeln eine akute Bedrohung durch Kuba.",
+   "title": "Ukraine und Russland: Waffenruhe zum Jahreswechsel und Gefangenenaustausch",
+   "summary": "Eine zweitägige Feuerpause ist in Kraft, beide Seiten tauschten erneut Gefangene aus. Russland wirft der Ukraine mehr als 420 Verstöße gegen die Waffenruhe vor.",
    "sources": [
-    "The Guardian",
-    "ZDFheute",
-    "NPR",
     "BBC World",
     "Tagesschau",
-    "Al Jazeera",
-    "France 24"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/30/g-s1-161657/up-first-newsletter-cuba-un-security-council-tps-national-capital-planning-commission-meeting"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/tv-shows/eye-on-africa/20261230-south-africans-voice-solidarity-after-us-strikes-on-cuba"
-    }
-   ]
-  },
-  {
-   "title": "Waffenruhe zwischen Russland und der Ukraine in Kraft",
-   "summary": "Die zweitägige Feuerpause zum Jahreswechsel scheint bislang zu halten. Kurz zuvor hatte Russland die Ukraine mit massiven Raketen- und Drohnenangriffen überzogen.",
-   "sources": [
-    "BBC World",
-    "Deutsche Welle",
+    "NPR",
     "France 24",
-    "The Guardian"
+    "Deutsche Welle"
    ],
    "links": [
     {
@@ -60,58 +18,67 @@
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"
+     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-swap-350-pows-each-in-us-brokered-exchange"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Türkei: Mindestens 23 Tote bei Reisebus-Unglück",
-   "summary": "Ein Reisebus auf dem Weg zu Silvesterfeiern in Georgien kam im Osten der Türkei auf eisiger Straße ab und stürzte einen Abhang hinunter. 25 Menschen wurden verletzt.",
+   "title": "Kuba nach US-Luftangriffen: Díaz-Canel will sich nicht beugen",
+   "summary": "Nach den US-Angriffen erklärt Präsident Díaz-Canel, Kuba werde niemals kapitulieren. Die USA legen Amerikanern nahe, eine Ausreise zu erwägen; Kuba nimmt mehrere Dissidenten fest.",
    "sources": [
     "The Guardian",
-    "Deutsche Welle",
-    "Tagesschau",
+    "France 24",
+    "NPR",
+    "BBC World",
     "Al Jazeera"
    ],
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"
+     "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/mindestens-23-tote-bei-reisebus-unglück-in-der-türkei/a-80324167?maca=de-rss-de-all-1119-rdf"
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-cuba-vows-never-to-kneel-before-us-in-wake-of-airstrike"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"
+     "url": "https://www.aljazeera.com/features/2026/12/31/from-the-castros-to-president-diaz-canel-who-holds-power-in-cuba?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Lawine in Kaschmir: Dutzende Tote befürchtet",
-   "summary": "Im indisch verwalteten Teil Kaschmirs hat eine Lawine ein Dorf verschüttet. Mindestens 60 Menschen sollen unter den Schneemassen begraben sein, Rettungskräfte versuchen, das Gebiet zu erreichen.",
+   "title": "Lawine in Kaschmir: Viele Tote in abgelegenem Dorf",
+   "summary": "Eine Lawine hat ein Dorf im indisch kontrollierten Kaschmir verschüttet. Ein indischer Minister spricht von mindestens 65 Toten; zuvor war von mindestens 28 Toten und mehr als 60 Vermissten die Rede.",
    "sources": [
-    "Al Jazeera",
+    "NPR",
     "BBC World"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
     },
     {
      "source": "BBC World",
@@ -120,25 +87,48 @@
    ]
   },
   {
-   "title": "Berichte: Trump erwägt neue Angriffe auf Iran",
-   "summary": "Laut Berichten erwägt die US-Regierung, die großen Kampfhandlungen gegen Iran wieder aufzunehmen. Der Preis für die Ölsorte Brent stieg daraufhin um mehr als 4 Prozent.",
+   "title": "Trump setzt Verbot chinesischer Autos auf dem US-Markt in Kraft",
+   "summary": "Mit Trumps Unterschrift gilt das Verbot, das mit Sorgen um nationale Sicherheit und Arbeitsplätze begründet wird. China protestiert.",
    "sources": [
-    "Al Jazeera",
+    "BBC World",
+    "Tagesschau",
     "The Guardian"
    ],
    "links": [
     {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/china-usa-automobile-100.html"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    }
+   ]
+  },
+  {
+   "title": "Libanon: UNIFIL-Mandat läuft nach fast 50 Jahren aus",
+   "summary": "Die UN-Blauhelme beginnen trotz wachsender Spannungen mit dem Abzug aus dem Südlibanon. UN-Generalsekretär Guterres würdigt, die Mission habe unzählige Leben gerettet.",
+   "sources": [
+    "France 24",
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/tv-shows/focus/20261231-what-next-after-unifil-un-peacekeepers-begin-withdrawing-from-southern-lebanon"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/libanon-ende-unifil-100.html"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen stehen im Minus: Der S&P 500 verliert 0,84 Prozent, der Nasdaq 0,83 Prozent. Der DAX liegt 0,35 Prozent und der Nikkei 225 0,5 Prozent im Plus, der Euro Stoxx 50 ist unverändert. Der Euro gibt um 0,26 Prozent auf 1,0602 US-Dollar nach, während Brent-Öl nach Berichten über mögliche neue US-Angriffe auf Iran um mehr als 4 Prozent zulegte.",
+ "markets_summary": "Die US-Börsen liegen im Minus: Der S&P 500 verliert 0,84 Prozent und der Nasdaq 0,83 Prozent. Dagegen gewinnen der DAX 0,35 Prozent und der Nikkei 225 0,5 Prozent, während der Euro Stoxx 50 unverändert ist. Der Euro gibt zum Dollar um 0,28 Prozent auf 1,06 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -167,8 +157,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0602,
-   "change_pct": -0.26
+   "value": 1.06,
+   "change_pct": -0.28
   }
  ]
 }
