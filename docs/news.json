@@ -1,16 +1,15 @@
 {
- "updated": "2026-12-30T21:30:41+00:00",
+ "updated": "2026-12-31T05:44:36+00:00",
  "ai": true,
  "items": [
   {
-   "title": "US-Angriff auf Kuba: Havanna gibt sich unbeugsam, Kritik wächst",
-   "summary": "Nach dem US-Luftangriff auf Havanna will Präsident Díaz-Canel nicht kapitulieren. Trump wirbt bei Verbündeten aus Lateinamerika um Unterstützung, Abgeordnete bezweifeln eine akute Bedrohung durch Kuba.",
+   "title": "Kuba-Konflikt: Havanna will nach US-Angriff nicht kapitulieren",
+   "summary": "Präsident Díaz-Canel nennt den US-Angriff auf Havanna „lächerlich“, Kuba bedrohe die USA nicht. Trump spricht von guten Gesprächen, Kuba bestreitet Verhandlungen.",
    "sources": [
     "The Guardian",
+    "ZDFheute",
     "BBC World",
     "NPR",
-    "France 24",
-    "Deutsche Welle",
     "Tagesschau"
    ],
    "links": [
@@ -19,42 +18,47 @@
      "url": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-washington-konflikte-kein-formeller-dialog-100.html"
+    },
+    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/legal-experts-say-us-strikes-on-cuba-may-be-unconstitutional"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/von-sanktionen-zu-bomben-was-bezweckt-trump-mit-dem-angriff-auf-kuba/a-80316232?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708906.html"
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-gespraeche-100.html"
     }
    ]
   },
   {
-   "title": "Ukraine-Krieg: Neue 48-stündige Waffenruhe nach schweren Angriffen",
-   "summary": "Zum Jahreswechsel gilt eine zweite Waffenruhe, zuvor gab es tödliche Angriffe beider Seiten. Zudem läuft die letzte Phase des bislang größten Gefangenenaustauschs seit Kriegsbeginn.",
+   "title": "Ukraine und Russland: 48-stündige Waffenruhe zum Jahreswechsel in Kraft",
+   "summary": "Kurz vor Beginn der Feuerpause überzog Russland die Ukraine mit massiven Angriffen. Beide Seiten tauschen zudem weitere Kriegsgefangene aus.",
    "sources": [
     "BBC World",
+    "ZDFheute",
+    "The Guardian",
     "France 24",
     "Tagesschau",
     "Deutsche Welle",
-    "The Guardian",
     "Al Jazeera"
    ],
    "links": [
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/feuerpause-ukraine-krieg-russland-100.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
     },
     {
      "source": "France 24",
@@ -69,49 +73,41 @@
      "url": "https://www.dw.com/de/ukraine-bergleute-nach-russischen-angriffen-zeitweise-eingeschlossen/a-80319784?maca=de-rss-de-all-1119-rdf"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"
-    },
-    {
      "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/russia-ukraine-brief-ceasefire-takes-effect-after-prisoner-swap?traffic_source=rss"
     }
    ]
   },
   {
-   "title": "Hauseinsturz in Leverkusen: Acht Tote, Mordverdacht gegen Bewohner",
-   "summary": "Alle acht Vermissten wurden tot aus den Trümmern geborgen. Gegen einen 56-jährigen Bewohner wurde Haftbefehl wegen Mordes erlassen; er soll die Explosion absichtlich verursacht haben.",
+   "title": "Hauseinsturz in Leverkusen: Acht Tote, Verdacht gegen Bewohner",
+   "summary": "Alle acht Vermissten wurden tot aus den Trümmern geborgen. Ein 56-jähriger Bewohner steht im Verdacht, die Explosion vorsätzlich verursacht zu haben.",
    "sources": [
-    "ZDFheute",
-    "France 24",
     "Deutsche Welle",
+    "France 24",
     "Tagesschau"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/leverkusen-hauseinsturz-ursache-100.html"
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
     },
     {
      "source": "France 24",
      "url": "https://www.france24.com/en/europe/20261230-german-police-charge-man-murder-fire-triggers-apartment-collapse"
     },
     {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/deutschland-acht-tote-aus-eingestürztem-haus-in-leverkusen-geborgen/a-80319639?maca=de-rss-de-all-1119-rdf"
-    },
-    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708902.html"
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708922.html"
     }
    ]
   },
   {
-   "title": "Schwerer Wintersturm trifft Kalifornien zum Jahreswechsel",
-   "summary": "Starkregen, Schnee und Sturmböen treffen Kalifornien, in weiten Teilen des Südens besteht Hochwassergefahr. Am Flughafen San Francisco wurde das Vorfeld überflutet.",
+   "title": "Schwerer Wintersturm trifft Kalifornien",
+   "summary": "Heftiger Regen, Schnee und Sturmböen führen zu Überflutungen und Stromausfällen. Die Rose Parade an Neujahr wird erstmals in ihrer 137-jährigen Geschichte wegen des Wetters verschoben.",
    "sources": [
     "France 24",
     "BBC World",
+    "Tagesschau",
     "NPR"
    ],
    "links": [
@@ -124,31 +120,40 @@
      "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
     },
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/amerika/kalifornien-sturm-102.html"
+    },
+    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
     }
    ]
   },
   {
-   "title": "Ende des Tankrabatts: Großer Andrang an den Tankstellen",
-   "summary": "Vor dem Auslaufen des Tankrabatts zum Jahreswechsel bilden sich lange Schlangen an den Tankstellen. Branchenverbände erwarten ab Neujahr höhere Spritpreise.",
+   "title": "Neujahrsansprache: Merz ruft zu Zuversicht und Zusammenhalt auf",
+   "summary": "Der Kanzler wirbt für Geduld und Selbstvertrauen und warnt davor, dass Spaltung das Land prägt. Trotz innen- und außenpolitischer Herausforderungen blickt er optimistisch auf 2027.",
    "sources": [
+    "Tagesschau",
     "ZDFheute",
-    "Tagesschau"
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-warteschlange-tankstellen-preise-video-100.html"
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1708916.html"
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/deutschland/friedrich-merz-bundeskanzler-neujahrsansprache-fuer-2027-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/merz-zum-jahreswechsel-vertrauen-wir-uns-selbst/a-80320781?maca=de-rss-de-all-1119-rdf"
     }
    ]
   }
  ],
- "markets_summary": "Europas Börsen liegen im Plus: Der DAX gewinnt 0,35 Prozent auf 26.585 Punkte, der Euro Stoxx 50 legt 0,23 Prozent zu, und in Japan steigt der Nikkei 225 um 0,5 Prozent. In den USA geben der S&P 500 um 0,84 Prozent und der Nasdaq um 0,83 Prozent nach. Der Euro verliert 0,69 Prozent auf 1,0602 US-Dollar.",
+ "markets_summary": "In Europa liegen die Kurse im Plus: Der DAX steigt um 0,35 % auf 26.585 Punkte, der Euro Stoxx 50 um 0,23 %. In den USA verlieren der S&P 500 0,84 % und der Nasdaq 0,83 %, während der japanische Nikkei 0,5 % zulegt. Der Euro gibt um 0,35 % auf 1,0592 US-Dollar nach.",
  "markets": [
   {
    "name": "DAX",
@@ -177,8 +182,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0602,
-   "change_pct": -0.69
+   "value": 1.0592,
+   "change_pct": -0.35
   }
  ]
 }
