@@ -1,60 +1,25 @@
 {
- "updated": "2026-12-31T13:52:32+00:00",
+ "updated": "2026-12-31T15:39:47+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Ukraine-Krieg: Neujahrs-Waffenruhe und großer Gefangenenaustausch",
-   "summary": "Die 48-stündige Waffenruhe zwischen Russland und der Ukraine scheint zu halten. Beim bislang größten Gefangenenaustausch des Krieges kamen insgesamt mehr als 3.400 Menschen frei.",
+   "title": "US-Angriff auf Kuba: Geheimdienste widersprechen Trumps Begründung",
+   "summary": "Laut Berichten stützen US-Geheimdiensterkenntnisse Trumps Begründung für die Luftschläge vom Montag nicht. Havanna hat die diplomatischen Beziehungen zu Washington abgebrochen.",
    "sources": [
-    "Tagesschau",
-    "BBC World",
     "France 24",
+    "Tagesschau",
     "Deutsche Welle",
-    "NPR",
-    "The Guardian"
+    "BBC World",
+    "Al Jazeera"
    ],
    "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-us-intelligence-contradicts-trump-s-justification-for-cuba-strikes"
+    },
     {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-gefangenenaustausch-136.html"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
-    }
-   ]
-  },
-  {
-   "title": "Nach US-Luftangriff: Kuba bricht diplomatische Beziehungen zu Washington ab",
-   "summary": "Die USA haben am Montag eine Marinewerft in Havanna bombardiert. Trump zielt auf einen Regimewechsel, Kubas Präsident Díaz-Canel will sich den USA nicht beugen.",
-   "sources": [
-    "France 24",
-    "Deutsche Welle",
-    "BBC World",
-    "Al Jazeera",
-    "The Guardian",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-us-strikes-on-cuba-trump-sets-his-sights-on-regime-change"
+     "url": "https://www.tagesschau.de/ausland/amerika/kuba-usa-drohnen-100.html"
     },
     {
      "source": "Deutsche Welle",
@@ -67,23 +32,16 @@
     {
      "source": "Al Jazeera",
      "url": "https://www.aljazeera.com/features/longform/2026/12/31/i-just-want-it-to-end-cubans-reflect-on-the-us-strikes-in-havana?traffic_source=rss"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
     }
    ]
   },
   {
-   "title": "Iran warnt USA nach Berichten über geplanten Großangriff",
-   "summary": "Trump erwägt Berichten zufolge umfangreiche Angriffe auf Iran. Teheran erklärt, man sei „geladen und entsichert“. Der Ölpreis sprang nach den Berichten um mehr als 6 Prozent.",
+   "title": "Iran warnt USA nach Berichten über mögliche neue Großangriffe",
+   "summary": "Trump erwägt Berichten zufolge, größere Kampfhandlungen wieder aufzunehmen. Teheran erklärt, man sei „locked and loaded“. Die Ölpreise sprangen um mehr als 6 Prozent.",
    "sources": [
     "BBC World",
-    "The Guardian"
+    "The Guardian",
+    "France 24"
    ],
    "links": [
     {
@@ -93,43 +51,48 @@
     {
      "source": "The Guardian",
      "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
     }
    ]
   },
   {
-   "title": "Lawine in Kaschmir: Viele Tote in verschüttetem Dorf",
-   "summary": "Im indisch kontrollierten Teil Kaschmirs hat eine Lawine ein abgelegenes Dorf verschüttet. Laut einem indischen Minister starben mindestens 65 Menschen, andere Berichte nannten zunächst niedrigere Zahlen.",
+   "title": "Zweitägige Waffenruhe zwischen Russland und der Ukraine in Kraft",
+   "summary": "Zum Jahreswechsel gilt eine 48-stündige Feuerpause, beide Seiten tauschen weitere Gefangene aus. Laut Bürgermeister wurde in Charkiw dennoch ein Teenager durch eine russische Drohne getötet.",
    "sources": [
-    "NPR",
-    "Tagesschau",
     "BBC World",
-    "Deutsche Welle"
+    "NPR",
+    "Deutsche Welle",
+    "The Guardian"
    ],
    "links": [
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
-    },
-    {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
      "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
     }
    ]
   },
   {
-   "title": "USA verbieten Import chinesischer Autos",
-   "summary": "US-Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt. China protestiert und erklärt seine „entschiedene Ablehnung“.",
+   "title": "Trump unterzeichnet Einfuhrverbot für chinesische Autos",
+   "summary": "Das Gesetz verbannt chinesische Autos vom US-Markt und wird mit Sorgen um nationale Sicherheit und Arbeitsplätze begründet. China protestiert und erklärt seine „entschiedene Ablehnung“.",
    "sources": [
     "BBC World",
     "ZDFheute",
+    "The Guardian",
     "Deutsche Welle"
    ],
    "links": [
@@ -142,13 +105,50 @@
      "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/us-bans-chinese-car-sales-until-at-least-2042-trump-signs-bill"
+    },
+    {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
     }
    ]
+  },
+  {
+   "title": "Lawine verschüttet Dorf in Kaschmir",
+   "summary": "Im indisch kontrollierten Teil Kaschmirs wurden laut einem indischen Minister mindestens 65 Menschen getötet; andere Berichte nennen niedrigere Zahlen. Die Such- und Rettungsarbeiten dauern an.",
+   "sources": [
+    "NPR",
+    "Al Jazeera",
+    "BBC World",
+    "Tagesschau",
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
   }
  ],
- "markets_summary": "Der DAX liegt 0,35 Prozent im Plus bei rund 26.585 Punkten und der Nikkei gewinnt 0,5 Prozent, während der Euro Stoxx 50 unverändert ist. In den USA geben der S&P 500 um 0,84 Prozent und der Nasdaq um 0,83 Prozent nach, der Euro verliert 0,51 Prozent auf 1,0575 Dollar.",
+ "markets_summary": "Die US-Börsen stehen im Minus: Der S&P 500 verliert 0,87 Prozent und die Nasdaq 1,1 Prozent. Dagegen legen der DAX um 0,35 Prozent und der Nikkei 225 um 0,5 Prozent zu, während der Euro Stoxx 50 unverändert ist. Der Euro gibt zum Dollar um 0,51 Prozent auf 1,0575 nach; die Ölpreise sprangen laut Meldungen nach den Berichten über mögliche US-Angriffe auf Iran um mehr als 6 Prozent.",
  "markets": [
   {
    "name": "DAX",
@@ -162,13 +162,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7331.44,
-   "change_pct": -0.84
+   "value": 7267.46,
+   "change_pct": -0.87
   },
   {
    "name": "Nasdaq",
-   "value": 24729.82,
-   "change_pct": -0.83
+   "value": 24458.82,
+   "change_pct": -1.1
   },
   {
    "name": "Nikkei 225",
