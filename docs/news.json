@@ -1,39 +1,55 @@
 {
- "updated": "2026-12-31T17:37:59+00:00",
+ "updated": "2026-12-31T19:37:00+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Iran warnt USA nach Berichten über mögliche neue Angriffe",
-   "summary": "Laut Berichten erwägt Trump neue große Angriffe auf den Iran. Teheran sieht sich nach eigenen Worten „geladen und entsichert“. Der Ölpreis sprang um mehr als 6 Prozent.",
+   "title": "Lawine in Kaschmir: Offenbar Dutzende Tote",
+   "summary": "Eine Lawine hat im indisch kontrollierten Teil Kaschmirs ein abgelegenes Dorf verschüttet. Laut einem indischen Minister starben mindestens 65 Menschen; Anwohner fordern schnellere Rettungsarbeiten.",
    "sources": [
+    "NPR",
     "BBC World",
-    "The Guardian",
-    "France 24"
+    "France 24",
+    "Tagesschau",
+    "ZDFheute",
+    "Deutsche Welle"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+     "source": "NPR",
+     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
     },
     {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-iran-loaded-locked-as-trump-reportedly-mulls-new-strikes"
+     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/indien-kaschmir-lawinenunglueck-100.html"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
     }
    ]
   },
   {
-   "title": "Russland und Ukraine tauschen während Waffenruhe Gefangene aus",
-   "summary": "Während der 48-stündigen Feuerpause kamen 700 Gefangene frei. Beide Seiten werfen sich Verstöße vor, die Bemühungen um ein Kriegsende stocken.",
+   "title": "Russland und Ukraine: Waffenruhe zum Jahreswechsel und Gefangenenaustausch",
+   "summary": "Während einer 48-stündigen Feuerpause tauschten beide Seiten 700 Gefangene über zwei Tage aus. Sie werfen sich Verstöße vor; in Charkiw wurde laut Bürgermeister ein Teenager durch eine Drohne getötet.",
    "sources": [
     "Al Jazeera",
     "BBC World",
-    "Tagesschau",
     "NPR",
-    "Deutsche Welle"
+    "Deutsche Welle",
+    "Tagesschau",
+    "The Guardian"
    ],
    "links": [
     {
@@ -45,83 +61,32 @@
      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/video/video-1709112.html"
-    },
-    {
      "source": "NPR",
      "url": "https://www.npr.org/2026/12/31/g-s1-161835/russia-ukraine-ceasefire"
     },
     {
      "source": "Deutsche Welle",
      "url": "https://www.dw.com/de/news-kompakt-zweitägige-waffenruhe-in-der-ukraine-in-kraft-getreten/a-80323888?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709146.html"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
     }
    ]
   },
   {
-   "title": "Lawine verschüttet Dorf im indischen Teil Kaschmirs",
-   "summary": "Laut einem indischen Minister starben mindestens 65 Menschen, andere Berichte hatten niedrigere Zahlen genannt. Anwohner fordern eine schnellere Rettung.",
-   "sources": [
-    "NPR",
-    "France 24",
-    "BBC World",
-    "Deutsche Welle",
-    "ZDFheute"
-   ],
-   "links": [
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/video/20261231-indian-kashmir-protester-demand-evacuation-after-avalanche-kills-65"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/lawine-in-indien-verschüttet-dorf-mindestens-28-tote/a-80325138?maca=de-rss-de-all-1119-rdf"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/video/panorama-indien-lawine-kaschmir-video-100.html"
-    }
-   ]
-  },
-  {
-   "title": "USA verbieten Import chinesischer Autos, China protestiert",
-   "summary": "Präsident Trump hat das Einfuhrverbot per Gesetz besiegelt und damit Sorgen um nationale Sicherheit und Jobs aufgegriffen. Peking erklärt seine „entschiedene Ablehnung“.",
-   "sources": [
-    "BBC World",
-    "ZDFheute",
-    "Deutsche Welle"
-   ],
-   "links": [
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
-    }
-   ]
-  },
-  {
-   "title": "US-Angriffe auf Kuba stoßen auf Kritik und Zweifel",
-   "summary": "Trumps Vorgehen trifft im eigenen Land auf Widerstand. Einschätzungen der US-Geheimdienste widersprechen offenbar seiner Begründung für die Luftangriffe.",
+   "title": "Kuba nach US-Luftangriff: Kritik an Trumps Begründung",
+   "summary": "Nach dem US-Angriff in Havanna wächst in den USA der Widerstand. Einschätzungen der US-Geheimdienste widersprechen offenbar Trumps Begründung. Kuba ließ einen festgenommenen Dissidenten in den Hausarrest.",
    "sources": [
     "France 24",
     "Deutsche Welle",
+    "The Guardian",
     "BBC World",
-    "NPR"
+    "Al Jazeera"
    ],
    "links": [
     {
@@ -133,17 +98,67 @@
      "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
     },
     {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua"
+    },
+    {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6090545/morning-news-brief"
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Iran-Konflikt: Trump erwägt laut Berichten neue Angriffe, Ölpreis springt",
+   "summary": "Trump soll mit Sicherheitsberatern über eine Wiederaufnahme größerer Kampfhandlungen gesprochen haben. Iran warnt, man sei \"locked and loaded\", also schussbereit. Der Ölpreis stieg um mehr als 6 Prozent.",
+   "sources": [
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran"
+    }
+   ]
+  },
+  {
+   "title": "USA verbieten Import chinesischer Autos, Peking protestiert",
+   "summary": "Präsident Trump hat ein Gesetz unterzeichnet, das chinesische Autos vom US-Markt ausschließt, und zwar mit Blick auf nationale Sicherheit und Arbeitsplätze. China erklärt seine entschiedene Ablehnung.",
+   "sources": [
+    "BBC World",
+    "Deutsche Welle",
+    "ZDFheute",
+    "Al Jazeera"
+   ],
+   "links": [
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/china-protestiert-gegen-us-auto-importverbot/a-80324700?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/usa-trump-importverbot-china-autos-100.html"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
     }
    ]
   }
  ],
- "markets_summary": "Die US-Börsen stehen deutlich im Minus: Der S&P 500 verliert 1,4 Prozent, die Nasdaq 1,65 Prozent. Uneinheitlich zeigen sich der DAX (+0,35 Prozent), der Euro Stoxx 50 (-0,17 Prozent) und der Nikkei (+0,5 Prozent). Der Euro gibt um 0,78 Prozent auf 1,0546 Dollar nach, während der Ölpreis nach Berichten über mögliche US-Angriffe auf den Iran stark gestiegen ist.",
+ "markets_summary": "Die US-Börsen stehen deutlich im Minus: Der S&P 500 verliert 1,22 Prozent, der Nasdaq 1,37 Prozent. Uneinheitlich zeigen sich der DAX (+0,35 Prozent), der Euro Stoxx 50 (-0,17 Prozent) und der Nikkei 225 (+0,50 Prozent). Der Euro gibt zum Dollar um 0,77 Prozent auf 1,0547 nach.",
  "markets": [
   {
    "name": "DAX",
@@ -157,13 +172,13 @@
   },
   {
    "name": "S&P 500",
-   "value": 7228.72,
-   "change_pct": -1.4
+   "value": 7242.35,
+   "change_pct": -1.22
   },
   {
    "name": "Nasdaq",
-   "value": 24321.72,
-   "change_pct": -1.65
+   "value": 24390.98,
+   "change_pct": -1.37
   },
   {
    "name": "Nikkei 225",
@@ -172,8 +187,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0546,
-   "change_pct": -0.78
+   "value": 1.0547,
+   "change_pct": -0.77
   }
  ]
 }
