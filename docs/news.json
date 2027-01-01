@@ -1,99 +1,43 @@
 {
- "updated": "2027-01-01T13:24:30+00:00",
+ "updated": "2027-01-01T21:34:45+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Kuba nach US-Angriff: Trump erwartet Weggang der Castros",
-   "summary": "Nach dem US-Luftangriff auf Havanna sagt Raúl Castro, Kuba werde alle Hindernisse überwinden. Trump rechnet damit, dass die Castros das Land verlassen, und hält sich alle Optionen offen.",
+   "title": "Gaza: Viele Tote bei israelischen Angriffen trotz Waffenruhe",
+   "summary": "Bei israelischen Angriffen im Gazastreifen wurden laut Berichten mindestens 18 bis 20 Palästinenser getötet, darunter sieben Mitglieder einer Familie.",
    "sources": [
+    "France 24",
+    "The Guardian",
     "BBC World",
-    "France 24",
-    "Al Jazeera",
-    "Deutsche Welle",
-    "The Guardian"
+    "ZDFheute",
+    "Tagesschau"
    ],
    "links": [
     {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-    },
-    {
      "source": "France 24",
-     "url": "https://www.france24.com/en/americas/20270101-raul-castro-says-cuba-can-overcome-as-trump-warns-castros-will-leave"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-ready-for-serious-us-talks-after-attack-what-do-havana-trump-want?traffic_source=rss"
-    },
-    {
-     "source": "Deutsche Welle",
-     "url": "https://www.dw.com/de/nach-dem-us-angriff-kuba-zwischen-angst-und-ungewissheit/a-80324120?maca=de-rss-de-all-1119-rdf"
+     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
     },
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded"
-    }
-   ]
-  },
-  {
-   "title": "Ukraine: Tote trotz Waffenruhe über Neujahr",
-   "summary": "Trotz der befristeten Waffenruhe gab es neue russische Angriffe. Kiew meldet sechs getötete Zivilisten.",
-   "sources": [
-    "Tagesschau",
-    "Al Jazeera",
-    "France 24",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/europa/ukraine-feuerpause-jahreswechsel-100.html"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/ukraine-reports-six-civilians-killed-during-new-year-truce-with-russia?traffic_source=rss"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"
-    }
-   ]
-  },
-  {
-   "title": "Gazastreifen: Viele Tote bei israelischen Angriffen zum Jahresbeginn",
-   "summary": "Bei israelischen Angriffen wurden nach palästinensischen Angaben mindestens 14 Menschen getötet. Al Jazeera berichtet von mindestens 17 Toten, darunter sieben Angehörige eines Reporters des Senders.",
-   "sources": [
-    "Tagesschau",
-    "France 24",
-    "Al Jazeera",
-    "BBC World"
-   ],
-   "links": [
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/ausland/asien/gazastreifen-angriffe-tote-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/14-killed-in-israeli-strikes-on-gaza"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/new-year-attacks-kill-seven-relatives-of-al-jazeera-reporter-in-gaza?traffic_source=rss"
+     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html"
+    },
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709492.html"
     }
    ]
   },
   {
-   "title": "Handelskonflikt: USA erhöhen Autozölle gegen Kanada auf 35 Prozent",
-   "summary": "US-Präsident Trump hat die Zölle auf Autos und Autoteile aus Kanada auf 35 Prozent angehoben. Experten warnen vor Störungen für die nordamerikanische Autoindustrie.",
+   "title": "Iran: Trump erwägt Berichten zufolge neue Angriffe",
+   "summary": "Großbritannien zieht vorübergehend Botschaftspersonal aus dem Iran ab, während Teheran mit Nachbarstaaten spricht. Trump sagte, es stehe nichts unmittelbar bevor.",
    "sources": [
     "The Guardian",
     "BBC World",
@@ -102,38 +46,94 @@
    "links": [
     {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"
+     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
     },
     {
      "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
+     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "NPR",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
     }
    ]
   },
   {
-   "title": "Sprit nach Ende des Tankrabatts deutlich teurer",
-   "summary": "Mit dem Jahreswechsel sind Tankrabatt und 12-Uhr-Regel ausgelaufen. Laut ADAC stiegen die Spritpreise um rund 17 Cent; der Tankstellenverband spricht von Abzocke.",
+   "title": "Kuba: Führung gibt sich nach US-Angriffen zuversichtlich",
+   "summary": "Raúl Castro erklärte, die Kubaner könnten alle Hindernisse überwinden. Trump erwartet, dass die Castros die Insel verlassen. Laut Kuba dienten die angegriffenen Drohnen der Verteidigung.",
    "sources": [
+    "The Guardian",
     "ZDFheute",
-    "Tagesschau"
+    "BBC World",
+    "France 24",
+    "Al Jazeera"
    ],
    "links": [
     {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/wirtschaft/spritpreise-ende-tankrabatt-preisanstieg-100.html"
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
     },
     {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Russland und Ukraine werfen sich Bruch der Neujahrs-Waffenruhe vor",
+   "summary": "Beide Seiten beschuldigen einander, die von den USA vermittelte Waffenruhe verletzt zu haben. Nach ukrainischen Angaben wurden durch russische Verstöße sechs Menschen getötet.",
+   "sources": [
+    "France 24",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
+    },
+    {
+     "source": "The Guardian",
+     "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+    }
+   ]
+  },
+  {
+   "title": "Sturm trifft Frankreich und zieht nach Süddeutschland",
+   "summary": "Sturmtief Eric ließ in Frankreich Hunderttausende Haushalte ohne Strom und störte den Verkehr. Für Süddeutschland gelten Warnungen vor schweren Böen, in Hochlagen vor Orkan.",
+   "sources": [
+    "Tagesschau",
+    "France 24",
+    "ZDFheute"
+   ],
+   "links": [
+    {
      "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/wirtschaft/verbraucher/benzin-preise-tankrabatt-ende-100.html"
+     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
+    },
+    {
+     "source": "France 24",
+     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
+    },
+    {
+     "source": "ZDFheute",
+     "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
     }
    ]
   }
  ],
- "markets_summary": "Nach den zuletzt vorliegenden Kursen gaben die US-Börsen nach: Der S&P 500 verlor 0,9 Prozent und der Nasdaq 0,96 Prozent. In Europa und Asien war das Bild gemischt, mit dem DAX bei plus 0,35 Prozent, dem Euro Stoxx 50 bei minus 0,17 Prozent und dem Nikkei 225 bei plus 0,5 Prozent. Der Euro fiel gegenüber dem US-Dollar um 0,43 Prozent auf 1,0552.",
+ "markets_summary": "Die jüngsten Kurse zeigen ein gemischtes Bild: Der DAX liegt 0,35 % im Plus und der Nikkei 225 0,5 % höher, während der Euro Stoxx 50 um 0,17 % nachgibt. In den USA verlor der S&P 500 0,9 % und die Nasdaq 0,96 %. Der Euro fiel um 0,43 % auf 1,0552 US-Dollar.",
  "markets": [
   {
    "name": "DAX",
