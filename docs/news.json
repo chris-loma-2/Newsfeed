@@ -1,139 +1,114 @@
 {
- "updated": "2027-01-01T21:34:45+00:00",
+ "updated": "2027-01-02T11:57:08+00:00",
  "ai": true,
  "items": [
   {
-   "title": "Gaza: Viele Tote bei israelischen Angriffen trotz Waffenruhe",
-   "summary": "Bei israelischen Angriffen im Gazastreifen wurden laut Berichten mindestens 18 bis 20 Palästinenser getötet, darunter sieben Mitglieder einer Familie.",
+   "title": "USA und Israel greifen Iran erneut an, Teheran schlägt zurück",
+   "summary": "Iran meldet mindestens 97 Tote durch die nächtlichen Angriffe und reagiert mit Gegenschlägen auf Israel und Golfstaaten. Die USA setzten nach eigenen Angaben ihre größte nicht-nukleare Bombe ein.",
    "sources": [
-    "France 24",
+    "Tagesschau",
     "The Guardian",
+    "Deutsche Welle",
     "BBC World",
     "ZDFheute",
-    "Tagesschau"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/middle-east/20270101-israeli-strikes-in-gaza-kill-15-including-two-children-in-grisly-start-to-2027"
-    },
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/israel-gaza-strikes-west-bank"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/gazastreifen-tote-angriffe-israel-nahost-100.html"
-    },
-    {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/tagesschau_20_uhr/video-1709492.html"
-    }
-   ]
-  },
-  {
-   "title": "Iran: Trump erwägt Berichten zufolge neue Angriffe",
-   "summary": "Großbritannien zieht vorübergehend Botschaftspersonal aus dem Iran ab, während Teheran mit Nachbarstaaten spricht. Trump sagte, es stehe nichts unmittelbar bevor.",
-   "sources": [
-    "The Guardian",
-    "BBC World",
-    "NPR"
-   ],
-   "links": [
-    {
-     "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/iran-diplomacy-us-israel"
-    },
-    {
-     "source": "BBC World",
-     "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-     "source": "NPR",
-     "url": "https://www.npr.org/2027/01/01/g-s1-162026/up-first-newsletter-trump-iran-east-potomac-park-canada-tariffs-world-changes-2027"
-    }
-   ]
-  },
-  {
-   "title": "Kuba: Führung gibt sich nach US-Angriffen zuversichtlich",
-   "summary": "Raúl Castro erklärte, die Kubaner könnten alle Hindernisse überwinden. Trump erwartet, dass die Castros die Insel verlassen. Laut Kuba dienten die angegriffenen Drohnen der Verteidigung.",
-   "sources": [
-    "The Guardian",
-    "ZDFheute",
-    "BBC World",
-    "France 24",
+    "NPR",
     "Al Jazeera"
    ],
    "links": [
     {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html"
+    },
+    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/raul-castro-confidence-cubans-overcome-obstacles"
+     "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+    },
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/irankrieg-flammt-wieder-auf-tote-zerstörungen-und-drohungen/a-80334707?maca=de-rss-de-all-1119-rdf"
+    },
+    {
+     "source": "BBC World",
+     "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
     },
     {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/politik/ausland/kuba-usa-angriff-revolution-trump-100.html"
+     "url": "https://www.zdfheute.de/video/politik-iran-krieg-neue-angriffe-video-100.html"
+    },
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
+    {
+     "source": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss"
+    }
+   ]
+  },
+  {
+   "title": "Kuba zeigt Schäden nach US-Angriffen",
+   "summary": "Havanna führt Journalisten zu den Schäden der US-Schläge. Die angegriffenen Drohnen seien nur zur Verteidigung bestimmt gewesen, erklärt der Leiter des Militärkomplexes.",
+   "sources": [
+    "NPR",
+    "BBC World",
+    "The Guardian"
+   ],
+   "links": [
+    {
+     "source": "NPR",
+     "url": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
     },
     {
      "source": "BBC World",
      "url": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
     },
     {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/trump-raises-castro-family-on-cuba"
-    },
-    {
-     "source": "Al Jazeera",
-     "url": "https://www.aljazeera.com/news/2027/1/1/cuba-relying-on-china-to-develop-drones-us-intel-assessment-claims-report?traffic_source=rss"
-    }
-   ]
-  },
-  {
-   "title": "Russland und Ukraine werfen sich Bruch der Neujahrs-Waffenruhe vor",
-   "summary": "Beide Seiten beschuldigen einander, die von den USA vermittelte Waffenruhe verletzt zu haben. Nach ukrainischen Angaben wurden durch russische Verstöße sechs Menschen getötet.",
-   "sources": [
-    "France 24",
-    "The Guardian"
-   ],
-   "links": [
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"
-    },
-    {
      "source": "The Guardian",
-     "url": "https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis"
     }
    ]
   },
   {
-   "title": "Sturm trifft Frankreich und zieht nach Süddeutschland",
-   "summary": "Sturmtief Eric ließ in Frankreich Hunderttausende Haushalte ohne Strom und störte den Verkehr. Für Süddeutschland gelten Warnungen vor schweren Böen, in Hochlagen vor Orkan.",
+   "title": "Russland und Ukraine kämpfen nach Neujahrs-Waffenruhe weiter",
+   "summary": "Nach Ablauf der Waffenruhe zu Neujahr haben Russland und die Ukraine die Kämpfe wieder aufgenommen. In Kiew stürzten Drohnen ab.",
    "sources": [
-    "Tagesschau",
-    "France 24",
     "ZDFheute"
    ],
    "links": [
     {
-     "source": "Tagesschau",
-     "url": "https://www.tagesschau.de/inland/unwetter-warnung-sturm-100.html"
-    },
-    {
-     "source": "France 24",
-     "url": "https://www.france24.com/en/france/20270101-france-hit-with-travel-disruptions-as-storm-eric-brings-blast-of-wind-rain-and-snow"
-    },
-    {
      "source": "ZDFheute",
-     "url": "https://www.zdfheute.de/panorama/wetter-schnee-wind-neujahr-deutschland-102.html"
+     "url": "https://www.zdfheute.de/politik/ausland/waffenruhe-ende-luftalarm-krieg-russland-100.html"
+    }
+   ]
+  },
+  {
+   "title": "EU-Importverbot für russisches Flüssigerdgas in Kraft",
+   "summary": "Seit dem Jahreswechsel darf kein Flüssigerdgas (LNG) aus Russland mehr in die Europäische Union importiert werden.",
+   "sources": [
+    "Deutsche Welle"
+   ],
+   "links": [
+    {
+     "source": "Deutsche Welle",
+     "url": "https://www.dw.com/de/eu-importverbot-für-russisches-flüssigerdgas-in-kraft/a-80330504?maca=de-rss-de-all-1119-rdf"
+    }
+   ]
+  },
+  {
+   "title": "Mindestlohn steigt auf 14,60 Euro",
+   "summary": "Zum Jahresbeginn ist der Mindestlohn auf 14,60 Euro gestiegen.",
+   "sources": [
+    "Tagesschau"
+   ],
+   "links": [
+    {
+     "source": "Tagesschau",
+     "url": "https://www.tagesschau.de/video/video-1709666.html"
     }
    ]
   }
  ],
- "markets_summary": "Die jüngsten Kurse zeigen ein gemischtes Bild: Der DAX liegt 0,35 % im Plus und der Nikkei 225 0,5 % höher, während der Euro Stoxx 50 um 0,17 % nachgibt. In den USA verlor der S&P 500 0,9 % und die Nasdaq 0,96 %. Der Euro fiel um 0,43 % auf 1,0552 US-Dollar.",
+ "markets_summary": "Die US-Börsen gaben zuletzt nach: Der S&P 500 verlor 0,9 Prozent, der Nasdaq 0,96 Prozent. In Europa legte der DAX um 0,35 Prozent zu, während der Euro Stoxx 50 um 0,17 Prozent sank; der Nikkei 225 gewann 0,5 Prozent. Der Euro fiel gegenüber dem US-Dollar um 0,5 Prozent auf 1,0544.",
  "markets": [
   {
    "name": "DAX",
@@ -162,8 +137,8 @@
   },
   {
    "name": "EUR/USD",
-   "value": 1.0552,
-   "change_pct": -0.43
+   "value": 1.0544,
+   "change_pct": -0.5
   }
  ]
 }
